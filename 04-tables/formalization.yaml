@@ -1,0 +1,196 @@
+version: v0.4
+project:
+  name: Integer certificates for first-winning words
+  description: Nineteen score tables are certified using integer arithmetic. The proofs establish
+    each private deletion witness, all first-winning words, their root and best-rival scores, the
+    maximum table entry and strict blockers at every other nonempty word through the first-winning
+    budget.
+  authors:
+  - Michael J Reale
+  responsible_maintainers:
+  - Michael J Reale
+  license: Apache-2.0
+classification:
+  arxiv:
+  - math.CO
+  msc2020:
+  - 06A15
+  - 52A01
+sources:
+- title: One more copy. How independent tests reveal hidden generators
+  authors: &id001
+  - Michael J Reale
+  contributors: &id002
+  - name: ChatGPT Astra (AI)
+    role: AI collaborator credited on the Graviterra research edition
+  type: paper
+  id: https://github.com/graviterra/mathematics/blob/340eb06d84a75202bb7d98f8c9bbce17e10fc7d3/preprints/reconstruction/2026-12-22/composition/article.pdf
+  location: Sections 19, 20 and 26, concrete score tables and every constructive lower bound in the
+    four-probe budget table
+  relationship: formalizes
+  note: Graviterra research edition of 22 December 2026. The formalization and manuscript are part
+    of the same project.
+- title: Graviterra integer examples and generating scripts
+  authors: *id001
+  contributors: *id002
+  type: paper
+  id: https://github.com/graviterra/mathematics/tree/340eb06d84a75202bb7d98f8c9bbce17e10fc7d3/preprints/reconstruction/2026-12-22/research/replication-reconstruction/checks
+  location: Nine archived JSON tables, construct.py, first_wins.py and thirteen.py
+  relationship: formalizes
+  note: The proof package records exact integer data, content hashes and the origin of every table.
+related_formalizations: []
+status:
+  scope: Sections 19, 20 and 26, concrete score tables and every constructive lower bound in the four-probe
+    budget table
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+  main_results:
+  - declaration: Graviterra.Tables.fourteen_verified
+    file: TetraStereo/Examples.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: &id003
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: &id004 []
+  - declaration: Graviterra.Tables.thirteen_verified
+    file: TetraStereo/Examples.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id003
+    literature_dependencies: *id004
+  - declaration: Graviterra.Tables.fiftyEight_verified
+    file: TetraStereo/Examples.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id003
+    literature_dependencies: *id004
+  - declaration: Graviterra.Tables.fiftyNine_verified
+    file: TetraStereo/Examples.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id003
+    literature_dependencies: *id004
+  - declaration: Graviterra.Tables.sixtyTwo_verified
+    file: TetraStereo/Examples.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id003
+    literature_dependencies: *id004
+  - declaration: Graviterra.Tables.rankFour_verified
+    file: TetraStereo/Examples.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id003
+    literature_dependencies: *id004
+  - declaration: Graviterra.Tables.fiftyThree_verified
+    file: TetraStereo/Examples.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id003
+    literature_dependencies: *id004
+  - declaration: Graviterra.Tables.earlier_verified
+    file: TetraStereo/Examples.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id003
+    literature_dependencies: *id004
+  - declaration: Graviterra.Tables.fortyThree_verified
+    file: TetraStereo/Examples.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id003
+    literature_dependencies: *id004
+  - declaration: Graviterra.Tables.budget1_verified
+    file: TetraStereo/Examples.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id003
+    literature_dependencies: *id004
+  - declaration: Graviterra.Tables.budget2_verified
+    file: TetraStereo/Examples.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id003
+    literature_dependencies: *id004
+  - declaration: Graviterra.Tables.budget3_verified
+    file: TetraStereo/Examples.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id003
+    literature_dependencies: *id004
+  - declaration: Graviterra.Tables.budget4_verified
+    file: TetraStereo/Examples.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id003
+    literature_dependencies: *id004
+  - declaration: Graviterra.Tables.budget5_verified
+    file: TetraStereo/Examples.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id003
+    literature_dependencies: *id004
+  - declaration: Graviterra.Tables.budget6_verified
+    file: TetraStereo/Examples.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id003
+    literature_dependencies: *id004
+  - declaration: Graviterra.Tables.budget8_verified
+    file: TetraStereo/Examples.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id003
+    literature_dependencies: *id004
+  - declaration: Graviterra.Tables.budget9_verified
+    file: TetraStereo/Examples.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id003
+    literature_dependencies: *id004
+  - declaration: Graviterra.Tables.budget10_verified
+    file: TetraStereo/Examples.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id003
+    literature_dependencies: *id004
+  - declaration: Graviterra.Tables.budget11_verified
+    file: TetraStereo/Examples.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id003
+    literature_dependencies: *id004
+automation:
+  methods:
+  - method: agent
+    models:
+    - ChatGPT Astra
+    framework: ChatGPT
+    tool_setup: Mathematical exploration, proof development, Lean formalization and manuscript preparation.
+    prompting_notes: Michael J Reale directed the reconstruction research at Graviterra.
+  - method: agent
+    models:
+    - GPT-6
+    framework: Codex
+    tool_setup: Lean certificate checker, candidate integer combinations obtained with SciPy and exact
+      arithmetic, statement-only Challenge, bounded build and local verification.
+    prompting_notes: Prepare the independent statement and checked proof for Palomar.
+  notes: The manuscript credits Michael J Reale, Ph.D. and ChatGPT Astra (AI). Human direction came
+    from Michael J Reale. AI agents developed the arguments, code and text.
+fidelity:
+  divergences: The kernel checks integer certificates that rule out whole regions of the count grid.
+    The auxiliary generators and optimizers are outside the trusted proof. The statements concern
+    the supplied tables. Upper bounds over all tables, rank calculations and asymptotic claims belong
+    to separate arguments.
+review:
+  status: unchecked
+  notes: Local Comparator compared statements and checked axioms. Lean, NanoDa and con-ron accepted
+    the solution exports. No independent human review or registry decision is asserted.
+repository:
+  role: substantive-development

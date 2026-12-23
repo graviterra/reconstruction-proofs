@@ -1,0 +1,111 @@
+version: v0.4
+project:
+  name: The determinant gap for simple tops through budget 29
+  description: In a signed edge lattice satisfying parity, emptiness, upper support and contact exposure,
+    a positive integral cost through budget 29 forces any index at most six to equal one. For a nonsingular
+    integer edge matrix the absolute determinant is one or lies between seven and 1806. The proof
+    includes the coordinate transfers, quotient estimate and enumeration.
+  authors:
+  - Michael J Reale
+  responsible_maintainers:
+  - Michael J Reale
+  license: Apache-2.0
+classification:
+  arxiv:
+  - math.MG
+  - math.CO
+  msc2020:
+  - 11H06
+  - 52B20
+sources:
+- title: One more copy. How independent tests reveal hidden generators
+  authors:
+  - Michael J Reale
+  contributors:
+  - name: ChatGPT Astra (AI)
+    role: AI collaborator credited on the Graviterra research edition
+  type: paper
+  id: https://github.com/graviterra/mathematics/blob/340eb06d84a75202bb7d98f8c9bbce17e10fc7d3/preprints/reconstruction/2026-12-22/composition/article.pdf
+  location: The geometric configuration in Section 23.
+  relationship: background
+  note: Graviterra research edition of 22 December 2026. The formalization and manuscript are part
+    of the same project.
+- title: Quotient geometry of the first win
+  authors:
+  - Michael J Reale
+  contributors:
+  - name: ChatGPT Astra (AI)
+    role: AI collaborator credited on the Graviterra research edition
+  type: paper
+  id: https://github.com/graviterra/mathematics/blob/340eb06d84a75202bb7d98f8c9bbce17e10fc7d3/preprints/reconstruction/2026-12-22/research/replication-reconstruction/QUOTIENT-FOUR.md
+  location: Simple tops, determinant bound and the first five nonsmooth indices.
+  relationship: formalizes
+  note: The proof replaces the original search with a price bound, an anchor cell and a pair of parity
+    slots.
+related_formalizations:
+- id: https://github.com/leanprover-community/mathlib4/blob/v4.37.1/Mathlib/MeasureTheory/Group/GeometryOfNumbers.lean
+  relationship: builds-on
+  note: Uses the strict and compact Minkowski convex body theorems in Mathlib.
+- id: https://github.com/leanprover-community/mathlib4/blob/v4.37.1/Mathlib/LinearAlgebra/FreeModule/Finite/CardQuotient.lean
+  relationship: builds-on
+  note: Applies the determinant formula for the cardinal of a quotient of free integer modules.
+- id: Graviterra.FirstWin.simple_bound
+  relationship: builds-on
+  note: Includes the proof modules from the companion 04-quotient project.
+- id: Graviterra.Height.simple_index
+  relationship: builds-on
+  note: Includes both proof modules from the companion 04-height project and discharges its determinant
+    hypothesis.
+status:
+  scope: Simple tops in a signed superlattice. The determinant conclusion uses the integer edge matrix
+    and its coordinate sum cost.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+  main_results:
+  - declaration: Graviterra.Pivot.index_one
+    file: TetraStereo/Geometric.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: &id001
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: &id002 []
+  - declaration: Graviterra.Pivot.edge_gap
+    file: TetraStereo/Geometric.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+automation:
+  methods:
+  - method: agent
+    models:
+    - ChatGPT Astra
+    framework: ChatGPT
+    tool_setup: Mathematical exploration, proof development, Lean formalization and manuscript preparation.
+    prompting_notes: Michael J Reale directed the reconstruction research at Graviterra.
+  - method: agent
+    models:
+    - GPT-6
+    framework: Codex
+    tool_setup: Lean port, independent statement, internal review and verification.
+    prompting_notes: Prepare the independent statement and checked proof for Palomar.
+  notes: The manuscript credits Michael J Reale, Ph.D. and ChatGPT Astra (AI). Human direction came
+    from Michael J Reale. AI agents developed the arguments, code and text.
+fidelity:
+  divergences: The second statement uses the preimage of the integer lattice under an integral edge
+    matrix with positive column sums. Upper support, anchor contacts, parity coverage, empty lattice
+    hull and exposing forms are the geometric inputs. The proof requires no chosen cyclic generator,
+    contact table, determinant estimate, orientation or search outcome. Existence of larger indices
+    and nonsimple tops are separate questions.
+review:
+  status: self-assessed
+  notes: Local comparison on the supplied targets. The manuscript has additional arguments. No external
+    review or registration is claimed.
+repository:
+  role: substantive-development

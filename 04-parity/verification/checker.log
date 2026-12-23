@@ -1,0 +1,60 @@
+Running as unit: run-p1760155-i1794409.scope; invocation ID: a69cee94d56e48cda070c1b533f7f334
+8589934592
+0
+Wed Dec 23 15:48:42 UTC 2026
+replaying TetraStereo.Config
+REPLAYED TetraStereo.Config
+replaying TetraStereo.Faces
+REPLAYED TetraStereo.Faces
+replaying TetraStereo.Replication.Geometry
+REPLAYED TetraStereo.Replication.Geometry
+replaying TetraStereo.Complete
+REPLAYED TetraStereo.Complete
+replaying TetraStereo.NoExtra
+REPLAYED TetraStereo.NoExtra
+replaying TetraStereo.Cube
+REPLAYED TetraStereo.Cube
+replaying TetraStereo.Descent
+REPLAYED TetraStereo.Descent
+replaying TetraStereo.Dyadic
+REPLAYED TetraStereo.Dyadic
+replaying TetraStereo.Helpers
+REPLAYED TetraStereo.Helpers
+replaying TetraStereo.Projection
+REPLAYED TetraStereo.Projection
+replaying TetraStereo.Empty
+REPLAYED TetraStereo.Empty
+replaying TetraStereo.Table
+REPLAYED TetraStereo.Table
+replaying TetraStereo.Expose
+REPLAYED TetraStereo.Expose
+replaying TetraStereo.Extension
+replaying TetraStereo.Reverse
+REPLAYED TetraStereo.Extension
+REPLAYED TetraStereo.Reverse
+replaying TetraStereo.Proof
+REPLAYED TetraStereo.Proof
+replaying TetraStereo.Primal
+REPLAYED TetraStereo.Primal
+replaying TetraStereo.Uniform
+REPLAYED TetraStereo.Uniform
+replaying TetraStereo.Extremal
+REPLAYED TetraStereo.Extremal
+replaying TetraStereo.Parity
+REPLAYED TetraStereo.Parity
+replaying TetraStereo.SeedFour
+REPLAYED TetraStereo.SeedFour
+replaying TetraStereo.Transport
+REPLAYED TetraStereo.Transport
+replaying TetraStereo.Maximal
+REPLAYED TetraStereo.Maximal
+replaying TetraStereo.Translate
+REPLAYED TetraStereo.Translate
+replaying TetraStereo.Numbers
+REPLAYED TetraStereo.Numbers
+replaying Solution
+REPLAYED Solution
+PASS
+906870784
+0
+Wed Dec 23 15:49:13 UTC 2026

@@ -1,0 +1,38 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Graviterra.Uniform.budget",
+    "Graviterra.Uniform.basic",
+    "Graviterra.Uniform.le_H",
+    "Graviterra.Uniform.le_J",
+    "Graviterra.Uniform.upper",
+    "Graviterra.Uniform.certify",
+    "Graviterra.Uniform.early",
+    "Graviterra.Uniform.separate",
+    "Graviterra.Uniform.hullBound",
+    "Graviterra.Uniform.thin_of_premise",
+    "Graviterra.Uniform.characterization",
+    "Graviterra.Uniform.cube",
+    "Graviterra.Uniform.commonMixed",
+    "Graviterra.Uniform.common",
+    "Graviterra.Uniform.blocks",
+    "Graviterra.Uniform.top",
+    "Graviterra.Uniform.one",
+    "Graviterra.Uniform.two_lower",
+    "Graviterra.Uniform.two",
+    "Graviterra.Uniform.random_band",
+    "Graviterra.Uniform.uniform",
+    "Graviterra.Uniform.exponential",
+    "Graviterra.Uniform.transition",
+    "Graviterra.Uniform.below_half",
+    "Graviterra.Uniform.fixed"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

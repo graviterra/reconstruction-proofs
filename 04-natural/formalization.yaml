@@ -1,0 +1,112 @@
+version: v0.4
+project:
+  name: Natural score tables and permanent domination
+  description: This Graviterra development constructs nonnegative integer tables preserving strict wins
+    and resolving root ties on every finite budget. It proves that a permanent dependency is equivalent
+    to domination by a convex combination and that a fixed finite table stabilizes.
+  authors:
+  - Michael J Reale
+  responsible_maintainers:
+  - Michael J Reale
+  license: Apache-2.0
+classification:
+  arxiv:
+  - math.CO
+  msc2020:
+  - 06A15
+  - 52A01
+sources:
+- title: One more copy. How independent tests reveal hidden generators
+  authors:
+  - Michael J Reale
+  contributors:
+  - name: ChatGPT Astra (AI)
+    role: AI collaborator credited on the Graviterra research edition
+  type: paper
+  id: https://github.com/graviterra/mathematics/blob/340eb06d84a75202bb7d98f8c9bbce17e10fc7d3/preprints/reconstruction/2026-12-22/composition/article.pdf
+  location: Paper 4, Sections 10–12. Natural scores for a finite budget, preservation of designated wins,
+    the dual criterion for permanent dependence, and stabilization. The comparison has five targets.
+  relationship: formalizes
+  note: Graviterra research edition of 22 December 2026. The formalization and manuscript are part of
+    the same project.
+status:
+  scope: Paper 4, Sections 10–12. Natural scores for a finite budget, preservation of designated wins,
+    the dual criterion for permanent dependence, and stabilization. The comparison has five targets.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+  main_results:
+  - declaration: Graviterra.Scores.natural
+    file: TetraStereo/Natural.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.Scores.realize
+    file: TetraStereo/Natural.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.Scores.permanent
+    file: TetraStereo/Natural.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.Scores.domination
+    file: TetraStereo/Natural.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.Scores.stabilize
+    file: TetraStereo/Natural.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+automation:
+  methods:
+  - method: agent
+    models:
+    - ChatGPT Astra
+    framework: ChatGPT
+    tool_setup: Mathematical exploration, proof development, Lean formalization and manuscript preparation.
+    prompting_notes: Michael J Reale directed the reconstruction research at Graviterra.
+  - method: agent
+    models:
+    - GPT-6
+    framework: Codex
+    tool_setup: Lean port, independent statement, internal review and verification.
+    prompting_notes: Prepare the independent statement and checked proof for Palomar.
+  notes: The manuscript credits Michael J Reale, Ph.D. and ChatGPT Astra (AI). Human direction came from
+    Michael J Reale. AI agents developed the arguments, code and text.
+fidelity:
+  divergences: The integer construction scales and rounds the root gains directly, with a uniform strict
+    offset. It preserves all strict comparisons against the root on the selected finite grid. Permanent
+    domination is a statement about real scores on every finite word.
+review:
+  status: self-assessed
+  notes: Local Comparator checked the exported statements and axiom dependencies. Lean, NanoDa and con-ron
+    accepted the solution. No independent human peer review or registry approval is asserted.
+repository:
+  role: substantive-development

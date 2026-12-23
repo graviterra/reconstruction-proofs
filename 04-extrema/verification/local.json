@@ -1,0 +1,33 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Graviterra.MissedWin.attained",
+    "Graviterra.MissedWin.width_attained",
+    "Graviterra.MissedWin.sharp",
+    "Graviterra.MissedWin.center",
+    "Graviterra.MissedWin.exactDesign",
+    "Graviterra.MissedWin.saturation",
+    "Graviterra.MissedWin.permanent",
+    "Graviterra.MissedWin.permanentBound",
+    "Graviterra.MissedWin.permanentSupport",
+    "Graviterra.MissedWin.permanentTight",
+    "Graviterra.PrefixPanel.ordinary",
+    "Graviterra.PrefixPanel.realizes",
+    "Graviterra.PrefixPanel.prefixSharp"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "external_kernels": {
+    "nanoda": [
+      "/mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/nanoda_bin"
+    ],
+    "con-ron": [
+      "/mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/con-ron"
+    ]
+  }
+}

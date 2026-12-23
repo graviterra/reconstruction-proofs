@@ -1,0 +1,514 @@
+version: v0.4
+project:
+  name: Sharp reconstruction from tensor powers and projector moments
+  description: Reconstruct the maximal subspaces from sums of tensor powers over arbitrary fields and
+    recover a probability law on orthogonal projectors from its tensor moments. This development proves
+    the unrestricted comparison bound, sharpness constructions, explicit Lagrange weights, finite determination
+    criteria, arbitrary-law uniqueness from all moments and labelled flag recovery. It constructs conditional
+    product laws on binary outcomes, the randomized eigenbasis experiment and the settings needed in
+    the nested example.
+  authors:
+  - Michael J Reale
+  responsible_maintainers:
+  - Michael J Reale
+  license: Apache-2.0
+classification:
+  arxiv:
+  - math.RA
+  - math.PR
+  msc2020:
+  - 15A69
+  - 60E05
+sources:
+- title: Sharp reconstruction from tensor powers and projector moments
+  authors:
+  - Michael J Reale
+  contributors:
+  - name: ChatGPT Astra (AI)
+    role: AI collaborator credited on the Graviterra research edition
+  type: paper
+  id: https://github.com/graviterra/mathematics/blob/340eb06d84a75202bb7d98f8c9bbce17e10fc7d3/preprints/reconstruction/2026-12-22/tensors/article.pdf
+  location: Sections 1–7 of the Graviterra paper, including Theorems 1–4 and both parts of Corollary
+    5. The comparison has 53 targets.
+  relationship: formalizes
+  note: Graviterra research edition of 22 December 2026. The formalization and manuscript are part of
+    the same project.
+related_formalizations:
+- id: https://github.com/graviterra/stereolib/blob/416ef296bbcfe1cd9a39bcbd6043dd874c7225f2/TetraStereo/Gaussian/TensorDetection.lean
+  relationship: adapts
+  note: The 25 TensorDetection modules are adapted to Lean 4.37.1 in TetraStereo/Proof.lean. TetraStereo/Paper.lean
+    adds proofs of results previously given in the manuscript.
+status:
+  scope: Sections 1–7 of the Graviterra paper, including Theorems 1–4 and both parts of Corollary 5.
+    The comparison has 53 targets.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+  main_results:
+  - declaration: Graviterra.TensorDetection.empty_eq_zero
+    file: TetraStereo/Proof.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.TensorDetection.adjunction
+    file: TetraStereo/Proof.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.TensorDetection.recover
+    file: TetraStereo/Proof.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.TensorDetection.degree_le
+    file: TetraStereo/Proof.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.TensorDetection.degree_eq
+    file: TetraStereo/Proof.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.TensorDetection.decode_grades
+    file: TetraStereo/Proof.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.TensorDetection.closure_record
+    file: TetraStereo/Proof.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.TensorDetection.finite_recovery
+    file: TetraStereo/Proof.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.TensorDetection.finite_classification
+    file: TetraStereo/Proof.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.TensorDetection.two_families
+    file: TetraStereo/Proof.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.TensorDetection.fresh
+    file: TetraStereo/Paper.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.TensorDetection.closure
+    file: TetraStereo/Paper.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.TensorDetection.greatest
+    file: TetraStereo/Paper.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.TensorDetection.unrestricted
+    file: TetraStereo/Paper.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.TensorDetection.finiteFamilyCriterion
+    file: TetraStereo/Paper.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.TensorDetection.Law.Projection.recover
+    file: TetraStereo/Proof.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.TensorDetection.Law.Projection.lower
+    file: TetraStereo/Proof.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.TensorDetection.Law.Projection.prescribed
+    file: TetraStereo/Proof.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.TensorDetection.Law.Projection.residue_ne
+    file: TetraStereo/Paper.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.TensorDetection.Law.Projection.residue_vanishes
+    file: TetraStereo/Paper.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.TensorDetection.Law.Projection.four_slopes
+    file: TetraStereo/Paper.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.TensorDetection.Law.Projection.finiteLawCriterion
+    file: TetraStereo/Paper.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.TensorDetection.Law.Projection.allMoments
+    file: TetraStereo/Paper.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.TensorDetection.Law.Projection.matrixRange
+    file: TetraStereo/Paper.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.TensorDetection.Law.Projection.sharpOrder
+    file: TetraStereo/Paper.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.TensorDetection.Law.Projection.scalarLaw
+    file: TetraStereo/Paper.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.TensorDetection.Law.Projection.flagLaw
+    file: TetraStereo/Paper.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.TensorDetection.Law.Projection.observation
+    file: TetraStereo/Proof.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.TensorDetection.Law.Projection.response_sq
+    file: TetraStereo/Proof.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.TensorDetection.Law.Projection.response_bounds
+    file: TetraStereo/Proof.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.TensorDetection.Law.Projection.massFormula
+    file: TetraStereo/Proof.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.TensorDetection.Law.Projection.mismatch
+    file: TetraStereo/Proof.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.TensorDetection.Law.Projection.sphere
+    file: TetraStereo/Paper.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.TensorDetection.Law.Projection.sphere_unit
+    file: TetraStereo/Paper.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.TensorDetection.Law.Projection.nestedWeights
+    file: TetraStereo/Paper.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.TensorDetection.Law.Projection.residue_sign
+    file: TetraStereo/Paper.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.TensorDetection.sharpMulti
+    file: TetraStereo/Paper.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.TensorDetection.sharpLines
+    file: TetraStereo/Paper.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.TensorDetection.Law.Projection.lagrangeLaws
+    file: TetraStereo/Paper.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: &id001
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: &id002 []
+  - declaration: Graviterra.TensorDetection.Law.Projection.bit_bounds
+    file: TetraStereo/Binary.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.TensorDetection.Law.Projection.response_measurable
+    file: TetraStereo/Binary.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.TensorDetection.Law.Projection.independent_trials
+    file: TetraStereo/Binary.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.TensorDetection.Law.Projection.conditional_mass
+    file: TetraStereo/Binary.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.TensorDetection.Law.Projection.mixture_mass
+    file: TetraStereo/Binary.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.TensorDetection.Law.Projection.success_iff
+    file: TetraStereo/Binary.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.TensorDetection.Law.Projection.recover_trials
+    file: TetraStereo/Binary.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.TensorDetection.Law.Projection.nested
+    file: TetraStereo/Binary.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.TensorDetection.Law.Projection.eigen_error
+    file: TetraStereo/Eigen.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.TensorDetection.Law.Projection.eigen_test
+    file: TetraStereo/Eigen.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.TensorDetection.Law.Projection.independent_mismatch
+    file: TetraStereo/Eigen.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.TensorDetection.Law.Projection.uniform_mismatch
+    file: TetraStereo/Eigen.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.TensorDetection.Law.Projection.average_mismatch
+    file: TetraStereo/Complements.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.TensorDetection.finite_plane
+    file: TetraStereo/Complements.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+automation:
+  methods:
+  - method: agent
+    models:
+    - ChatGPT Astra
+    framework: ChatGPT
+    tool_setup: Mathematical exploration, proof development, Lean formalization and manuscript preparation.
+    prompting_notes: Michael J Reale directed the reconstruction research at Graviterra.
+  - method: agent
+    models:
+    - GPT-6
+    framework: Codex
+    tool_setup: Lean port, independent statement, internal review and verification.
+    prompting_notes: Prepare the independent statement and checked proof for Palomar.
+  notes: The manuscript credits Michael J Reale, Ph.D. and ChatGPT Astra (AI). Human direction came
+    from Michael J Reale. AI agents developed the arguments, code and text.
+fidelity:
+  divergences: Tensor products use an explicit quotient by multilinearity. Independent trials use a
+    finite mass function on binary strings, conditional on a shared draw. Averaging over the orthonormal
+    eigenbasis uses a finite uniform choice in each slot. Flag recovery allows any finite list of labelled
+    projectors. The unrestricted sharpness construction uses h−1 field elements for dimensions at least
+    two, and h elements for a one-dimensional target. The historical comparisons with external papers
+    are outside the proof.
+review:
+  status: self-assessed
+  notes: Local Comparator checked the exported statements and axiom dependencies. Lean, NanoDa and con-ron
+    accepted the solution. No independent human peer review or registry approval is asserted.
+repository:
+  role: substantive-development

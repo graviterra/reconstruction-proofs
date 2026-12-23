@@ -1,0 +1,186 @@
+version: v0.4
+project:
+  name: The geometric criterion for parity extremizers
+  description: When the number of essential rivals is two below the number of parities, a minimal system
+    exists exactly when there is an empty count polytope with the required contacts, ray separation
+    and parity coverage. The equivalence also holds with a deadline on the first strict win.
+  authors:
+  - Michael J Reale
+  responsible_maintainers:
+  - Michael J Reale
+  license: Apache-2.0
+classification:
+  arxiv:
+  - math.CO
+  msc2020:
+  - 06A15
+  - 52A01
+sources:
+- title: One more copy. How independent tests reveal hidden generators
+  authors:
+  - Michael J Reale
+  contributors:
+  - name: ChatGPT Astra (AI)
+    role: AI collaborator credited on the Graviterra research edition
+  type: paper
+  id: https://github.com/graviterra/mathematics/blob/340eb06d84a75202bb7d98f8c9bbce17e10fc7d3/preprints/reconstruction/2026-12-22/composition/article.pdf
+  location: Sections 21–23 and 26. Unrestricted and next-budget equivalences, any deadline, exact offset
+    families and late extrema.
+  relationship: formalizes
+  note: Graviterra research edition of 22 December 2026. The formalization and manuscript are part of
+    the same project.
+related_formalizations:
+- id: https://github.com/graviterra/stereolib/blob/416ef296bbcfe1cd9a39bcbd6043dd874c7225f2/TetraStereo/Replication/Contact.lean
+  relationship: adapts
+  note: Includes the earlier Graviterra contact and parity development. The component sources are identified
+    in TetraStereo/Replication/Geometry.lean.
+status:
+  scope: Sections 21–23 and 26. Unrestricted and next-budget equivalences, any deadline, exact offset
+    families and late extrema.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+  main_results:
+  - declaration: Graviterra.Criterion.noEarlier
+    file: TetraStereo/Reverse.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: &id001
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: &id002 []
+  - declaration: Graviterra.Criterion.reverse
+    file: TetraStereo/Reverse.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.Criterion.hull_iff
+    file: TetraStereo/Primal.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.Criterion.primal_iff
+    file: TetraStereo/Primal.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.Criterion.forward
+    file: TetraStereo/Proof.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.Criterion.characterization
+    file: TetraStereo/Primal.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.Criterion.deadline
+    file: TetraStereo/Primal.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.Criterion.next_cost
+    file: TetraStereo/Primal.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.Frontier.premise_iff
+    file: TetraStereo/Extremal.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.Frontier.strict_exit
+    file: TetraStereo/Extremal.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.Frontier.upper_limit
+    file: TetraStereo/Extremal.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.Frontier.H_iff
+    file: TetraStereo/Extremal.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.Frontier.J_iff
+    file: TetraStereo/Extremal.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.Frontier.every_rank_one
+    file: TetraStereo/Numbers.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.Frontier.all_offsets
+    file: TetraStereo/Numbers.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.Frontier.all_four
+    file: TetraStereo/Numbers.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.Frontier.three_lower
+    file: TetraStereo/Numbers.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.Frontier.two
+    file: TetraStereo/Numbers.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+automation:
+  methods:
+  - method: agent
+    models:
+    - ChatGPT Astra
+    framework: ChatGPT
+    tool_setup: Mathematical exploration, proof development, Lean formalization and manuscript preparation.
+    prompting_notes: Michael J Reale directed the reconstruction research at Graviterra.
+  - method: agent
+    models:
+    - GPT-6
+    framework: Codex
+    tool_setup: Lean port, independent statement, internal review and verification.
+    prompting_notes: Prepare the independent statement and checked proof for Palomar.
+  notes: The manuscript credits Michael J Reale, Ph.D. and ChatGPT Astra (AI). Human direction came
+    from Michael J Reale. AI agents developed the arguments, code and text.
+fidelity:
+  divergences: Counts are natural vectors. The convex hull is in a real coordinate space. Extremality
+    of a nonzero ray is tested after normalization by total count. All parities must occur and the cardinality
+    condition makes the coverage exact. Minimality is stated for real gains and the old budget. The
+    geometric criterion uses at least two rivals. The three-probe upper bound and the general transport
+    argument are outside this comparison. The direct proof yields stabilization and the stated value
+    in dimensions two and at least four.
+review:
+  status: self-assessed
+  notes: Local comparison on the supplied targets. The manuscript has additional arguments. No external
+    review or registration is claimed.
+repository:
+  role: substantive-development

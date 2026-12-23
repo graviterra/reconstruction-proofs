@@ -1,0 +1,18 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Graviterra.Delay.Prefix.all_graphs",
+    "Graviterra.Delay.Prefix.all_hits",
+    "Graviterra.Delay.Prefix.simultaneous",
+    "Graviterra.Delay.Prefix.arbitrary_word",
+    "Graviterra.Delay.Prefix.priced_neighbors"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

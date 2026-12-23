@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Replication.GraphMargin.limited_order_lower",
+    "Replication.GraphMargin.limited_priced_lower",
+    "Graviterra.Delay.Prefix.general_win",
+    "Graviterra.Delay.Prefix.limited_expected"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

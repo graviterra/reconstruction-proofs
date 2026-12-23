@@ -1,0 +1,78 @@
+Running as unit: run-p1895281-i1945696.scope; invocation ID: 712f76b32a0e4cf6b26a17afe99fd3d3
+8589934592
+0
+Wed Dec 23 15:53:28 UTC 2026
+replaying TetraStereo.ThresholdLaw
+replaying TetraStereo.Bipartite
+REPLAYED TetraStereo.ThresholdLaw
+REPLAYED TetraStereo.Bipartite
+replaying TetraStereo.Credit
+REPLAYED TetraStereo.Credit
+replaying TetraStereo.Threshold
+REPLAYED TetraStereo.Threshold
+replaying TetraStereo.Cuts
+REPLAYED TetraStereo.Cuts
+replaying TetraStereo.Star
+REPLAYED TetraStereo.Star
+replaying TetraStereo.Prefix
+REPLAYED TetraStereo.Prefix
+replaying TetraStereo.Replication.Bounds
+REPLAYED TetraStereo.Replication.Bounds
+replaying TetraStereo.Replication.Graph
+REPLAYED TetraStereo.Replication.Graph
+replaying TetraStereo.Joined
+REPLAYED TetraStereo.Joined
+replaying TetraStereo.CutComplete
+REPLAYED TetraStereo.CutComplete
+replaying TetraStereo.Blocks
+REPLAYED TetraStereo.Blocks
+replaying TetraStereo.Rounded
+REPLAYED TetraStereo.Rounded
+replaying TetraStereo.Prune
+REPLAYED TetraStereo.Prune
+replaying TetraStereo.CutExamples
+REPLAYED TetraStereo.CutExamples
+replaying TetraStereo.Coins
+REPLAYED TetraStereo.Coins
+replaying TetraStereo.Both
+REPLAYED TetraStereo.Both
+replaying TetraStereo.Cyclic
+REPLAYED TetraStereo.Cyclic
+replaying TetraStereo.Cost
+REPLAYED TetraStereo.Cost
+replaying TetraStereo.Coupling
+REPLAYED TetraStereo.Coupling
+replaying TetraStereo.Kakutani
+REPLAYED TetraStereo.Kakutani
+replaying TetraStereo.CreditExists
+REPLAYED TetraStereo.CreditExists
+replaying TetraStereo.DelayExamples
+REPLAYED TetraStereo.DelayExamples
+replaying TetraStereo.Factor
+REPLAYED TetraStereo.Factor
+replaying TetraStereo.Forest
+REPLAYED TetraStereo.Forest
+replaying TetraStereo.TreeBound
+REPLAYED TetraStereo.TreeBound
+replaying TetraStereo.ForestCut
+REPLAYED TetraStereo.ForestCut
+replaying TetraStereo.Halfspaces
+REPLAYED TetraStereo.Halfspaces
+replaying TetraStereo.Obstruction
+REPLAYED TetraStereo.Obstruction
+replaying TetraStereo.RandomOrders
+REPLAYED TetraStereo.RandomOrders
+replaying TetraStereo.TopChain
+REPLAYED TetraStereo.TopChain
+replaying TetraStereo.PrefixSearch
+REPLAYED TetraStereo.PrefixSearch
+replaying TetraStereo.Sun
+REPLAYED TetraStereo.Sun
+replaying TetraStereo.SunGap
+REPLAYED TetraStereo.SunGap
+replaying Solution
+REPLAYED Solution
+PASS
+891613184
+0
+Wed Dec 23 15:53:59 UTC 2026

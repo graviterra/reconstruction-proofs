@@ -1,0 +1,156 @@
+version: v0.4
+project:
+  name: Sharp minimum measurement counts in every dimension
+  description: The proof counts polynomials on an affine space of coefficient choices. Each vertex represents
+    a common objective using at most d active rows. Products on positive and negative supports give
+    triangular evaluations in opposite orders. The reversed inequalities supply one more independent
+    evaluation. The resulting sharp vertex bound closes both panel minima using the integer moment construction.
+  authors:
+  - Michael J Reale
+  responsible_maintainers:
+  - Michael J Reale
+  license: Apache-2.0
+classification:
+  arxiv:
+  - math.CO
+  msc2020:
+  - 06A15
+  - 52A01
+sources:
+- title: One more copy. How independent tests reveal hidden generators
+  authors:
+  - Michael J Reale
+  contributors:
+  - name: ChatGPT Astra (AI)
+    role: AI collaborator credited on the Graviterra research edition
+  type: paper
+  id: https://github.com/graviterra/mathematics/blob/340eb06d84a75202bb7d98f8c9bbce17e10fc7d3/preprints/reconstruction/2026-12-22/composition/article.pdf
+  location: Section 7. Both sharp minima over all irredundant families, d ≥ 2 and k ≥ 1. The halfspace
+    bound is proved internally.
+  relationship: formalizes
+  note: Graviterra research edition of 22 December 2026. The formalization and manuscript are part of
+    the same project.
+status:
+  scope: Section 7. Both sharp minima over all irredundant families, d ≥ 2 and k ≥ 1. The halfspace
+    bound is proved internally.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+  main_results:
+  - declaration: Graviterra.Ties.triangle_rank
+    file: TetraStereo/TriangleRank.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: &id001
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: &id002 []
+  - declaration: Graviterra.Ties.triangle_extra
+    file: TetraStereo/TriangleRank.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.Ties.triangular
+    file: TetraStereo/Signs.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.Ties.binomial_split
+    file: TetraStereo/Signs.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.Ties.split_count
+    file: TetraStereo/Partition.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.Ties.fiber_count
+    file: TetraStereo/Partition.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.Ties.vertex_full
+    file: TetraStereo/Anti.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.Ties.anti_vertex
+    file: TetraStereo/Anti.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.Ties.positive_weights
+    file: TetraStereo/Anti.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.Ties.anti_positive
+    file: TetraStereo/Anti.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.Ties.sparse_rank_coefficients
+    file: TetraStereo/Optimal.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.Ties.sparse_coefficients
+    file: TetraStereo/Optimal.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.Ties.word_bound
+    file: TetraStereo/Optimal.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.Ties.exact_minima
+    file: TetraStereo/Optimal.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+automation:
+  methods:
+  - method: agent
+    models:
+    - ChatGPT Astra
+    framework: ChatGPT
+    tool_setup: Mathematical exploration, proof development, Lean formalization and manuscript preparation.
+    prompting_notes: Michael J Reale directed the reconstruction research at Graviterra.
+  - method: agent
+    models:
+    - GPT-6
+    framework: Codex
+    tool_setup: Lean port, independent statement, internal review and verification.
+    prompting_notes: Prepare the independent statement and checked proof for Palomar.
+  notes: The manuscript credits Michael J Reale, Ph.D. and ChatGPT Astra (AI). Human direction came
+    from Michael J Reale. AI agents developed the arguments, code and text.
+fidelity:
+  divergences: This direct polynomial argument replaces the appeal to the upper bound theorem in the
+    manuscript. Forcing allows any finite competitor. Determination limits competitors to at most k
+    profiles. Spare capacity is a different problem treated separately. No priority claim is made for
+    the argument.
+review:
+  status: self-assessed
+  notes: Local comparison on the supplied targets. The manuscript has additional arguments. No external
+    review or registration is claimed.
+repository:
+  role: substantive-development

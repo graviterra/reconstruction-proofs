@@ -1,0 +1,5 @@
+Graviterra.Double.maxima
+Graviterra.Double.six_ready
+Graviterra.Double.agreement
+Graviterra.Double.disagreement
+Graviterra.Double.exact_ratio

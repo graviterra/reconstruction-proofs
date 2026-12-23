@@ -1,0 +1,83 @@
+version: v0.4
+project:
+  name: Four tests for the orbit of the Gaussian shear
+  description: For every arithmetic candidate, conjugacy of the Gaussian shear over the observations
+    is equivalent to preserving the observations and avoiding predictions, to equality of all projected
+    readings, and to the finite error bound on every positive-integer sample in a countable dense catalogue.
+  authors:
+  - Michael J Reale
+  responsible_maintainers:
+  - Michael J Reale
+  license: Apache-2.0
+classification:
+  arxiv:
+  - math.RA
+  msc2020:
+  - 15A03
+  - 20K30
+sources:
+- title: Scalar exchange in the seven-reading Gaussian geometry
+  authors:
+  - Michael J Reale
+  contributors:
+  - name: ChatGPT Astra (AI)
+    role: AI collaborator credited on the Graviterra research edition
+  type: paper
+  id: https://github.com/graviterra/mathematics/blob/340eb06d84a75202bb7d98f8c9bbce17e10fc7d3/preprints/reconstruction/2026-12-22/exchange/article.pdf
+  location: Theorem 8, the four equivalent conditions for arbitrary arithmetic candidates, including
+    clause (4) for finite sets of positive integers.
+  relationship: formalizes
+  note: Graviterra research edition of 22 December 2026. The formalization and manuscript are part of
+    the same project.
+related_formalizations:
+- id: https://github.com/graviterra/stereolib/blob/416ef296bbcfe1cd9a39bcbd6043dd874c7225f2/TetraStereo/Gaussian/ScalarAllOperators.lean
+  relationship: adapts
+  note: Graviterra ports the named Gaussian module and its dependencies to Lean 4.37.1. The challenge
+    states the concrete model directly.
+status:
+  scope: Theorem 8, the four equivalent conditions for arbitrary arithmetic candidates, including clause
+    (4) for finite sets of positive integers.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+  main_results:
+  - declaration: Graviterra.Reconstruction.CatalogueData.gaussian_catalogue
+    file: TetraStereo/Gaussian/Catalogue.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+automation:
+  methods:
+  - method: agent
+    models:
+    - ChatGPT Astra
+    framework: ChatGPT
+    tool_setup: Mathematical exploration, proof development, Lean formalization and manuscript preparation.
+    prompting_notes: Michael J Reale directed the reconstruction research at Graviterra.
+  - method: agent
+    models:
+    - GPT-6
+    framework: Codex
+    tool_setup: Lean port, independent statement, internal review and verification.
+    prompting_notes: Prepare the independent statement and checked proof for Palomar.
+  notes: The manuscript credits Michael J Reale, Ph.D. and ChatGPT Astra (AI). Human direction came
+    from Michael J Reale. AI agents developed the arguments, code and text.
+fidelity:
+  divergences: The quotient is specified by a surjective map with the prescribed kernel. The observed
+    family contains all displayed score cuts and selector graphs and is precisely the rank closure of
+    a countable subfamily among arithmetic predicates. Its construction from the Gaussian generators
+    is internal to the proof. The criterion holds for every countable dense catalogue. The ordinary-scalar
+    interchange assertion is in the separate exchange package.
+review:
+  status: self-assessed
+  notes: Internal Codex review of source, statement, axiom report, hashes and local replay. No external
+    peer review or registry approval.
+repository:
+  role: substantive-development

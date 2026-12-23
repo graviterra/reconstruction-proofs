@@ -1,0 +1,98 @@
+version: v0.4
+project:
+  name: Counting the enumeration and price rejections at edge indices two through six
+  description: The 140 starting rows for the first five nonsmooth indices have 30 distinct index and generator
+    pairs. Their lists contain 1,135,036 tops with multiplicity. Exactly 300,292 fail the integer price
+    test. The residual list has length 1,028. The proof derives an interval formula for the fourth shift.
+  authors:
+  - Michael J Reale
+  responsible_maintainers:
+  - Michael J Reale
+  license: Apache-2.0
+classification:
+  arxiv:
+  - math.MG
+  - math.CO
+  msc2020:
+  - 11H06
+  - 52B20
+sources:
+- title: One more copy. How independent tests reveal hidden generators
+  authors:
+  - Michael J Reale
+  contributors:
+  - name: ChatGPT Astra (AI)
+    role: AI collaborator credited on the Graviterra research edition
+  type: paper
+  id: https://github.com/graviterra/mathematics/blob/340eb06d84a75202bb7d98f8c9bbce17e10fc7d3/preprints/reconstruction/2026-12-22/composition/article.pdf
+  location: The geometric configuration in Section 23.
+  relationship: background
+  note: Graviterra research edition of 22 December 2026. The formalization and manuscript are part of
+    the same project.
+- title: Quotient geometry of the first win
+  authors:
+  - Michael J Reale
+  contributors:
+  - name: ChatGPT Astra (AI)
+    role: AI collaborator credited on the Graviterra research edition
+  type: paper
+  id: https://github.com/graviterra/mathematics/blob/340eb06d84a75202bb7d98f8c9bbce17e10fc7d3/preprints/reconstruction/2026-12-22/research/replication-reconstruction/QUOTIENT-FOUR.md
+  location: Simple tops in dimension four. Excluding the first five nonsmooth indices.
+  relationship: formalizes
+  note: A counting refinement of the first five nonsmooth index tests. The precise census is in Appendix
+    D of the revised Graviterra manuscript.
+status:
+  scope: Enumeration before the anchor test. Counts are list lengths, with multiplicity.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+  main_results:
+  - declaration: Graviterra.Sieve.interval_count
+    file: TetraStereo/Interval.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: &id001
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: &id002 []
+  - declaration: Graviterra.Sieve.layer_census
+    file: TetraStereo/Total.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+automation:
+  methods:
+  - method: agent
+    models:
+    - ChatGPT Astra
+    framework: ChatGPT
+    tool_setup: Mathematical exploration, proof development, Lean formalization and manuscript preparation.
+    prompting_notes: Michael J Reale directed the reconstruction research at Graviterra.
+  - method: agent
+    models:
+    - GPT-6
+    framework: Codex
+    tool_setup: Lean port, independent statement, internal review and verification.
+    prompting_notes: Prepare the independent statement and checked proof for Palomar.
+  notes: The manuscript credits Michael J Reale, Ph.D. and ChatGPT Astra (AI). Human direction came from
+    Michael J Reale. AI agents developed the arguments, code and text.
+fidelity:
+  divergences: The final difference 833,716 is subtraction of list lengths. The companion sieve certificates
+    establish the obstruction tests. This census proves no uniqueness of the enumerated tops or membership
+    tests on residual entries.
+review:
+  status: self-assessed
+  notes: Internal mathematical review with separate Lean proof and statement files. No external review
+    is claimed.
+repository:
+  role: substantive-development
+related_formalizations:
+- id: Graviterra.Sieve.sieve00
+  relationship: builds-on
+  note: Shares the layer and price definitions, 140 starting rows and residual list with all twelve sieve
+    projects. The census does not invoke their exclusion theorems.

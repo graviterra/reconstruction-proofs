@@ -1,0 +1,13 @@
+Graviterra.MissedWin.attained
+Graviterra.MissedWin.width_attained
+Graviterra.MissedWin.sharp
+Graviterra.MissedWin.center
+Graviterra.MissedWin.exactDesign
+Graviterra.MissedWin.saturation
+Graviterra.MissedWin.permanent
+Graviterra.MissedWin.permanentBound
+Graviterra.MissedWin.permanentSupport
+Graviterra.MissedWin.permanentTight
+Graviterra.PrefixPanel.ordinary
+Graviterra.PrefixPanel.realizes
+Graviterra.PrefixPanel.prefixSharp

@@ -1,0 +1,28 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Graviterra.Sweep.sweep",
+    "Graviterra.Sweep.transform",
+    "Graviterra.Sweep.slopes",
+    "Graviterra.Sweep.count_slice",
+    "Graviterra.Sweep.region_words",
+    "Graviterra.Facets.improve",
+    "Graviterra.Facets.attainment",
+    "Graviterra.Sweep.trim",
+    "Graviterra.Facets.transfer",
+    "Graviterra.Facets.whole_basis",
+    "Graviterra.Facets.transfer_whole",
+    "Graviterra.Facets.fill_gaps",
+    "Graviterra.Facets.spare_minimum",
+    "Graviterra.Facets.integer_panel",
+    "Graviterra.Facets.integer_minimum"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

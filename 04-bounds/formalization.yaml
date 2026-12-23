@@ -1,0 +1,166 @@
+version: v0.4
+project:
+  name: Sharp maximum and two-sided panel bounds with spare capacity
+  description: Independent polynomial counting gives a bound for real halfspaces. Normalized essential
+    rows and the origin are polar vertices. The converse follows by maximizing on the compact polar.
+    The integer moment example attains the upper bound and the exact spare-capacity panel cost.
+  authors:
+  - Michael J Reale
+  responsible_maintainers:
+  - Michael J Reale
+  license: Apache-2.0
+classification:
+  arxiv:
+  - math.CO
+  msc2020:
+  - 06A15
+  - 52A01
+sources:
+- title: One more copy. How independent tests reveal hidden generators
+  authors:
+  - Michael J Reale
+  contributors:
+  - name: ChatGPT Astra (AI)
+    role: AI collaborator credited on the Graviterra research edition
+  type: paper
+  id: https://github.com/graviterra/mathematics/blob/340eb06d84a75202bb7d98f8c9bbce17e10fc7d3/preprints/reconstruction/2026-12-22/composition/article.pdf
+  location: Section 8. Universal two-sided bounds, exact finite maximum for d ≥ 2 and k ≥ 1, integer
+    attainment, the 100-profile example and the planar minimum.
+  relationship: formalizes
+  note: Graviterra research edition of 22 December 2026. The formalization and manuscript are part of
+    the same project.
+status:
+  scope: Section 8. Universal two-sided bounds, exact finite maximum for d ≥ 2 and k ≥ 1, integer attainment,
+    the 100-profile example and the planar minimum.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+  main_results:
+  - declaration: Graviterra.LinearBound.real_bound
+    file: TetraStereo/Polytope.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: &id001
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: &id002 []
+  - declaration: Graviterra.Facets.Polar.polar_vertices
+    file: TetraStereo/Polar.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.Facets.Polar.panel_hull
+    file: TetraStereo/Needed.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.Facets.Polar.needed_below
+    file: TetraStereo/Needed.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.Facets.Polar.enclose
+    file: TetraStereo/Enclose.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.Facets.bounds
+    file: TetraStereo/Spectrum.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.Facets.facet_interval
+    file: TetraStereo/Spectrum.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.Facets.panel_interval
+    file: TetraStereo/Spectrum.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.Facets.dual_bound
+    file: TetraStereo/Inclusion.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.Facets.mandatory
+    file: TetraStereo/Inclusion.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.Facets.attain
+    file: TetraStereo/SpareMoment.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.Facets.attain_integral
+    file: TetraStereo/Whole.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.Facets.integral_max
+    file: TetraStereo/Maximum.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.Facets.spare_maximum
+    file: TetraStereo/Maximum.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.Facets.hundred_profiles
+    file: TetraStereo/Maximum.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.Facets.spare_plane
+    file: TetraStereo/Maximum.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+automation:
+  methods:
+  - method: agent
+    models:
+    - ChatGPT Astra
+    framework: ChatGPT
+    tool_setup: Mathematical exploration, proof development, Lean formalization and manuscript preparation.
+    prompting_notes: Michael J Reale directed the reconstruction research at Graviterra.
+  - method: agent
+    models:
+    - GPT-6
+    framework: Codex
+    tool_setup: Lean port, independent statement, internal review and verification.
+    prompting_notes: Prepare the independent statement and checked proof for Palomar.
+  notes: The manuscript credits Michael J Reale, Ph.D. and ChatGPT Astra (AI). Human direction came
+    from Michael J Reale. AI agents developed the arguments, code and text.
+fidelity:
+  divergences: The maximum ranges over irredundant bases that admit a finite determining panel, for
+    every competitor bound m exceeding the basis size. The minimum in general dimensions requires its
+    own attainment argument. Irrational obstructions are treated in a separate project.
+review:
+  status: self-assessed
+  notes: Local comparison on the supplied targets. The manuscript has additional arguments. No external
+    review or registration is claimed.
+repository:
+  role: substantive-development

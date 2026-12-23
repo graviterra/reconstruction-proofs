@@ -1,0 +1,88 @@
+version: v0.4
+project:
+  name: Anchor cell reduction for simple four-dimensional tops, part 3 of 12
+  description: This part checks 96,206 scaled tops in 12 residue layers. Only 0 require the final two-parity
+    argument. Under the integer price restriction and the lattice-point inequality on the half-open anchor
+    parallelepiped, every surviving top belongs to the explicit residual list.
+  authors:
+  - Michael J Reale
+  responsible_maintainers:
+  - Michael J Reale
+  license: Apache-2.0
+classification:
+  arxiv:
+  - math.MG
+  - math.CO
+  msc2020:
+  - 11H06
+  - 52B20
+sources:
+- title: One more copy. How independent tests reveal hidden generators
+  authors:
+  - Michael J Reale
+  contributors:
+  - name: ChatGPT Astra (AI)
+    role: AI collaborator credited on the Graviterra research edition
+  type: paper
+  id: https://github.com/graviterra/mathematics/blob/340eb06d84a75202bb7d98f8c9bbce17e10fc7d3/preprints/reconstruction/2026-12-22/composition/article.pdf
+  location: The geometric configuration in Section 23.
+  relationship: background
+  note: Graviterra research edition of 22 December 2026. The formalization and manuscript are part of
+    the same project.
+- title: Quotient geometry of the first win
+  authors:
+  - Michael J Reale
+  contributors:
+  - name: ChatGPT Astra (AI)
+    role: AI collaborator credited on the Graviterra research edition
+  type: paper
+  id: https://github.com/graviterra/mathematics/blob/340eb06d84a75202bb7d98f8c9bbce17e10fc7d3/preprints/reconstruction/2026-12-22/research/replication-reconstruction/QUOTIENT-FOUR.md
+  location: Simple tops in dimension four. Excluding the first five nonsmooth indices.
+  relationship: formalizes
+  note: This proof replaces the original cone search with a price test and a fractional anchor-cell obstruction.
+status:
+  scope: The checked root numbers, starting at zero, are 10, 34, 61, 70, 72, 80, 84, 92, 101, 113, 123,
+    128.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+  main_results:
+  - declaration: Graviterra.Sieve.sieve02
+    file: TetraStereo/All2.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+automation:
+  methods:
+  - method: agent
+    models:
+    - ChatGPT Astra
+    framework: ChatGPT
+    tool_setup: Mathematical exploration, proof development, Lean formalization and manuscript preparation.
+    prompting_notes: Michael J Reale directed the reconstruction research at Graviterra.
+  - method: agent
+    models:
+    - GPT-6
+    framework: Codex
+    tool_setup: Lean port, independent statement, internal review and verification.
+    prompting_notes: Prepare the independent statement and checked proof for Palomar.
+  notes: The manuscript credits Michael J Reale, Ph.D. and ChatGPT Astra (AI). Human direction came from
+    Michael J Reale. AI agents developed the arguments, code and text.
+fidelity:
+  divergences: Starts with scaled edge coordinates, canonical residue lists, the necessary price bound
+    and the anchor inequality. The residue catalogue, geometry and final exclusions are in companion proofs.
+    Witness data choose branches only. The kernel checks each table entry or its exact membership in the
+    residual list.
+review:
+  status: self-assessed
+  notes: Internal mathematical review with separate Lean proof and statement files. No external review
+    is claimed.
+repository:
+  role: substantive-development

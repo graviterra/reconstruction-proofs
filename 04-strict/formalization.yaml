@@ -1,0 +1,92 @@
+version: v0.4
+project:
+  name: Three independent wins and strict integer priorities at every prefix
+  description: The proof of the general construction combines the integer approximation in 04-natural
+    with a priority for each label. A direct linear-independence calculation supplements the first-win
+    checks in 04-tables.
+  authors:
+  - Michael J Reale
+  responsible_maintainers:
+  - Michael J Reale
+  license: Apache-2.0
+classification:
+  arxiv:
+  - math.CO
+  msc2020:
+  - 06A15
+  - 52A01
+sources:
+- title: One more copy. How independent tests reveal hidden generators
+  authors:
+  - Michael J Reale
+  contributors:
+  - name: ChatGPT Astra (AI)
+    role: AI collaborator credited on the Graviterra research edition
+  type: paper
+  id: https://github.com/graviterra/mathematics/blob/340eb06d84a75202bb7d98f8c9bbce17e10fc7d3/preprints/reconstruction/2026-12-22/composition/article.pdf
+  location: Sections 19 and 29. Marked words and generic anti-exchange construction.
+  relationship: formalizes
+  note: Graviterra research edition of 22 December 2026. The formalization and manuscript are part of
+    the same project.
+status:
+  scope: Sections 19 and 29. Marked words and generic anti-exchange construction.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+  main_results:
+  - declaration: Graviterra.Scores.refine_order
+    file: TetraStereo/Proof.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: &id001
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: &id002 []
+  - declaration: Graviterra.Scores.strict_anti
+    file: TetraStereo/Proof.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.Scores.all_prefixes
+    file: TetraStereo/Proof.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.Tables.three_marks
+    file: TetraStereo/Proof.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+automation:
+  methods:
+  - method: agent
+    models:
+    - ChatGPT Astra
+    framework: ChatGPT
+    tool_setup: Mathematical exploration, proof development, Lean formalization and manuscript preparation.
+    prompting_notes: Michael J Reale directed the reconstruction research at Graviterra.
+  - method: agent
+    models:
+    - GPT-6
+    framework: Codex
+    tool_setup: Lean port, independent statement, internal review and verification.
+    prompting_notes: Prepare the independent statement and checked proof for Palomar.
+  notes: The manuscript credits Michael J Reale, Ph.D. and ChatGPT Astra (AI). Human direction came
+    from Michael J Reale. AI agents developed the arguments, code and text.
+fidelity:
+  divergences: The gain hypothesis is Premise with a winning word of cost N+1. The new scores preserve
+    all such root wins. All label scores are distinct on positive words up to this cost. At later lengths
+    the conclusion concerns the closure. The table appears with exactly the data from 04-tables.
+review:
+  status: self-assessed
+  notes: Local comparison on the supplied targets. The manuscript has additional arguments. No external
+    review or registration is claimed.
+repository:
+  role: substantive-development

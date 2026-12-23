@@ -1,0 +1,35 @@
+bounded Lean build: exact topological plan contains 33 modules
+bounded Lean build: dependency selection contains 33 modules
+  TetraStereo.Gaussian.Part00
+  TetraStereo.Gaussian.Part01
+  TetraStereo.Gaussian.Part02
+  TetraStereo.Gaussian.Coordinates
+  TetraStereo.Gaussian.Part03
+  TetraStereo.Gaussian.Part04
+  TetraStereo.Gaussian.Part05
+  TetraStereo.Gaussian.Part06
+  TetraStereo.Gaussian.Part07
+  TetraStereo.Gaussian.Part08
+  TetraStereo.Gaussian.Part09
+  TetraStereo.Gaussian.Part10
+  TetraStereo.Gaussian.Part11
+  TetraStereo.Gaussian.Part12
+  TetraStereo.Gaussian.Part13
+  TetraStereo.Gaussian.Part14
+  TetraStereo.Gaussian.Part15
+  TetraStereo.Gaussian.Part16
+  TetraStereo.Gaussian.Part17
+  TetraStereo.Gaussian.Part18
+  TetraStereo.Gaussian.Part19
+  TetraStereo.Gaussian.Part20
+  TetraStereo.Gaussian.Part21
+  TetraStereo.Gaussian.Part22
+  TetraStereo.Gaussian.Part23
+  TetraStereo.Gaussian.Part29
+  TetraStereo.Gaussian.Part30
+  TetraStereo.Gaussian.Exchange
+  TetraStereo.Gaussian.ExteriorTensor
+  TetraStereo.Gaussian.LiftCorrespondence
+  TetraStereo.Gaussian.LeastDiagram
+  TetraStereo.Gaussian.ParameterBudget
+  TetraStereo.Gaussian.LeastExchange

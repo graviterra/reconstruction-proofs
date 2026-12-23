@@ -1,0 +1,20 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Graviterra.Rigidity.rigid",
+    "Graviterra.Rigidity.expose",
+    "Graviterra.Rigidity.strict_rows",
+    "Graviterra.Rigidity.count",
+    "Graviterra.Rigidity.rank",
+    "Graviterra.Rigidity.physical_rigid",
+    "Graviterra.Rigidity.sharp"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

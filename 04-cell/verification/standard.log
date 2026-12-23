@@ -1,0 +1,44 @@
+Running as unit: run-p2383561-i2410862.scope; invocation ID: 1a6d2b98993e4a45836c780860d93839
+7516192768
+0
+Wed Dec 23 16:56:33 UTC 2026
+bounded Lean build: exact topological plan contains 2 modules
+bounded Lean build: dependency selection contains 2 modules
+bounded Lean build: [1/2] TetraStereo/Sieve.lean
+Build completed successfully (372 jobs).
+bounded Lean build: [2/2] TetraStereo/PriceCell.lean
+Build completed successfully (1584 jobs).
+bounded Lean build: completed [2/2] modules
+
+real	0m2.575s
+user	0m1.830s
+sys	0m0.744s
+Lake version 5.0.0-src+6be762c (Lean version 4.37.1)
+2242a9c340f63af2aab8b8475030e2fcffaa3f24a46ce6851747a797e9e6b429  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/lake
+d42bdbe506509e88ecadfef183c0df6f55ddb4dd0c7a9933cb224000c0688490  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/lean
+437c52be453b0bd769f2c9f852f4a8f1668888a8e7c50b063722e534c5993dd0  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/leanchecker
+4f5226680a15811444273975284fcb78cf7f8e6af7afa6312ab41a5b945b8542  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/leanexport
+ef7244959fe53aa85dfab5ce08ae0d53c3830f24258871620c8c10957287d5de  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/con-ron
+5c34d6124b19dfd23c7d0377b520893cf8adec5c23fa0c809dde9e38eb201ffe  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/nanoda_bin
+Wed Dec 23 16:56:36 UTC 2026
+
+real	0m5.260s
+user	0m0.216s
+sys	0m0.057s
+57c87ffff87dbb2bfb259aa05404f646545afa4a662c488167e3d31205759368  /mnt/nvme0n1/stereochemistry_prover/graviterra-release-23/jobs/04-cell/report.json
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+     {"stdout": "con-ron: accepted 1856 declarations (--verified)\n",
+    "judgement": "success"},
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"}},
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  {"output": {"str": {"string": ""}}, "judgement": "success"},
+  "check_axioms": {"output": {"str": {"string": ""}}, "judgement": "success"},
+   "judgement": "success"},
+   "judgement": "success"}},
+ "judgement": "accepted"}
+PASS
+439234560
+0
+Wed Dec 23 16:56:41 UTC 2026

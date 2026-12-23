@@ -1,0 +1,102 @@
+version: v0.4
+project:
+  name: Simple top edges in the original lattice
+  description: Four independent incident displacements imply support in the top cone.
+    Transport by their matrix yields all geometric, parity, lattice and cost inputs
+    for the index theorem in real edge coordinates.
+  authors:
+  - Michael J Reale
+  responsible_maintainers:
+  - Michael J Reale
+  license: Apache-2.0
+classification:
+  arxiv:
+  - math.MG
+  - math.CO
+  msc2020:
+  - 11H06
+  - 52B20
+sources:
+- title: One more copy. How independent tests reveal hidden generators
+  authors:
+  - Michael J Reale
+  contributors:
+  - name: ChatGPT Astra (AI)
+    role: AI collaborator credited on the Graviterra research edition
+  type: paper
+  id: https://github.com/graviterra/mathematics/blob/340eb06d84a75202bb7d98f8c9bbce17e10fc7d3/preprints/reconstruction/2026-12-22/composition/article.pdf
+  location: The geometric configuration in Section 23.
+  relationship: background
+  note: Graviterra research edition of 22 December 2026. The formalization and manuscript are part
+    of the same project.
+- title: Quotient geometry of the first win
+  authors:
+  - Michael J Reale
+  contributors:
+  - name: ChatGPT Astra (AI)
+    role: AI collaborator credited on the Graviterra research edition
+  type: paper
+  id: https://github.com/graviterra/mathematics/blob/340eb06d84a75202bb7d98f8c9bbce17e10fc7d3/preprints/reconstruction/2026-12-22/research/replication-reconstruction/QUOTIENT-FOUR.md
+  location: Simple tops in four dimensions and the integral-height index.
+  relationship: formalizes
+  note: Graviterra supplement on four-dimensional simple tops.
+related_formalizations:
+- id: Graviterra.Criterion.primal_iff
+  relationship: builds-on
+  note: Includes the original geometric and supporting-form equivalence from 04-normalization.
+- id: Graviterra.EdgeIndex.class_iff
+  relationship: builds-on
+  note: Includes the lattice class identification from 04-index.
+status:
+  scope: Paper 4. The original geometric configuration and transport to the simple top lattice.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+  main_results:
+  - declaration: Graviterra.Adapter.support_of_edges
+    file: TetraStereo/Incident.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.Adapter.adapt_edges
+    file: TetraStereo/Adapter.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+automation:
+  methods:
+  - method: agent
+    models:
+    - ChatGPT Astra
+    framework: ChatGPT
+    tool_setup: Mathematical exploration, proof development, Lean formalization and manuscript preparation.
+    prompting_notes: Michael J Reale directed the reconstruction research at Graviterra.
+  - method: agent
+    models:
+    - GPT-6
+    framework: Codex
+    tool_setup: Lean port, independent statement, internal review and verification.
+    prompting_notes: Prepare the independent statement and checked proof for Palomar.
+  notes: The manuscript credits Michael J Reale, Ph.D. and ChatGPT Astra (AI). Human direction came
+    from Michael J Reale. AI agents developed the arguments, code and text.
+fidelity:
+  divergences: Assumes a nonsingular integral matrix listing precisely the incident displacements
+    at the top. Adjacency is defined by exposing exactly the endpoints with a common linear form.
+    The supporting orthant and lattice geometry are derived. The index classification is separate.
+review:
+  status: self-assessed
+  notes: Local comparison on the supplied targets. The manuscript has additional arguments. No external
+    review or registration is claimed.
+repository:
+  role: substantive-development

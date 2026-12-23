@@ -1,0 +1,50 @@
+{"version": "0.1.0",
+ "sandboxed": true,
+ "report":
+ {"resolve_dependencies":
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  "kernel_reports":
+  {"nanoda":
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+   "con-ron":
+   {"output":
+    {"proc":
+     {"stdout": "con-ron: accepted 25134 declarations (--verified)\n",
+      "stderr":
+      "con-ron: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul\n"}},
+    "judgement": "success"},
+   "Lean default":
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"}},
+  "export_solution":
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  "export_challenge":
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  "config":
+  {"theorem_names": ["Graviterra.Ties.measurement_counts"],
+   "solution_module": "Solution",
+   "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"],
+   "external_kernels":
+   {"nanoda":
+    ["/mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/nanoda_bin"],
+    "con-ron":
+    ["/mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/con-ron"]},
+   "definition_names": [],
+   "challenge_module": "Challenge"},
+  "compare_statements":
+  {"output": {"str": {"string": ""}}, "judgement": "success"},
+  "check_axioms": {"output": {"str": {"string": ""}}, "judgement": "success"},
+  "build_solution":
+  {"output":
+   {"proc":
+    {"stdout":
+     "ℹ [3961/4053] Replayed TetraStereo.TieRank\ninfo: TetraStereo/TieRank.lean:123:0: 'Graviterra.Ties.basis_words' depends on axioms: [propext, Classical.choice, Quot.sound]\nℹ [3963/4053] Replayed TetraStereo.TiePayment\ninfo: TetraStereo/TiePayment.lean:148:0: 'Graviterra.Ties.strict_lower' depends on axioms: [propext, Classical.choice, Quot.sound]\nℹ [3965/4053] Replayed TetraStereo.TieLower\ninfo: TetraStereo/TieLower.lean:145:0: 'Graviterra.Ties.rows_lower' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/TieLower.lean:146:0: 'Graviterra.Ties.joint_lower' depends on axioms: [propext, Classical.choice, Quot.sound]\nℹ [3967/4053] Replayed TetraStereo.TieUpper\ninfo: TetraStereo/TieUpper.lean:163:0: 'Graviterra.Ties.gather' depends on axioms: [propext, Classical.choice, Quot.sound]\nℹ [3969/4053] Replayed TetraStereo.TieCounts\ninfo: TetraStereo/TieCounts.lean:86:0: 'Graviterra.Ties.shared_counts' depends on axioms: [propext, Classical.choice, Quot.sound]\nℹ [3971/4053] Replayed TetraStereo.TiePair\ninfo: TetraStereo/TiePair.lean:86:0: 'Graviterra.Ties.pair_count' depends on axioms: [propext, Classical.choice, Quot.sound]\nℹ [3973/4053] Replayed TetraStereo.TieClean\ninfo: TetraStereo/TieClean.lean:75:0: 'Graviterra.Ties.cleanDet' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/TieClean.lean:76:0: 'Graviterra.Ties.cleanJoint' depends on axioms: [propext, Classical.choice, Quot.sound]\nℹ [3975/4053] Replayed TetraStereo.TieRational\ninfo: TetraStereo/TieRational.lean:113:0: 'Graviterra.Ties.rational_count' depends on axioms: [propext, Classical.choice, Quot.sound]\nℹ [3977/4053] Replayed TetraStereo.TieGeneric\ninfo: TetraStereo/TieGeneric.lean:148:0: 'Graviterra.Ties.representative' depends on axioms: [propext, Classical.choice, Quot.sound]\nℹ [3979/4053] Replayed TetraStereo.TiePool\ninfo: TetraStereo/TiePool.lean:186:0: 'Graviterra.Ties.finite_pool' depends on axioms: [propext, Classical.choice, Quot.sound]\nℹ [4096/4106] Replayed TetraStereo.TieExtrema\ninfo: TetraStereo/TieExtrema.lean:146:0: 'Graviterra.Ties.attain_maxima' depends on axioms: [propext, Classical.choice, Quot.sound]\nℹ [4098/4106] Replayed TetraStereo.TiePlane\ninfo: TetraStereo/TiePlane.lean:112:0: 'Graviterra.Ties.plane' depends on axioms: [propext, Classical.choice, Quot.sound]\nℹ [4100/4106] Replayed TetraStereo.TieSwitch\ninfo: TetraStereo/TieSwitch.lean:149:0: 'Graviterra.Ties.Switch.test' depends on axioms: [propext, Classical.choice, Quot.sound]\nℹ [4102/4106] Replayed TetraStereo.TieResults\ninfo: TetraStereo/TieResults.lean:68:0: 'Graviterra.Ties.measurement_counts' depends on axioms: [propext, Classical.choice, Quot.sound]\nBuild completed successfully (4106 jobs).\n",
+     "stderr": ""}},
+   "judgement": "success"},
+  "build_challenge":
+  {"output":
+   {"proc":
+    {"stdout":
+     "⚠ [4071/4073] Replayed Challenge\nwarning: Challenge.lean:124:8: declaration uses `sorry`\nBuild completed successfully (4073 jobs).\n",
+     "stderr": ""}},
+   "judgement": "success"}},
+ "judgement": "accepted"}

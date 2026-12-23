@@ -1,0 +1,200 @@
+version: v0.4
+project:
+  name: A sharp four-probe threshold and classification for smooth tops
+  description: A parity-complete empty configuration with fourteen exposed contacts in ordered primitive
+    edge coordinates requires a budget of at least 29. Through budget 29 the only possibilities have
+    unit costs, top (3,7,9,11) and one of three explicit contact sets. Each of three explicit tables
+    has an empty lattice hull, primitive contacts with strict integral exposures, all sixteen parities
+    and a top with a smooth basis of edge directions. The first winning count vector is (3,7,9,11) with
+    a strictly prioritized score table. Each table satisfies the geometric criterion at budget 29. Every
+    cost-preserving integral linear inclusion is the identity and forces equality of the tables.
+  authors:
+  - Michael J Reale
+  responsible_maintainers:
+  - Michael J Reale
+  license: Apache-2.0
+classification:
+  arxiv:
+  - math.CO
+  msc2020:
+  - 06A15
+  - 52A01
+sources:
+- title: One more copy. How independent tests reveal hidden generators
+  authors: &id001
+  - Michael J Reale
+  contributors: &id002
+  - name: ChatGPT Astra (AI)
+    role: AI collaborator credited on the Graviterra research edition
+  type: paper
+  id: https://github.com/graviterra/mathematics/blob/340eb06d84a75202bb7d98f8c9bbce17e10fc7d3/preprints/reconstruction/2026-12-22/composition/article.pdf
+  location: Section 26. Sharp lower bound and complete classification in ordered smooth edge coordinates,
+    realization and inequivalence.
+  relationship: formalizes
+  note: Graviterra research edition of 22 December 2026. The formalization and manuscript are part of
+    the same project.
+- title: A four-probe threshold at a smooth top vertex
+  authors: *id001
+  contributors: *id002
+  type: paper
+  id: https://github.com/graviterra/mathematics/blob/340eb06d84a75202bb7d98f8c9bbce17e10fc7d3/preprints/reconstruction/2026-12-22/research/replication-reconstruction/SMOOTH-FOUR.md
+  location: Classification theorem, in the coordinates of its proof.
+  relationship: formalizes
+  note: The contact deficits follow the accompanying search log in parity order.
+related_formalizations:
+- id: https://github.com/graviterra/stereolib/blob/416ef296bbcfe1cd9a39bcbd6043dd874c7225f2/TetraStereo/Replication/Contact.lean
+  relationship: adapts
+  note: Includes the earlier Graviterra contact and parity development. The component sources are identified
+    in TetraStereo/Replication/Geometry.lean.
+status:
+  scope: Section 26. Sharp lower bound and complete classification in ordered smooth edge coordinates,
+    realization and inequivalence.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: &id003
+  - propext
+  - Classical.choice
+  - Quot.sound
+  main_results:
+  - declaration: Graviterra.Models.parity_slots
+    file: TetraStereo/SmoothFrame.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id003
+    literature_dependencies: &id004 []
+  - declaration: Graviterra.Models.cover
+    file: TetraStereo/SmoothFrame.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id003
+    literature_dependencies: []
+  - declaration: Graviterra.Models.costs
+    file: TetraStereo/SmoothFrame.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id003
+    literature_dependencies: []
+  - declaration: Graviterra.Models.empty_hull
+    file: TetraStereo/SmoothHull.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id003
+    literature_dependencies: []
+  - declaration: Graviterra.Models.primitive
+    file: TetraStereo/SmoothScores.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id003
+    literature_dependencies: []
+  - declaration: Graviterra.Models.exposure
+    file: TetraStereo/SmoothScores.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id003
+    literature_dependencies: []
+  - declaration: Graviterra.Models.minimum
+    file: TetraStereo/SmoothScores.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id003
+    literature_dependencies: []
+  - declaration: Graviterra.Models.realize
+    file: TetraStereo/SmoothScores.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id003
+    literature_dependencies: []
+  - declaration: Graviterra.Models.orthant
+    file: TetraStereo/SmoothCone.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id003
+    literature_dependencies: []
+  - declaration: Graviterra.Models.rays
+    file: TetraStereo/SmoothCone.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id003
+    literature_dependencies: []
+  - declaration: Graviterra.Models.at_top
+    file: TetraStereo/SmoothCone.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id003
+    literature_dependencies: []
+  - declaration: Graviterra.Models.basis_expansion
+    file: TetraStereo/SmoothCone.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id003
+    literature_dependencies: []
+  - declaration: Graviterra.Models.rigidity
+    file: TetraStereo/SmoothRigid.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id003
+    literature_dependencies: []
+  - declaration: Graviterra.Models.inequivalent
+    file: TetraStereo/SmoothRigid.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id003
+    literature_dependencies: []
+  - declaration: Graviterra.Models.geometric
+    file: TetraStereo/SmoothGeom.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id003
+    literature_dependencies: []
+  - declaration: Graviterra.Smooth.lower
+    file: TetraStereo/Result.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id003
+    literature_dependencies: *id004
+  - declaration: Graviterra.Smooth.identify
+    file: TetraStereo/Result.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id003
+    literature_dependencies: *id004
+  - declaration: Graviterra.Smooth.frame
+    file: TetraStereo/Result.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id003
+    literature_dependencies: *id004
+  - declaration: Graviterra.Smooth.sharp
+    file: TetraStereo/Result.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id003
+    literature_dependencies: *id004
+automation:
+  methods:
+  - method: agent
+    models:
+    - ChatGPT Astra
+    framework: ChatGPT
+    tool_setup: Mathematical exploration, proof development, Lean formalization and manuscript preparation.
+    prompting_notes: Michael J Reale directed the reconstruction research at Graviterra.
+  - method: agent
+    models:
+    - GPT-6
+    framework: Codex
+    tool_setup: Lean port, independent statement, internal review and verification.
+    prompting_notes: Prepare the independent statement and checked proof for Palomar.
+  notes: The manuscript credits Michael J Reale, Ph.D. and ChatGPT Astra (AI). Human direction came
+    from Michael J Reale. AI agents developed the arguments, code and text.
+fidelity:
+  divergences: We start in ordered primitive edge coordinates, with additive real support inequalities
+    and exposed contact rays. We prove a descent obstruction for mixed rays and check exhaustive coverage
+    with proof trees in the kernel. Integral supporting cuts establish the converse for each table.
+    Classification concerns lattice configurations, and does not give uniqueness of scores or a bound
+    for nonsmooth tops.
+review:
+  status: self-assessed
+  notes: Local comparison on the supplied targets. The manuscript has additional arguments. No external
+    review or registration is claimed.
+repository:
+  role: substantive-development

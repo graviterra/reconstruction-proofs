@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Graviterra.Scores.refine_order",
+    "Graviterra.Scores.strict_anti",
+    "Graviterra.Scores.all_prefixes",
+    "Graviterra.Tables.three_marks"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

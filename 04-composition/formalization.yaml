@@ -1,0 +1,181 @@
+version: v0.4
+project:
+  name: Independent composition, decoding panels and first wins
+  description: For finite score tables, the closure under repeated independent tests recovers least
+    generators. This package also treats finite determination by specified integral measurements and
+    the rank obstruction for minimal temporary rules.
+  authors:
+  - Michael J Reale
+  responsible_maintainers:
+  - Michael J Reale
+  license: Apache-2.0
+classification:
+  arxiv:
+  - math.CO
+  msc2020:
+  - 06A15
+  - 52A01
+sources:
+- title: One more copy. How independent tests reveal hidden generators
+  authors:
+  - Michael J Reale
+  contributors:
+  - name: ChatGPT Astra (AI)
+    role: AI collaborator credited on the Graviterra research edition
+  type: paper
+  id: https://github.com/graviterra/mathematics/blob/340eb06d84a75202bb7d98f8c9bbce17e10fc7d3/preprints/reconstruction/2026-12-22/composition/article.pdf
+  location: Classification, panel certificates, the measurement theorem in dimension at least two, spare-slot
+    criterion for word inequalities, irrational example, doubling and its sharpness, rank bound and
+    fourteen-rival construction
+  relationship: formalizes
+  note: Graviterra research edition of 22 December 2026. The formalization and manuscript are part of
+    the same project.
+related_formalizations:
+- id: https://github.com/graviterra/stereolib/blob/416ef296bbcfe1cd9a39bcbd6043dd874c7225f2/TetraStereo/Replication/Realize.lean
+  relationship: adapts
+  note: Adapts the Graviterra Basis, Ranking, Amplify and Realize proof development. The representation
+    and least-generator equivalence have classical antecedents, including Richter and Rogers, and Kempner
+    and Levit, as discussed in the manuscript. No priority claim is made here.
+status:
+  scope: Classification, panel certificates, the measurement theorem in dimension at least two, spare-slot
+    criterion for word inequalities, irrational example, doubling and its sharpness, rank bound and
+    fourteen-rival construction
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+  main_results:
+  - declaration: Replication.antiExchange_iff_leastBases
+    file: TetraStereo/Classification.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: &id001
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: &id002 []
+  - declaration: Replication.independent_iff_antiExchange
+    file: TetraStereo/Classification.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.Panels.forced_iff
+    file: TetraStereo/Panels.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.Panels.positive_certificate
+    file: TetraStereo/Panels.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.Panels.doubled
+    file: TetraStereo/Panels.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.Panels.rank_budget
+    file: TetraStereo/Proof.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.Panels.fourteen_rivals
+    file: TetraStereo/Proof.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.Capacity.capacity
+    file: TetraStereo/Capacity.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.Capacity.no_ties_lower
+    file: TetraStereo/Capacity.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.Capacity.spare_iff
+    file: TetraStereo/Capacity.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.Capacity.spare_root_two
+    file: TetraStereo/Capacity.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.Capacity.tangent
+    file: TetraStereo/Capacity.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.Capacity.needed
+    file: TetraStereo/Capacity.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.Double.cutoff
+    file: TetraStereo/Sharp.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.Double.common
+    file: TetraStereo/Sharp.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.Double.extra
+    file: TetraStereo/Sharp.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.Double.sign_winner
+    file: TetraStereo/Sharp.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+automation:
+  methods:
+  - method: agent
+    models:
+    - ChatGPT Astra
+    framework: ChatGPT
+    tool_setup: Mathematical exploration, proof development, Lean formalization and manuscript preparation.
+    prompting_notes: Michael J Reale directed the reconstruction research at Graviterra.
+  - method: agent
+    models:
+    - GPT-6
+    framework: Codex
+    tool_setup: Lean port, independent statement, internal review and verification.
+    prompting_notes: Prepare the independent statement and checked proof for Palomar.
+  notes: The manuscript credits Michael J Reale, Ph.D. and ChatGPT Astra (AI). Human direction came
+    from Michael J Reale. AI agents developed the arguments, code and text.
+fidelity:
+  divergences: The constructive panel proof uses integral perturbations and ordered slopes. The comparisons
+    cover the listed results. The formulas for tied winners, the geometric translation into facet normals,
+    several asymptotic and extremal arguments need additional verification. The sharp error formula
+    and certificate example have a companion comparison.
+review:
+  status: self-assessed
+  notes: Local comparison on the supplied targets. The manuscript has additional arguments. No external
+    review or registration is claimed.
+repository:
+  role: substantive-development

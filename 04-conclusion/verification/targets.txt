@@ -1,0 +1,3 @@
+Graviterra.Adapter.no_origin
+Graviterra.Adapter.simple_gap
+Graviterra.Adapter.simple_alternative

@@ -1,0 +1,79 @@
+version: v0.4
+project:
+  name: Two-parity obstructions at simple four-dimensional tops
+  description: For the explicit list of 1028 scaled residue frames remaining after an anchor-cell
+    and price test at indices two through six, no system of parity representatives satisfies extremality
+    against the anchors and the first descent inequality on mixtures. Two parity slots suffice in
+    every case. Integer certificates are verified by kernel reduction.
+  authors:
+  - Michael J Reale
+  responsible_maintainers:
+  - Michael J Reale
+  license: Apache-2.0
+classification:
+  arxiv:
+  - math.CO
+  msc2020:
+  - 06A15
+  - 52A01
+sources:
+- title: Quotient geometry of the first win
+  authors:
+  - Michael J Reale
+  contributors:
+  - name: ChatGPT Astra (AI)
+    role: AI collaborator credited on the Graviterra research edition
+  type: paper
+  id: https://github.com/graviterra/mathematics/blob/340eb06d84a75202bb7d98f8c9bbce17e10fc7d3/preprints/reconstruction/2026-12-22/research/replication-reconstruction/QUOTIENT-FOUR.md
+  location: Excluding the first five nonsmooth indices
+  relationship: formalizes
+  note: New independent two-slot argument. The original enumeration used a different reduction and
+    113500 complete assignments.
+status:
+  scope: Residual exclusions after fractional anchor and price tests. The arithmetic implication
+    starts with a specified list of 1028 scaled tops, not with an arbitrary geometric input.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: &id001
+  - propext
+  - Classical.choice
+  - Quot.sound
+  main_results:
+  - declaration: Graviterra.Simple.residual_exclusion
+    file: TetraStereo/Residual.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: &id002 []
+  - declaration: Graviterra.Simple.contacts_exclusion
+    file: TetraStereo/Bridge.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+automation:
+  methods:
+  - method: agent
+    models:
+    - ChatGPT Astra
+    framework: ChatGPT
+    tool_setup: Mathematical exploration, proof development, Lean formalization and manuscript preparation.
+    prompting_notes: Michael J Reale directed the reconstruction research at Graviterra.
+  - method: agent
+    models:
+    - GPT-6
+    framework: Codex
+    tool_setup: Lean port, independent statement, internal review and verification.
+    prompting_notes: Prepare the independent statement and checked proof for Palomar.
+  notes: The manuscript credits Michael J Reale, Ph.D. and ChatGPT Astra (AI). Human direction came
+    from Michael J Reale. AI agents developed the arguments, code and text.
+fidelity:
+  divergences: The supplied list starts after projection to scaled edge coordinates and first-stage
+    filtering. The integer combination identity and all remaining parity exclusions are proved in
+    Lean. Geometric normalization, necessity of the first-digit assumption, and coverage of the initial
+    filter are separate arguments. The original complete-table computation is unnecessary.
+review:
+  status: self-assessed
+  notes: Local proof and statement review. No external review or registration is claimed.
+repository:
+  role: substantive-development

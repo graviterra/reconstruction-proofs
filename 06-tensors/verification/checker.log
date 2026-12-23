@@ -1,0 +1,20 @@
+Running as unit: run-p1062714-i1009223.scope; invocation ID: c23b6a03289546dca4abded6180b3652
+8589934592
+0
+Wed Dec 23 15:25:50 UTC 2026
+replaying TetraStereo.Binary
+REPLAYED TetraStereo.Binary
+replaying TetraStereo.Paper
+REPLAYED TetraStereo.Paper
+replaying TetraStereo.Proof
+REPLAYED TetraStereo.Proof
+replaying TetraStereo.Eigen
+REPLAYED TetraStereo.Eigen
+replaying TetraStereo.Complements
+REPLAYED TetraStereo.Complements
+replaying Solution
+REPLAYED Solution
+PASS
+503283712
+0
+Wed Dec 23 15:25:56 UTC 2026

@@ -1,0 +1,52 @@
+Running as unit: run-p2698502-i2694415.scope; invocation ID: ea33caee71cd48898a5c8201cb66a06d
+8589934592
+0
+Wed Dec 23 17:22:10 UTC 2026
+replaying TetraStereo.Config
+REPLAYED TetraStereo.Config
+replaying TetraStereo.NormFaces
+REPLAYED TetraStereo.NormFaces
+replaying TetraStereo.Replication.Geometry
+REPLAYED TetraStereo.Replication.Geometry
+replaying TetraStereo.NoExtra
+REPLAYED TetraStereo.NoExtra
+replaying TetraStereo.Complete
+REPLAYED TetraStereo.Complete
+replaying TetraStereo.Reverse
+REPLAYED TetraStereo.Reverse
+replaying TetraStereo.Proof
+REPLAYED TetraStereo.Proof
+replaying TetraStereo.Primal
+REPLAYED TetraStereo.Primal
+replaying TetraStereo.Height
+REPLAYED TetraStereo.Height
+replaying TetraStereo.Geometry
+REPLAYED TetraStereo.Geometry
+replaying TetraStereo.Lift
+REPLAYED TetraStereo.Lift
+replaying TetraStereo.Contacts
+REPLAYED TetraStereo.Contacts
+replaying TetraStereo.Measure
+REPLAYED TetraStereo.Measure
+replaying TetraStereo.Faces
+REPLAYED TetraStereo.Faces
+replaying TetraStereo.Determinant
+REPLAYED TetraStereo.Determinant
+replaying TetraStereo.Index
+REPLAYED TetraStereo.Index
+replaying TetraStereo.ResidueIndex
+REPLAYED TetraStereo.ResidueIndex
+replaying TetraStereo.Incident
+REPLAYED TetraStereo.Incident
+replaying TetraStereo.Transport
+REPLAYED TetraStereo.Transport
+replaying TetraStereo.TransportProof
+REPLAYED TetraStereo.TransportProof
+replaying TetraStereo.Adapter
+REPLAYED TetraStereo.Adapter
+replaying Solution
+REPLAYED Solution
+PASS
+463585280
+0
+Wed Dec 23 17:22:28 UTC 2026

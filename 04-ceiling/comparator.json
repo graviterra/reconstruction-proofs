@@ -1,0 +1,29 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Graviterra.Extension.one_more",
+    "Graviterra.Extension.raise_many",
+    "Graviterra.Extension.four_starts",
+    "Graviterra.Extension.realize",
+    "Graviterra.Extension.all_ranks",
+    "Graviterra.Extension.seed_four",
+    "Graviterra.Extension.fourteen_offsets",
+    "Graviterra.Extension.seed_two",
+    "Graviterra.Extension.rank_two",
+    "Graviterra.Extension.rank_three",
+    "Graviterra.Ceiling.dyadic",
+    "Graviterra.Ceiling.configurations",
+    "Graviterra.Ceiling.maximal_offsets",
+    "Graviterra.Ceiling.eventual",
+    "Graviterra.Ceiling.ceiling_upper",
+    "Graviterra.Ceiling.sharp_rank"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

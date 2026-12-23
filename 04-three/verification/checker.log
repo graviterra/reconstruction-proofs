@@ -1,0 +1,68 @@
+Running as unit: run-p2033677-i2048986.scope; invocation ID: 1ceec85019cf4840a3b6bf6761a099bd
+8589934592
+0
+Wed Dec 23 16:03:24 UTC 2026
+replaying TetraStereo.Config
+REPLAYED TetraStereo.Config
+replaying TetraStereo.Faces
+REPLAYED TetraStereo.Faces
+replaying TetraStereo.Replication.Geometry
+REPLAYED TetraStereo.Replication.Geometry
+replaying TetraStereo.NoExtra
+REPLAYED TetraStereo.NoExtra
+replaying TetraStereo.Complete
+REPLAYED TetraStereo.Complete
+replaying TetraStereo.Reverse
+REPLAYED TetraStereo.Reverse
+replaying TetraStereo.Proof
+REPLAYED TetraStereo.Proof
+replaying TetraStereo.Primal
+REPLAYED TetraStereo.Primal
+replaying TetraStereo.SectorDefs
+REPLAYED TetraStereo.SectorDefs
+replaying TetraStereo.Uniform
+REPLAYED TetraStereo.Uniform
+replaying TetraStereo.Extremal
+REPLAYED TetraStereo.Extremal
+replaying TetraStereo.LevelParity
+REPLAYED TetraStereo.LevelParity
+replaying TetraStereo.Triangle
+REPLAYED TetraStereo.Triangle
+replaying TetraStereo.Reflect
+REPLAYED TetraStereo.Reflect
+replaying TetraStereo.Width
+REPLAYED TetraStereo.Width
+replaying TetraStereo.Normalize
+REPLAYED TetraStereo.Normalize
+replaying TetraStereo.Placement
+REPLAYED TetraStereo.Placement
+replaying TetraStereo.TripleDet
+REPLAYED TetraStereo.TripleDet
+replaying TetraStereo.Arrange
+REPLAYED TetraStereo.Arrange
+replaying TetraStereo.Cube
+REPLAYED TetraStereo.Cube
+replaying TetraStereo.Band
+REPLAYED TetraStereo.Band
+replaying TetraStereo.Midpoints
+REPLAYED TetraStereo.Midpoints
+replaying TetraStereo.Covariance
+REPLAYED TetraStereo.Covariance
+replaying TetraStereo.Circuit
+REPLAYED TetraStereo.Circuit
+replaying TetraStereo.EmptyContacts
+REPLAYED TetraStereo.EmptyContacts
+replaying TetraStereo.SectorPair
+REPLAYED TetraStereo.SectorPair
+replaying TetraStereo.SectorCases
+REPLAYED TetraStereo.SectorCases
+replaying TetraStereo.Sectors
+REPLAYED TetraStereo.Sectors
+replaying TetraStereo.Three
+REPLAYED TetraStereo.Three
+replaying Solution
+REPLAYED Solution
+PASS
+460914688
+0
+Wed Dec 23 16:03:47 UTC 2026

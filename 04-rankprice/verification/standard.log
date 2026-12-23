@@ -1,0 +1,108 @@
+Running as unit: run-p1887693-i1883703.scope; invocation ID: 0e6ca0a99b9e454094313060ad8b0c00
+8589934592
+0
+Wed Dec 23 15:53:12 UTC 2026
+bounded Lean build: exact topological plan contains 7 modules
+bounded Lean build: dependency selection contains 7 modules
+bounded Lean build: [1/7] TetraStereo/Parity.lean
+ℹ [3265/3266] Replayed TetraStereo.Parity
+info: TetraStereo/Parity.lean:106:0: 'Replication.FiniteBudget.contacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:320:0: 'Replication.FiniteBudget.budget_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:321:0: 'Replication.FiniteBudget.premise_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:322:0: 'Replication.FiniteBudget.parity_injection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:323:0: 'Replication.FiniteBudget.finite_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:442:0: 'Replication.FiniteBudget.first_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:549:0: 'Replication.FiniteBudget.rank_le_parities' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:550:0: 'Replication.FiniteBudget.first_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (3266 jobs).
+bounded Lean build: [2/7] TetraStereo/Uniform.lean
+ℹ [3264/3306] Replayed TetraStereo.Parity
+info: TetraStereo/Parity.lean:106:0: 'Replication.FiniteBudget.contacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:320:0: 'Replication.FiniteBudget.budget_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:321:0: 'Replication.FiniteBudget.premise_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:322:0: 'Replication.FiniteBudget.parity_injection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:323:0: 'Replication.FiniteBudget.finite_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:442:0: 'Replication.FiniteBudget.first_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:549:0: 'Replication.FiniteBudget.rank_le_parities' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:550:0: 'Replication.FiniteBudget.first_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (4906 jobs).
+bounded Lean build: [3/7] TetraStereo/Affine.lean
+ℹ [3264/3288] Replayed TetraStereo.Parity
+info: TetraStereo/Parity.lean:106:0: 'Replication.FiniteBudget.contacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:320:0: 'Replication.FiniteBudget.budget_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:321:0: 'Replication.FiniteBudget.premise_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:322:0: 'Replication.FiniteBudget.parity_injection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:323:0: 'Replication.FiniteBudget.finite_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:442:0: 'Replication.FiniteBudget.first_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:549:0: 'Replication.FiniteBudget.rank_le_parities' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:550:0: 'Replication.FiniteBudget.first_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (4908 jobs).
+bounded Lean build: [4/7] TetraStereo/Rigidity.lean
+ℹ [2391/2392] Replayed TetraStereo.Rigidity
+info: TetraStereo/Rigidity.lean:275:0: 'Graviterra.Rigidity.rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2392 jobs).
+bounded Lean build: [5/7] TetraStereo/Expose.lean
+ℹ [2391/2394] Replayed TetraStereo.Rigidity
+info: TetraStereo/Rigidity.lean:275:0: 'Graviterra.Rigidity.rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2393/2394] Replayed TetraStereo.Expose
+info: TetraStereo/Expose.lean:279:0: 'Graviterra.Rigidity.strict_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2394 jobs).
+bounded Lean build: [6/7] TetraStereo/Physical.lean
+ℹ [2391/2396] Replayed TetraStereo.Rigidity
+info: TetraStereo/Rigidity.lean:275:0: 'Graviterra.Rigidity.rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2393/2396] Replayed TetraStereo.Expose
+info: TetraStereo/Expose.lean:279:0: 'Graviterra.Rigidity.strict_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2395/2396] Replayed TetraStereo.Physical
+info: TetraStereo/Physical.lean:247:0: 'Graviterra.Rigidity.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2396 jobs).
+bounded Lean build: [7/7] TetraStereo/RankPrice.lean
+ℹ [3264/3490] Replayed TetraStereo.Parity
+info: TetraStereo/Parity.lean:106:0: 'Replication.FiniteBudget.contacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:320:0: 'Replication.FiniteBudget.budget_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:321:0: 'Replication.FiniteBudget.premise_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:322:0: 'Replication.FiniteBudget.parity_injection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:323:0: 'Replication.FiniteBudget.finite_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:442:0: 'Replication.FiniteBudget.first_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:549:0: 'Replication.FiniteBudget.rank_le_parities' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:550:0: 'Replication.FiniteBudget.first_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4909/4916] Replayed TetraStereo.Rigidity
+info: TetraStereo/Rigidity.lean:275:0: 'Graviterra.Rigidity.rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4911/4916] Replayed TetraStereo.Expose
+info: TetraStereo/Expose.lean:279:0: 'Graviterra.Rigidity.strict_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4913/4916] Replayed TetraStereo.Physical
+info: TetraStereo/Physical.lean:247:0: 'Graviterra.Rigidity.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (4916 jobs).
+bounded Lean build: completed [7/7] modules
+
+real	0m9.570s
+user	0m5.878s
+sys	0m3.735s
+Lake version 5.0.0-src+6be762c (Lean version 4.37.1)
+2242a9c340f63af2aab8b8475030e2fcffaa3f24a46ce6851747a797e9e6b429  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/lake
+d42bdbe506509e88ecadfef183c0df6f55ddb4dd0c7a9933cb224000c0688490  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/lean
+437c52be453b0bd769f2c9f852f4a8f1668888a8e7c50b063722e534c5993dd0  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/leanchecker
+4f5226680a15811444273975284fcb78cf7f8e6af7afa6312ab41a5b945b8542  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/leanexport
+ef7244959fe53aa85dfab5ce08ae0d53c3830f24258871620c8c10957287d5de  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/con-ron
+5c34d6124b19dfd23c7d0377b520893cf8adec5c23fa0c809dde9e38eb201ffe  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/nanoda_bin
+Wed Dec 23 15:53:22 UTC 2026
+
+real	0m31.449s
+user	0m3.821s
+sys	0m0.273s
+fb8dd745b23c179235326319a2a968f46fc4e0b042f9d996af2a758176520ff3  /mnt/nvme0n1/stereochemistry_prover/graviterra-completion-23/jobs/04-rankprice/report.json
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+     {"stdout": "con-ron: accepted 19242 declarations (--verified)\n",
+    "judgement": "success"},
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"}},
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  {"output": {"str": {"string": ""}}, "judgement": "success"},
+  "check_axioms": {"output": {"str": {"string": ""}}, "judgement": "success"},
+   "judgement": "success"},
+   "judgement": "success"}},
+ "judgement": "accepted"}
+PASS
+2424381440
+0
+Wed Dec 23 15:53:53 UTC 2026

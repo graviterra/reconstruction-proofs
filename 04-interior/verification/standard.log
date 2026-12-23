@@ -1,0 +1,88 @@
+Running as unit: run-p2810765-i2872021.scope; invocation ID: 1fe7efe661e445adaa4d4397801f32b0
+10737418240
+0
+Wed Dec 23 17:34:04 UTC 2026
+bounded Lean build: exact topological plan contains 12 modules
+bounded Lean build: dependency selection contains 12 modules
+bounded Lean build: [1/12] TetraStereo/Lift.lean
+Build completed successfully (5500 jobs).
+bounded Lean build: [2/12] TetraStereo/DualInterior.lean
+Build completed successfully (5502 jobs).
+bounded Lean build: [3/12] TetraStereo/ConeInterior.lean
+ℹ [5525/5526] Replayed TetraStereo.ConeInterior
+info: TetraStereo/ConeInterior.lean:75:0: 'Graviterra.FirstWin.cone_interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (5526 jobs).
+bounded Lean build: [4/12] TetraStereo/Contacts.lean
+Build completed successfully (5502 jobs).
+bounded Lean build: [5/12] TetraStereo/Measure.lean
+Build completed successfully (5524 jobs).
+bounded Lean build: [6/12] TetraStereo/BodyInterior.lean
+ℹ [5525/5538] Replayed TetraStereo.ConeInterior
+info: TetraStereo/ConeInterior.lean:75:0: 'Graviterra.FirstWin.cone_interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (5538 jobs).
+bounded Lean build: [7/12] TetraStereo/BodyCompact.lean
+ℹ [5525/5540] Replayed TetraStereo.ConeInterior
+info: TetraStereo/ConeInterior.lean:75:0: 'Graviterra.FirstWin.cone_interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (5540 jobs).
+bounded Lean build: [8/12] TetraStereo/GridSpan.lean
+Build completed successfully (5528 jobs).
+bounded Lean build: [9/12] TetraStereo/FirstBody.lean
+ℹ [5525/5544] Replayed TetraStereo.ConeInterior
+info: TetraStereo/ConeInterior.lean:75:0: 'Graviterra.FirstWin.cone_interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5543/5544] Replayed TetraStereo.FirstBody
+info: TetraStereo/FirstBody.lean:49:0: 'Graviterra.FirstWin.first_win_body' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (5544 jobs).
+bounded Lean build: [10/12] TetraStereo/Width.lean
+Build completed successfully (5504 jobs).
+bounded Lean build: [11/12] TetraStereo/RealWidth.lean
+ℹ [5525/5548] Replayed TetraStereo.ConeInterior
+info: TetraStereo/ConeInterior.lean:75:0: 'Graviterra.FirstWin.cone_interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5543/5548] Replayed TetraStereo.FirstBody
+info: TetraStereo/FirstBody.lean:49:0: 'Graviterra.FirstWin.first_win_body' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5547/5548] Replayed TetraStereo.RealWidth
+info: TetraStereo/RealWidth.lean:112:0: 'Graviterra.FirstWin.real_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (5548 jobs).
+bounded Lean build: [12/12] TetraStereo/PolarRange.lean
+ℹ [5525/5570] Replayed TetraStereo.ConeInterior
+info: TetraStereo/ConeInterior.lean:75:0: 'Graviterra.FirstWin.cone_interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5543/5570] Replayed TetraStereo.FirstBody
+info: TetraStereo/FirstBody.lean:49:0: 'Graviterra.FirstWin.first_win_body' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5547/5570] Replayed TetraStereo.RealWidth
+info: TetraStereo/RealWidth.lean:112:0: 'Graviterra.FirstWin.real_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5569/5570] Replayed TetraStereo.PolarRange
+info: TetraStereo/PolarRange.lean:125:0: 'Graviterra.FirstWin.width_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (5570 jobs).
+bounded Lean build: completed [12/12] modules
+
+real	0m16.969s
+user	0m12.019s
+sys	0m6.413s
+Lake version 5.0.0-src+6be762c (Lean version 4.37.1)
+2242a9c340f63af2aab8b8475030e2fcffaa3f24a46ce6851747a797e9e6b429  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/lake
+d42bdbe506509e88ecadfef183c0df6f55ddb4dd0c7a9933cb224000c0688490  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/lean
+437c52be453b0bd769f2c9f852f4a8f1668888a8e7c50b063722e534c5993dd0  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/leanchecker
+4f5226680a15811444273975284fcb78cf7f8e6af7afa6312ab41a5b945b8542  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/leanexport
+ef7244959fe53aa85dfab5ce08ae0d53c3830f24258871620c8c10957287d5de  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/con-ron
+5c34d6124b19dfd23c7d0377b520893cf8adec5c23fa0c809dde9e38eb201ffe  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/nanoda_bin
+Wed Dec 23 17:34:21 UTC 2026
+
+real	0m54.640s
+user	0m9.671s
+sys	0m0.491s
+d30ec860d80a71c4fc19450cf667a6c967497f07b487aad5ddb6a308b6f9596a  /mnt/nvme0n1/stereochemistry_prover/graviterra-release-23/jobs/04-interior/report.json
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+     {"stdout": "con-ron: accepted 38099 declarations (--verified)\n",
+    "judgement": "success"},
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"}},
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  {"output": {"str": {"string": ""}}, "judgement": "success"},
+  "check_axioms": {"output": {"str": {"string": ""}}, "judgement": "success"},
+   "judgement": "success"},
+   "judgement": "success"}},
+ "judgement": "accepted"}
+PASS
+1382187008
+0
+Wed Dec 23 17:35:16 UTC 2026

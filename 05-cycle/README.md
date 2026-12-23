@@ -1,0 +1,19 @@
+# Five consecutive weights and a sharp delay of thirty-one
+
+Michael J Reale, Ph.D. and ChatGPT Astra (AI) · Graviterra
+
+Local Palomar candidate for [Weighted paths, joint margins and integer delay](https://github.com/graviterra/mathematics/blob/340eb06d84a75202bb7d98f8c9bbce17e10fc7d3/preprints/reconstruction/2026-12-22/delay/article.pdf). Publication is on hold.
+
+The five-cycle with consecutive weights 2, 3, 4, 5, 6 has strict integer delay 31. The proof gives both a minimizer and a lower bound for every legal real gain table.
+
+## Compared targets
+
+- Graviterra.Delay.consecutive_cycle — The counts 1, 3, 14, 1, 12 achieve unit score on all rows. Every legal table and strictly winning word on this graph uses at least 31 letters.
+
+## Scope
+
+The order is an explicit witness. The 28-letter example in Section 11 uses a different graph and is covered in 05-delay.
+
+## Verification
+
+The standalone Challenge.lean specifies the statements using intentional placeholders. Solution.lean imports the completed proofs and does not import the challenge. The local Comparator accepted the named targets with Lean, NanoDa and con-ron. See verification/report.json and verification/README.md. Verify this directory with sha256sum -c SHA256SUMS.

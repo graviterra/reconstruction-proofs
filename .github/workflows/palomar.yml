@@ -1,0 +1,224 @@
+# Graviterra · Advisory verification only. No submission or registration.
+name: Palomar mechanical preflight
+run-name: Graviterra · ${{ inputs.project }} · Palomar full check
+'on':
+  workflow_dispatch:
+    inputs:
+      project:
+        description: Choose one project from preflight.csv
+        required: true
+        type: choice
+        options:
+          - "01-catalogue"
+          - "01-exchange"
+          - "02-cutoff"
+          - "02-prediction"
+          - "03-probe"
+          - "04-adapter"
+          - "04-additive"
+          - "04-biased"
+          - "04-bounds"
+          - "04-budgets"
+          - "04-ceiling"
+          - "04-cell"
+          - "04-census"
+          - "04-certificate"
+          - "04-composition"
+          - "04-conclusion"
+          - "04-counts"
+          - "04-cyclic"
+          - "04-decoder"
+          - "04-drop"
+          - "04-early"
+          - "04-exact"
+          - "04-extrema"
+          - "04-facets"
+          - "04-geometric"
+          - "04-grids"
+          - "04-height"
+          - "04-index"
+          - "04-interior"
+          - "04-joined"
+          - "04-limits"
+          - "04-minimum"
+          - "04-natural"
+          - "04-normalization"
+          - "04-onset"
+          - "04-optimal"
+          - "04-parity"
+          - "04-planar"
+          - "04-positive"
+          - "04-quotient"
+          - "04-rankprice"
+          - "04-realization"
+          - "04-residual"
+          - "04-residues"
+          - "04-rigidity"
+          - "04-seven"
+          - "04-sharpbudget"
+          - "04-sieve00"
+          - "04-sieve01"
+          - "04-sieve02"
+          - "04-sieve03"
+          - "04-sieve04"
+          - "04-sieve05"
+          - "04-sieve06"
+          - "04-sieve07"
+          - "04-sieve08"
+          - "04-sieve09"
+          - "04-sieve10"
+          - "04-sieve11"
+          - "04-six"
+          - "04-small"
+          - "04-small-index"
+          - "04-smooth"
+          - "04-strict"
+          - "04-tables"
+          - "04-three"
+          - "04-ties"
+          - "04-transport"
+          - "04-vertices"
+          - "04-width"
+          - "05-charges"
+          - "05-cycle"
+          - "05-delay"
+          - "05-forest"
+          - "05-simultaneous"
+          - "05-split"
+          - "05-subsets"
+          - "05-words"
+          - "06-tensors"
+      responsible_maintainer:
+        description: I am a responsible author or maintainer of this formalization
+        type: boolean
+        required: true
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  select:
+    runs-on: ubuntu-24.04
+    permissions: {}
+    outputs:
+      request_id: ${{ steps.validate.outputs.request_id }}
+      options: ${{ steps.validate.outputs.options }}
+    steps:
+      - name: Require explicit confirmation and validate the project
+        id: validate
+        shell: python
+        env:
+          CONFIRMED: ${{ toJSON(inputs.responsible_maintainer) }}
+          PROJECT: ${{ inputs.project }}
+        run: |
+          import json
+          import os
+
+          if os.environ["CONFIRMED"] != "true":
+              raise SystemExit("A responsible author or maintainer must confirm before running.")
+          projects = {
+              "01-catalogue": "preflight001",
+              "01-exchange": "preflight002",
+              "02-cutoff": "preflight003",
+              "02-prediction": "preflight004",
+              "03-probe": "preflight005",
+              "04-adapter": "preflight006",
+              "04-additive": "preflight007",
+              "04-biased": "preflight008",
+              "04-bounds": "preflight009",
+              "04-budgets": "preflight010",
+              "04-ceiling": "preflight011",
+              "04-cell": "preflight012",
+              "04-census": "preflight013",
+              "04-certificate": "preflight014",
+              "04-composition": "preflight015",
+              "04-conclusion": "preflight016",
+              "04-counts": "preflight017",
+              "04-cyclic": "preflight018",
+              "04-decoder": "preflight019",
+              "04-drop": "preflight020",
+              "04-early": "preflight021",
+              "04-exact": "preflight022",
+              "04-extrema": "preflight023",
+              "04-facets": "preflight024",
+              "04-geometric": "preflight025",
+              "04-grids": "preflight026",
+              "04-height": "preflight027",
+              "04-index": "preflight028",
+              "04-interior": "preflight029",
+              "04-joined": "preflight030",
+              "04-limits": "preflight031",
+              "04-minimum": "preflight032",
+              "04-natural": "preflight033",
+              "04-normalization": "preflight034",
+              "04-onset": "preflight035",
+              "04-optimal": "preflight036",
+              "04-parity": "preflight037",
+              "04-planar": "preflight038",
+              "04-positive": "preflight039",
+              "04-quotient": "preflight040",
+              "04-rankprice": "preflight041",
+              "04-realization": "preflight042",
+              "04-residual": "preflight043",
+              "04-residues": "preflight044",
+              "04-rigidity": "preflight045",
+              "04-seven": "preflight046",
+              "04-sharpbudget": "preflight047",
+              "04-sieve00": "preflight048",
+              "04-sieve01": "preflight049",
+              "04-sieve02": "preflight050",
+              "04-sieve03": "preflight051",
+              "04-sieve04": "preflight052",
+              "04-sieve05": "preflight053",
+              "04-sieve06": "preflight054",
+              "04-sieve07": "preflight055",
+              "04-sieve08": "preflight056",
+              "04-sieve09": "preflight057",
+              "04-sieve10": "preflight058",
+              "04-sieve11": "preflight059",
+              "04-six": "preflight060",
+              "04-small": "preflight061",
+              "04-small-index": "preflight062",
+              "04-smooth": "preflight063",
+              "04-strict": "preflight064",
+              "04-tables": "preflight065",
+              "04-three": "preflight066",
+              "04-ties": "preflight067",
+              "04-transport": "preflight068",
+              "04-vertices": "preflight069",
+              "04-width": "preflight070",
+              "05-charges": "preflight071",
+              "05-cycle": "preflight072",
+              "05-delay": "preflight073",
+              "05-forest": "preflight074",
+              "05-simultaneous": "preflight075",
+              "05-split": "preflight076",
+              "05-subsets": "preflight077",
+              "05-words": "preflight078",
+              "06-tensors": "preflight079",
+          }
+          project = os.environ["PROJECT"]
+          if project not in projects:
+              raise SystemExit("Choose a project listed in preflight.csv for this revision.")
+          options = {
+              "project_path": project,
+              "comparator_config_path": f"{project}/comparator.json",
+              "formalization_metadata_path": f"{project}/formalization.yaml",
+              "authorization_relationship": "I am a responsible author or maintainer",
+          }
+          with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as output:
+              print(f"request_id={projects[project]}", file=output)
+              print("options=" + json.dumps(options), file=output)
+
+  palomar-preflight:
+    needs: select
+    uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@da3848c7ad9afbcc0b500209447885d2578bd38a
+    with:
+      repository: ${{ github.repository }}
+      commit: ${{ github.sha }}
+      pipeline_commit: 'da3848c7ad9afbcc0b500209447885d2578bd38a'
+      request_id: ${{ needs.select.outputs.request_id }}
+      mode: full
+      execution_profile: palomar-standard-v1
+      options: ${{ needs.select.outputs.options }}

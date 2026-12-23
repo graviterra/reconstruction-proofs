@@ -1,0 +1,29 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Graviterra.Four.upper_eight",
+    "Graviterra.Four.at_eight",
+    "Graviterra.Four.upper_nine",
+    "Graviterra.Four.at_nine",
+    "Graviterra.Four.upper_ten",
+    "Graviterra.Four.at_ten",
+    "Graviterra.Four.upper_eleven",
+    "Graviterra.Four.at_eleven",
+    "Graviterra.Four.all_four"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "external_kernels": {
+    "nanoda": [
+      "/mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/nanoda_bin"
+    ],
+    "con-ron": [
+      "/mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/con-ron"
+    ]
+  }
+}

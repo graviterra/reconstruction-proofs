@@ -1,0 +1,140 @@
+version: v0.4
+project:
+  name: Constructing efficient measurement panels in every dimension
+  description: An explicit moment construction realizes the Section 7 panel sizes. Choose distinct sets
+    of roots on integer nodes with constant gap parity. Each signed polynomial f is nonnegative there.
+    Its normalization is twice the sum of its values at the first d nodes minus its leading coefficient.
+    This is positive once the initial root set is excluded. The proof constructs integral rows in common
+    coordinates. Each normalized polynomial determines one extreme point, and tightening to observed
+    maxima preserves the selected vertices.
+  authors:
+  - Michael J Reale
+  responsible_maintainers:
+  - Michael J Reale
+  license: Apache-2.0
+classification:
+  arxiv:
+  - math.CO
+  msc2020:
+  - 06A15
+  - 52A01
+sources:
+- title: One more copy. How independent tests reveal hidden generators
+  authors:
+  - Michael J Reale
+  contributors:
+  - name: ChatGPT Astra (AI)
+    role: AI collaborator credited on the Graviterra research edition
+  type: paper
+  id: https://github.com/graviterra/mathematics/blob/340eb06d84a75202bb7d98f8c9bbce17e10fc7d3/preprints/reconstruction/2026-12-22/composition/article.pdf
+  location: Section 7. Unconditional construction for all d ≥ 2 and k ≥ 1, followed by the reduction
+    to the opposing vertex bound.
+  relationship: formalizes
+  note: Graviterra research edition of 22 December 2026. The formalization and manuscript are part of
+    the same project.
+status:
+  scope: Section 7. Unconditional construction for all d ≥ 2 and k ≥ 1, followed by the reduction to
+    the opposing vertex bound.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+  main_results:
+  - declaration: Graviterra.Cyclic.even_count
+    file: TetraStereo/Roots.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: &id001
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: &id002 []
+  - declaration: Graviterra.Cyclic.alternating_count
+    file: TetraStereo/Roots.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.Cyclic.patterns
+    file: TetraStereo/Roots.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.Sign.signs
+    file: TetraStereo/Sign.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.Sign.margin
+    file: TetraStereo/Sign.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.Sign.polynomial
+    file: TetraStereo/Sign.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.Ties.moment_realization
+    file: TetraStereo/Moment.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.Ties.signed_selection
+    file: TetraStereo/Actual.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.Ties.vertex_realization
+    file: TetraStereo/Actual.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.Ties.panels_exist
+    file: TetraStereo/Actual.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.Ties.cyclic_minima
+    file: TetraStereo/Actual.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+automation:
+  methods:
+  - method: agent
+    models:
+    - ChatGPT Astra
+    framework: ChatGPT
+    tool_setup: Mathematical exploration, proof development, Lean formalization and manuscript preparation.
+    prompting_notes: Michael J Reale directed the reconstruction research at Graviterra.
+  - method: agent
+    models:
+    - GPT-6
+    framework: Codex
+    tool_setup: Lean port, independent statement, internal review and verification.
+    prompting_notes: Prepare the independent statement and checked proof for Palomar.
+  notes: The manuscript credits Michael J Reale, Ph.D. and ChatGPT Astra (AI). Human direction came
+    from Michael J Reale. AI agents developed the arguments, code and text.
+fidelity:
+  divergences: Both sizes are upper bounds for the least achievable counts. The two panels may differ,
+    although the basis is common. The final theorem in this package assumes the geometric upper bound
+    for the vertex count explicitly. The construction uses no polyhedral extremal theorem. It makes
+    no priority claim.
+review:
+  status: self-assessed
+  notes: Local comparison on the supplied targets. The manuscript has additional arguments. No external
+    review or registration is claimed.
+repository:
+  role: substantive-development

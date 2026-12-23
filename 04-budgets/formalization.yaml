@@ -1,0 +1,148 @@
+version: v0.4
+project:
+  name: The least determining budget and decoding from any full clique
+  description: The first budget R with a strict win and a full span of winning directions at every true
+    profile exists for every irredundant basis. The least determining budget lies between R and 2R.
+    Any full clique at R gives linear equations with unique solutions recovering the list, even against
+    shorter competitors. With spare capacity the determining budget equals the largest minimum cost
+    among the required facet normals and strict wins.
+  authors:
+  - Michael J Reale
+  responsible_maintainers:
+  - Michael J Reale
+  license: Apache-2.0
+classification:
+  arxiv:
+  - math.CO
+  msc2020:
+  - 06A15
+  - 52A01
+sources:
+- title: One more copy. How independent tests reveal hidden generators
+  authors:
+  - Michael J Reale
+  contributors:
+  - name: ChatGPT Astra (AI)
+    role: AI collaborator credited on the Graviterra research edition
+  type: paper
+  id: https://github.com/graviterra/mathematics/blob/340eb06d84a75202bb7d98f8c9bbce17e10fc7d3/preprints/reconstruction/2026-12-22/composition/article.pdf
+  location: Sections 8–9. Exact budget characterization, arbitrary-clique decoder, factor-two inequality
+    and minimum costs under spare capacity.
+  relationship: formalizes
+  note: Graviterra research edition of 22 December 2026. The formalization and manuscript are part of
+    the same project.
+status:
+  scope: Sections 8–9. Exact budget characterization, arbitrary-clique decoder, factor-two inequality
+    and minimum costs under spare capacity.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: &id001
+  - propext
+  - Classical.choice
+  - Quot.sound
+  main_results:
+  - declaration: Graviterra.Budgets.full_iff
+    file: TetraStereo/BudgetRank.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: []
+  - declaration: Graviterra.Budgets.rank_necessary
+    file: TetraStereo/BudgetRank.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: []
+  - declaration: Graviterra.Budgets.eventual_ready
+    file: TetraStereo/BudgetRank.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: []
+  - declaration: Graviterra.Budgets.joint_equality
+    file: TetraStereo/Clique.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: []
+  - declaration: Graviterra.Budgets.has_clique
+    file: TetraStereo/Clique.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: []
+  - declaration: Graviterra.Budgets.clique_assignment
+    file: TetraStereo/Clique.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: []
+  - declaration: Graviterra.Budgets.decode_any
+    file: TetraStereo/Clique.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: []
+  - declaration: Graviterra.Budgets.doubled_suffices
+    file: TetraStereo/Clique.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: []
+  - declaration: Graviterra.Budgets.least_budgets
+    file: TetraStereo/Clique.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: []
+  - declaration: Graviterra.Budgets.primitive_minimum
+    file: TetraStereo/Spare.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: []
+  - declaration: Graviterra.Budgets.prices_finite
+    file: TetraStereo/Spare.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: []
+  - declaration: Graviterra.Budgets.spare_at
+    file: TetraStereo/Spare.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: []
+  - declaration: Graviterra.Budgets.spare_budget
+    file: TetraStereo/Spare.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: []
+automation:
+  methods:
+  - method: agent
+    models:
+    - ChatGPT Astra
+    framework: ChatGPT
+    tool_setup: Mathematical exploration, proof development, Lean formalization and manuscript preparation.
+    prompting_notes: Michael J Reale directed the reconstruction research at Graviterra.
+  - method: agent
+    models:
+    - GPT-6
+    framework: Codex
+    tool_setup: Lean port, independent statement, internal review and verification.
+    prompting_notes: Prepare the independent statement and checked proof for Palomar.
+  notes: The manuscript credits Michael J Reale, Ph.D. and ChatGPT Astra (AI). Human direction came
+    from Michael J Reale. AI agents developed the arguments, code and text.
+fidelity:
+  divergences: The capacity-k theorem uses indexed lists and recovers equality up to permutation. The
+    spare-capacity theorem uses finite sets and matches all future observations. The panel includes
+    the zero vector whose value is zero for all nonempty lists. Each facet cost is minimized over integral
+    representatives, and every minimizer is proved primitive. The earlier sharp family is separate.
+review:
+  status: self-assessed
+  notes: Local comparison on the supplied targets. The manuscript has additional arguments. No external
+    review or registration is claimed.
+repository:
+  role: substantive-development

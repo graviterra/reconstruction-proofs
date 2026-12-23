@@ -1,0 +1,14 @@
+Running as unit: run-p2225388-i2285890.scope; invocation ID: 4b22c5c94add422399c877b4cb3fb7a8
+8589934592
+0
+Wed Dec 23 16:48:03 UTC 2026
+replaying TetraStereo.Geometry
+REPLAYED TetraStereo.Geometry
+replaying TetraStereo.Height
+REPLAYED TetraStereo.Height
+replaying Solution
+REPLAYED Solution
+PASS
+254296064
+0
+Wed Dec 23 16:48:07 UTC 2026

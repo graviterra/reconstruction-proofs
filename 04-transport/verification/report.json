@@ -1,0 +1,55 @@
+{"version": "0.1.0",
+ "sandboxed": true,
+ "report":
+ {"resolve_dependencies":
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  "kernel_reports":
+  {"nanoda":
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+   "con-ron":
+   {"output":
+    {"proc":
+     {"stdout": "con-ron: accepted 11751 declarations (--verified)\n",
+      "stderr":
+      "con-ron: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul\n"}},
+    "judgement": "success"},
+   "Lean default":
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"}},
+  "export_solution":
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  "export_challenge":
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  "config":
+  {"theorem_names":
+   ["Graviterra.Cost.first",
+    "Graviterra.Cost.transport",
+    "Graviterra.Cost.stabilization",
+    "Graviterra.Cost.realize",
+    "Graviterra.Cost.move"],
+   "solution_module": "Solution",
+   "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"],
+   "external_kernels":
+   {"nanoda":
+    ["/mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/nanoda_bin"],
+    "con-ron":
+    ["/mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/con-ron"]},
+   "definition_names": [],
+   "challenge_module": "Challenge"},
+  "compare_statements":
+  {"output": {"str": {"string": ""}}, "judgement": "success"},
+  "check_axioms": {"output": {"str": {"string": ""}}, "judgement": "success"},
+  "build_solution":
+  {"output":
+   {"proc":
+    {"stdout":
+     "ℹ [4904/4922] Replayed TetraStereo.Cost\ninfo: TetraStereo/Cost.lean:111:0: 'Graviterra.Cost.realize' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Cost.lean:209:0: 'Graviterra.Cost.perturb' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Cost.lean:210:0: 'Graviterra.Cost.residue' depends on axioms: [propext, Classical.choice, Quot.sound]\nℹ [4906/4922] Replayed TetraStereo.Expose\ninfo: TetraStereo/Expose.lean:100:0: 'Graviterra.Cost.prime_exposure' depends on axioms: [propext, Classical.choice, Quot.sound]\nℹ [4908/4922] Replayed TetraStereo.Move\ninfo: TetraStereo/Move.lean:107:0: 'Graviterra.Cost.move' depends on axioms: [propext, Classical.choice, Quot.sound]\nℹ [4910/4922] Replayed TetraStereo.Parity\ninfo: TetraStereo/Parity.lean:106:0: 'Replication.FiniteBudget.contacts' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Parity.lean:320:0: 'Replication.FiniteBudget.budget_helly' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Parity.lean:321:0: 'Replication.FiniteBudget.premise_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Parity.lean:322:0: 'Replication.FiniteBudget.parity_injection' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Parity.lean:323:0: 'Replication.FiniteBudget.finite_helly' depends on axioms: [propext, Classical.choice, Quot.sound]\nℹ [4914/4922] Replayed TetraStereo.First\ninfo: TetraStereo/First.lean:112:0: 'Graviterra.Cost.first' depends on axioms: [propext, Classical.choice, Quot.sound]\nℹ [4916/4922] Replayed TetraStereo.Transport\ninfo: TetraStereo/Transport.lean:133:0: 'Graviterra.Cost.transport' depends on axioms: [propext, Classical.choice, Quot.sound]\nℹ [4918/4922] Replayed TetraStereo.Stability\ninfo: TetraStereo/Stability.lean:75:0: 'Graviterra.Cost.stabilization' depends on axioms: [propext, Classical.choice, Quot.sound]\nBuild completed successfully (4922 jobs).\n",
+     "stderr": ""}},
+   "judgement": "success"},
+  "build_challenge":
+  {"output":
+   {"proc":
+    {"stdout":
+     "⚠ [4903/4905] Replayed Challenge\nwarning: Challenge.lean:92:8: declaration uses `sorry`\nwarning: Challenge.lean:99:8: declaration uses `sorry`\nwarning: Challenge.lean:104:8: declaration uses `sorry`\nwarning: Challenge.lean:121:8: declaration uses `sorry`\nwarning: Challenge.lean:125:8: declaration uses `sorry`\nBuild completed successfully (4905 jobs).\n",
+     "stderr": ""}},
+   "judgement": "success"}},
+ "judgement": "accepted"}

@@ -1,0 +1,50 @@
+Running as unit: run-p1373807-i1288788.scope; invocation ID: cef713f59acb4f18ba201b8602f07379
+8589934592
+0
+Wed Dec 23 15:38:22 UTC 2026
+replaying TetraStereo.Cube
+REPLAYED TetraStereo.Cube
+replaying TetraStereo.Descent
+REPLAYED TetraStereo.Descent
+replaying TetraStereo.Dyadic
+REPLAYED TetraStereo.Dyadic
+replaying TetraStereo.Helpers
+REPLAYED TetraStereo.Helpers
+replaying TetraStereo.Projection
+REPLAYED TetraStereo.Projection
+replaying TetraStereo.Empty
+REPLAYED TetraStereo.Empty
+replaying TetraStereo.Table
+REPLAYED TetraStereo.Table
+replaying TetraStereo.Expose
+REPLAYED TetraStereo.Expose
+replaying TetraStereo.Parity
+REPLAYED TetraStereo.Parity
+replaying TetraStereo.Extension
+REPLAYED TetraStereo.Extension
+replaying TetraStereo.SeedFour
+REPLAYED TetraStereo.SeedFour
+replaying TetraStereo.Replication.Geometry
+REPLAYED TetraStereo.Replication.Geometry
+replaying TetraStereo.Transport
+REPLAYED TetraStereo.Transport
+replaying TetraStereo.Maximal
+REPLAYED TetraStereo.Maximal
+replaying TetraStereo.RankThree
+REPLAYED TetraStereo.RankThree
+replaying TetraStereo.RankTwo
+REPLAYED TetraStereo.RankTwo
+replaying TetraStereo.Upper
+REPLAYED TetraStereo.Upper
+replaying TetraStereo.Combined
+REPLAYED TetraStereo.Combined
+replaying TetraStereo.SeedTwo
+REPLAYED TetraStereo.SeedTwo
+replaying TetraStereo.Proof
+REPLAYED TetraStereo.Proof
+replaying Solution
+REPLAYED Solution
+PASS
+916971520
+0
+Wed Dec 23 15:38:41 UTC 2026

@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Graviterra.RankPrice.upper_bound",
+    "Graviterra.RankPrice.attained",
+    "Graviterra.RankPrice.affine_optimum",
+    "Graviterra.RankPrice.six_probe_affine"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

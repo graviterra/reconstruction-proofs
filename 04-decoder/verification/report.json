@@ -1,0 +1,68 @@
+{"version": "0.1.0",
+ "sandboxed": true,
+ "report":
+ {"resolve_dependencies":
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  "kernel_reports":
+  {"nanoda":
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+   "con-ron":
+   {"output":
+    {"proc":
+     {"stdout": "con-ron: accepted 9958 declarations (--verified)\n",
+      "stderr":
+      "con-ron: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul\n"}},
+    "judgement": "success"},
+   "Lean default":
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"}},
+  "export_solution":
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  "export_challenge":
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  "config":
+  {"theorem_names":
+   ["Graviterra.Decoder.prefix_words",
+    "Graviterra.Decoder.prefix_axes",
+    "Graviterra.Decoder.vertex_unique",
+    "Graviterra.Decoder.finite_vertices",
+    "Graviterra.Decoder.vertex_test",
+    "Graviterra.Decoder.vertex_bound",
+    "Graviterra.Decoder.vertex_extension",
+    "Graviterra.Decoder.exposes",
+    "Graviterra.Decoder.pool_safe",
+    "Graviterra.Decoder.avoid_vertex",
+    "Graviterra.Decoder.realization",
+    "Graviterra.Decoder.avoids",
+    "Graviterra.Decoder.forced_iff",
+    "Graviterra.Decoder.forced_basis",
+    "Graviterra.Decoder.determines_iff",
+    "Graviterra.Decoder.decode",
+    "Graviterra.Decoder.common_envelope",
+    "Graviterra.Decoder.unrestricted",
+    "Graviterra.Decoder.unrestricted_pool",
+    "Graviterra.Decoder.decoder"],
+   "solution_module": "Solution",
+   "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"],
+   "external_kernels":
+   {"nanoda":
+    ["/mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/nanoda_bin"],
+    "con-ron":
+    ["/mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/con-ron"]},
+   "definition_names": [],
+   "challenge_module": "Challenge"},
+  "compare_statements":
+  {"output": {"str": {"string": ""}}, "judgement": "success"},
+  "check_axioms": {"output": {"str": {"string": ""}}, "judgement": "success"},
+  "build_solution":
+  {"output":
+   {"proc":
+    {"stdout": "Build completed successfully (2232 jobs).\n", "stderr": ""}},
+   "judgement": "success"},
+  "build_challenge":
+  {"output":
+   {"proc":
+    {"stdout":
+     "⚠ [2227/2229] Replayed Challenge\nwarning: Challenge.lean:113:8: declaration uses `sorry`\nwarning: Challenge.lean:117:8: declaration uses `sorry`\nwarning: Challenge.lean:120:8: declaration uses `sorry`\nwarning: Challenge.lean:123:8: declaration uses `sorry`\nwarning: Challenge.lean:127:8: declaration uses `sorry`\nwarning: Challenge.lean:133:8: declaration uses `sorry`\nwarning: Challenge.lean:136:8: declaration uses `sorry`\nwarning: Challenge.lean:140:8: declaration uses `sorry`\nwarning: Challenge.lean:144:8: declaration uses `sorry`\nwarning: Challenge.lean:148:8: declaration uses `sorry`\nwarning: Challenge.lean:153:8: declaration uses `sorry`\nwarning: Challenge.lean:157:8: declaration uses `sorry`\nwarning: Challenge.lean:161:8: declaration uses `sorry`\nwarning: Challenge.lean:165:8: declaration uses `sorry`\nwarning: Challenge.lean:169:8: declaration uses `sorry`\nwarning: Challenge.lean:174:8: declaration uses `sorry`\nwarning: Challenge.lean:179:8: declaration uses `sorry`\nwarning: Challenge.lean:183:8: declaration uses `sorry`\nwarning: Challenge.lean:187:8: declaration uses `sorry`\nwarning: Challenge.lean:192:8: declaration uses `sorry`\nBuild completed successfully (2229 jobs).\n",
+     "stderr": ""}},
+   "judgement": "success"}},
+ "judgement": "accepted"}

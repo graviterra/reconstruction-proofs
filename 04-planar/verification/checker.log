@@ -1,0 +1,30 @@
+Running as unit: run-p1800449-i1815771.scope; invocation ID: d0de93d43a3b4aa3a75c34c8663ab475
+8589934592
+0
+Wed Dec 23 15:50:03 UTC 2026
+replaying TetraStereo.Panels
+REPLAYED TetraStereo.Panels
+replaying TetraStereo.Capacity
+REPLAYED TetraStereo.Capacity
+replaying TetraStereo.Cyclic
+REPLAYED TetraStereo.Cyclic
+replaying TetraStereo.TieRank
+REPLAYED TetraStereo.TieRank
+replaying TetraStereo.TiePayment
+REPLAYED TetraStereo.TiePayment
+replaying TetraStereo.TieLower
+REPLAYED TetraStereo.TieLower
+replaying TetraStereo.TieUpper
+REPLAYED TetraStereo.TieUpper
+replaying TetraStereo.TieCounts
+REPLAYED TetraStereo.TieCounts
+replaying TetraStereo.Vertices
+REPLAYED TetraStereo.Vertices
+replaying TetraStereo.Planar
+REPLAYED TetraStereo.Planar
+replaying Solution
+REPLAYED Solution
+PASS
+351068160
+0
+Wed Dec 23 15:50:14 UTC 2026

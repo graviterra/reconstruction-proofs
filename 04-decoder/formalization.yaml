@@ -1,0 +1,250 @@
+version: v0.4
+project:
+  name: A finite decoder for numerical profiles
+  description: This Graviterra development reduces realization by bounded lists of arbitrary real profiles
+    to finite hitting sets. It characterizes the forced numerical profiles, detects determination of all
+    future observations and recovers the basis whenever determination holds.
+  authors:
+  - Michael J Reale
+  responsible_maintainers:
+  - Michael J Reale
+  license: Apache-2.0
+classification:
+  arxiv:
+  - math.CO
+  msc2020:
+  - 06A15
+  - 52A01
+sources:
+- title: One more copy. How independent tests reveal hidden generators
+  authors:
+  - Michael J Reale
+  contributors:
+  - name: ChatGPT Astra (AI)
+    role: AI collaborator credited on the Graviterra research edition
+  type: paper
+  id: https://github.com/graviterra/mathematics/blob/340eb06d84a75202bb7d98f8c9bbce17e10fc7d3/preprints/reconstruction/2026-12-22/composition/article.pdf
+  location: Paper 4, Section 9, and the companion DECODER.md, Section 1. The comparison has 20 targets
+    covering the finite hitting-set decoder, its geometric reduction and the unbounded-cap singleton test.
+  relationship: formalizes
+  note: Graviterra research edition of 22 December 2026. The formalization and manuscript are part of
+    the same project.
+status:
+  scope: Paper 4, Section 9, and the companion DECODER.md, Section 1. The comparison has 20 targets covering
+    the finite hitting-set decoder, its geometric reduction and the unbounded-cap singleton test.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+  main_results:
+  - declaration: Graviterra.Decoder.prefix_words
+    file: TetraStereo/Decoder.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.Decoder.prefix_axes
+    file: TetraStereo/Decoder.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.Decoder.vertex_unique
+    file: TetraStereo/Decoder.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.Decoder.finite_vertices
+    file: TetraStereo/Decoder.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.Decoder.vertex_test
+    file: TetraStereo/Decoder.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.Decoder.vertex_bound
+    file: TetraStereo/Decoder.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.Decoder.vertex_extension
+    file: TetraStereo/Decoder.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.Decoder.exposes
+    file: TetraStereo/Decoder.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.Decoder.pool_safe
+    file: TetraStereo/Decoder.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.Decoder.avoid_vertex
+    file: TetraStereo/Decoder.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.Decoder.realization
+    file: TetraStereo/Decoder.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.Decoder.avoids
+    file: TetraStereo/Decoder.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.Decoder.forced_iff
+    file: TetraStereo/Decoder.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.Decoder.forced_basis
+    file: TetraStereo/Decoder.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.Decoder.determines_iff
+    file: TetraStereo/Decoder.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.Decoder.decode
+    file: TetraStereo/Decoder.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.Decoder.common_envelope
+    file: TetraStereo/Decoder.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.Decoder.unrestricted
+    file: TetraStereo/Decoder.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.Decoder.unrestricted_pool
+    file: TetraStereo/Decoder.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.Decoder.decoder
+    file: TetraStereo/Decoder.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+automation:
+  methods:
+  - method: agent
+    models:
+    - ChatGPT Astra
+    framework: ChatGPT
+    tool_setup: Mathematical exploration, proof development, Lean formalization and manuscript preparation.
+    prompting_notes: Michael J Reale directed the reconstruction research at Graviterra.
+  - method: agent
+    models:
+    - GPT-6
+    framework: Codex
+    tool_setup: Lean port, independent statement, internal review and verification.
+    prompting_notes: Prepare the independent statement and checked proof for Palomar.
+  notes: The manuscript credits Michael J Reale, Ph.D. and ChatGPT Astra (AI). Human direction came from
+    Michael J Reale. AI agents developed the arguments, code and text.
+fidelity:
+  divergences: The decoder is proved for any finite panel containing the coordinate probes, including
+    every positive budget. Points are real functions on an arbitrary finite coordinate type. Lists are
+    finite sets since repetitions do not affect maxima. The predicate Test expresses a hitting number
+    at most m. The proof uses midpoint extremality and an active-set argument instead of a recession cone
+    decomposition. Vertex enumeration is given by unique solutions of finite equality subsystems. No numerical
+    algorithms or complexity claims are asserted.
+review:
+  status: self-assessed
+  notes: Local Comparator checked the exported statements and axiom dependencies. Lean, NanoDa and con-ron
+    accepted the solution. No independent human peer review or registry approval is asserted.
+repository:
+  role: substantive-development

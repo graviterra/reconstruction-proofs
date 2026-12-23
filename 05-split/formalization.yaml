@@ -1,0 +1,89 @@
+version: v0.4
+project:
+  name: Rounding a simultaneous integer split to a priced path order
+  description: On a finite graph with nonnegative integer weights, an integer split satisfying the sum-of-floors
+    inequality on each pair bounds the path bill of some vertex order for every nonnegative integer price
+    vector. The order may depend on the prices.
+  authors:
+  - Michael J Reale
+  responsible_maintainers:
+  - Michael J Reale
+  license: Apache-2.0
+classification:
+  arxiv:
+  - math.CO
+  - math.OC
+  msc2020:
+  - 05C20
+  - 05C38
+  - 90C05
+sources:
+- title: Weighted paths, joint margins and integer delay
+  authors:
+  - Michael J Reale
+  contributors:
+  - name: ChatGPT Astra (AI)
+    role: AI collaborator credited on the Graviterra research edition
+  type: paper
+  id: https://github.com/graviterra/mathematics/blob/340eb06d84a75202bb7d98f8c9bbce17e10fc7d3/preprints/reconstruction/2026-12-22/delay/article.pdf
+  location: Section 8, sufficiency of the integer split preceding Proposition 14.
+  relationship: formalizes
+  note: Graviterra research edition of 22 December 2026. The formalization and manuscript are part of
+    the same project.
+status:
+  scope: Paper 5, Section 8. Weighted and unweighted rounding, including the formula with the row caps
+    and denominators printed in the paper.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+  main_results:
+  - declaration: Replication.GraphMargin.split_order_weighted
+    file: TetraStereo/SplitOrder.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: &id001
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: &id002 []
+  - declaration: Replication.GraphMargin.split_order
+    file: TetraStereo/SplitOrder.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Replication.GraphMargin.split_budget
+    file: TetraStereo/SplitOrder.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+automation:
+  methods:
+  - method: agent
+    models:
+    - ChatGPT Astra
+    framework: ChatGPT
+    tool_setup: Mathematical exploration, proof development, Lean formalization and manuscript preparation.
+    prompting_notes: Michael J Reale directed the reconstruction research at Graviterra.
+  - method: agent
+    models:
+    - GPT-6
+    framework: Codex
+    tool_setup: Lean port, independent statement, internal review and verification.
+    prompting_notes: Prepare the independent statement and checked proof for Palomar.
+  notes: The manuscript credits Michael J Reale, Ph.D. and ChatGPT Astra (AI). Human direction came from
+    Michael J Reale. AI agents developed the arguments, code and text.
+fidelity:
+  divergences: The first two targets express the denominator as one plus the sum over all other indices.
+    The third uses row totals minus the opposite charge, imposes a zero diagonal and transfers the upper
+    bound to the given budgets. Prices are nonnegative integers. The simultaneous split is a hypothesis.
+    Proposition 14 exhibits a winning word without such a split in the companion forest project.
+review:
+  status: self-assessed
+  notes: Internal review of the statement and proof. No independent expert review or registration is claimed.
+repository:
+  role: substantive-development

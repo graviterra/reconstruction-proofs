@@ -1,0 +1,69 @@
+{"version": "0.1.0",
+ "sandboxed": true,
+ "report":
+ {"resolve_dependencies":
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  "kernel_reports":
+  {"nanoda":
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+   "con-ron":
+   {"output":
+    {"proc":
+     {"stdout": "con-ron: accepted 2110 declarations (--verified)\n",
+      "stderr":
+      "con-ron: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul\n"}},
+    "judgement": "success"},
+   "Lean default":
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"}},
+  "export_solution":
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  "export_challenge":
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  "config":
+  {"theorem_names":
+   ["Graviterra.Tables.fourteen_verified",
+    "Graviterra.Tables.thirteen_verified",
+    "Graviterra.Tables.fiftyEight_verified",
+    "Graviterra.Tables.fiftyNine_verified",
+    "Graviterra.Tables.sixtyTwo_verified",
+    "Graviterra.Tables.rankFour_verified",
+    "Graviterra.Tables.fiftyThree_verified",
+    "Graviterra.Tables.earlier_verified",
+    "Graviterra.Tables.fortyThree_verified",
+    "Graviterra.Tables.budget1_verified",
+    "Graviterra.Tables.budget2_verified",
+    "Graviterra.Tables.budget3_verified",
+    "Graviterra.Tables.budget4_verified",
+    "Graviterra.Tables.budget5_verified",
+    "Graviterra.Tables.budget6_verified",
+    "Graviterra.Tables.budget8_verified",
+    "Graviterra.Tables.budget9_verified",
+    "Graviterra.Tables.budget10_verified",
+    "Graviterra.Tables.budget11_verified"],
+   "solution_module": "Solution",
+   "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"],
+   "external_kernels":
+   {"nanoda":
+    ["/mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/nanoda_bin"],
+    "con-ron":
+    ["/mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/con-ron"]},
+   "definition_names": [],
+   "challenge_module": "Challenge"},
+  "compare_statements":
+  {"output": {"str": {"string": ""}}, "judgement": "success"},
+  "check_axioms": {"output": {"str": {"string": ""}}, "judgement": "success"},
+  "build_solution":
+  {"output":
+   {"proc":
+    {"stdout":
+     "ℹ [1592/1596] Replayed TetraStereo.Examples\ninfo: TetraStereo/Examples.lean:118:0: 'Graviterra.Tables.fourteen_verified' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Examples.lean:203:0: 'Graviterra.Tables.thirteen_verified' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Examples.lean:473:0: 'Graviterra.Tables.fiftyEight_verified' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Examples.lean:746:0: 'Graviterra.Tables.fiftyNine_verified' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Examples.lean:1112:0: 'Graviterra.Tables.sixtyTwo_verified' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Examples.lean:1510:0: 'Graviterra.Tables.rankFour_verified' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Examples.lean:1771:0: 'Graviterra.Tables.fiftyThree_verified' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Examples.lean:1982:0: 'Graviterra.Tables.earlier_verified' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Examples.lean:2229:0: 'Graviterra.Tables.fortyThree_verified' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Examples.lean:2280:0: 'Graviterra.Tables.budget1_verified' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Examples.lean:2347:0: 'Graviterra.Tables.budget2_verified' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Examples.lean:2433:0: 'Graviterra.Tables.budget3_verified' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Examples.lean:2508:0: 'Graviterra.Tables.budget4_verified' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Examples.lean:2592:0: 'Graviterra.Tables.budget5_verified' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Examples.lean:2670:0: 'Graviterra.Tables.budget6_verified' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Examples.lean:2752:0: 'Graviterra.Tables.budget8_verified' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Examples.lean:2831:0: 'Graviterra.Tables.budget9_verified' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Examples.lean:2904:0: 'Graviterra.Tables.budget10_verified' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Examples.lean:2983:0: 'Graviterra.Tables.budget11_verified' depends on axioms: [propext, Classical.choice, Quot.sound]\nBuild completed successfully (1596 jobs).\n",
+     "stderr": ""}},
+   "judgement": "success"},
+  "build_challenge":
+  {"output":
+   {"proc":
+    {"stdout":
+     "⚠ [1589/1591] Replayed Challenge\nwarning: Challenge.lean:727:15: declaration uses `sorry`\nwarning: Challenge.lean:732:15: declaration uses `sorry`\nwarning: Challenge.lean:737:15: declaration uses `sorry`\nwarning: Challenge.lean:742:15: declaration uses `sorry`\nwarning: Challenge.lean:747:15: declaration uses `sorry`\nwarning: Challenge.lean:752:15: declaration uses `sorry`\nwarning: Challenge.lean:757:15: declaration uses `sorry`\nwarning: Challenge.lean:762:15: declaration uses `sorry`\nwarning: Challenge.lean:767:15: declaration uses `sorry`\nwarning: Challenge.lean:772:15: declaration uses `sorry`\nwarning: Challenge.lean:777:15: declaration uses `sorry`\nwarning: Challenge.lean:782:15: declaration uses `sorry`\nwarning: Challenge.lean:787:15: declaration uses `sorry`\nwarning: Challenge.lean:792:15: declaration uses `sorry`\nwarning: Challenge.lean:797:15: declaration uses `sorry`\nwarning: Challenge.lean:802:15: declaration uses `sorry`\nwarning: Challenge.lean:807:15: declaration uses `sorry`\nwarning: Challenge.lean:812:15: declaration uses `sorry`\nwarning: Challenge.lean:817:15: declaration uses `sorry`\nBuild completed successfully (1591 jobs).\n",
+     "stderr": ""}},
+   "judgement": "success"}},
+ "judgement": "accepted"}

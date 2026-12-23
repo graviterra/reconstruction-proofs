@@ -1,0 +1,21 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Graviterra.Reconstruction.ExchangeData.gaussian_exchange",
+    "Graviterra.Dyadic.padic_coordinates",
+    "Graviterra.Reconstruction.ExchangeData.exterior_tensor",
+    "Graviterra.Reconstruction.ExchangeData.lift_correspondence",
+    "Graviterra.Reconstruction.ExchangeData.parameter_budget",
+    "Graviterra.Reconstruction.ExchangeData.Laws.matrices",
+    "Graviterra.Reconstruction.ExchangeData.LeastDiagram.unique",
+    "Graviterra.Reconstruction.ExchangeData.least_exchange"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

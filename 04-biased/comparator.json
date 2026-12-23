@@ -1,0 +1,30 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Graviterra.Uniform.Biased.miss_iff",
+    "Graviterra.Uniform.Biased.singles_iff",
+    "Graviterra.Uniform.Biased.miss_ratio",
+    "Graviterra.Uniform.Biased.single_ratio",
+    "Graviterra.Uniform.Biased.singleton_probability",
+    "Graviterra.Uniform.Biased.exclusion",
+    "Graviterra.Uniform.Biased.no_single",
+    "Graviterra.Uniform.Biased.binomial",
+    "Graviterra.Uniform.Biased.cost",
+    "Graviterra.Uniform.Biased.escape",
+    "Graviterra.Uniform.Biased.power",
+    "Graviterra.Uniform.Biased.power_exp",
+    "Graviterra.Uniform.Biased.loss_bound",
+    "Graviterra.Uniform.Biased.explicit",
+    "Graviterra.Uniform.Biased.retain",
+    "Graviterra.Uniform.Biased.lower",
+    "Graviterra.Uniform.Biased.full_band"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

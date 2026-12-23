@@ -1,0 +1,31 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Graviterra.Criterion.noEarlier",
+    "Graviterra.Criterion.reverse",
+    "Graviterra.Criterion.hull_iff",
+    "Graviterra.Criterion.primal_iff",
+    "Graviterra.Criterion.forward",
+    "Graviterra.Criterion.characterization",
+    "Graviterra.Criterion.deadline",
+    "Graviterra.Criterion.next_cost",
+    "Graviterra.Frontier.premise_iff",
+    "Graviterra.Frontier.strict_exit",
+    "Graviterra.Frontier.upper_limit",
+    "Graviterra.Frontier.H_iff",
+    "Graviterra.Frontier.J_iff",
+    "Graviterra.Frontier.every_rank_one",
+    "Graviterra.Frontier.all_offsets",
+    "Graviterra.Frontier.all_four",
+    "Graviterra.Frontier.three_lower",
+    "Graviterra.Frontier.two"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

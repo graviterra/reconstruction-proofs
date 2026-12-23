@@ -1,0 +1,39 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Graviterra.Tables.fourteen_verified",
+    "Graviterra.Tables.thirteen_verified",
+    "Graviterra.Tables.fiftyEight_verified",
+    "Graviterra.Tables.fiftyNine_verified",
+    "Graviterra.Tables.sixtyTwo_verified",
+    "Graviterra.Tables.rankFour_verified",
+    "Graviterra.Tables.fiftyThree_verified",
+    "Graviterra.Tables.earlier_verified",
+    "Graviterra.Tables.fortyThree_verified",
+    "Graviterra.Tables.budget1_verified",
+    "Graviterra.Tables.budget2_verified",
+    "Graviterra.Tables.budget3_verified",
+    "Graviterra.Tables.budget4_verified",
+    "Graviterra.Tables.budget5_verified",
+    "Graviterra.Tables.budget6_verified",
+    "Graviterra.Tables.budget8_verified",
+    "Graviterra.Tables.budget9_verified",
+    "Graviterra.Tables.budget10_verified",
+    "Graviterra.Tables.budget11_verified"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "external_kernels": {
+    "nanoda": [
+      "/mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/nanoda_bin"
+    ],
+    "con-ron": [
+      "/mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/con-ron"
+    ]
+  }
+}

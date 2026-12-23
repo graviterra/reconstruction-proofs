@@ -1,0 +1,25 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Graviterra.Panel.replace_empty",
+    "Graviterra.Panel.transfer",
+    "Graviterra.Panel.ordinary_panels",
+    "Graviterra.Panel.forcing_panels",
+    "Graviterra.Panel.spare_panels"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "external_kernels": {
+    "nanoda": [
+      "/mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/nanoda_bin"
+    ],
+    "con-ron": [
+      "/mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/con-ron"
+    ]
+  }
+}

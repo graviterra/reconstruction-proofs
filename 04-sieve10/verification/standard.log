@@ -1,0 +1,79 @@
+Running as unit: run-p2423515-i2471399.scope; invocation ID: 418911e0ed054bffb81f49b38b7d585b
+8589934592
+0
+Wed Dec 23 16:58:47 UTC 2026
+bounded Lean build: exact topological plan contains 13 modules
+bounded Lean build: dependency selection contains 13 modules
+bounded Lean build: [1/13] TetraStereo/Sieve.lean
+✔ [371/372] Built TetraStereo.Sieve (590ms)
+Build completed successfully (372 jobs).
+bounded Lean build: [2/13] TetraStereo/Case104.lean
+✔ [373/374] Built TetraStereo.Case104 (4.5s)
+Build completed successfully (374 jobs).
+bounded Lean build: [3/13] TetraStereo/Case112.lean
+✔ [373/374] Built TetraStereo.Case112 (6.4s)
+Build completed successfully (374 jobs).
+bounded Lean build: [4/13] TetraStereo/Case121.lean
+✔ [373/374] Built TetraStereo.Case121 (5.8s)
+Build completed successfully (374 jobs).
+bounded Lean build: [5/13] TetraStereo/Case131.lean
+✔ [373/374] Built TetraStereo.Case131 (3.0s)
+Build completed successfully (374 jobs).
+bounded Lean build: [6/13] TetraStereo/Case137.lean
+✔ [373/374] Built TetraStereo.Case137 (11s)
+Build completed successfully (374 jobs).
+bounded Lean build: [7/13] TetraStereo/Case22.lean
+✔ [373/374] Built TetraStereo.Case22 (2.1s)
+Build completed successfully (374 jobs).
+bounded Lean build: [8/13] TetraStereo/Case26.lean
+✔ [373/374] Built TetraStereo.Case26 (2.3s)
+Build completed successfully (374 jobs).
+bounded Lean build: [9/13] TetraStereo/Case31.lean
+✔ [373/374] Built TetraStereo.Case31 (6.0s)
+Build completed successfully (374 jobs).
+bounded Lean build: [10/13] TetraStereo/Case62.lean
+✔ [373/374] Built TetraStereo.Case62 (6.4s)
+Build completed successfully (374 jobs).
+bounded Lean build: [11/13] TetraStereo/Case88.lean
+✔ [373/374] Built TetraStereo.Case88 (5.8s)
+Build completed successfully (374 jobs).
+bounded Lean build: [12/13] TetraStereo/Case97.lean
+✔ [373/374] Built TetraStereo.Case97 (2.0s)
+Build completed successfully (374 jobs).
+bounded Lean build: [13/13] TetraStereo/All10.lean
+✔ [395/396] Built TetraStereo.All10 (204ms)
+Build completed successfully (396 jobs).
+bounded Lean build: completed [13/13] modules
+
+real	1m6.243s
+user	1m1.744s
+sys	0m4.867s
+Lake version 5.0.0-src+6be762c (Lean version 4.37.1)
+2242a9c340f63af2aab8b8475030e2fcffaa3f24a46ce6851747a797e9e6b429  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/lake
+d42bdbe506509e88ecadfef183c0df6f55ddb4dd0c7a9933cb224000c0688490  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/lean
+437c52be453b0bd769f2c9f852f4a8f1668888a8e7c50b063722e534c5993dd0  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/leanchecker
+4f5226680a15811444273975284fcb78cf7f8e6af7afa6312ab41a5b945b8542  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/leanexport
+ef7244959fe53aa85dfab5ce08ae0d53c3830f24258871620c8c10957287d5de  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/con-ron
+5c34d6124b19dfd23c7d0377b520893cf8adec5c23fa0c809dde9e38eb201ffe  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/nanoda_bin
+Wed Dec 23 16:59:54 UTC 2026
+
+real	2m27.218s
+user	0m0.311s
+sys	0m0.055s
+0468f9bd153cf26c29629cb9590066ff6322767c5a8e3111bc64b26d0eb8cac1  /mnt/nvme0n1/stereochemistry_prover/graviterra-release-23/jobs/04-sieve10/report.json
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+     {"stdout": "con-ron: accepted 931 declarations (--verified)\n",
+    "judgement": "success"},
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"}},
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  {"output": {"str": {"string": ""}}, "judgement": "success"},
+  "check_axioms": {"output": {"str": {"string": ""}}, "judgement": "success"},
+   "judgement": "success"},
+   "judgement": "success"}},
+ "judgement": "accepted"}
+PASS
+5135740928
+0
+Wed Dec 23 17:02:21 UTC 2026

@@ -1,0 +1,11 @@
+bounded Lean build: exact topological plan contains 9 modules
+bounded Lean build: dependency selection contains 9 modules
+  TetraStereo.Threshold
+  TetraStereo.Star
+  TetraStereo.Cuts
+  TetraStereo.Replication.Graph
+  TetraStereo.Replication.Bounds
+  TetraStereo.DelayEquality
+  TetraStereo.Prefix
+  TetraStereo.Prune
+  TetraStereo.Simultaneous

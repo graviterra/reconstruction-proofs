@@ -1,0 +1,81 @@
+{"version": "0.1.0",
+ "sandboxed": true,
+ "report":
+ {"resolve_dependencies":
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  "kernel_reports":
+  {"nanoda":
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+   "con-ron":
+   {"output":
+    {"proc":
+     {"stdout": "con-ron: accepted 4059 declarations (--verified)\n",
+      "stderr": ""}},
+    "judgement": "success"},
+   "Lean default":
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"}},
+  "export_solution":
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  "export_challenge":
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  "config":
+  {"theorem_names":
+   ["Graviterra.Cyclic.even",
+    "Graviterra.Cyclic.odd",
+    "Graviterra.Cyclic.scaled_even",
+    "Graviterra.Cyclic.endpoint",
+    "Graviterra.Cyclic.simplex",
+    "Graviterra.Cyclic.count_mono",
+    "Graviterra.Cyclic.count_growth",
+    "Graviterra.Cyclic.count_lower",
+    "Graviterra.Cyclic.threshold_one",
+    "Graviterra.Cyclic.specified",
+    "Graviterra.Cyclic.inverse",
+    "Graviterra.Cyclic.threshold_iff",
+    "Graviterra.Cyclic.growth",
+    "Graviterra.Cyclic.mono",
+    "Graviterra.Cyclic.subadd",
+    "Graviterra.Cyclic.upper",
+    "Graviterra.Cyclic.saturation",
+    "Graviterra.Cyclic.search_bound",
+    "Graviterra.Cyclic.planar_count",
+    "Graviterra.Cyclic.planar",
+    "Graviterra.Cyclic.planar_inputs",
+    "Graviterra.Cyclic.spatial_count",
+    "Graviterra.Cyclic.spatial",
+    "Graviterra.Cyclic.middle_inputs",
+    "Graviterra.Cyclic.four_count",
+    "Graviterra.Cyclic.four_inverse",
+    "Graviterra.Cyclic.four_root",
+    "Graviterra.Cyclic.four_inputs",
+    "Graviterra.Cyclic.hundred",
+    "Graviterra.Cyclic.sandwich",
+    "Graviterra.Cyclic.polynomial",
+    "Graviterra.Cyclic.threshold_order",
+    "Graviterra.Cyclic.spare_order",
+    "Graviterra.Cyclic.spare_small"],
+   "solution_module": "Solution",
+   "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"],
+   "external_kernels":
+   {"nanoda":
+    ["/mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/nanoda_bin"],
+    "con-ron":
+    ["/mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/con-ron"]},
+   "definition_names": [],
+   "challenge_module": "Challenge"},
+  "compare_statements":
+  {"output": {"str": {"string": ""}}, "judgement": "success"},
+  "check_axioms": {"output": {"str": {"string": ""}}, "judgement": "success"},
+  "build_solution":
+  {"output":
+   {"proc":
+    {"stdout": "Build completed successfully (2046 jobs).\n", "stderr": ""}},
+   "judgement": "success"},
+  "build_challenge":
+  {"output":
+   {"proc":
+    {"stdout":
+     "⚠ [2041/2043] Replayed Challenge\nwarning: Challenge.lean:30:8: declaration uses `sorry`\nwarning: Challenge.lean:34:8: declaration uses `sorry`\nwarning: Challenge.lean:38:8: declaration uses `sorry`\nwarning: Challenge.lean:42:8: declaration uses `sorry`\nwarning: Challenge.lean:45:8: declaration uses `sorry`\nwarning: Challenge.lean:48:8: declaration uses `sorry`\nwarning: Challenge.lean:51:8: declaration uses `sorry`\nwarning: Challenge.lean:54:8: declaration uses `sorry`\nwarning: Challenge.lean:57:8: declaration uses `sorry`\nwarning: Challenge.lean:60:8: declaration uses `sorry`\nwarning: Challenge.lean:64:8: declaration uses `sorry`\nwarning: Challenge.lean:68:8: declaration uses `sorry`\nwarning: Challenge.lean:72:8: declaration uses `sorry`\nwarning: Challenge.lean:76:8: declaration uses `sorry`\nwarning: Challenge.lean:80:8: declaration uses `sorry`\nwarning: Challenge.lean:84:8: declaration uses `sorry`\nwarning: Challenge.lean:87:8: declaration uses `sorry`\nwarning: Challenge.lean:91:8: declaration uses `sorry`\nwarning: Challenge.lean:94:8: declaration uses `sorry`\nwarning: Challenge.lean:97:8: declaration uses `sorry`\nwarning: Challenge.lean:100:8: declaration uses `sorry`\nwarning: Challenge.lean:104:8: declaration uses `sorry`\nwarning: Challenge.lean:107:8: declaration uses `sorry`\nwarning: Challenge.lean:110:8: declaration uses `sorry`\nwarning: Challenge.lean:114:8: declaration uses `sorry`\nwarning: Challenge.lean:117:8: declaration uses `sorry`\nwarning: Challenge.lean:121:8: declaration uses `sorry`\nwarning: Challenge.lean:125:8: declaration uses `sorry`\nwarning: Challenge.lean:131:8: declaration uses `sorry`\nwarning: Challenge.lean:137:8: declaration uses `sorry`\nwarning: Challenge.lean:142:8: declaration uses `sorry`\nwarning: Challenge.lean:146:8: declaration uses `sorry`\nwarning: Challenge.lean:151:8: declaration uses `sorry`\nwarning: Challenge.lean:156:8: declaration uses `sorry`\nBuild completed successfully (2043 jobs).\n",
+     "stderr": ""}},
+   "judgement": "success"}},
+ "judgement": "accepted"}

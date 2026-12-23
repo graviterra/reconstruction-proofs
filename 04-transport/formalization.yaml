@@ -1,0 +1,99 @@
+version: v0.4
+project:
+  name: Stabilization by changes of integral cost
+  description: For every dimension d of at least three there is a positive budget M maximizing H(d,M).
+    For every sufficiently large N, the extrema H(d,N) and J(d,N) both equal that maximum.
+  authors:
+  - Michael J Reale
+  responsible_maintainers:
+  - Michael J Reale
+  license: Apache-2.0
+classification:
+  arxiv:
+  - math.CO
+  msc2020:
+  - 06A15
+  - 52A01
+sources:
+- title: One more copy. How independent tests reveal hidden generators
+  authors:
+  - Michael J Reale
+  contributors:
+  - name: ChatGPT Astra (AI)
+    role: AI collaborator credited on the Graviterra research edition
+  type: paper
+  id: https://github.com/graviterra/mathematics/blob/340eb06d84a75202bb7d98f8c9bbce17e10fc7d3/preprints/reconstruction/2026-12-22/composition/article.pdf
+  location: Section 21, stabilization and transport for three or more probes
+  relationship: formalizes
+  note: Graviterra research edition of 22 December 2026. The formalization and manuscript are part
+    of the same project.
+related_formalizations: []
+status:
+  scope: Section 21, stabilization and transport for three or more probes
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+  main_results:
+  - declaration: Graviterra.Cost.first
+    file: TetraStereo/First.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: &id001
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: &id002 []
+  - declaration: Graviterra.Cost.transport
+    file: TetraStereo/Transport.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.Cost.stabilization
+    file: TetraStereo/Stability.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.Cost.realize
+    file: TetraStereo/Cost.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.Cost.move
+    file: TetraStereo/Move.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+automation:
+  methods:
+  - method: agent
+    models:
+    - ChatGPT Astra
+    framework: ChatGPT
+    tool_setup: Mathematical exploration, proof development, Lean formalization and manuscript preparation.
+    prompting_notes: Michael J Reale directed the reconstruction research at Graviterra.
+  - method: agent
+    models:
+    - GPT-6
+    framework: Codex
+    tool_setup: Lean proofs of the analytic and integral constructions, statement-only Challenge,
+      bounded build and local verification.
+    prompting_notes: Prepare the independent statement and checked proof for Palomar.
+  notes: The manuscript credits Michael J Reale, Ph.D. and ChatGPT Astra (AI). Human direction came
+    from Michael J Reale. AI agents developed the arguments, code and text.
+fidelity:
+  divergences: The proof transports the strict winning words of a relaxed comparison system. A modular
+    perturbation replaces the basis completion in the manuscript. Two probes and the numerical values
+    of the eventual constants are treated separately.
+review:
+  status: unchecked
+  notes: Local Comparator compared statements and checked axioms. Lean, NanoDa and con-ron accepted
+    the solution exports. No independent human review or registry decision is asserted.
+repository:
+  role: substantive-development

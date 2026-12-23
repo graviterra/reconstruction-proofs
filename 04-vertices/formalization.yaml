@@ -1,0 +1,133 @@
+version: v0.4
+project:
+  name: The vertex formulation for optimal measurements
+  description: The proof passes from measured words to actual extreme points of halfspace intersections
+    and recovers both exact optimization formulas. It constructs small attaining examples and proves
+    both minima in the range 1 ≤ k ≤ d. The general reduction checks all the optimization steps including
+    tightening the right sides, selecting strict words and comparing successive costs.
+  authors:
+  - Michael J Reale
+  responsible_maintainers:
+  - Michael J Reale
+  license: Apache-2.0
+classification:
+  arxiv:
+  - math.CO
+  msc2020:
+  - 06A15
+  - 52A01
+sources:
+- title: One more copy. How independent tests reveal hidden generators
+  authors:
+  - Michael J Reale
+  contributors:
+  - name: ChatGPT Astra (AI)
+    role: AI collaborator credited on the Graviterra research edition
+  type: paper
+  id: https://github.com/graviterra/mathematics/blob/340eb06d84a75202bb7d98f8c9bbce17e10fc7d3/preprints/reconstruction/2026-12-22/composition/article.pdf
+  location: Section 7 and the equivalent geometry in the simultaneous-measurement companion. Both count
+    formulas, the small-list extrema, and the general reduction with the stated geometric hypotheses.
+  relationship: formalizes
+  note: Graviterra research edition of 22 December 2026. The formalization and manuscript are part of
+    the same project.
+status:
+  scope: Section 7 and the equivalent geometry in the simultaneous-measurement companion. Both count
+    formulas, the small-list extrema, and the general reduction with the stated geometric hypotheses.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+  main_results:
+  - declaration: Graviterra.Ties.rank_iff
+    file: TetraStereo/Vertices.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: &id001
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: &id002 []
+  - declaration: Graviterra.Ties.forcing_vertices
+    file: TetraStereo/Vertices.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.Ties.recovery_vertices
+    file: TetraStereo/Vertices.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.Ties.envelope_bounds
+    file: TetraStereo/Vertices.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.Ties.tighten
+    file: TetraStereo/Vertices.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.Ties.envelope_reduction
+    file: TetraStereo/Vertices.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.Ties.base_bound
+    file: TetraStereo/Vertices.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.Ties.base_examples
+    file: TetraStereo/Vertices.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.Ties.small_minima
+    file: TetraStereo/Vertices.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.Ties.cyclic_reduction
+    file: TetraStereo/Vertices.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+automation:
+  methods:
+  - method: agent
+    models:
+    - ChatGPT Astra
+    framework: ChatGPT
+    tool_setup: Mathematical exploration, proof development, Lean formalization and manuscript preparation.
+    prompting_notes: Michael J Reale directed the reconstruction research at Graviterra.
+  - method: agent
+    models:
+    - GPT-6
+    framework: Codex
+    tool_setup: Lean port, independent statement, internal review and verification.
+    prompting_notes: Prepare the independent statement and checked proof for Palomar.
+  notes: The manuscript credits Michael J Reale, Ph.D. and ChatGPT Astra (AI). Human direction came
+    from Michael J Reale. AI agents developed the arguments, code and text.
+fidelity:
+  divergences: The finite word panels may include zero. This vacuous measurement can be removed as in
+    the tie project. The small-list theorem assumes no polytope classification. The last theorem is
+    conditional on the geometric vertex bound and realization displayed in Challenge.lean. The numerical
+    cyclic formula is a definition in this proof. Neither the general upper bound theorem for polytopes
+    nor the required realizations are established here.
+review:
+  status: self-assessed
+  notes: Local comparison on the supplied targets. The manuscript has additional arguments. No external
+    review or registration is claimed.
+repository:
+  role: substantive-development

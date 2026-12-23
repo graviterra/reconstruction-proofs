@@ -1,0 +1,97 @@
+version: v0.4
+project:
+  name: Anchor mixtures and costs imply the cell tests
+  description: In scaled edge coordinates, positive lattice costs making the anchors affordable give
+    the total and modular price bounds. Anchor primitivity and descent on mixtures exclude every
+    early lattice point in the half-open anchor parallelepiped. Together these imply the possible-top
+    predicate of the simple-top reduction.
+  authors:
+  - Michael J Reale
+  responsible_maintainers:
+  - Michael J Reale
+  license: Apache-2.0
+classification:
+  arxiv:
+  - math.CO
+  msc2020:
+  - 06A15
+  - 52A01
+sources:
+- title: Quotient geometry of the first win
+  authors:
+  - Michael J Reale
+  contributors:
+  - name: ChatGPT Astra (AI)
+    role: AI collaborator credited on the Graviterra research edition
+  type: paper
+  id: https://github.com/graviterra/mathematics/blob/340eb06d84a75202bb7d98f8c9bbce17e10fc7d3/preprints/reconstruction/2026-12-22/research/replication-reconstruction/QUOTIENT-FOUR.md
+  location: Excluding the first five nonsmooth indices
+  relationship: formalizes
+  note: Geometric inputs to the scaled cell and price reduction in the two-parity proof of the simple-top
+    exclusion.
+status:
+  scope: The arithmetic implications hold for all positive indices and all scaled tops with coordinates
+    above the index. The budget ceiling is 29.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: &id001
+  - propext
+  - Classical.choice
+  - Quot.sound
+  main_results:
+  - declaration: Graviterra.Sieve.total_bound
+    file: TetraStereo/PriceCell.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: &id002 []
+  - declaration: Graviterra.Sieve.price_bound
+    file: TetraStereo/PriceCell.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.Sieve.mixed_or_anchor
+    file: TetraStereo/PriceCell.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.Sieve.cell
+    file: TetraStereo/PriceCell.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.Sieve.possible
+    file: TetraStereo/PriceCell.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+automation:
+  methods:
+  - method: agent
+    models:
+    - ChatGPT Astra
+    framework: ChatGPT
+    tool_setup: Mathematical exploration, proof development, Lean formalization and manuscript preparation.
+    prompting_notes: Michael J Reale directed the reconstruction research at Graviterra.
+  - method: agent
+    models:
+    - GPT-6
+    framework: Codex
+    tool_setup: Lean port, independent statement, internal review and verification.
+    prompting_notes: Prepare the independent statement and checked proof for Palomar.
+  notes: The manuscript credits Michael J Reale, Ph.D. and ChatGPT Astra (AI). Human direction came
+    from Michael J Reale. AI agents developed the arguments, code and text.
+fidelity:
+  divergences: The statements start with ordinary integer combinations of the anchors, primitivity
+    in the specified scaled lattice, admissible integer weights, and coordinatewise descent on mixtures.
+    The change to simple edge coordinates and the geometric derivation of these conditions are separate
+    arguments.
+review:
+  status: self-assessed
+  notes: Local proof and statement review. No external review or registration is claimed.
+repository:
+  role: substantive-development

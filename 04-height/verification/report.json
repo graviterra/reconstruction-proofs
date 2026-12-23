@@ -1,0 +1,69 @@
+{"version": "0.1.0",
+ "sandboxed": true,
+ "report":
+ {"resolve_dependencies":
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  "kernel_reports":
+  {"nanoda":
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+   "con-ron":
+   {"output":
+    {"proc":
+     {"stdout": "con-ron: accepted 11338 declarations (--verified)\n",
+      "stderr": ""}},
+    "judgement": "success"},
+   "Lean default":
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"}},
+  "export_solution":
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  "export_challenge":
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  "config":
+  {"theorem_names":
+   ["Graviterra.Height.balance",
+    "Graviterra.Height.coordinate_injective",
+    "Graviterra.Height.uniform",
+    "Graviterra.Height.cyclic",
+    "Graviterra.Height.anchor_bounds",
+    "Graviterra.Height.carries_two",
+    "Graviterra.Height.carry_identity",
+    "Graviterra.Height.height_bound",
+    "Graviterra.Height.strict_bound",
+    "Graviterra.Height.small_bound",
+    "Graviterra.Height.index_formula",
+    "Graviterra.Height.integral_index",
+    "Graviterra.Height.index_cap",
+    "Graviterra.Height.descend",
+    "Graviterra.Height.simplex",
+    "Graviterra.Height.top_large",
+    "Graviterra.Height.frame",
+    "Graviterra.Height.simple_bound",
+    "Graviterra.Height.cost_bound",
+    "Graviterra.Height.simple_index"],
+   "solution_module": "Solution",
+   "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"],
+   "external_kernels":
+   {"nanoda":
+    ["/mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/nanoda_bin"],
+    "con-ron":
+    ["/mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/con-ron"]},
+   "definition_names": [],
+   "challenge_module": "Challenge"},
+  "compare_statements":
+  {"output": {"str": {"string": ""}}, "judgement": "success"},
+  "check_axioms": {"output": {"str": {"string": ""}}, "judgement": "success"},
+  "build_solution":
+  {"output":
+   {"proc":
+    {"stdout":
+     "✔ [2322/2324] Built Solution (430ms)\nBuild completed successfully (2324 jobs).\n",
+     "stderr": ""}},
+   "judgement": "success"},
+  "build_challenge":
+  {"output":
+   {"proc":
+    {"stdout":
+     "⚠ [2317/2319] Built Challenge (939ms)\nwarning: Challenge.lean:104:8: declaration uses `sorry`\nwarning: Challenge.lean:108:8: declaration uses `sorry`\nwarning: Challenge.lean:112:8: declaration uses `sorry`\nwarning: Challenge.lean:116:8: declaration uses `sorry`\nwarning: Challenge.lean:120:8: declaration uses `sorry`\nwarning: Challenge.lean:126:8: declaration uses `sorry`\nwarning: Challenge.lean:130:8: declaration uses `sorry`\nwarning: Challenge.lean:134:8: declaration uses `sorry`\nwarning: Challenge.lean:139:8: declaration uses `sorry`\nwarning: Challenge.lean:142:8: declaration uses `sorry`\nwarning: Challenge.lean:146:8: declaration uses `sorry`\nwarning: Challenge.lean:150:8: declaration uses `sorry`\nwarning: Challenge.lean:155:8: declaration uses `sorry`\nwarning: Challenge.lean:164:8: declaration uses `sorry`\nwarning: Challenge.lean:168:8: declaration uses `sorry`\nwarning: Challenge.lean:172:8: declaration uses `sorry`\nwarning: Challenge.lean:175:8: declaration uses `sorry`\nwarning: Challenge.lean:178:8: declaration uses `sorry`\nwarning: Challenge.lean:186:8: declaration uses `sorry`\nwarning: Challenge.lean:190:8: declaration uses `sorry`\nBuild completed successfully (2319 jobs).\n",
+     "stderr": ""}},
+   "judgement": "success"}},
+ "judgement": "accepted"}

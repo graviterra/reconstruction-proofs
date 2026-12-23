@@ -1,0 +1,121 @@
+version: v0.4
+project:
+  name: Exact four-probe extrema at budgets eight through eleven
+  description: For four probes, the largest minimal obstruction and the largest strict obstruction
+    admitting a win one copy later both have size 12 at budget 8 and size 13 at budgets 9, 10 and
+    11. The proof checks the constructions, parity reduction, symmetry and exhaustive certificates
+    in Lean.
+  authors:
+  - Michael J Reale
+  responsible_maintainers:
+  - Michael J Reale
+  license: Apache-2.0
+classification:
+  arxiv:
+  - math.CO
+  msc2020:
+  - 06A15
+  - 52A01
+sources:
+- title: One more copy. How independent tests reveal hidden generators
+  authors:
+  - Michael J Reale
+  contributors:
+  - name: ChatGPT Astra (AI)
+    role: AI collaborator credited on the Graviterra research edition
+  type: paper
+  id: https://github.com/graviterra/mathematics/blob/340eb06d84a75202bb7d98f8c9bbce17e10fc7d3/preprints/reconstruction/2026-12-22/composition/article.pdf
+  location: Section 20, four-probe table, budgets 8 through 11.
+  relationship: formalizes
+  note: Graviterra research edition of 22 December 2026. The formalization and manuscript are part
+    of the same project.
+status:
+  scope: Four unconditional upper bounds, four pairs of exact values and their conjunction in Section
+    20 of One more copy.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: &id001
+  - propext
+  - Classical.choice
+  - Quot.sound
+  main_results:
+  - declaration: Graviterra.Four.upper_eight
+    file: TetraStereo/Final.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: []
+  - declaration: Graviterra.Four.at_eight
+    file: TetraStereo/Final.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: []
+  - declaration: Graviterra.Four.upper_nine
+    file: TetraStereo/Final.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: []
+  - declaration: Graviterra.Four.at_nine
+    file: TetraStereo/Final.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: []
+  - declaration: Graviterra.Four.upper_ten
+    file: TetraStereo/Final.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: []
+  - declaration: Graviterra.Four.at_ten
+    file: TetraStereo/Final.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: []
+  - declaration: Graviterra.Four.upper_eleven
+    file: TetraStereo/Final.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: []
+  - declaration: Graviterra.Four.at_eleven
+    file: TetraStereo/Final.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: []
+  - declaration: Graviterra.Four.all_four
+    file: TetraStereo/Final.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: []
+automation:
+  methods:
+  - method: agent
+    models:
+    - ChatGPT Astra
+    framework: ChatGPT
+    tool_setup: Mathematical exploration, proof development, Lean formalization and manuscript preparation.
+    prompting_notes: Michael J Reale directed the reconstruction research at Graviterra.
+  - method: agent
+    models:
+    - GPT-6
+    framework: Codex
+    tool_setup: Lean port, independent statement, internal review and verification.
+    prompting_notes: Prepare the independent statement and checked proof for Palomar.
+  notes: The manuscript credits Michael J Reale, Ph.D. and ChatGPT Astra (AI). Human direction came
+    from Michael J Reale. AI agents developed the arguments, code and text.
+fidelity:
+  divergences: The proof adds a midpoint exclusion one layer beyond the budget and checks consecutive
+    paths in parallel. These changes concern the proof method. The final statements use the original
+    definitions of H and J.
+review:
+  status: self-assessed
+  notes: Local Lean build, independent kernel replay and separate restatement of all nine targets.
+    No external human review or registration is claimed.
+repository:
+  role: substantive-development

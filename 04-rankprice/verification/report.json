@@ -1,0 +1,54 @@
+{"version": "0.1.0",
+ "sandboxed": true,
+ "report":
+ {"resolve_dependencies":
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  "kernel_reports":
+  {"nanoda":
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+   "con-ron":
+   {"output":
+    {"proc":
+     {"stdout": "con-ron: accepted 19242 declarations (--verified)\n",
+      "stderr":
+      "con-ron: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul\n"}},
+    "judgement": "success"},
+   "Lean default":
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"}},
+  "export_solution":
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  "export_challenge":
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  "config":
+  {"theorem_names":
+   ["Graviterra.RankPrice.upper_bound",
+    "Graviterra.RankPrice.attained",
+    "Graviterra.RankPrice.affine_optimum",
+    "Graviterra.RankPrice.six_probe_affine"],
+   "solution_module": "Solution",
+   "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"],
+   "external_kernels":
+   {"nanoda":
+    ["/mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/nanoda_bin"],
+    "con-ron":
+    ["/mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/con-ron"]},
+   "definition_names": [],
+   "challenge_module": "Challenge"},
+  "compare_statements":
+  {"output": {"str": {"string": ""}}, "judgement": "success"},
+  "check_axioms": {"output": {"str": {"string": ""}}, "judgement": "success"},
+  "build_solution":
+  {"output":
+   {"proc":
+    {"stdout":
+     "ℹ [3265/3599] Replayed TetraStereo.Parity\ninfo: TetraStereo/Parity.lean:106:0: 'Replication.FiniteBudget.contacts' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Parity.lean:320:0: 'Replication.FiniteBudget.budget_helly' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Parity.lean:321:0: 'Replication.FiniteBudget.premise_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Parity.lean:322:0: 'Replication.FiniteBudget.parity_injection' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Parity.lean:323:0: 'Replication.FiniteBudget.finite_helly' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Parity.lean:442:0: 'Replication.FiniteBudget.first_parity' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Parity.lean:549:0: 'Replication.FiniteBudget.rank_le_parities' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Parity.lean:550:0: 'Replication.FiniteBudget.first_rank' depends on axioms: [propext, Classical.choice, Quot.sound]\nℹ [4910/4920] Replayed TetraStereo.Rigidity\ninfo: TetraStereo/Rigidity.lean:275:0: 'Graviterra.Rigidity.rigid' depends on axioms: [propext, Classical.choice, Quot.sound]\nℹ [4912/4920] Replayed TetraStereo.Expose\ninfo: TetraStereo/Expose.lean:279:0: 'Graviterra.Rigidity.strict_rows' depends on axioms: [propext, Classical.choice, Quot.sound]\nℹ [4914/4920] Replayed TetraStereo.Physical\ninfo: TetraStereo/Physical.lean:247:0: 'Graviterra.Rigidity.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]\n✔ [4918/4920] Built Solution (774ms)\nBuild completed successfully (4920 jobs).\n",
+     "stderr": ""}},
+   "judgement": "success"},
+  "build_challenge":
+  {"output":
+   {"proc":
+    {"stdout":
+     "⚠ [4903/4905] Built Challenge (1.9s)\nwarning: Challenge.lean:92:8: declaration uses `sorry`\nwarning: Challenge.lean:96:8: declaration uses `sorry`\nwarning: Challenge.lean:100:8: declaration uses `sorry`\nwarning: Challenge.lean:104:8: declaration uses `sorry`\nBuild completed successfully (4905 jobs).\n",
+     "stderr": ""}},
+   "judgement": "success"}},
+ "judgement": "accepted"}

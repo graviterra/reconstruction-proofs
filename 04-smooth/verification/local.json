@@ -1,0 +1,39 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Graviterra.Models.parity_slots",
+    "Graviterra.Models.cover",
+    "Graviterra.Models.costs",
+    "Graviterra.Models.empty_hull",
+    "Graviterra.Models.primitive",
+    "Graviterra.Models.exposure",
+    "Graviterra.Models.minimum",
+    "Graviterra.Models.realize",
+    "Graviterra.Models.orthant",
+    "Graviterra.Models.rays",
+    "Graviterra.Models.at_top",
+    "Graviterra.Models.basis_expansion",
+    "Graviterra.Models.rigidity",
+    "Graviterra.Models.inequivalent",
+    "Graviterra.Models.geometric",
+    "Graviterra.Smooth.lower",
+    "Graviterra.Smooth.identify",
+    "Graviterra.Smooth.frame",
+    "Graviterra.Smooth.sharp"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "external_kernels": {
+    "nanoda": [
+      "/mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/nanoda_bin"
+    ],
+    "con-ron": [
+      "/mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/con-ron"
+    ]
+  }
+}

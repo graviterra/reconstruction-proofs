@@ -1,0 +1,222 @@
+version: v0.4
+project:
+  name: Independent biased blocks in a band of affordable supports
+  description: This Graviterra development realizes the independent biased block construction by finite
+    colouring. It proves both exact event probabilities, the prescribed ceiling on block count, an explicit
+    bound on the lost fraction and the lower bound for a root that wins at the next budget.
+  authors:
+  - Michael J Reale
+  responsible_maintainers:
+  - Michael J Reale
+  license: Apache-2.0
+classification:
+  arxiv:
+  - math.CO
+  msc2020:
+  - 06A15
+  - 52A01
+sources:
+- title: One more copy. How independent tests reveal hidden generators
+  authors:
+  - Michael J Reale
+  contributors:
+  - name: ChatGPT Astra (AI)
+    role: AI collaborator credited on the Graviterra research edition
+  type: paper
+  id: https://github.com/graviterra/mathematics/blob/340eb06d84a75202bb7d98f8c9bbce17e10fc7d3/preprints/reconstruction/2026-12-22/composition/article.pdf
+  location: Paper 4, Section 14. Independent biased blocks with variable band width and an explicit constant
+    for the retained fraction. The comparison has 17 targets.
+  relationship: formalizes
+  note: Graviterra research edition of 22 December 2026. The formalization and manuscript are part of
+    the same project.
+status:
+  scope: Paper 4, Section 14. Independent biased blocks with variable band width and an explicit constant
+    for the retained fraction. The comparison has 17 targets.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+  main_results:
+  - declaration: Graviterra.Uniform.Biased.miss_iff
+    file: TetraStereo/Biased.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.Uniform.Biased.singles_iff
+    file: TetraStereo/Biased.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.Uniform.Biased.miss_ratio
+    file: TetraStereo/Biased.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.Uniform.Biased.single_ratio
+    file: TetraStereo/Biased.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.Uniform.Biased.singleton_probability
+    file: TetraStereo/Biased.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.Uniform.Biased.exclusion
+    file: TetraStereo/Biased.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.Uniform.Biased.no_single
+    file: TetraStereo/Biased.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.Uniform.Biased.binomial
+    file: TetraStereo/Biased.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.Uniform.Biased.cost
+    file: TetraStereo/Biased.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.Uniform.Biased.escape
+    file: TetraStereo/Biased.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.Uniform.Biased.power
+    file: TetraStereo/Biased.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.Uniform.Biased.power_exp
+    file: TetraStereo/Biased.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.Uniform.Biased.loss_bound
+    file: TetraStereo/Biased.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.Uniform.Biased.explicit
+    file: TetraStereo/Biased.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.Uniform.Biased.retain
+    file: TetraStereo/Biased.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.Uniform.Biased.lower
+    file: TetraStereo/Biased.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.Uniform.Biased.full_band
+    file: TetraStereo/Biased.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+automation:
+  methods:
+  - method: agent
+    models:
+    - ChatGPT Astra
+    framework: ChatGPT
+    tool_setup: Mathematical exploration, proof development, Lean formalization and manuscript preparation.
+    prompting_notes: Michael J Reale directed the reconstruction research at Graviterra.
+  - method: agent
+    models:
+    - GPT-6
+    framework: Codex
+    tool_setup: Lean port, independent statement, internal review and verification.
+    prompting_notes: Prepare the independent statement and checked proof for Palomar.
+  notes: The manuscript credits Michael J Reale, Ph.D. and ChatGPT Astra (AI). Human direction came from
+    Michael J Reale. AI agents developed the arguments, code and text.
+fidelity:
+  divergences: The finite sample space consists of independent uniform colourings with L+1 colours. The
+    distinguished colour occurs with probability 1/(L+1). The exact prescribed draw count is used. After
+    removing repetitions there are at most that many distinct blocks. The proof gives a loss bound with
+    constant 26, valid for N less than d, including the manuscript range 2N less than d. The final simplification
+    uses a rational estimate on the missed-support term. The printed exponential estimate is proved separately.
+review:
+  status: self-assessed
+  notes: Local Comparator checked the exported statements and axiom dependencies. Lean, NanoDa and con-ron
+    accepted the solution. No independent human peer review or registry approval is asserted.
+repository:
+  role: substantive-development

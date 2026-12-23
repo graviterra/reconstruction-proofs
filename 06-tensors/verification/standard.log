@@ -1,0 +1,72 @@
+Running as unit: run-p1002291-i1008767.scope; invocation ID: d5fdbbc300b24c21942682e486aa5552
+9663676416
+0
+Wed Dec 23 15:24:26 UTC 2026
+bounded Lean build: exact topological plan contains 5 modules
+bounded Lean build: dependency selection contains 5 modules
+bounded Lean build: [1/5] TetraStereo/Proof.lean
+Build completed successfully (5400 jobs).
+bounded Lean build: [2/5] TetraStereo/Paper.lean
+Build completed successfully (5946 jobs).
+bounded Lean build: [3/5] TetraStereo/Binary.lean
+ℹ [5947/5948] Replayed TetraStereo.Binary
+info: TetraStereo/Binary.lean:138:0: 'Graviterra.TensorDetection.Law.Projection.nested' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Binary.lean:139:0: 'Graviterra.TensorDetection.Law.Projection.recover_trials' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (5948 jobs).
+bounded Lean build: [4/5] TetraStereo/Eigen.lean
+ℹ [5947/6216] Replayed TetraStereo.Binary
+info: TetraStereo/Binary.lean:138:0: 'Graviterra.TensorDetection.Law.Projection.nested' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Binary.lean:139:0: 'Graviterra.TensorDetection.Law.Projection.recover_trials' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6215/6216] Replayed TetraStereo.Eigen
+info: TetraStereo/Eigen.lean:110:0: 'Graviterra.TensorDetection.Law.Projection.uniform_mismatch' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Eigen.lean:111:0: 'Graviterra.TensorDetection.Law.Projection.independent_mismatch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Build completed successfully (6216 jobs).
+bounded Lean build: [5/5] TetraStereo/Complements.lean
+ℹ [5960/6218] Replayed TetraStereo.Binary
+info: TetraStereo/Binary.lean:138:0: 'Graviterra.TensorDetection.Law.Projection.nested' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Binary.lean:139:0: 'Graviterra.TensorDetection.Law.Projection.recover_trials' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6215/6218] Replayed TetraStereo.Eigen
+info: TetraStereo/Eigen.lean:110:0: 'Graviterra.TensorDetection.Law.Projection.uniform_mismatch' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Eigen.lean:111:0: 'Graviterra.TensorDetection.Law.Projection.independent_mismatch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [6217/6218] Replayed TetraStereo.Complements
+info: TetraStereo/Complements.lean:82:0: 'Graviterra.TensorDetection.Law.Projection.average_mismatch' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Complements.lean:84:0: 'Graviterra.TensorDetection.finite_plane' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (6218 jobs).
+bounded Lean build: completed [5/5] modules
+
+real	0m7.451s
+user	0m5.300s
+sys	0m2.730s
+Lake version 5.0.0-src+6be762c (Lean version 4.37.1)
+2242a9c340f63af2aab8b8475030e2fcffaa3f24a46ce6851747a797e9e6b429  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/lake
+d42bdbe506509e88ecadfef183c0df6f55ddb4dd0c7a9933cb224000c0688490  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/lean
+437c52be453b0bd769f2c9f852f4a8f1668888a8e7c50b063722e534c5993dd0  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/leanchecker
+4f5226680a15811444273975284fcb78cf7f8e6af7afa6312ab41a5b945b8542  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/leanexport
+ef7244959fe53aa85dfab5ce08ae0d53c3830f24258871620c8c10957287d5de  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/con-ron
+5c34d6124b19dfd23c7d0377b520893cf8adec5c23fa0c809dde9e38eb201ffe  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/nanoda_bin
+Wed Dec 23 15:24:34 UTC 2026
+
+real	1m15.881s
+user	0m11.130s
+sys	0m0.527s
+ed826466d2cfccaf7eef8abdc7da384e367b27eaa9ed3484c65bceb76cd53d45  /mnt/nvme0n1/stereochemistry_prover/graviterra-completion-23/jobs/06-tensors/report.json
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+     {"stdout": "con-ron: accepted 49488 declarations (--verified)\n",
+    "judgement": "success"},
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"}},
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  {"output": {"str": {"string": ""}}, "judgement": "success"},
+  "check_axioms": {"output": {"str": {"string": ""}}, "judgement": "success"},
+   "judgement": "success"},
+   "judgement": "success"}},
+ "judgement": "accepted"}
+PASS
+2188939264
+0
+Wed Dec 23 15:25:50 UTC 2026

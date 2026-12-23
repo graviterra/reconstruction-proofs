@@ -1,0 +1,78 @@
+Running as unit: run-p1656618-i1708854.scope; invocation ID: c61e150d5c794702bf49527b24ad7860
+8589934592
+0
+Wed Dec 23 15:45:48 UTC 2026
+replaying TetraStereo.Descent
+REPLAYED TetraStereo.Descent
+replaying TetraStereo.Core
+REPLAYED TetraStereo.Core
+replaying TetraStereo.Reduction
+REPLAYED TetraStereo.Reduction
+replaying TetraStereo.Coverage
+REPLAYED TetraStereo.Coverage
+replaying TetraStereo.Check
+REPLAYED TetraStereo.Check
+replaying TetraStereo.Batch0
+REPLAYED TetraStereo.Batch0
+replaying TetraStereo.Batch1
+REPLAYED TetraStereo.Batch1
+replaying TetraStereo.Batch10
+REPLAYED TetraStereo.Batch10
+replaying TetraStereo.Batch11
+REPLAYED TetraStereo.Batch11
+replaying TetraStereo.Batch12
+REPLAYED TetraStereo.Batch12
+replaying TetraStereo.Batch13
+REPLAYED TetraStereo.Batch13
+replaying TetraStereo.Batch14
+REPLAYED TetraStereo.Batch14
+replaying TetraStereo.Batch15
+REPLAYED TetraStereo.Batch15
+replaying TetraStereo.Batch17
+REPLAYED TetraStereo.Batch17
+replaying TetraStereo.Batch16
+REPLAYED TetraStereo.Batch16
+replaying TetraStereo.Batch18
+REPLAYED TetraStereo.Batch18
+replaying TetraStereo.Batch19
+REPLAYED TetraStereo.Batch19
+replaying TetraStereo.Batch2
+REPLAYED TetraStereo.Batch2
+replaying TetraStereo.Batch3
+REPLAYED TetraStereo.Batch3
+replaying TetraStereo.Batch4
+REPLAYED TetraStereo.Batch4
+replaying TetraStereo.Batch5
+REPLAYED TetraStereo.Batch5
+replaying TetraStereo.Batch6
+REPLAYED TetraStereo.Batch6
+replaying TetraStereo.Batch7
+REPLAYED TetraStereo.Batch7
+replaying TetraStereo.Batch8
+REPLAYED TetraStereo.Batch8
+replaying TetraStereo.Join
+REPLAYED TetraStereo.Join
+replaying TetraStereo.Batch9
+REPLAYED TetraStereo.Batch9
+replaying TetraStereo.Replication.Geometry
+REPLAYED TetraStereo.Replication.Geometry
+replaying TetraStereo.SmoothFrame
+REPLAYED TetraStereo.SmoothFrame
+replaying TetraStereo.SmoothHull
+REPLAYED TetraStereo.SmoothHull
+replaying TetraStereo.SmoothCone
+REPLAYED TetraStereo.SmoothCone
+replaying TetraStereo.SmoothScores
+REPLAYED TetraStereo.SmoothScores
+replaying TetraStereo.SmoothRigid
+REPLAYED TetraStereo.SmoothRigid
+replaying TetraStereo.SmoothGeom
+REPLAYED TetraStereo.SmoothGeom
+replaying TetraStereo.Result
+REPLAYED TetraStereo.Result
+replaying Solution
+REPLAYED Solution
+PASS
+2459525120
+0
+Wed Dec 23 15:46:38 UTC 2026

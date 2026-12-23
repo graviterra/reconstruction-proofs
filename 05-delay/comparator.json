@@ -1,0 +1,21 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Graviterra.Delay.graph_margin",
+    "Replication.GraphMargin.odd_cycle_delay",
+    "Replication.GraphMargin.heavy_edge_delay",
+    "Replication.GraphMargin.order_iff_priced",
+    "Replication.GraphMargin.order_iff_bounded",
+    "Replication.GraphMargin.gap_dichotomy",
+    "Replication.GraphMargin.DelayCover.unrestricted_iff",
+    "Graviterra.Delay.pentagon"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

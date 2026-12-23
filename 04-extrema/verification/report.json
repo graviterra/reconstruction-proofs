@@ -1,0 +1,61 @@
+{"version": "0.1.0",
+ "sandboxed": true,
+ "report":
+ {"resolve_dependencies":
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  "kernel_reports":
+  {"nanoda":
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+   "con-ron":
+   {"output":
+    {"proc":
+     {"stdout": "con-ron: accepted 19148 declarations (--verified)\n",
+      "stderr":
+      "con-ron: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul\n"}},
+    "judgement": "success"},
+   "Lean default":
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"}},
+  "export_solution":
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  "export_challenge":
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  "config":
+  {"theorem_names":
+   ["Graviterra.MissedWin.attained",
+    "Graviterra.MissedWin.width_attained",
+    "Graviterra.MissedWin.sharp",
+    "Graviterra.MissedWin.center",
+    "Graviterra.MissedWin.exactDesign",
+    "Graviterra.MissedWin.saturation",
+    "Graviterra.MissedWin.permanent",
+    "Graviterra.MissedWin.permanentBound",
+    "Graviterra.MissedWin.permanentSupport",
+    "Graviterra.MissedWin.permanentTight",
+    "Graviterra.PrefixPanel.ordinary",
+    "Graviterra.PrefixPanel.realizes",
+    "Graviterra.PrefixPanel.prefixSharp"],
+   "solution_module": "Solution",
+   "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"],
+   "external_kernels":
+   {"nanoda":
+    ["/mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/nanoda_bin"],
+    "con-ron":
+    ["/mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/con-ron"]},
+   "definition_names": [],
+   "challenge_module": "Challenge"},
+  "compare_statements":
+  {"output": {"str": {"string": ""}}, "judgement": "success"},
+  "check_axioms": {"output": {"str": {"string": ""}}, "judgement": "success"},
+  "build_solution":
+  {"output":
+   {"proc":
+    {"stdout": "Build completed successfully (3774 jobs).\n", "stderr": ""}},
+   "judgement": "success"},
+  "build_challenge":
+  {"output":
+   {"proc":
+    {"stdout":
+     "⚠ [1935/1937] Replayed Challenge\nwarning: Challenge.lean:50:8: declaration uses `sorry`\nwarning: Challenge.lean:55:8: declaration uses `sorry`\nwarning: Challenge.lean:59:8: declaration uses `sorry`\nwarning: Challenge.lean:77:8: declaration uses `sorry`\nwarning: Challenge.lean:81:8: declaration uses `sorry`\nwarning: Challenge.lean:94:8: declaration uses `sorry`\nwarning: Challenge.lean:113:8: declaration uses `sorry`\nwarning: Challenge.lean:117:8: declaration uses `sorry`\nwarning: Challenge.lean:121:8: declaration uses `sorry`\nwarning: Challenge.lean:125:8: declaration uses `sorry`\nwarning: Challenge.lean:166:8: declaration uses `sorry`\nwarning: Challenge.lean:172:8: declaration uses `sorry`\nwarning: Challenge.lean:179:8: declaration uses `sorry`\nBuild completed successfully (1937 jobs).\n",
+     "stderr": ""}},
+   "judgement": "success"}},
+ "judgement": "accepted"}

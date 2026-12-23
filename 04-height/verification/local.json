@@ -1,0 +1,40 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Graviterra.Height.balance",
+    "Graviterra.Height.coordinate_injective",
+    "Graviterra.Height.uniform",
+    "Graviterra.Height.cyclic",
+    "Graviterra.Height.anchor_bounds",
+    "Graviterra.Height.carries_two",
+    "Graviterra.Height.carry_identity",
+    "Graviterra.Height.height_bound",
+    "Graviterra.Height.strict_bound",
+    "Graviterra.Height.small_bound",
+    "Graviterra.Height.index_formula",
+    "Graviterra.Height.integral_index",
+    "Graviterra.Height.index_cap",
+    "Graviterra.Height.descend",
+    "Graviterra.Height.simplex",
+    "Graviterra.Height.top_large",
+    "Graviterra.Height.frame",
+    "Graviterra.Height.simple_bound",
+    "Graviterra.Height.cost_bound",
+    "Graviterra.Height.simple_index"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "external_kernels": {
+    "nanoda": [
+      "/mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/nanoda_bin"
+    ],
+    "con-ron": [
+      "/mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/con-ron"
+    ]
+  }
+}

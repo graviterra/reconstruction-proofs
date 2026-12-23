@@ -1,0 +1,18 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Graviterra.General.Reach.degree_law",
+    "Graviterra.General.Reach.Signal.readout_optimization",
+    "Graviterra.General.Reach.matrix_rules",
+    "Graviterra.General.Reach.matrix_experiment",
+    "Graviterra.General.Reach.matrix_bound"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

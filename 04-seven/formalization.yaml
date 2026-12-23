@@ -1,0 +1,83 @@
+version: v0.4
+project:
+  name: The exact four-probe maximum at seven copies
+  description: At seven copies, the largest minimal premise for four probes has exactly 13 rivals.
+    This value is still attained if a win must occur at the very next copy.
+  authors:
+  - Michael J Reale
+  responsible_maintainers:
+  - Michael J Reale
+  license: Apache-2.0
+classification:
+  arxiv:
+  - math.CO
+  msc2020:
+  - 06A15
+  - 52A01
+sources:
+- title: One more copy. How independent tests reveal hidden generators
+  authors: &id001
+  - Michael J Reale
+  contributors: &id002
+  - name: ChatGPT Astra (AI)
+    role: AI collaborator credited on the Graviterra research edition
+  type: paper
+  id: https://github.com/graviterra/mathematics/blob/340eb06d84a75202bb7d98f8c9bbce17e10fc7d3/preprints/reconstruction/2026-12-22/composition/article.pdf
+  location: Section 20, four probes and seven copies
+  relationship: formalizes
+  note: Graviterra research edition of 22 December 2026. The formalization and manuscript are part
+    of the same project.
+- title: Graviterra integer examples and generating scripts
+  authors: *id001
+  contributors: *id002
+  type: paper
+  id: https://github.com/graviterra/mathematics/tree/340eb06d84a75202bb7d98f8c9bbce17e10fc7d3/preprints/reconstruction/2026-12-22/research/replication-reconstruction/checks
+  location: Four-probe examples
+  relationship: formalizes
+  note: The separate integer table package includes provenance, tables and the same underlying Lean
+    certificates.
+related_formalizations: []
+status:
+  scope: Section 20, four probes and seven copies
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+  main_results:
+  - declaration: Graviterra.Four.at_seven
+    file: TetraStereo/Seven.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+automation:
+  methods:
+  - method: agent
+    models:
+    - ChatGPT Astra
+    framework: ChatGPT
+    tool_setup: Mathematical exploration, proof development, Lean formalization and manuscript preparation.
+    prompting_notes: Michael J Reale directed the reconstruction research at Graviterra.
+  - method: agent
+    models:
+    - GPT-6
+    framework: Codex
+    tool_setup: Lean certificate checker, candidate integer combinations obtained by finite search
+      and checked exactly, statement-only Challenge, bounded build and local verification.
+    prompting_notes: Prepare the independent statement and checked proof for Palomar.
+  notes: The manuscript credits Michael J Reale, Ph.D. and ChatGPT Astra (AI). Human direction came
+    from Michael J Reale. AI agents developed the arguments, code and text.
+fidelity:
+  divergences: This comparison covers the stated budget. The individual decision trees replace the
+    original external search by a direct kernel proof. It makes no assertion about larger budgets.
+review:
+  status: unchecked
+  notes: Local Comparator compared statements and checked axioms. Lean, NanoDa and con-ron accepted
+    the solution exports. No independent human review or registry decision is asserted.
+repository:
+  role: substantive-development

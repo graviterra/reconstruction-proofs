@@ -1,0 +1,67 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Graviterra.Delay.no_split",
+    "Graviterra.Delay.threshold_prefix",
+    "Graviterra.Delay.cut_clip",
+    "Graviterra.Delay.leaf_increment",
+    "Graviterra.Delay.star_win",
+    "Graviterra.Delay.star_criterion",
+    "Graviterra.Delay.residual_star",
+    "Graviterra.Delay.response_box",
+    "Graviterra.Delay.fixed_credit",
+    "Graviterra.Delay.nested_order",
+    "Graviterra.Delay.exists_credit",
+    "Graviterra.Delay.tree_product",
+    "Graviterra.Delay.tree_law",
+    "Graviterra.Delay.threshold_law",
+    "Graviterra.Delay.nested_costs",
+    "Graviterra.Delay.forest_budget",
+    "Graviterra.Delay.forest_win",
+    "Graviterra.Delay.two_stars",
+    "Graviterra.Delay.cut_order",
+    "Graviterra.Delay.cut_separator",
+    "Graviterra.Delay.least_prefix",
+    "Graviterra.Delay.forest_cut",
+    "Graviterra.Delay.triangle_thirteen",
+    "Graviterra.Delay.common_threshold",
+    "Graviterra.Delay.halfspace_bound",
+    "Graviterra.Delay.halfspace_sharp",
+    "Graviterra.Delay.sun_gap",
+    "Graviterra.Delay.bipartite_threshold",
+    "Graviterra.Delay.bipartite_exact",
+    "Graviterra.Delay.Prefix.budget_exists",
+    "Graviterra.Delay.Prefix.trim_hits",
+    "Graviterra.Delay.Prefix.assertion_iff",
+    "Graviterra.Delay.Prefix.universal_iff",
+    "Graviterra.Delay.Prefix.assembled",
+    "Graviterra.Delay.Prefix.cut_law",
+    "Graviterra.Delay.Prefix.Law.average",
+    "Graviterra.Delay.Prefix.minimal_cuts",
+    "Graviterra.Delay.Prefix.rounded_test",
+    "Graviterra.Delay.Prefix.successful_cut_rounded",
+    "Graviterra.Delay.Prefix.prune",
+    "Graviterra.Delay.Prefix.mixed_edge",
+    "Graviterra.Delay.Prefix.rounded_path",
+    "Graviterra.Delay.Prefix.cyclic",
+    "Graviterra.Delay.Prefix.independent_rounding",
+    "Graviterra.Delay.Prefix.tops_exist",
+    "Graviterra.Delay.Prefix.prefix_search",
+    "Graviterra.Delay.Prefix.full_prefix_passes"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "external_kernels": {
+    "nanoda": [
+      "/mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/nanoda_bin"
+    ],
+    "con-ron": [
+      "/mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/con-ron"
+    ]
+  }
+}

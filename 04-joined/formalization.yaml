@@ -1,0 +1,90 @@
+version: v0.4
+project:
+  name: Excluding simple tops of indices two through six in canonical coordinates
+  description: The proof checks 1,135,036 scaled tops across 140 residue layers. A price test and
+    a half-open anchor cell leave 1,028 labels. One or two parity classes suffice to exclude each
+    survivor. The joined theorem proves every transition, including the permutation and the label
+    encoding.
+  authors:
+  - Michael J Reale
+  responsible_maintainers:
+  - Michael J Reale
+  license: Apache-2.0
+classification:
+  arxiv:
+  - math.MG
+  - math.CO
+  msc2020:
+  - 11H06
+  - 52B20
+sources:
+- title: One more copy. How independent tests reveal hidden generators
+  authors:
+  - Michael J Reale
+  contributors:
+  - name: ChatGPT Astra (AI)
+    role: AI collaborator credited on the Graviterra research edition
+  type: paper
+  id: https://github.com/graviterra/mathematics/blob/340eb06d84a75202bb7d98f8c9bbce17e10fc7d3/preprints/reconstruction/2026-12-22/composition/article.pdf
+  location: The geometric configuration in Section 23.
+  relationship: background
+  note: Graviterra research edition of 22 December 2026. The formalization and manuscript are part
+    of the same project.
+- title: Quotient geometry of the first win
+  authors:
+  - Michael J Reale
+  contributors:
+  - name: ChatGPT Astra (AI)
+    role: AI collaborator credited on the Graviterra research edition
+  type: paper
+  id: https://github.com/graviterra/mathematics/blob/340eb06d84a75202bb7d98f8c9bbce17e10fc7d3/preprints/reconstruction/2026-12-22/research/replication-reconstruction/QUOTIENT-FOUR.md
+  location: Simple tops in dimension four, edge indices two through six and budget at most 29.
+  relationship: formalizes
+  note: This proof replaces the original cone search with a price test and a fractional anchor-cell
+    obstruction.
+status:
+  scope: Canonical edge lattices with integer prices and the stated contact hypotheses. The twelve
+    reductions and the two-slot argument are composed in a single target.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+  main_results:
+  - declaration: Graviterra.Join.weighted_exclusion
+    file: TetraStereo/Joined.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+automation:
+  methods:
+  - method: agent
+    models:
+    - ChatGPT Astra
+    framework: ChatGPT
+    tool_setup: Mathematical exploration, proof development, Lean formalization and manuscript preparation.
+    prompting_notes: Michael J Reale directed the reconstruction research at Graviterra.
+  - method: agent
+    models:
+    - GPT-6
+    framework: Codex
+    tool_setup: Lean port, independent statement, internal review and verification.
+    prompting_notes: Prepare the independent statement and checked proof for Palomar.
+  notes: The manuscript credits Michael J Reale, Ph.D. and ChatGPT Astra (AI). Human direction came
+    from Michael J Reale. AI agents developed the arguments, code and text.
+fidelity:
+  divergences: The inputs are scaled edge coordinates, a canonical residue type, primitive anchors,
+    integer costs and the contact conditions including first-step descent. The reduction from geometric
+    configurations to these coordinates is explained in Appendix D. No list of survivors or search
+    result is assumed.
+review:
+  status: self-assessed
+  notes: Internal mathematical review with separate Lean proof and statement files. No external review
+    is claimed.
+repository:
+  role: substantive-development

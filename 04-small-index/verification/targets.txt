@@ -1,0 +1,5 @@
+Graviterra.SmallIndex.quotient_card
+Graviterra.SmallIndex.no_two_exponent
+Graviterra.SmallIndex.cyclic
+Graviterra.SmallIndex.generator
+Graviterra.SmallIndex.rows

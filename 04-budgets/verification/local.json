@@ -1,0 +1,33 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Graviterra.Budgets.full_iff",
+    "Graviterra.Budgets.rank_necessary",
+    "Graviterra.Budgets.eventual_ready",
+    "Graviterra.Budgets.joint_equality",
+    "Graviterra.Budgets.has_clique",
+    "Graviterra.Budgets.clique_assignment",
+    "Graviterra.Budgets.decode_any",
+    "Graviterra.Budgets.doubled_suffices",
+    "Graviterra.Budgets.least_budgets",
+    "Graviterra.Budgets.primitive_minimum",
+    "Graviterra.Budgets.prices_finite",
+    "Graviterra.Budgets.spare_at",
+    "Graviterra.Budgets.spare_budget"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "external_kernels": {
+    "nanoda": [
+      "/mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/nanoda_bin"
+    ],
+    "con-ron": [
+      "/mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/con-ron"
+    ]
+  }
+}

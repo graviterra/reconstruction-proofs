@@ -1,0 +1,302 @@
+Running as unit: run-p2040466-i1980720.scope; invocation ID: 9cca3a6089cf42a1bbb8b9ac92a29e82
+9663676416
+0
+Wed Dec 23 16:03:56 UTC 2026
+bounded Lean build: exact topological plan contains 16 modules
+bounded Lean build: dependency selection contains 16 modules
+bounded Lean build: [1/16] TetraStereo/Capacity.lean
+Build completed successfully (3708 jobs).
+bounded Lean build: [2/16] TetraStereo/Panels.lean
+Build completed successfully (2042 jobs).
+bounded Lean build: [3/16] TetraStereo/TieRank.lean
+ℹ [3961/3962] Replayed TetraStereo.TieRank
+info: TetraStereo/TieRank.lean:123:0: 'Graviterra.Ties.basis_words' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (3962 jobs).
+bounded Lean build: [4/16] TetraStereo/TiePayment.lean
+ℹ [3961/3964] Replayed TetraStereo.TieRank
+info: TetraStereo/TieRank.lean:123:0: 'Graviterra.Ties.basis_words' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3963/3964] Replayed TetraStereo.TiePayment
+info: TetraStereo/TiePayment.lean:148:0: 'Graviterra.Ties.strict_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (3964 jobs).
+bounded Lean build: [5/16] TetraStereo/TieLower.lean
+ℹ [3961/3966] Replayed TetraStereo.TieRank
+info: TetraStereo/TieRank.lean:123:0: 'Graviterra.Ties.basis_words' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3963/3966] Replayed TetraStereo.TiePayment
+info: TetraStereo/TiePayment.lean:148:0: 'Graviterra.Ties.strict_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3965/3966] Replayed TetraStereo.TieLower
+info: TetraStereo/TieLower.lean:145:0: 'Graviterra.Ties.rows_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/TieLower.lean:146:0: 'Graviterra.Ties.joint_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (3966 jobs).
+bounded Lean build: [6/16] TetraStereo/TieUpper.lean
+ℹ [3961/3968] Replayed TetraStereo.TieRank
+info: TetraStereo/TieRank.lean:123:0: 'Graviterra.Ties.basis_words' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3963/3968] Replayed TetraStereo.TiePayment
+info: TetraStereo/TiePayment.lean:148:0: 'Graviterra.Ties.strict_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3965/3968] Replayed TetraStereo.TieLower
+info: TetraStereo/TieLower.lean:145:0: 'Graviterra.Ties.rows_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/TieLower.lean:146:0: 'Graviterra.Ties.joint_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3967/3968] Replayed TetraStereo.TieUpper
+info: TetraStereo/TieUpper.lean:163:0: 'Graviterra.Ties.gather' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (3968 jobs).
+bounded Lean build: [7/16] TetraStereo/TieCounts.lean
+ℹ [3961/3970] Replayed TetraStereo.TieRank
+info: TetraStereo/TieRank.lean:123:0: 'Graviterra.Ties.basis_words' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3963/3970] Replayed TetraStereo.TiePayment
+info: TetraStereo/TiePayment.lean:148:0: 'Graviterra.Ties.strict_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3965/3970] Replayed TetraStereo.TieLower
+info: TetraStereo/TieLower.lean:145:0: 'Graviterra.Ties.rows_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/TieLower.lean:146:0: 'Graviterra.Ties.joint_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3967/3970] Replayed TetraStereo.TieUpper
+info: TetraStereo/TieUpper.lean:163:0: 'Graviterra.Ties.gather' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3969/3970] Replayed TetraStereo.TieCounts
+info: TetraStereo/TieCounts.lean:86:0: 'Graviterra.Ties.shared_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (3970 jobs).
+bounded Lean build: [8/16] TetraStereo/TiePair.lean
+ℹ [3961/3972] Replayed TetraStereo.TieRank
+info: TetraStereo/TieRank.lean:123:0: 'Graviterra.Ties.basis_words' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3963/3972] Replayed TetraStereo.TiePayment
+info: TetraStereo/TiePayment.lean:148:0: 'Graviterra.Ties.strict_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3965/3972] Replayed TetraStereo.TieLower
+info: TetraStereo/TieLower.lean:145:0: 'Graviterra.Ties.rows_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/TieLower.lean:146:0: 'Graviterra.Ties.joint_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3967/3972] Replayed TetraStereo.TieUpper
+info: TetraStereo/TieUpper.lean:163:0: 'Graviterra.Ties.gather' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3969/3972] Replayed TetraStereo.TieCounts
+info: TetraStereo/TieCounts.lean:86:0: 'Graviterra.Ties.shared_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3971/3972] Replayed TetraStereo.TiePair
+info: TetraStereo/TiePair.lean:86:0: 'Graviterra.Ties.pair_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (3972 jobs).
+bounded Lean build: [9/16] TetraStereo/TieClean.lean
+ℹ [3961/3974] Replayed TetraStereo.TieRank
+info: TetraStereo/TieRank.lean:123:0: 'Graviterra.Ties.basis_words' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3963/3974] Replayed TetraStereo.TiePayment
+info: TetraStereo/TiePayment.lean:148:0: 'Graviterra.Ties.strict_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3965/3974] Replayed TetraStereo.TieLower
+info: TetraStereo/TieLower.lean:145:0: 'Graviterra.Ties.rows_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/TieLower.lean:146:0: 'Graviterra.Ties.joint_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3967/3974] Replayed TetraStereo.TieUpper
+info: TetraStereo/TieUpper.lean:163:0: 'Graviterra.Ties.gather' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3969/3974] Replayed TetraStereo.TieCounts
+info: TetraStereo/TieCounts.lean:86:0: 'Graviterra.Ties.shared_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3971/3974] Replayed TetraStereo.TiePair
+info: TetraStereo/TiePair.lean:86:0: 'Graviterra.Ties.pair_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3973/3974] Replayed TetraStereo.TieClean
+info: TetraStereo/TieClean.lean:75:0: 'Graviterra.Ties.cleanDet' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/TieClean.lean:76:0: 'Graviterra.Ties.cleanJoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (3974 jobs).
+bounded Lean build: [10/16] TetraStereo/TieRational.lean
+ℹ [3961/3976] Replayed TetraStereo.TieRank
+info: TetraStereo/TieRank.lean:123:0: 'Graviterra.Ties.basis_words' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3963/3976] Replayed TetraStereo.TiePayment
+info: TetraStereo/TiePayment.lean:148:0: 'Graviterra.Ties.strict_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3965/3976] Replayed TetraStereo.TieLower
+info: TetraStereo/TieLower.lean:145:0: 'Graviterra.Ties.rows_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/TieLower.lean:146:0: 'Graviterra.Ties.joint_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3967/3976] Replayed TetraStereo.TieUpper
+info: TetraStereo/TieUpper.lean:163:0: 'Graviterra.Ties.gather' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3969/3976] Replayed TetraStereo.TieCounts
+info: TetraStereo/TieCounts.lean:86:0: 'Graviterra.Ties.shared_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3971/3976] Replayed TetraStereo.TiePair
+info: TetraStereo/TiePair.lean:86:0: 'Graviterra.Ties.pair_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3973/3976] Replayed TetraStereo.TieClean
+info: TetraStereo/TieClean.lean:75:0: 'Graviterra.Ties.cleanDet' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/TieClean.lean:76:0: 'Graviterra.Ties.cleanJoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3975/3976] Replayed TetraStereo.TieRational
+info: TetraStereo/TieRational.lean:113:0: 'Graviterra.Ties.rational_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (3976 jobs).
+bounded Lean build: [11/16] TetraStereo/TieGeneric.lean
+ℹ [3961/3978] Replayed TetraStereo.TieRank
+info: TetraStereo/TieRank.lean:123:0: 'Graviterra.Ties.basis_words' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3963/3978] Replayed TetraStereo.TiePayment
+info: TetraStereo/TiePayment.lean:148:0: 'Graviterra.Ties.strict_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3965/3978] Replayed TetraStereo.TieLower
+info: TetraStereo/TieLower.lean:145:0: 'Graviterra.Ties.rows_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/TieLower.lean:146:0: 'Graviterra.Ties.joint_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3967/3978] Replayed TetraStereo.TieUpper
+info: TetraStereo/TieUpper.lean:163:0: 'Graviterra.Ties.gather' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3969/3978] Replayed TetraStereo.TieCounts
+info: TetraStereo/TieCounts.lean:86:0: 'Graviterra.Ties.shared_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3971/3978] Replayed TetraStereo.TiePair
+info: TetraStereo/TiePair.lean:86:0: 'Graviterra.Ties.pair_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3973/3978] Replayed TetraStereo.TieClean
+info: TetraStereo/TieClean.lean:75:0: 'Graviterra.Ties.cleanDet' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/TieClean.lean:76:0: 'Graviterra.Ties.cleanJoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3975/3978] Replayed TetraStereo.TieRational
+info: TetraStereo/TieRational.lean:113:0: 'Graviterra.Ties.rational_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3977/3978] Replayed TetraStereo.TieGeneric
+info: TetraStereo/TieGeneric.lean:148:0: 'Graviterra.Ties.representative' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (3978 jobs).
+bounded Lean build: [12/16] TetraStereo/TiePool.lean
+ℹ [3961/3980] Replayed TetraStereo.TieRank
+info: TetraStereo/TieRank.lean:123:0: 'Graviterra.Ties.basis_words' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3963/3980] Replayed TetraStereo.TiePayment
+info: TetraStereo/TiePayment.lean:148:0: 'Graviterra.Ties.strict_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3965/3980] Replayed TetraStereo.TieLower
+info: TetraStereo/TieLower.lean:145:0: 'Graviterra.Ties.rows_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/TieLower.lean:146:0: 'Graviterra.Ties.joint_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3967/3980] Replayed TetraStereo.TieUpper
+info: TetraStereo/TieUpper.lean:163:0: 'Graviterra.Ties.gather' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3969/3980] Replayed TetraStereo.TieCounts
+info: TetraStereo/TieCounts.lean:86:0: 'Graviterra.Ties.shared_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3971/3980] Replayed TetraStereo.TiePair
+info: TetraStereo/TiePair.lean:86:0: 'Graviterra.Ties.pair_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3973/3980] Replayed TetraStereo.TieClean
+info: TetraStereo/TieClean.lean:75:0: 'Graviterra.Ties.cleanDet' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/TieClean.lean:76:0: 'Graviterra.Ties.cleanJoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3975/3980] Replayed TetraStereo.TieRational
+info: TetraStereo/TieRational.lean:113:0: 'Graviterra.Ties.rational_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3977/3980] Replayed TetraStereo.TieGeneric
+info: TetraStereo/TieGeneric.lean:148:0: 'Graviterra.Ties.representative' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3979/3980] Replayed TetraStereo.TiePool
+info: TetraStereo/TiePool.lean:186:0: 'Graviterra.Ties.finite_pool' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (3980 jobs).
+bounded Lean build: [13/16] TetraStereo/TieExtrema.lean
+ℹ [3960/3996] Replayed TetraStereo.TieRank
+info: TetraStereo/TieRank.lean:123:0: 'Graviterra.Ties.basis_words' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3962/3996] Replayed TetraStereo.TiePayment
+info: TetraStereo/TiePayment.lean:148:0: 'Graviterra.Ties.strict_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3964/3996] Replayed TetraStereo.TieLower
+info: TetraStereo/TieLower.lean:145:0: 'Graviterra.Ties.rows_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/TieLower.lean:146:0: 'Graviterra.Ties.joint_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3966/3996] Replayed TetraStereo.TieUpper
+info: TetraStereo/TieUpper.lean:163:0: 'Graviterra.Ties.gather' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3968/3996] Replayed TetraStereo.TieCounts
+info: TetraStereo/TieCounts.lean:86:0: 'Graviterra.Ties.shared_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3970/3996] Replayed TetraStereo.TiePair
+info: TetraStereo/TiePair.lean:86:0: 'Graviterra.Ties.pair_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3972/3996] Replayed TetraStereo.TieClean
+info: TetraStereo/TieClean.lean:75:0: 'Graviterra.Ties.cleanDet' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/TieClean.lean:76:0: 'Graviterra.Ties.cleanJoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3991/4096] Replayed TetraStereo.TieRational
+info: TetraStereo/TieRational.lean:113:0: 'Graviterra.Ties.rational_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3993/4096] Replayed TetraStereo.TieGeneric
+info: TetraStereo/TieGeneric.lean:148:0: 'Graviterra.Ties.representative' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3995/4096] Replayed TetraStereo.TiePool
+info: TetraStereo/TiePool.lean:186:0: 'Graviterra.Ties.finite_pool' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4095/4096] Replayed TetraStereo.TieExtrema
+info: TetraStereo/TieExtrema.lean:146:0: 'Graviterra.Ties.attain_maxima' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (4096 jobs).
+bounded Lean build: [14/16] TetraStereo/TiePlane.lean
+ℹ [3961/4098] Replayed TetraStereo.TieRank
+info: TetraStereo/TieRank.lean:123:0: 'Graviterra.Ties.basis_words' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3963/4098] Replayed TetraStereo.TiePayment
+info: TetraStereo/TiePayment.lean:148:0: 'Graviterra.Ties.strict_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3965/4098] Replayed TetraStereo.TieLower
+info: TetraStereo/TieLower.lean:145:0: 'Graviterra.Ties.rows_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/TieLower.lean:146:0: 'Graviterra.Ties.joint_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3967/4098] Replayed TetraStereo.TieUpper
+info: TetraStereo/TieUpper.lean:163:0: 'Graviterra.Ties.gather' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3969/4098] Replayed TetraStereo.TieCounts
+info: TetraStereo/TieCounts.lean:86:0: 'Graviterra.Ties.shared_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3971/4098] Replayed TetraStereo.TiePair
+info: TetraStereo/TiePair.lean:86:0: 'Graviterra.Ties.pair_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3973/4098] Replayed TetraStereo.TieClean
+info: TetraStereo/TieClean.lean:75:0: 'Graviterra.Ties.cleanDet' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/TieClean.lean:76:0: 'Graviterra.Ties.cleanJoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3975/4098] Replayed TetraStereo.TieRational
+info: TetraStereo/TieRational.lean:113:0: 'Graviterra.Ties.rational_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3977/4098] Replayed TetraStereo.TieGeneric
+info: TetraStereo/TieGeneric.lean:148:0: 'Graviterra.Ties.representative' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3979/4098] Replayed TetraStereo.TiePool
+info: TetraStereo/TiePool.lean:186:0: 'Graviterra.Ties.finite_pool' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4095/4098] Replayed TetraStereo.TieExtrema
+info: TetraStereo/TieExtrema.lean:146:0: 'Graviterra.Ties.attain_maxima' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4097/4098] Replayed TetraStereo.TiePlane
+info: TetraStereo/TiePlane.lean:112:0: 'Graviterra.Ties.plane' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (4098 jobs).
+bounded Lean build: [15/16] TetraStereo/TieSwitch.lean
+ℹ [3961/4100] Replayed TetraStereo.TieRank
+info: TetraStereo/TieRank.lean:123:0: 'Graviterra.Ties.basis_words' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3963/4100] Replayed TetraStereo.TiePayment
+info: TetraStereo/TiePayment.lean:148:0: 'Graviterra.Ties.strict_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3965/4100] Replayed TetraStereo.TieLower
+info: TetraStereo/TieLower.lean:145:0: 'Graviterra.Ties.rows_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/TieLower.lean:146:0: 'Graviterra.Ties.joint_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3967/4100] Replayed TetraStereo.TieUpper
+info: TetraStereo/TieUpper.lean:163:0: 'Graviterra.Ties.gather' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3969/4100] Replayed TetraStereo.TieCounts
+info: TetraStereo/TieCounts.lean:86:0: 'Graviterra.Ties.shared_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3971/4100] Replayed TetraStereo.TiePair
+info: TetraStereo/TiePair.lean:86:0: 'Graviterra.Ties.pair_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3973/4100] Replayed TetraStereo.TieClean
+info: TetraStereo/TieClean.lean:75:0: 'Graviterra.Ties.cleanDet' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/TieClean.lean:76:0: 'Graviterra.Ties.cleanJoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3975/4100] Replayed TetraStereo.TieRational
+info: TetraStereo/TieRational.lean:113:0: 'Graviterra.Ties.rational_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3977/4100] Replayed TetraStereo.TieGeneric
+info: TetraStereo/TieGeneric.lean:148:0: 'Graviterra.Ties.representative' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3979/4100] Replayed TetraStereo.TiePool
+info: TetraStereo/TiePool.lean:186:0: 'Graviterra.Ties.finite_pool' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4095/4100] Replayed TetraStereo.TieExtrema
+info: TetraStereo/TieExtrema.lean:146:0: 'Graviterra.Ties.attain_maxima' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4097/4100] Replayed TetraStereo.TiePlane
+info: TetraStereo/TiePlane.lean:112:0: 'Graviterra.Ties.plane' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4099/4100] Replayed TetraStereo.TieSwitch
+info: TetraStereo/TieSwitch.lean:149:0: 'Graviterra.Ties.Switch.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (4100 jobs).
+bounded Lean build: [16/16] TetraStereo/TieResults.lean
+ℹ [3961/4102] Replayed TetraStereo.TieRank
+info: TetraStereo/TieRank.lean:123:0: 'Graviterra.Ties.basis_words' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3963/4102] Replayed TetraStereo.TiePayment
+info: TetraStereo/TiePayment.lean:148:0: 'Graviterra.Ties.strict_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3965/4102] Replayed TetraStereo.TieLower
+info: TetraStereo/TieLower.lean:145:0: 'Graviterra.Ties.rows_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/TieLower.lean:146:0: 'Graviterra.Ties.joint_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3967/4102] Replayed TetraStereo.TieUpper
+info: TetraStereo/TieUpper.lean:163:0: 'Graviterra.Ties.gather' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3969/4102] Replayed TetraStereo.TieCounts
+info: TetraStereo/TieCounts.lean:86:0: 'Graviterra.Ties.shared_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3971/4102] Replayed TetraStereo.TiePair
+info: TetraStereo/TiePair.lean:86:0: 'Graviterra.Ties.pair_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3973/4102] Replayed TetraStereo.TieClean
+info: TetraStereo/TieClean.lean:75:0: 'Graviterra.Ties.cleanDet' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/TieClean.lean:76:0: 'Graviterra.Ties.cleanJoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3975/4102] Replayed TetraStereo.TieRational
+info: TetraStereo/TieRational.lean:113:0: 'Graviterra.Ties.rational_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3977/4102] Replayed TetraStereo.TieGeneric
+info: TetraStereo/TieGeneric.lean:148:0: 'Graviterra.Ties.representative' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3979/4102] Replayed TetraStereo.TiePool
+info: TetraStereo/TiePool.lean:186:0: 'Graviterra.Ties.finite_pool' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4095/4102] Replayed TetraStereo.TieExtrema
+info: TetraStereo/TieExtrema.lean:146:0: 'Graviterra.Ties.attain_maxima' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4097/4102] Replayed TetraStereo.TiePlane
+info: TetraStereo/TiePlane.lean:112:0: 'Graviterra.Ties.plane' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4099/4102] Replayed TetraStereo.TieSwitch
+info: TetraStereo/TieSwitch.lean:149:0: 'Graviterra.Ties.Switch.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4101/4102] Replayed TetraStereo.TieResults
+info: TetraStereo/TieResults.lean:68:0: 'Graviterra.Ties.measurement_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (4102 jobs).
+bounded Lean build: completed [16/16] modules
+
+real	0m17.265s
+user	0m10.899s
+sys	0m7.407s
+Lake version 5.0.0-src+6be762c (Lean version 4.37.1)
+2242a9c340f63af2aab8b8475030e2fcffaa3f24a46ce6851747a797e9e6b429  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/lake
+d42bdbe506509e88ecadfef183c0df6f55ddb4dd0c7a9933cb224000c0688490  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/lean
+437c52be453b0bd769f2c9f852f4a8f1668888a8e7c50b063722e534c5993dd0  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/leanchecker
+4f5226680a15811444273975284fcb78cf7f8e6af7afa6312ab41a5b945b8542  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/leanexport
+ef7244959fe53aa85dfab5ce08ae0d53c3830f24258871620c8c10957287d5de  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/con-ron
+5c34d6124b19dfd23c7d0377b520893cf8adec5c23fa0c809dde9e38eb201ffe  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/nanoda_bin
+Wed Dec 23 16:04:14 UTC 2026
+
+real	0m30.568s
+user	0m4.659s
+sys	0m0.638s
+5d0f0794e7a25b5dcea9b062105b4eff6dc716c8d2e9855b77a09e41d8fbd9a4  /mnt/nvme0n1/stereochemistry_prover/graviterra-completion-23/jobs/04-ties/report.json
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+     {"stdout": "con-ron: accepted 25134 declarations (--verified)\n",
+    "judgement": "success"},
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"}},
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  {"output": {"str": {"string": ""}}, "judgement": "success"},
+  "check_axioms": {"output": {"str": {"string": ""}}, "judgement": "success"},
+   "judgement": "success"},
+   "judgement": "success"}},
+ "judgement": "accepted"}
+PASS
+881647616
+0
+Wed Dec 23 16:04:44 UTC 2026

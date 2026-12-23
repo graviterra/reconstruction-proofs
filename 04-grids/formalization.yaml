@@ -1,0 +1,104 @@
+version: v0.4
+project:
+  name: Integer grid counts and future winning words
+  description: We count nonempty count vectors up to a budget and count vectors on a fixed layer. For the signed
+    cubes every later winning vector dominates the designated first win in every count coordinate, with
+    all offsets. The fifth row on the original 34 labels has exact range endpoints 14 and 27.
+  authors:
+  - Michael J Reale
+  responsible_maintainers:
+  - Michael J Reale
+  license: Apache-2.0
+classification:
+  arxiv:
+  - math.CO
+  msc2020:
+  - 06A15
+  - 52A01
+sources:
+- title: One more copy. How independent tests reveal hidden generators
+  authors:
+  - Michael J Reale
+  contributors:
+  - name: ChatGPT Astra (AI)
+    role: AI collaborator credited on the Graviterra research edition
+  type: paper
+  id: https://github.com/graviterra/mathematics/blob/340eb06d84a75202bb7d98f8c9bbce17e10fc7d3/preprints/reconstruction/2026-12-22/composition/article.pdf
+  location: Sections 19 and 26. Printed grid sizes, the range of the fifth coordinate, and all future
+    strict wins.
+  relationship: formalizes
+  note: Graviterra research edition of 22 December 2026. The formalization and manuscript are part of
+    the same project.
+related_formalizations:
+- id: https://github.com/graviterra/stereolib/blob/416ef296bbcfe1cd9a39bcbd6043dd874c7225f2/TetraStereo/Replication/Contact.lean
+  relationship: adapts
+  note: Includes the earlier Graviterra contact and parity development. The component sources are identified
+    in TetraStereo/Replication/Geometry.lean.
+status:
+  scope: Sections 19 and 26. Printed grid sizes, the range of the fifth coordinate, and all future strict
+    wins.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+  main_results:
+  - declaration: Graviterra.Grids.future
+    file: TetraStereo/Grids.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: &id001
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: &id002 []
+  - declaration: Graviterra.Grids.sizes
+    file: TetraStereo/Grids.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.Grids.examples
+    file: TetraStereo/Grids.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.Grids.fifth
+    file: TetraStereo/Grids.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.Grids.every_win
+    file: TetraStereo/Grids.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+automation:
+  methods:
+  - method: agent
+    models:
+    - ChatGPT Astra
+    framework: ChatGPT
+    tool_setup: Mathematical exploration, proof development, Lean formalization and manuscript preparation.
+    prompting_notes: Michael J Reale directed the reconstruction research at Graviterra.
+  - method: agent
+    models:
+    - GPT-6
+    framework: Codex
+    tool_setup: Lean port, independent statement, internal review and verification.
+    prompting_notes: Prepare the independent statement and checked proof for Palomar.
+  notes: The manuscript credits Michael J Reale, Ph.D. and ChatGPT Astra (AI). Human direction came
+    from Michael J Reale. AI agents developed the arguments, code and text.
+fidelity:
+  divergences: Counts are of count vectors, with order forgotten. The fifth coordinate has minimum 14
+    on the 34 rows. The constructed family uses five plus the number of tail coordinates. The smooth
+    project covers the four-coordinate examples.
+review:
+  status: self-assessed
+  notes: Graviterra internal review. No independent human review or registration is claimed.
+repository:
+  role: substantive-development

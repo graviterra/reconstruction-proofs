@@ -1,0 +1,125 @@
+version: v0.4
+project:
+  name: Weighted paths, optimal joint margins and integer delays
+  description: Weighted increasing paths in a vertex order give the optimal simultaneous margin under
+    pairwise exclusions. This project also treats delay formulas for two graph classes, the integer
+    target, equivalent global bounds and the exact trade test.
+  authors:
+  - Michael J Reale
+  responsible_maintainers:
+  - Michael J Reale
+  license: Apache-2.0
+classification:
+  arxiv:
+  - math.CO
+  - math.OC
+  msc2020:
+  - 05C20
+  - 05C38
+  - 90C05
+sources:
+- title: Weighted paths, joint margins and integer delay
+  authors:
+  - Michael J Reale
+  contributors:
+  - name: ChatGPT Astra (AI)
+    role: AI collaborator credited on the Graviterra research edition
+  type: paper
+  id: https://github.com/graviterra/mathematics/blob/340eb06d84a75202bb7d98f8c9bbce17e10fc7d3/preprints/reconstruction/2026-12-22/delay/article.pdf
+  location: Weighted path optimum, integer target, odd cycles, one heavier edge, gap equivalences, the
+    unrestricted trade test and five-cycle calculation
+  relationship: formalizes
+  note: Graviterra research edition of 22 December 2026. The formalization and manuscript are part of
+    the same project.
+related_formalizations:
+- id: https://github.com/graviterra/stereolib/blob/416ef296bbcfe1cd9a39bcbd6043dd874c7225f2/TetraStereo/Replication/GraphExtrema.lean
+  relationship: adapts
+  note: Reorganizes the GraphMargin dependency chain and the GraphExtrema target bound in one module.
+    It expresses probability vectors by nonnegativity and a sum of one.
+status:
+  scope: Weighted path optimum, integer target, odd cycles, one heavier edge, gap equivalences, the
+    unrestricted trade test and five-cycle calculation
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+  main_results:
+  - declaration: Graviterra.Delay.graph_margin
+    file: TetraStereo/Proof.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: &id001
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: &id002 []
+  - declaration: Replication.GraphMargin.odd_cycle_delay
+    file: TetraStereo/Replication/Bounds.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Replication.GraphMargin.heavy_edge_delay
+    file: TetraStereo/Replication/Bounds.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Replication.GraphMargin.order_iff_priced
+    file: TetraStereo/Replication/Bounds.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Replication.GraphMargin.order_iff_bounded
+    file: TetraStereo/Replication/Bounds.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Replication.GraphMargin.gap_dichotomy
+    file: TetraStereo/Replication/Bounds.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Replication.GraphMargin.DelayCover.unrestricted_iff
+    file: TetraStereo/Replication/Bounds.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.Delay.pentagon
+    file: TetraStereo/Proof.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+automation:
+  methods:
+  - method: agent
+    models:
+    - ChatGPT Astra
+    framework: ChatGPT
+    tool_setup: Mathematical exploration, proof development, Lean formalization and manuscript preparation.
+    prompting_notes: Michael J Reale directed the reconstruction research at Graviterra.
+  - method: agent
+    models:
+    - GPT-6
+    framework: Codex
+    tool_setup: Lean port, independent statement, internal review and verification.
+    prompting_notes: Prepare the independent statement and checked proof for Palomar.
+  notes: The manuscript credits Michael J Reale, Ph.D. and ChatGPT Astra (AI). Human direction came
+    from Michael J Reale. AI agents developed the arguments, code and text.
+fidelity:
+  divergences: The equivalences and dichotomy do not decide the unrestricted order inequality on arbitrary
+    graphs. A companion project handles stars, cuts and the failure of integral splits. This comparison
+    does not certify the forest existence proof.
+review:
+  status: self-assessed
+  notes: Local comparison on the supplied targets. The manuscript has additional arguments. No external
+    review or registration is claimed.
+repository:
+  role: substantive-development

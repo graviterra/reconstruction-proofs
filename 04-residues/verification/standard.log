@@ -1,0 +1,46 @@
+Running as unit: run-p2285822-i2297240.scope; invocation ID: a2b0ab15843d4ebdbcd33d1649cc0d97
+7516192768
+0
+Wed Dec 23 16:50:36 UTC 2026
+bounded Lean build: exact topological plan contains 3 modules
+bounded Lean build: dependency selection contains 3 modules
+bounded Lean build: [1/3] TetraStereo/Start.lean
+Build completed successfully (372 jobs).
+bounded Lean build: [2/3] TetraStereo/Classes.lean
+Build completed successfully (1212 jobs).
+bounded Lean build: [3/3] TetraStereo/Layers.lean
+Build completed successfully (1214 jobs).
+bounded Lean build: completed [3/3] modules
+
+real	0m4.083s
+user	0m2.402s
+sys	0m1.749s
+Lake version 5.0.0-src+6be762c (Lean version 4.37.1)
+2242a9c340f63af2aab8b8475030e2fcffaa3f24a46ce6851747a797e9e6b429  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/lake
+d42bdbe506509e88ecadfef183c0df6f55ddb4dd0c7a9933cb224000c0688490  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/lean
+437c52be453b0bd769f2c9f852f4a8f1668888a8e7c50b063722e534c5993dd0  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/leanchecker
+4f5226680a15811444273975284fcb78cf7f8e6af7afa6312ab41a5b945b8542  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/leanexport
+ef7244959fe53aa85dfab5ce08ae0d53c3830f24258871620c8c10957287d5de  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/con-ron
+5c34d6124b19dfd23c7d0377b520893cf8adec5c23fa0c809dde9e38eb201ffe  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/nanoda_bin
+Wed Dec 23 16:50:40 UTC 2026
+
+real	0m18.790s
+user	0m0.221s
+sys	0m0.086s
+ac97a6d2cb7a26716f1dc0619b7b72ae9d3c325add8670b66123ca0b642abf74  /mnt/nvme0n1/stereochemistry_prover/graviterra-release-23/jobs/04-residues/report.json
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+     {"stdout": "con-ron: accepted 1774 declarations (--verified)\n",
+    "judgement": "success"},
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"}},
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  {"output": {"str": {"string": ""}}, "judgement": "success"},
+  "check_axioms": {"output": {"str": {"string": ""}}, "judgement": "success"},
+   "judgement": "success"},
+   "judgement": "success"}},
+ "judgement": "accepted"}
+PASS
+1241530368
+0
+Wed Dec 23 16:50:59 UTC 2026

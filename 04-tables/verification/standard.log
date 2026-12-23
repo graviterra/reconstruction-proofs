@@ -1,0 +1,64 @@
+Running as unit: run-p2007500-i1993067.scope; invocation ID: c1c4771b92ce4fc4a4574c470fc2d3a6
+9663676416
+0
+Wed Dec 23 16:01:48 UTC 2026
+bounded Lean build: exact topological plan contains 2 modules
+bounded Lean build: dependency selection contains 2 modules
+bounded Lean build: [1/2] TetraStereo/Tables.lean
+Build completed successfully (1590 jobs).
+bounded Lean build: [2/2] TetraStereo/Examples.lean
+ℹ [1591/1592] Replayed TetraStereo.Examples
+info: TetraStereo/Examples.lean:118:0: 'Graviterra.Tables.fourteen_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Examples.lean:203:0: 'Graviterra.Tables.thirteen_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Examples.lean:473:0: 'Graviterra.Tables.fiftyEight_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Examples.lean:746:0: 'Graviterra.Tables.fiftyNine_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Examples.lean:1112:0: 'Graviterra.Tables.sixtyTwo_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Examples.lean:1510:0: 'Graviterra.Tables.rankFour_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Examples.lean:1771:0: 'Graviterra.Tables.fiftyThree_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Examples.lean:1982:0: 'Graviterra.Tables.earlier_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Examples.lean:2229:0: 'Graviterra.Tables.fortyThree_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Examples.lean:2280:0: 'Graviterra.Tables.budget1_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Examples.lean:2347:0: 'Graviterra.Tables.budget2_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Examples.lean:2433:0: 'Graviterra.Tables.budget3_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Examples.lean:2508:0: 'Graviterra.Tables.budget4_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Examples.lean:2592:0: 'Graviterra.Tables.budget5_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Examples.lean:2670:0: 'Graviterra.Tables.budget6_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Examples.lean:2752:0: 'Graviterra.Tables.budget8_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Examples.lean:2831:0: 'Graviterra.Tables.budget9_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Examples.lean:2904:0: 'Graviterra.Tables.budget10_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Examples.lean:2983:0: 'Graviterra.Tables.budget11_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1592 jobs).
+bounded Lean build: completed [2/2] modules
+
+real	0m2.756s
+user	0m1.881s
+sys	0m0.825s
+Lake version 5.0.0-src+6be762c (Lean version 4.37.1)
+2242a9c340f63af2aab8b8475030e2fcffaa3f24a46ce6851747a797e9e6b429  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/lake
+d42bdbe506509e88ecadfef183c0df6f55ddb4dd0c7a9933cb224000c0688490  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/lean
+437c52be453b0bd769f2c9f852f4a8f1668888a8e7c50b063722e534c5993dd0  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/leanchecker
+4f5226680a15811444273975284fcb78cf7f8e6af7afa6312ab41a5b945b8542  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/leanexport
+ef7244959fe53aa85dfab5ce08ae0d53c3830f24258871620c8c10957287d5de  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/con-ron
+5c34d6124b19dfd23c7d0377b520893cf8adec5c23fa0c809dde9e38eb201ffe  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/nanoda_bin
+Wed Dec 23 16:01:51 UTC 2026
+
+real	0m11.687s
+user	0m0.239s
+sys	0m0.061s
+1da85c6cfe6e4d49c898c9e0bd7cf851912bd62e2bee9764c794d67b2320f84c  /mnt/nvme0n1/stereochemistry_prover/graviterra-completion-23/jobs/04-tables/report.json
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+     {"stdout": "con-ron: accepted 2110 declarations (--verified)\n",
+    "judgement": "success"},
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"}},
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  {"output": {"str": {"string": ""}}, "judgement": "success"},
+  "check_axioms": {"output": {"str": {"string": ""}}, "judgement": "success"},
+   "judgement": "success"},
+   "judgement": "success"}},
+ "judgement": "accepted"}
+PASS
+928620544
+0
+Wed Dec 23 16:02:03 UTC 2026

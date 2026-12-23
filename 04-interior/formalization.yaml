@@ -1,0 +1,260 @@
+version: v0.4
+project:
+  name: Interior and real polar width of the first-win body
+  description: Parity descent and separation place the top in the ambient interior of
+    the contact cone. The centrally symmetric projected body is compact and has the
+    origin as its only interior lattice point. The normalized dual evaluates to a closed
+    interval on every real vector. Its length characterizes projection membership.
+  authors:
+  - Michael J Reale
+  responsible_maintainers:
+  - Michael J Reale
+  license: Apache-2.0
+classification:
+  arxiv:
+  - math.MG
+  - math.CO
+  msc2020:
+  - 11H06
+  - 52B20
+sources:
+- title: One more copy. How independent tests reveal hidden generators
+  authors:
+  - Michael J Reale
+  contributors:
+  - name: ChatGPT Astra (AI)
+    role: AI collaborator credited on the Graviterra research edition
+  type: paper
+  id: https://github.com/graviterra/mathematics/blob/340eb06d84a75202bb7d98f8c9bbce17e10fc7d3/preprints/reconstruction/2026-12-22/composition/article.pdf
+  location: The geometric configuration in Section 23.
+  relationship: background
+  note: Graviterra research edition of 22 December 2026. The formalization and manuscript are part
+    of the same project.
+- title: Quotient geometry of the first win
+  authors:
+  - Michael J Reale
+  contributors:
+  - name: ChatGPT Astra (AI)
+    role: AI collaborator credited on the Graviterra research edition
+  type: paper
+  id: https://github.com/graviterra/mathematics/blob/340eb06d84a75202bb7d98f8c9bbce17e10fc7d3/preprints/reconstruction/2026-12-22/research/replication-reconstruction/QUOTIENT-FOUR.md
+  location: A centrally symmetric body. The real polar width characterization.
+  relationship: formalizes
+  note: Graviterra supplement. The determinant obstruction is in a companion formalization.
+related_formalizations:
+- id: Graviterra.FirstWin.parity_descent
+  relationship: builds-on
+  note: Includes the parity descent, contact, measure and integral width modules of 04-quotient.
+- id: https://github.com/leanprover-community/mathlib4/blob/v4.37.1/Mathlib/Analysis/LocallyConvex/Separation.lean
+  relationship: builds-on
+  note: Uses finite-dimensional geometric separation for the interior and polar tests.
+- id: https://github.com/leanprover-community/mathlib4/blob/v4.37.1/Mathlib/Analysis/Normed/Module/Dual.lean
+  relationship: builds-on
+  note: Bounds the continuous dual slice using a neighborhood of the origin.
+status:
+  scope: Paper 4, Appendix B. The contact cone, normalized quotient body and real polar intervals.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+  main_results:
+  - declaration: Graviterra.FirstWin.support_order
+    file: TetraStereo/DualInterior.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.FirstWin.contacts_many
+    file: TetraStereo/DualInterior.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.FirstWin.dual_digits
+    file: TetraStereo/DualInterior.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.FirstWin.lattice_vanish
+    file: TetraStereo/DualInterior.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.FirstWin.dual_positive
+    file: TetraStereo/DualInterior.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.FirstWin.span_contacts
+    file: TetraStereo/ConeInterior.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.FirstWin.cone_interior
+    file: TetraStereo/ConeInterior.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.FirstWin.cone_interior_of_span
+    file: TetraStereo/ConeInterior.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.FirstWin.grid_contacts
+    file: TetraStereo/GridSpan.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.FirstWin.interior_body_subset_slab
+    file: TetraStereo/BodyInterior.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.FirstWin.body_boundary
+    file: TetraStereo/BodyInterior.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.FirstWin.compact_lifts
+    file: TetraStereo/BodyCompact.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.FirstWin.first_win_body
+    file: TetraStereo/FirstBody.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.FirstWin.polar_test
+    file: TetraStereo/RealWidth.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.FirstWin.real_width
+    file: TetraStereo/RealWidth.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.FirstWin.polar_compact
+    file: TetraStereo/PolarRange.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.FirstWin.polar_interval
+    file: TetraStereo/PolarRange.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.FirstWin.polar_by_contacts
+    file: TetraStereo/PolarRange.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.FirstWin.width_interval
+    file: TetraStereo/PolarRange.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+automation:
+  methods:
+  - method: agent
+    models:
+    - ChatGPT Astra
+    framework: ChatGPT
+    tool_setup: Mathematical exploration, proof development, Lean formalization and manuscript preparation.
+    prompting_notes: Michael J Reale directed the reconstruction research at Graviterra.
+  - method: agent
+    models:
+    - GPT-6
+    framework: Codex
+    tool_setup: Lean port, independent statement, internal review and verification.
+    prompting_notes: Prepare the independent statement and checked proof for Palomar.
+  notes: The manuscript credits Michael J Reale, Ph.D. and ChatGPT Astra (AI). Human direction came
+    from Michael J Reale. AI agents developed the arguments, code and text.
+fidelity:
+  divergences: The two combined results use a positive-dimensional quotient in normalized
+    lattice coordinates. Full span, contact nontriviality and surjectivity of the projection
+    follow from the geometric and projected lattice assumptions. Separate intermediate
+    results record which claims need only weaker assumptions.
+review:
+  status: self-assessed
+  notes: Local comparison on the supplied targets. The manuscript has additional arguments. No external
+    review or registration is claimed.
+repository:
+  role: substantive-development

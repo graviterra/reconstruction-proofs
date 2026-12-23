@@ -1,0 +1,299 @@
+version: v0.4
+project:
+  name: Uniform asymptotics of minimal finite premises
+  description: This Graviterra development proves that both finite premise extrema approach the affordable
+    parity count uniformly over all positive integer budgets. It includes the finite geometric characterization,
+    the immediate exit theorem, a translated cube and an explicit fair-block selection bound.
+  authors:
+  - Michael J Reale
+  responsible_maintainers:
+  - Michael J Reale
+  license: Apache-2.0
+classification:
+  arxiv:
+  - math.CO
+  msc2020:
+  - 06A15
+  - 52A01
+sources:
+- title: One more copy. How independent tests reveal hidden generators
+  authors:
+  - Michael J Reale
+  contributors:
+  - name: ChatGPT Astra (AI)
+    role: AI collaborator credited on the Graviterra research edition
+  type: paper
+  id: https://github.com/graviterra/mathematics/blob/340eb06d84a75202bb7d98f8c9bbce17e10fc7d3/preprints/reconstruction/2026-12-22/composition/article.pdf
+  location: Paper 4, Sections 10–15. Uniform size theorem, characterization by empty configurations, finite
+    bounds and constructions, exact budgets one and two, the exponential deficit bound, fixed and subcritical
+    regimes, and the central Gaussian profile. The comparison has 25 targets.
+  relationship: formalizes
+  note: Graviterra research edition of 22 December 2026. The formalization and manuscript are part of
+    the same project.
+status:
+  scope: Paper 4, Sections 10–15. Uniform size theorem, characterization by empty configurations, finite
+    bounds and constructions, exact budgets one and two, the exponential deficit bound, fixed and subcritical
+    regimes, and the central Gaussian profile. The comparison has 25 targets.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+  main_results:
+  - declaration: Graviterra.Uniform.budget
+    file: TetraStereo/Uniform.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.Uniform.basic
+    file: TetraStereo/Uniform.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.Uniform.le_H
+    file: TetraStereo/Uniform.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.Uniform.le_J
+    file: TetraStereo/Uniform.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.Uniform.upper
+    file: TetraStereo/Uniform.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.Uniform.certify
+    file: TetraStereo/Uniform.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.Uniform.early
+    file: TetraStereo/Uniform.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.Uniform.separate
+    file: TetraStereo/Uniform.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.Uniform.hullBound
+    file: TetraStereo/Uniform.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.Uniform.thin_of_premise
+    file: TetraStereo/Uniform.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.Uniform.characterization
+    file: TetraStereo/Uniform.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.Uniform.cube
+    file: TetraStereo/Cube.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.Uniform.commonMixed
+    file: TetraStereo/Band.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.Uniform.common
+    file: TetraStereo/Band.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.Uniform.blocks
+    file: TetraStereo/Band.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.Uniform.top
+    file: TetraStereo/Band.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.Uniform.one
+    file: TetraStereo/Band.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.Uniform.two_lower
+    file: TetraStereo/Band.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.Uniform.two
+    file: TetraStereo/Band.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.Uniform.random_band
+    file: TetraStereo/Random.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.Uniform.uniform
+    file: TetraStereo/Limit.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.Uniform.exponential
+    file: TetraStereo/Limit.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.Uniform.transition
+    file: TetraStereo/Profile.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.Uniform.below_half
+    file: TetraStereo/Profile.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.Uniform.fixed
+    file: TetraStereo/Profile.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+automation:
+  methods:
+  - method: agent
+    models:
+    - ChatGPT Astra
+    framework: ChatGPT
+    tool_setup: Mathematical exploration, proof development, Lean formalization and manuscript preparation.
+    prompting_notes: Michael J Reale directed the reconstruction research at Graviterra.
+  - method: agent
+    models:
+    - GPT-6
+    framework: Codex
+    tool_setup: Lean port, independent statement, internal review and verification.
+    prompting_notes: Prepare the independent statement and checked proof for Palomar.
+  notes: The manuscript credits Michael J Reale, Ph.D. and ChatGPT Astra (AI). Human direction came from
+    Michael J Reale. AI agents developed the arguments, code and text.
+fidelity:
+  divergences: H and J are suprema over arbitrary finite probe types of the stated cardinality. Scores
+    are real gain rows. Conic combinations in count coordinates encode convex combinations after normalization.
+    The immediate exit construction uses a separate cut for each old word. The cube proof bounds total
+    conic mass by one before using the unit coordinates. The proof of uniformity uses independent fair
+    blocks at each fixed target error. A window of comparable binomial layers avoids the need for a central
+    limit theorem. The normal profile is a separate consequence of the uniform bound and the characteristic
+    function limit for centered binomials. The fixed and subcritical regimes use an exact telescoping
+    identity. The companion package on natural scores covers finite perturbations and permanent domination.
+review:
+  status: self-assessed
+  notes: Local Comparator checked the exported statements and axiom dependencies. Lean, NanoDa and con-ron
+    accepted the solution. No independent human peer review or registry approval is asserted.
+repository:
+  role: substantive-development

@@ -1,0 +1,23 @@
+# Operational prediction and exact uncertainty within one Gaussian orbit
+
+**Michael J Reale, Ph.D. and ChatGPT Astra (AI)** · Graviterra · 22 December 2026
+
+**Local verification package. Publication and registration remain on hold.**
+
+For arithmetic marks preserving the observed relations, a unique measure gives optimal prediction gains at all real lengths above one and finite widths. Its lower support determines a rate defined by the infimum over observed quotient tests. Gain at length two fixes the distance from the graph to the nearest observed relation. With integer gains equal to max(5m/6 − 2, 0), the possible rates for bijective marks form the closed interval [5/12, 1/2]. For bijective arithmetic marks that preserve the observations and have these same integer gains, we determine the full range of real readings globally and within a single orbit. A one-parameter family realizes every rate, and one reading at 12/5 recovers the parameter.
+
+[Independent statement](Challenge.lean) · [Proof](TetraStereo/Gaussian/Extended.lean) · [Metadata](formalization.yaml) · [Comparison](verification/README.md) · [Original paper](https://github.com/graviterra/mathematics/blob/340eb06d84a75202bb7d98f8c9bbce17e10fc7d3/preprints/reconstruction/2026-12-22/prediction/article.pdf)
+
+## Verification boundary
+
+This independent statement makes the operational infimum, onset, distance from the graph to the nearest observed relation, visibility and orbit tests explicit. It quantifies over an observation family containing every displayed score cut and consisting of arithmetic relations. The proof supplies the rank-closed catalogue and frame-selector family. The comparison alone does not characterize this family or certify every closure argument. The general manuscript begins with arbitrary complete ranked systems. The Lean proofs specialize to Hat.System with the stated observation, linearity, closure and admissibility hypotheses. The extension to every abstract complete ranked system is outside these statements.
+
+[Paper claim map](CLAIMS.md) · [Kernel replay](verification/README.md)
+
+The independent statement `Graviterra.Reconstruction.OperationalData.gaussian_extended` contains a single exercise hole. The separately built solution has no such hole. Local Comparator matched the statements, checked the axiom list and accepted the proof with Lean, NanoDa and con-ron. See the [report](verification/report.json) and the [source hashes](verification/source.sha256).
+
+The definition `operational` ranges over the observed domain and zero relations of every finite-width quotient test. In Part15 the same infimum is called `ScalarIteration.rate`. In Part21, `Seven.marked` identifies it through the lower support of the unique law. In Part35, `Seven.one_orbit` supplies the family and the exact range theorems used in this comparison. The general finite-width readout optimization and the analytic sharp-band comparison have separate entry points in the claim map.
+
+The [port inventory](verification/modules.csv) maps 322 original modules to named sections of 32 dependency modules. The older evidence column describes the source archive at the time of the manuscript. The current package targets Lean 4.37.1. Support files outside the selected theorem’s dependency cone do not automatically enter the three-kernel comparison.
+
+The build package name `GraviterraExchange` is shared by the three standalone Gaussian projects. Use separate project directories and import the solution in a different Lean process from its challenge.

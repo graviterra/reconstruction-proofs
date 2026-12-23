@@ -1,0 +1,55 @@
+{"version": "0.1.0",
+ "sandboxed": true,
+ "report":
+ {"resolve_dependencies":
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  "kernel_reports":
+  {"nanoda":
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+   "con-ron":
+   {"output":
+    {"proc":
+     {"stdout": "con-ron: accepted 7233 declarations (--verified)\n",
+      "stderr":
+      "con-ron: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul\n"}},
+    "judgement": "success"},
+   "Lean default":
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"}},
+  "export_solution":
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  "export_challenge":
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  "config":
+  {"theorem_names":
+   ["Graviterra.Panel.replace_empty",
+    "Graviterra.Panel.transfer",
+    "Graviterra.Panel.ordinary_panels",
+    "Graviterra.Panel.forcing_panels",
+    "Graviterra.Panel.spare_panels"],
+   "solution_module": "Solution",
+   "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"],
+   "external_kernels":
+   {"nanoda":
+    ["/mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/nanoda_bin"],
+    "con-ron":
+    ["/mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/con-ron"]},
+   "definition_names": [],
+   "challenge_module": "Challenge"},
+  "compare_statements":
+  {"output": {"str": {"string": ""}}, "judgement": "success"},
+  "check_axioms": {"output": {"str": {"string": ""}}, "judgement": "success"},
+  "build_solution":
+  {"output":
+   {"proc":
+    {"stdout":
+     "ℹ [3800/3804] Replayed TetraStereo.Proof\ninfo: TetraStereo/Proof.lean:142:0: 'Graviterra.Panel.ordinary_panels' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Proof.lean:143:0: 'Graviterra.Panel.forcing_panels' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Proof.lean:144:0: 'Graviterra.Panel.spare_panels' depends on axioms: [propext, Classical.choice, Quot.sound]\nBuild completed successfully (3804 jobs).\n",
+     "stderr": ""}},
+   "judgement": "success"},
+  "build_challenge":
+  {"output":
+   {"proc":
+    {"stdout":
+     "⚠ [3799/3801] Replayed Challenge\nwarning: Challenge.lean:62:8: declaration uses `sorry`\nwarning: Challenge.lean:67:8: declaration uses `sorry`\nwarning: Challenge.lean:75:8: declaration uses `sorry`\nwarning: Challenge.lean:80:8: declaration uses `sorry`\nwarning: Challenge.lean:85:8: declaration uses `sorry`\nBuild completed successfully (3801 jobs).\n",
+     "stderr": ""}},
+   "judgement": "success"}},
+ "judgement": "accepted"}

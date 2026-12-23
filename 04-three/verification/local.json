@@ -1,0 +1,30 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Graviterra.Circuit.covariance",
+    "Graviterra.Frontier.contact_empty",
+    "Graviterra.Frontier.sector_circuit",
+    "Graviterra.Frontier.six_placed",
+    "Graviterra.Frontier.sectors",
+    "Graviterra.Frontier.contact_law",
+    "Graviterra.Frontier.no_six",
+    "Graviterra.Frontier.direct_bound",
+    "Graviterra.Frontier.three_exact",
+    "Graviterra.Frontier.three_constant"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "external_kernels": {
+    "nanoda": [
+      "/mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/nanoda_bin"
+    ],
+    "con-ron": [
+      "/mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/con-ron"
+    ]
+  }
+}

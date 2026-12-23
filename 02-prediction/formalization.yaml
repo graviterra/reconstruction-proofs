@@ -1,0 +1,89 @@
+version: v0.4
+project:
+  name: Operational prediction and exact uncertainty within one Gaussian orbit
+  description: For arithmetic marks preserving the observed relations, a unique measure gives optimal
+    prediction gains at all real lengths above one and finite widths. Its lower support determines a
+    rate defined by the infimum over observed quotient tests. Gain at length two fixes the distance
+    from the graph to the nearest observed relation. With integer gains equal to max(5m/6 − 2, 0), the
+    possible rates for bijective marks form the closed interval [5/12, 1/2]. For bijective arithmetic
+    marks that preserve the observations and have these same integer gains, we determine the full range
+    of real readings globally and within a single orbit. A one-parameter family realizes every rate,
+    and one reading at 12/5 recovers the parameter.
+  authors:
+  - Michael J Reale
+  responsible_maintainers:
+  - Michael J Reale
+  license: Apache-2.0
+classification:
+  arxiv:
+  - math.RA
+  msc2020:
+  - 15A03
+  - 26A51
+sources:
+- title: Prediction and fractional degree in Gaussian rank geometry
+  authors:
+  - Michael J Reale
+  contributors:
+  - name: ChatGPT Astra (AI)
+    role: AI collaborator credited on the Graviterra research edition
+  type: paper
+  id: https://github.com/graviterra/mathematics/blob/340eb06d84a75202bb7d98f8c9bbce17e10fc7d3/preprints/reconstruction/2026-12-22/prediction/article.pdf
+  location: Sections 2–11, Gaussian degree law and the full-space one-orbit construction
+  relationship: formalizes
+  note: Graviterra research edition of 22 December 2026. The formalization and manuscript are part of
+    the same project.
+related_formalizations:
+- id: https://github.com/graviterra/mathematics/blob/340eb06d84a75202bb7d98f8c9bbce17e10fc7d3/preprints/reconstruction/2026-12-22/research/gaussian-intrinsic/formal/TetraStereo/Gaussian/ProbabilityMaskOneOrbit.lean
+  relationship: adapts
+  note: Graviterra ports the named Gaussian module and its dependencies to Lean 4.37.1. The challenge
+    states the concrete model directly.
+status:
+  scope: Sections 2–11, Gaussian degree law and the full-space one-orbit construction
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+  main_results:
+  - declaration: Graviterra.Reconstruction.OperationalData.gaussian_extended
+    file: TetraStereo/Gaussian/Extended.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+automation:
+  methods:
+  - method: agent
+    models:
+    - ChatGPT Astra
+    framework: ChatGPT
+    tool_setup: Mathematical exploration, proof development, Lean formalization and manuscript preparation.
+    prompting_notes: Michael J Reale directed the reconstruction research at Graviterra.
+  - method: agent
+    models:
+    - GPT-6
+    framework: Codex
+    tool_setup: Lean port, independent statement, internal review and verification.
+    prompting_notes: Prepare the independent statement and checked proof for Palomar.
+  notes: The manuscript credits Michael J Reale, Ph.D. and ChatGPT Astra (AI). Human direction came
+    from Michael J Reale. AI agents developed the arguments, code and text.
+fidelity:
+  divergences: This independent statement makes the operational infimum, onset, distance from the graph
+    to the nearest observed relation, visibility and orbit tests explicit. It quantifies over an observation
+    family containing every displayed score cut and consisting of arithmetic relations. The proof supplies
+    the rank-closed catalogue and frame-selector family. The comparison alone does not characterize
+    this family or certify every closure argument. The general manuscript begins with arbitrary complete
+    ranked systems. The Lean proofs specialize to Hat.System with the stated observation, linearity,
+    closure and admissibility hypotheses. The extension to every abstract complete ranked system is
+    outside these statements.
+review:
+  status: self-assessed
+  notes: Codex checked the statement, source dependencies, axiom reports and local comparison. These
+    checks do not constitute human peer review or registry approval.
+repository:
+  role: substantive-development

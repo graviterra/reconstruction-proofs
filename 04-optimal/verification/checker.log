@@ -1,0 +1,48 @@
+Running as unit: run-p1697818-i1681806.scope; invocation ID: daa8c80463c44b10adf211e50237d2ff
+8589934592
+0
+Wed Dec 23 15:46:52 UTC 2026
+replaying TetraStereo.Panels
+REPLAYED TetraStereo.Panels
+replaying TetraStereo.Cyclic
+REPLAYED TetraStereo.Cyclic
+replaying TetraStereo.Capacity
+REPLAYED TetraStereo.Capacity
+replaying TetraStereo.TieRank
+REPLAYED TetraStereo.TieRank
+replaying TetraStereo.TiePayment
+REPLAYED TetraStereo.TiePayment
+replaying TetraStereo.TieLower
+REPLAYED TetraStereo.TieLower
+replaying TetraStereo.TieUpper
+REPLAYED TetraStereo.TieUpper
+replaying TetraStereo.TieCounts
+REPLAYED TetraStereo.TieCounts
+replaying TetraStereo.Vertices
+REPLAYED TetraStereo.Vertices
+replaying TetraStereo.Active
+REPLAYED TetraStereo.Active
+replaying TetraStereo.Sign
+REPLAYED TetraStereo.Sign
+replaying TetraStereo.Moment
+REPLAYED TetraStereo.Moment
+replaying TetraStereo.Roots
+REPLAYED TetraStereo.Roots
+replaying TetraStereo.Actual
+REPLAYED TetraStereo.Actual
+replaying TetraStereo.Anti
+REPLAYED TetraStereo.Anti
+replaying TetraStereo.Signs
+REPLAYED TetraStereo.Signs
+replaying TetraStereo.TriangleRank
+REPLAYED TetraStereo.TriangleRank
+replaying TetraStereo.Partition
+REPLAYED TetraStereo.Partition
+replaying TetraStereo.Optimal
+REPLAYED TetraStereo.Optimal
+replaying Solution
+REPLAYED Solution
+PASS
+732426240
+0
+Wed Dec 23 15:47:09 UTC 2026

@@ -1,0 +1,2 @@
+Graviterra.Simple.slot_tally
+Graviterra.Smooth.box_tally

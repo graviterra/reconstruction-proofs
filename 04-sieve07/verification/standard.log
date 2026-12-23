@@ -1,0 +1,82 @@
+Running as unit: run-p2318183-i2323996.scope; invocation ID: fbe8caaf5ae24dd7845ed6035524286f
+8589934592
+0
+Wed Dec 23 16:54:19 UTC 2026
+bounded Lean build: exact topological plan contains 14 modules
+bounded Lean build: dependency selection contains 14 modules
+bounded Lean build: [1/14] TetraStereo/Sieve.lean
+✔ [371/372] Built TetraStereo.Sieve (583ms)
+Build completed successfully (372 jobs).
+bounded Lean build: [2/14] TetraStereo/Case106.lean
+✔ [373/374] Built TetraStereo.Case106 (5.0s)
+Build completed successfully (374 jobs).
+bounded Lean build: [3/14] TetraStereo/Case116.lean
+✔ [373/374] Built TetraStereo.Case116 (4.9s)
+Build completed successfully (374 jobs).
+bounded Lean build: [4/14] TetraStereo/Case17.lean
+✔ [373/374] Built TetraStereo.Case17 (7.0s)
+Build completed successfully (374 jobs).
+bounded Lean build: [5/14] TetraStereo/Case20.lean
+✔ [373/374] Built TetraStereo.Case20 (2.8s)
+Build completed successfully (374 jobs).
+bounded Lean build: [6/14] TetraStereo/Case27.lean
+✔ [373/374] Built TetraStereo.Case27 (2.6s)
+Build completed successfully (374 jobs).
+bounded Lean build: [7/14] TetraStereo/Case4.lean
+✔ [373/374] Built TetraStereo.Case4 (6.1s)
+Build completed successfully (374 jobs).
+bounded Lean build: [8/14] TetraStereo/Case40.lean
+✔ [373/374] Built TetraStereo.Case40 (6.8s)
+Build completed successfully (374 jobs).
+bounded Lean build: [9/14] TetraStereo/Case44.lean
+✔ [373/374] Built TetraStereo.Case44 (10s)
+Build completed successfully (374 jobs).
+bounded Lean build: [10/14] TetraStereo/Case48.lean
+✔ [373/374] Built TetraStereo.Case48 (2.5s)
+Build completed successfully (374 jobs).
+bounded Lean build: [11/14] TetraStereo/Case58.lean
+✔ [373/374] Built TetraStereo.Case58 (3.2s)
+Build completed successfully (374 jobs).
+bounded Lean build: [12/14] TetraStereo/Case81.lean
+✔ [373/374] Built TetraStereo.Case81 (10s)
+Build completed successfully (374 jobs).
+bounded Lean build: [13/14] TetraStereo/Case98.lean
+✔ [373/374] Built TetraStereo.Case98 (1.0s)
+Build completed successfully (374 jobs).
+bounded Lean build: [14/14] TetraStereo/All7.lean
+✔ [397/398] Built TetraStereo.All7 (209ms)
+Build completed successfully (398 jobs).
+bounded Lean build: completed [14/14] modules
+
+real	1m15.222s
+user	1m5.627s
+sys	0m10.067s
+Lake version 5.0.0-src+6be762c (Lean version 4.37.1)
+2242a9c340f63af2aab8b8475030e2fcffaa3f24a46ce6851747a797e9e6b429  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/lake
+d42bdbe506509e88ecadfef183c0df6f55ddb4dd0c7a9933cb224000c0688490  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/lean
+437c52be453b0bd769f2c9f852f4a8f1668888a8e7c50b063722e534c5993dd0  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/leanchecker
+4f5226680a15811444273975284fcb78cf7f8e6af7afa6312ab41a5b945b8542  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/leanexport
+ef7244959fe53aa85dfab5ce08ae0d53c3830f24258871620c8c10957287d5de  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/con-ron
+5c34d6124b19dfd23c7d0377b520893cf8adec5c23fa0c809dde9e38eb201ffe  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/nanoda_bin
+Wed Dec 23 16:55:35 UTC 2026
+
+real	1m52.701s
+user	0m0.331s
+sys	0m0.062s
+99e09f1884a6702abe15eb7ec8d37078444e653282f33cb9d3b312b31c2c312f  /mnt/nvme0n1/stereochemistry_prover/graviterra-release-23/jobs/04-sieve07/report.json
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+     {"stdout": "con-ron: accepted 935 declarations (--verified)\n",
+    "judgement": "success"},
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"}},
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  {"output": {"str": {"string": ""}}, "judgement": "success"},
+  "check_axioms": {"output": {"str": {"string": ""}}, "judgement": "success"},
+   "judgement": "success"},
+   "judgement": "success"}},
+ "judgement": "accepted"}
+PASS
+4772687872
+0
+Wed Dec 23 16:57:28 UTC 2026

@@ -1,0 +1,18 @@
+Running as unit: run-p1847432-i1805707.scope; invocation ID: c477c0025d0e41b28f5f346b1a47c783
+8589934592
+0
+Wed Dec 23 15:51:31 UTC 2026
+replaying TetraStereo.Uniform
+REPLAYED TetraStereo.Uniform
+replaying TetraStereo.SmoothFrame
+REPLAYED TetraStereo.SmoothFrame
+replaying TetraStereo.Replication.Geometry
+REPLAYED TetraStereo.Replication.Geometry
+replaying TetraStereo.Onset
+REPLAYED TetraStereo.Onset
+replaying Solution
+REPLAYED Solution
+PASS
+509595648
+0
+Wed Dec 23 15:51:38 UTC 2026

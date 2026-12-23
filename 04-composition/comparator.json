@@ -1,0 +1,30 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Replication.antiExchange_iff_leastBases",
+    "Replication.independent_iff_antiExchange",
+    "Graviterra.Panels.forced_iff",
+    "Graviterra.Panels.positive_certificate",
+    "Graviterra.Panels.doubled",
+    "Graviterra.Panels.rank_budget",
+    "Graviterra.Panels.fourteen_rivals",
+    "Graviterra.Capacity.capacity",
+    "Graviterra.Capacity.no_ties_lower",
+    "Graviterra.Capacity.spare_iff",
+    "Graviterra.Capacity.spare_root_two",
+    "Graviterra.Capacity.tangent",
+    "Graviterra.Capacity.needed",
+    "Graviterra.Double.cutoff",
+    "Graviterra.Double.common",
+    "Graviterra.Double.extra",
+    "Graviterra.Double.sign_winner"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

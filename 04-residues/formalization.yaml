@@ -1,0 +1,92 @@
+version: v0.4
+project:
+  name: Small cyclic lattice representatives and budget layers
+  description: For orders two through six, every cyclic residue generator satisfying the empty-simplex
+    constraints is equivalent to an entry of a thirty-row list by a unit and coordinate permutation.
+    The 140 associated starting rows cover every scaled top of total at most thirty times its index.
+    Within equal generator coordinates, ordered tops lie in the precise layers used by the anchor
+    sieve.
+  authors:
+  - Michael J Reale
+  responsible_maintainers:
+  - Michael J Reale
+  license: Apache-2.0
+classification:
+  arxiv:
+  - math.CO
+  msc2020:
+  - 06A15
+  - 52A01
+sources:
+- title: Quotient geometry of the first win
+  authors:
+  - Michael J Reale
+  contributors:
+  - name: ChatGPT Astra (AI)
+    role: AI collaborator credited on the Graviterra research edition
+  type: paper
+  id: https://github.com/graviterra/mathematics/blob/340eb06d84a75202bb7d98f8c9bbce17e10fc7d3/preprints/reconstruction/2026-12-22/research/replication-reconstruction/QUOTIENT-FOUR.md
+  location: Excluding the first five nonsmooth indices
+  relationship: formalizes
+  note: Verified small cyclic generators, residue classes, base vectors and spare budget for ordered
+    scaled tops.
+status:
+  scope: Arithmetic normalization and coverage of the cyclic residue classes for indices two through
+    six.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: &id001
+  - propext
+  - Classical.choice
+  - Quot.sound
+  main_results:
+  - declaration: Graviterra.Residues.cover
+    file: TetraStereo/Classes.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: &id002 []
+  - declaration: Graviterra.Residues.catalogue
+    file: TetraStereo/Classes.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.Residues.all_shifts
+    file: TetraStereo/Classes.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.Residues.canonical_layers
+    file: TetraStereo/Layers.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+automation:
+  methods:
+  - method: agent
+    models:
+    - ChatGPT Astra
+    framework: ChatGPT
+    tool_setup: Mathematical exploration, proof development, Lean formalization and manuscript preparation.
+    prompting_notes: Michael J Reale directed the reconstruction research at Graviterra.
+  - method: agent
+    models:
+    - GPT-6
+    framework: Codex
+    tool_setup: Lean port, independent statement, internal review and verification.
+    prompting_notes: Prepare the independent statement and checked proof for Palomar.
+  notes: The manuscript credits Michael J Reale, Ph.D. and ChatGPT Astra (AI). Human direction came
+    from Michael J Reale. AI agents developed the arguments, code and text.
+fidelity:
+  divergences: The inputs are cyclic residue generators under the empty-simplex inequalities. The
+    ordered layer theorem assumes coordinates sorted within ties in the generator. It covers the
+    full set of starts and remaining budgets. Geometric necessity of these conditions, cyclicity,
+    and the exclusion of the resulting tops are separate arguments.
+review:
+  status: self-assessed
+  notes: Local proof and statement review. No external review or registration is claimed.
+repository:
+  role: substantive-development

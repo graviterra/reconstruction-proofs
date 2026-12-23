@@ -1,0 +1,2 @@
+Replication.GraphMargin.activation_supported
+Replication.GraphMargin.singleton_delay

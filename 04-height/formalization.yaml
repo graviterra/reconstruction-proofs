@@ -1,0 +1,198 @@
+version: v0.4
+project:
+  name: Integral heights in the quotient geometry of a simple top
+  description: The integral-height subgroup in four primitive edge coordinates is cyclic. We derive
+    the carry inequality, the index identity, and the budget obstruction for a simple top. The additional
+    index cap assumes the displayed determinant inequality.
+  authors:
+  - Michael J Reale
+  responsible_maintainers:
+  - Michael J Reale
+  license: Apache-2.0
+classification:
+  arxiv:
+  - math.CO
+  msc2020:
+  - 06A15
+  - 52A01
+sources:
+- title: One more copy. How independent tests reveal hidden generators
+  authors: &id001
+  - Michael J Reale
+  contributors: &id002
+  - name: ChatGPT Astra (AI)
+    role: AI collaborator credited on the Graviterra research edition
+  type: paper
+  id: https://github.com/graviterra/mathematics/blob/340eb06d84a75202bb7d98f8c9bbce17e10fc7d3/preprints/reconstruction/2026-12-22/composition/article.pdf
+  location: Section 26, extension from smooth tops to simple tops.
+  relationship: formalizes
+  note: Graviterra research edition of 22 December 2026. The formalization and manuscript are part
+    of the same project.
+- title: Quotient geometry of the first win
+  authors: *id001
+  contributors: *id002
+  type: paper
+  id: https://github.com/graviterra/mathematics/blob/340eb06d84a75202bb7d98f8c9bbce17e10fc7d3/preprints/reconstruction/2026-12-22/research/replication-reconstruction/QUOTIENT-FOUR.md
+  location: Simple tops in four dimensions and the integral-height subgroup.
+  relationship: formalizes
+  note: "The proof uses averaging, support reflection and Hermite\u2019s identity for floors. The determinant\
+    \ inequality is separate."
+status:
+  scope: Paper 4 supplement. The integral-height subgroup and the index cap for simple tops under the
+    determinant inequality.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: &id003
+  - propext
+  - Classical.choice
+  - Quot.sound
+  main_results:
+  - declaration: Graviterra.Height.balance
+    file: TetraStereo/Height.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id003
+    literature_dependencies: &id004 []
+  - declaration: Graviterra.Height.coordinate_injective
+    file: TetraStereo/Height.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id003
+    literature_dependencies: *id004
+  - declaration: Graviterra.Height.uniform
+    file: TetraStereo/Height.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id003
+    literature_dependencies: *id004
+  - declaration: Graviterra.Height.cyclic
+    file: TetraStereo/Height.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id003
+    literature_dependencies: *id004
+  - declaration: Graviterra.Height.anchor_bounds
+    file: TetraStereo/Height.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id003
+    literature_dependencies: *id004
+  - declaration: Graviterra.Height.carries_two
+    file: TetraStereo/Height.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id003
+    literature_dependencies: *id004
+  - declaration: Graviterra.Height.carry_identity
+    file: TetraStereo/Height.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id003
+    literature_dependencies: *id004
+  - declaration: Graviterra.Height.height_bound
+    file: TetraStereo/Height.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id003
+    literature_dependencies: *id004
+  - declaration: Graviterra.Height.strict_bound
+    file: TetraStereo/Height.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id003
+    literature_dependencies: *id004
+  - declaration: Graviterra.Height.small_bound
+    file: TetraStereo/Height.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id003
+    literature_dependencies: *id004
+  - declaration: Graviterra.Height.index_formula
+    file: TetraStereo/Height.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id003
+    literature_dependencies: *id004
+  - declaration: Graviterra.Height.integral_index
+    file: TetraStereo/Height.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id003
+    literature_dependencies: *id004
+  - declaration: Graviterra.Height.index_cap
+    file: TetraStereo/Height.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id003
+    literature_dependencies: *id004
+  - declaration: Graviterra.Height.descend
+    file: TetraStereo/Geometry.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id003
+    literature_dependencies: *id004
+  - declaration: Graviterra.Height.simplex
+    file: TetraStereo/Geometry.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id003
+    literature_dependencies: *id004
+  - declaration: Graviterra.Height.top_large
+    file: TetraStereo/Geometry.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id003
+    literature_dependencies: *id004
+  - declaration: Graviterra.Height.frame
+    file: TetraStereo/Geometry.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id003
+    literature_dependencies: *id004
+  - declaration: Graviterra.Height.simple_bound
+    file: TetraStereo/Geometry.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id003
+    literature_dependencies: *id004
+  - declaration: Graviterra.Height.cost_bound
+    file: TetraStereo/Geometry.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id003
+    literature_dependencies: *id004
+  - declaration: Graviterra.Height.simple_index
+    file: TetraStereo/Geometry.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id003
+    literature_dependencies: *id004
+automation:
+  methods:
+  - method: agent
+    models:
+    - ChatGPT Astra
+    framework: ChatGPT
+    tool_setup: Mathematical exploration, proof development, Lean formalization and manuscript preparation.
+    prompting_notes: Michael J Reale directed the reconstruction research at Graviterra.
+  - method: agent
+    models:
+    - GPT-6
+    framework: Codex
+    tool_setup: Lean port, independent statement, internal review and verification.
+    prompting_notes: Prepare the independent statement and checked proof for Palomar.
+  notes: The manuscript credits Michael J Reale, Ph.D. and ChatGPT Astra (AI). Human direction came
+    from Michael J Reale. AI agents developed the arguments, code and text.
+fidelity:
+  divergences: We use signed real coordinates of the negative primitive edge directions. The input
+    includes the upper orthant and four anchor contacts, exposing linear forms, parity coverage and
+    hull emptiness expressed by supporting half-spaces. Finite sets enumerate all superlattice classes
+    and their integral-height subgroup. Descent, the unit simplex exclusion, coordinate lower bounds,
+    cyclicity, carry estimates and subgroup index are proved. The determinant obstruction is an explicit
+    premise of index_cap and simple_index only.
+review:
+  status: self-assessed
+  notes: Local comparison on the supplied targets. The manuscript has additional arguments. No external
+    review or registration is claimed.
+repository:
+  role: substantive-development

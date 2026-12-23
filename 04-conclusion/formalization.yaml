@@ -1,0 +1,117 @@
+version: v0.4
+project:
+  name: The three smooth tables and the determinant gap for fourteen contacts
+  description: In the original nonnegative count coordinates, every simple top at budget at most 29
+    either has index one, budget 29, top cost 30 and one of exactly three ordered contact tables,
+    or has edge index between seven and 1806 inclusive. The proof starts with convex hulls and exposed
+    edges and composes the smooth and nonsmooth arguments.
+  authors:
+  - Michael J Reale
+  responsible_maintainers:
+  - Michael J Reale
+  license: Apache-2.0
+classification:
+  arxiv:
+  - math.MG
+  - math.CO
+  msc2020:
+  - 11H06
+  - 52B20
+sources:
+- title: One more copy. How independent tests reveal hidden generators
+  authors:
+  - Michael J Reale
+  contributors:
+  - name: ChatGPT Astra (AI)
+    role: AI collaborator credited on the Graviterra research edition
+  type: paper
+  id: https://github.com/graviterra/mathematics/blob/340eb06d84a75202bb7d98f8c9bbce17e10fc7d3/preprints/reconstruction/2026-12-22/composition/article.pdf
+  location: The geometric configuration in Section 23.
+  relationship: background
+  note: Graviterra research edition of 22 December 2026. The formalization and manuscript are part
+    of the same project.
+- title: Quotient geometry of the first win
+  authors:
+  - Michael J Reale
+  contributors:
+  - name: ChatGPT Astra (AI)
+    role: AI collaborator credited on the Graviterra research edition
+  type: paper
+  id: https://github.com/graviterra/mathematics/blob/340eb06d84a75202bb7d98f8c9bbce17e10fc7d3/preprints/reconstruction/2026-12-22/research/replication-reconstruction/QUOTIENT-FOUR.md
+  location: Simple tops in four dimensions. The combined dichotomy is a consequence of the classification
+    and index bounds.
+  relationship: formalizes
+  note: The proof replaces the original search with a price bound, an anchor cell and a pair of parity
+    slots.
+related_formalizations:
+- id: https://github.com/leanprover-community/mathlib4/blob/v4.37.1/Mathlib/MeasureTheory/Group/GeometryOfNumbers.lean
+  relationship: builds-on
+  note: Uses the strict and compact Minkowski convex body theorems in Mathlib.
+- id: https://github.com/leanprover-community/mathlib4/blob/v4.37.1/Mathlib/LinearAlgebra/FreeModule/Finite/CardQuotient.lean
+  relationship: builds-on
+  note: Applies the determinant formula for the cardinal of a quotient of free integer modules.
+- id: Graviterra.FirstWin.simple_bound
+  relationship: builds-on
+  note: Includes the proof modules from the companion 04-quotient project.
+- id: Graviterra.Height.simple_index
+  relationship: builds-on
+  note: Includes both proof modules from the companion 04-height project and discharges its determinant
+    hypothesis.
+status:
+  scope: Original geometric configurations of four probes and fourteen contacts with four independent
+    edges at the top. The origin is excluded as a neighboring vertex by proof.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+  main_results:
+  - declaration: Graviterra.Adapter.no_origin
+    file: TetraStereo/NoOrigin.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: &id001
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: &id002 []
+  - declaration: Graviterra.Adapter.simple_gap
+    file: TetraStereo/Conclusion.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.Adapter.simple_alternative
+    file: TetraStereo/Conclusion.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+automation:
+  methods:
+  - method: agent
+    models:
+    - ChatGPT Astra
+    framework: ChatGPT
+    tool_setup: Mathematical exploration, proof development, Lean formalization and manuscript preparation.
+    prompting_notes: Michael J Reale directed the reconstruction research at Graviterra.
+  - method: agent
+    models:
+    - GPT-6
+    framework: Codex
+    tool_setup: Lean port, independent statement, internal review and verification.
+    prompting_notes: Prepare the independent statement and checked proof for Palomar.
+  notes: The manuscript credits Michael J Reale, Ph.D. and ChatGPT Astra (AI). Human direction came
+    from Michael J Reale. AI agents developed the arguments, code and text.
+fidelity:
+  divergences: The incident displacements are columns of a nonsingular integral matrix. No prescribed
+    index, price, lattice basis, exposing forms for individual contacts, ordered top or search result
+    is assumed. The separate smooth classification supplies the converse examples and inequivalence.
+    The other branch is necessary only and asserts no existence.
+review:
+  status: self-assessed
+  notes: Local comparison on the supplied targets. The manuscript has additional arguments. No external
+    review or registration is claimed.
+repository:
+  role: substantive-development

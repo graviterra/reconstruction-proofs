@@ -1,0 +1,17 @@
+module,role
+TetraStereo.Capacity,Triangular decoder for selected subfamilies and tangent perturbations
+TetraStereo.Panels,Forcing by singleton faces
+TetraStereo.TieRank,Real span and choice of finite separating words
+TetraStereo.TiePayment,Strict-measurement charge for tied profiles
+TetraStereo.TieLower,Singleton-face perturbation and lower bounds
+TetraStereo.TieUpper,Shared certificates and remaining slots
+TetraStereo.TieCounts,Both sharp minima
+TetraStereo.TiePair,Pair count from the rank of all tie words
+TetraStereo.TieClean,Elimination of empty words
+TetraStereo.TieRational,Rational equality directions and exact pair corollary
+TetraStereo.TieGeneric,Simultaneous rank completion in integral cones
+TetraStereo.TiePool,Finite pool with a rank bound per winner set
+TetraStereo.TieExtrema,Simultaneous worst-case profiles
+TetraStereo.TiePlane,Every planar basis at capacity
+TetraStereo.TieSwitch,Four observations and the least determining prefix for the irrational switch
+TetraStereo.TieResults,Combined independently compared theorem

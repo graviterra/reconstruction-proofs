@@ -1,0 +1,5 @@
+Graviterra.Panel.replace_empty
+Graviterra.Panel.transfer
+Graviterra.Panel.ordinary_panels
+Graviterra.Panel.forcing_panels
+Graviterra.Panel.spare_panels

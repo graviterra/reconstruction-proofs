@@ -1,0 +1,177 @@
+version: v0.4
+project:
+  name: The simple-top index in arbitrary integral coordinates
+  description: The fractional residue classes in the half-open edge cube are in bijection with the
+    quotient by the column lattice of the edge matrix. Parity descent makes the top primitive. Integral
+    row operations put it first without changing the preimage lattice. The strict determinant and
+    height theorems then bound the index by 1806 under the budget ceiling of 29, with no auxiliary
+    index or determinant premise.
+  authors:
+  - Michael J Reale
+  responsible_maintainers:
+  - Michael J Reale
+  license: Apache-2.0
+classification:
+  arxiv:
+  - math.MG
+  - math.CO
+  msc2020:
+  - 11H06
+  - 52B20
+sources:
+- title: One more copy. How independent tests reveal hidden generators
+  authors:
+  - Michael J Reale
+  contributors:
+  - name: ChatGPT Astra (AI)
+    role: AI collaborator credited on the Graviterra research edition
+  type: paper
+  id: https://github.com/graviterra/mathematics/blob/340eb06d84a75202bb7d98f8c9bbce17e10fc7d3/preprints/reconstruction/2026-12-22/composition/article.pdf
+  location: The geometric configuration in Section 23.
+  relationship: background
+  note: Graviterra research edition of 22 December 2026. The formalization and manuscript are part
+    of the same project.
+- title: Quotient geometry of the first win
+  authors:
+  - Michael J Reale
+  contributors:
+  - name: ChatGPT Astra (AI)
+    role: AI collaborator credited on the Graviterra research edition
+  type: paper
+  id: https://github.com/graviterra/mathematics/blob/340eb06d84a75202bb7d98f8c9bbce17e10fc7d3/preprints/reconstruction/2026-12-22/research/replication-reconstruction/QUOTIENT-FOUR.md
+  location: Simple tops in four dimensions and the integral-height index.
+  relationship: formalizes
+  note: Graviterra supplement. Includes a proof that the two index conventions agree.
+related_formalizations:
+- id: https://github.com/leanprover-community/mathlib4/blob/v4.37.1/Mathlib/MeasureTheory/Group/GeometryOfNumbers.lean
+  relationship: builds-on
+  note: Uses the strict and compact Minkowski convex body theorems in Mathlib.
+- id: https://github.com/leanprover-community/mathlib4/blob/v4.37.1/Mathlib/LinearAlgebra/FreeModule/Finite/CardQuotient.lean
+  relationship: builds-on
+  note: Applies the determinant formula for the cardinal of a quotient of free integer modules.
+- id: Graviterra.FirstWin.simple_bound
+  relationship: builds-on
+  note: Includes the proof modules from the companion 04-quotient project.
+- id: Graviterra.Height.simple_index
+  relationship: builds-on
+  note: Includes both proof modules from the companion 04-height project and discharges its determinant
+    hypothesis.
+status:
+  scope: Paper 4, quotient supplement. Residue cardinal, top normalization, strict determinant obstruction
+    and original lattice index cap.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+  main_results:
+  - declaration: Graviterra.EdgeIndex.card_cosets
+    file: TetraStereo/ResidueIndex.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.EdgeIndex.class_iff
+    file: TetraStereo/ResidueIndex.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.EdgeIndex.residue_equiv
+    file: TetraStereo/ResidueIndex.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.EdgeIndex.residue_card
+    file: TetraStereo/ResidueIndex.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.EdgeIndex.simple_determinant
+    file: TetraStereo/Bridge.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.EdgeIndex.simple_cap
+    file: TetraStereo/Bridge.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.EdgeIndex.top_first
+    file: TetraStereo/Normalize.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.EdgeIndex.index_obstruction
+    file: TetraStereo/Normalize.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.EdgeIndex.index_bound
+    file: TetraStereo/Normalize.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+automation:
+  methods:
+  - method: agent
+    models:
+    - ChatGPT Astra
+    framework: ChatGPT
+    tool_setup: Mathematical exploration, proof development, Lean formalization and manuscript preparation.
+    prompting_notes: Michael J Reale directed the reconstruction research at Graviterra.
+  - method: agent
+    models:
+    - GPT-6
+    framework: Codex
+    tool_setup: Lean port, independent statement, internal review and verification.
+    prompting_notes: Prepare the independent statement and checked proof for Palomar.
+  notes: The manuscript credits Michael J Reale, Ph.D. and ChatGPT Astra (AI). Human direction came
+    from Michael J Reale. AI agents developed the arguments, code and text.
+fidelity:
+  divergences: The original integral edge matrix is arbitrary of full rank. The geometric configuration
+    is specified in real edge coordinates on the preimage of the full integer lattice. The preimage
+    lattice must meet the parity, emptiness, anchor and supporting-form conditions. The price coefficients
+    are real and at least one. The result bounds the index without a prescribed orientation or determinant
+    magnitude. Classification by individual residue patterns is separate.
+review:
+  status: self-assessed
+  notes: Local comparison on the supplied targets. The manuscript has additional arguments. No external
+    review or registration is claimed.
+repository:
+  role: substantive-development

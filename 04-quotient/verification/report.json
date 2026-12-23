@@ -1,0 +1,65 @@
+{"version": "0.1.0",
+ "sandboxed": true,
+ "report":
+ {"resolve_dependencies":
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  "kernel_reports":
+  {"nanoda":
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+   "con-ron":
+   {"output":
+    {"proc":
+     {"stdout": "con-ron: accepted 38056 declarations (--verified)\n",
+      "stderr": ""}},
+    "judgement": "success"},
+   "Lean default":
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"}},
+  "export_solution":
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  "export_challenge":
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  "config":
+  {"theorem_names":
+   ["Graviterra.FirstWin.parity_descent",
+    "Graviterra.FirstWin.cheap",
+    "Graviterra.FirstWin.strict_min",
+    "Graviterra.FirstWin.lift_contacts",
+    "Graviterra.FirstWin.quotient_points",
+    "Graviterra.FirstWin.primitive_top",
+    "Graviterra.FirstWin.width",
+    "Graviterra.FirstWin.boundary",
+    "Graviterra.FirstWin.volume_slab",
+    "Graviterra.FirstWin.volume_body",
+    "Graviterra.FirstWin.compact_packing",
+    "Graviterra.FirstWin.pole_projection",
+    "Graviterra.FirstWin.volume_zone",
+    "Graviterra.FirstWin.zone_avoids",
+    "Graviterra.FirstWin.determinant_bound",
+    "Graviterra.FirstWin.simple_bound"],
+   "solution_module": "Solution",
+   "permitted_axioms": ["propext", "Classical.choice", "Quot.sound"],
+   "external_kernels":
+   {"nanoda":
+    ["/mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/nanoda_bin"],
+    "con-ron":
+    ["/mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/con-ron"]},
+   "definition_names": [],
+   "challenge_module": "Challenge"},
+  "compare_statements":
+  {"output": {"str": {"string": ""}}, "judgement": "success"},
+  "check_axioms": {"output": {"str": {"string": ""}}, "judgement": "success"},
+  "build_solution":
+  {"output":
+   {"proc":
+    {"stdout":
+     "✔ [5536/5538] Built Solution (533ms)\nBuild completed successfully (5538 jobs).\n",
+     "stderr": ""}},
+   "judgement": "success"},
+  "build_challenge":
+  {"output":
+   {"proc":
+    {"stdout":
+     "⚠ [5521/5523] Built Challenge (1.4s)\nwarning: Challenge.lean:40:8: declaration uses `sorry`\nwarning: Challenge.lean:45:8: declaration uses `sorry`\nwarning: Challenge.lean:68:8: declaration uses `sorry`\nwarning: Challenge.lean:73:8: declaration uses `sorry`\nwarning: Challenge.lean:78:8: declaration uses `sorry`\nwarning: Challenge.lean:96:8: declaration uses `sorry`\nwarning: Challenge.lean:100:8: declaration uses `sorry`\nwarning: Challenge.lean:120:8: declaration uses `sorry`\nwarning: Challenge.lean:125:8: declaration uses `sorry`\nwarning: Challenge.lean:130:8: declaration uses `sorry`\nwarning: Challenge.lean:136:8: declaration uses `sorry`\nwarning: Challenge.lean:160:8: declaration uses `sorry`\nwarning: Challenge.lean:163:8: declaration uses `sorry`\nwarning: Challenge.lean:175:8: declaration uses `sorry`\nwarning: Challenge.lean:182:8: declaration uses `sorry`\nwarning: Challenge.lean:198:8: declaration uses `sorry`\nBuild completed successfully (5523 jobs).\n",
+     "stderr": ""}},
+   "judgement": "success"}},
+ "judgement": "accepted"}

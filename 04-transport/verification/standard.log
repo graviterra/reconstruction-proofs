@@ -1,0 +1,140 @@
+Running as unit: run-p2062874-i1920916.scope; invocation ID: e1c3e5724e334f999234f00d9aeee250
+9663676416
+0
+Wed Dec 23 16:05:01 UTC 2026
+bounded Lean build: exact topological plan contains 8 modules
+bounded Lean build: dependency selection contains 8 modules
+bounded Lean build: [1/8] TetraStereo/Cost.lean
+ℹ [4903/4904] Replayed TetraStereo.Cost
+info: TetraStereo/Cost.lean:111:0: 'Graviterra.Cost.realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Cost.lean:209:0: 'Graviterra.Cost.perturb' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Cost.lean:210:0: 'Graviterra.Cost.residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (4904 jobs).
+bounded Lean build: [2/8] TetraStereo/Expose.lean
+ℹ [4903/4906] Replayed TetraStereo.Cost
+info: TetraStereo/Cost.lean:111:0: 'Graviterra.Cost.realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Cost.lean:209:0: 'Graviterra.Cost.perturb' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Cost.lean:210:0: 'Graviterra.Cost.residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4905/4906] Replayed TetraStereo.Expose
+info: TetraStereo/Expose.lean:100:0: 'Graviterra.Cost.prime_exposure' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (4906 jobs).
+bounded Lean build: [3/8] TetraStereo/Move.lean
+ℹ [4903/4908] Replayed TetraStereo.Cost
+info: TetraStereo/Cost.lean:111:0: 'Graviterra.Cost.realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Cost.lean:209:0: 'Graviterra.Cost.perturb' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Cost.lean:210:0: 'Graviterra.Cost.residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4905/4908] Replayed TetraStereo.Expose
+info: TetraStereo/Expose.lean:100:0: 'Graviterra.Cost.prime_exposure' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4907/4908] Replayed TetraStereo.Move
+info: TetraStereo/Move.lean:107:0: 'Graviterra.Cost.move' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (4908 jobs).
+bounded Lean build: [4/8] TetraStereo/Parity.lean
+ℹ [3265/3266] Replayed TetraStereo.Parity
+info: TetraStereo/Parity.lean:106:0: 'Replication.FiniteBudget.contacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:320:0: 'Replication.FiniteBudget.budget_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:321:0: 'Replication.FiniteBudget.premise_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:322:0: 'Replication.FiniteBudget.parity_injection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:323:0: 'Replication.FiniteBudget.finite_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (3266 jobs).
+bounded Lean build: [5/8] TetraStereo/Uniform.lean
+ℹ [3264/4028] Replayed TetraStereo.Parity
+info: TetraStereo/Parity.lean:106:0: 'Replication.FiniteBudget.contacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:320:0: 'Replication.FiniteBudget.budget_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:321:0: 'Replication.FiniteBudget.premise_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:322:0: 'Replication.FiniteBudget.parity_injection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:323:0: 'Replication.FiniteBudget.finite_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (4906 jobs).
+bounded Lean build: [6/8] TetraStereo/First.lean
+ℹ [4903/4914] Replayed TetraStereo.Cost
+info: TetraStereo/Cost.lean:111:0: 'Graviterra.Cost.realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Cost.lean:209:0: 'Graviterra.Cost.perturb' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Cost.lean:210:0: 'Graviterra.Cost.residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4905/4914] Replayed TetraStereo.Expose
+info: TetraStereo/Expose.lean:100:0: 'Graviterra.Cost.prime_exposure' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4907/4914] Replayed TetraStereo.Move
+info: TetraStereo/Move.lean:107:0: 'Graviterra.Cost.move' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4909/4914] Replayed TetraStereo.Parity
+info: TetraStereo/Parity.lean:106:0: 'Replication.FiniteBudget.contacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:320:0: 'Replication.FiniteBudget.budget_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:321:0: 'Replication.FiniteBudget.premise_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:322:0: 'Replication.FiniteBudget.parity_injection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:323:0: 'Replication.FiniteBudget.finite_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4913/4914] Replayed TetraStereo.First
+info: TetraStereo/First.lean:112:0: 'Graviterra.Cost.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (4914 jobs).
+bounded Lean build: [7/8] TetraStereo/Transport.lean
+ℹ [4903/4916] Replayed TetraStereo.Cost
+info: TetraStereo/Cost.lean:111:0: 'Graviterra.Cost.realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Cost.lean:209:0: 'Graviterra.Cost.perturb' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Cost.lean:210:0: 'Graviterra.Cost.residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4905/4916] Replayed TetraStereo.Expose
+info: TetraStereo/Expose.lean:100:0: 'Graviterra.Cost.prime_exposure' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4907/4916] Replayed TetraStereo.Move
+info: TetraStereo/Move.lean:107:0: 'Graviterra.Cost.move' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4909/4916] Replayed TetraStereo.Parity
+info: TetraStereo/Parity.lean:106:0: 'Replication.FiniteBudget.contacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:320:0: 'Replication.FiniteBudget.budget_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:321:0: 'Replication.FiniteBudget.premise_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:322:0: 'Replication.FiniteBudget.parity_injection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:323:0: 'Replication.FiniteBudget.finite_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4913/4916] Replayed TetraStereo.First
+info: TetraStereo/First.lean:112:0: 'Graviterra.Cost.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4915/4916] Replayed TetraStereo.Transport
+info: TetraStereo/Transport.lean:133:0: 'Graviterra.Cost.transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (4916 jobs).
+bounded Lean build: [8/8] TetraStereo/Stability.lean
+ℹ [4903/4918] Replayed TetraStereo.Cost
+info: TetraStereo/Cost.lean:111:0: 'Graviterra.Cost.realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Cost.lean:209:0: 'Graviterra.Cost.perturb' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Cost.lean:210:0: 'Graviterra.Cost.residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4905/4918] Replayed TetraStereo.Expose
+info: TetraStereo/Expose.lean:100:0: 'Graviterra.Cost.prime_exposure' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4907/4918] Replayed TetraStereo.Move
+info: TetraStereo/Move.lean:107:0: 'Graviterra.Cost.move' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4909/4918] Replayed TetraStereo.Parity
+info: TetraStereo/Parity.lean:106:0: 'Replication.FiniteBudget.contacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:320:0: 'Replication.FiniteBudget.budget_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:321:0: 'Replication.FiniteBudget.premise_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:322:0: 'Replication.FiniteBudget.parity_injection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:323:0: 'Replication.FiniteBudget.finite_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4913/4918] Replayed TetraStereo.First
+info: TetraStereo/First.lean:112:0: 'Graviterra.Cost.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4915/4918] Replayed TetraStereo.Transport
+info: TetraStereo/Transport.lean:133:0: 'Graviterra.Cost.transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4917/4918] Replayed TetraStereo.Stability
+info: TetraStereo/Stability.lean:75:0: 'Graviterra.Cost.stabilization' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (4918 jobs).
+bounded Lean build: completed [8/8] modules
+
+real	0m10.232s
+user	0m6.629s
+sys	0m4.203s
+Lake version 5.0.0-src+6be762c (Lean version 4.37.1)
+2242a9c340f63af2aab8b8475030e2fcffaa3f24a46ce6851747a797e9e6b429  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/lake
+d42bdbe506509e88ecadfef183c0df6f55ddb4dd0c7a9933cb224000c0688490  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/lean
+437c52be453b0bd769f2c9f852f4a8f1668888a8e7c50b063722e534c5993dd0  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/leanchecker
+4f5226680a15811444273975284fcb78cf7f8e6af7afa6312ab41a5b945b8542  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/leanexport
+ef7244959fe53aa85dfab5ce08ae0d53c3830f24258871620c8c10957287d5de  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/con-ron
+5c34d6124b19dfd23c7d0377b520893cf8adec5c23fa0c809dde9e38eb201ffe  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/nanoda_bin
+Wed Dec 23 16:05:12 UTC 2026
+
+real	0m16.639s
+user	0m2.022s
+sys	0m0.137s
+a6152e4df1713747a543f5d441afd40587979fe201c7ed7c58c885bb57b3b2b0  /mnt/nvme0n1/stereochemistry_prover/graviterra-completion-23/jobs/04-transport/report.json
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+     {"stdout": "con-ron: accepted 11751 declarations (--verified)\n",
+    "judgement": "success"},
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"}},
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  {"output": {"str": {"string": ""}}, "judgement": "success"},
+  "check_axioms": {"output": {"str": {"string": ""}}, "judgement": "success"},
+   "judgement": "success"},
+   "judgement": "success"}},
+ "judgement": "accepted"}
+PASS
+581550080
+0
+Wed Dec 23 16:05:28 UTC 2026

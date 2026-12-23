@@ -1,0 +1,88 @@
+Running as unit: run-p2790785-i2828148.scope; invocation ID: 52f748879df34977ad4b7b0f8a9b5be6
+8589934592
+0
+Wed Dec 23 17:33:18 UTC 2026
+bounded Lean build: exact topological plan contains 24 modules
+bounded Lean build: dependency selection contains 24 modules
+bounded Lean build: [1/24] TetraStereo/Offsets.lean
+Build completed successfully (372 jobs).
+bounded Lean build: [2/24] TetraStereo/Tables.lean
+Build completed successfully (374 jobs).
+bounded Lean build: [3/24] TetraStereo/Residue0.lean
+Build completed successfully (376 jobs).
+bounded Lean build: [4/24] TetraStereo/Residue1.lean
+Build completed successfully (376 jobs).
+bounded Lean build: [5/24] TetraStereo/Residue10.lean
+Build completed successfully (376 jobs).
+bounded Lean build: [6/24] TetraStereo/Residue11.lean
+Build completed successfully (376 jobs).
+bounded Lean build: [7/24] TetraStereo/Residue12.lean
+Build completed successfully (376 jobs).
+bounded Lean build: [8/24] TetraStereo/Residue13.lean
+Build completed successfully (376 jobs).
+bounded Lean build: [9/24] TetraStereo/Residue14.lean
+Build completed successfully (376 jobs).
+bounded Lean build: [10/24] TetraStereo/Residue15.lean
+Build completed successfully (376 jobs).
+bounded Lean build: [11/24] TetraStereo/Residue16.lean
+Build completed successfully (376 jobs).
+bounded Lean build: [12/24] TetraStereo/Residue17.lean
+Build completed successfully (376 jobs).
+bounded Lean build: [13/24] TetraStereo/Residue18.lean
+Build completed successfully (376 jobs).
+bounded Lean build: [14/24] TetraStereo/Residue19.lean
+Build completed successfully (376 jobs).
+bounded Lean build: [15/24] TetraStereo/Residue2.lean
+Build completed successfully (376 jobs).
+bounded Lean build: [16/24] TetraStereo/Residue20.lean
+Build completed successfully (376 jobs).
+bounded Lean build: [17/24] TetraStereo/Residue3.lean
+Build completed successfully (376 jobs).
+bounded Lean build: [18/24] TetraStereo/Residue4.lean
+Build completed successfully (376 jobs).
+bounded Lean build: [19/24] TetraStereo/Residue5.lean
+Build completed successfully (376 jobs).
+bounded Lean build: [20/24] TetraStereo/Residue6.lean
+Build completed successfully (376 jobs).
+bounded Lean build: [21/24] TetraStereo/Residue7.lean
+Build completed successfully (376 jobs).
+bounded Lean build: [22/24] TetraStereo/Residue8.lean
+Build completed successfully (376 jobs).
+bounded Lean build: [23/24] TetraStereo/Residue9.lean
+Build completed successfully (376 jobs).
+bounded Lean build: [24/24] TetraStereo/Tally.lean
+Build completed successfully (418 jobs).
+bounded Lean build: completed [24/24] modules
+
+real	0m13.712s
+user	0m8.043s
+sys	0m5.339s
+Lake version 5.0.0-src+6be762c (Lean version 4.37.1)
+2242a9c340f63af2aab8b8475030e2fcffaa3f24a46ce6851747a797e9e6b429  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/lake
+d42bdbe506509e88ecadfef183c0df6f55ddb4dd0c7a9933cb224000c0688490  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/lean
+437c52be453b0bd769f2c9f852f4a8f1668888a8e7c50b063722e534c5993dd0  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/leanchecker
+4f5226680a15811444273975284fcb78cf7f8e6af7afa6312ab41a5b945b8542  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/leanexport
+ef7244959fe53aa85dfab5ce08ae0d53c3830f24258871620c8c10957287d5de  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/con-ron
+5c34d6124b19dfd23c7d0377b520893cf8adec5c23fa0c809dde9e38eb201ffe  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/nanoda_bin
+Wed Dec 23 17:33:32 UTC 2026
+
+real	1m40.432s
+user	0m0.723s
+sys	0m0.053s
+6939d669256c25818437890903e5f8cf55bcfa772ee1cd83197f741c952d4700  /mnt/nvme0n1/stereochemistry_prover/graviterra-release-23/jobs/04-counts/report.json
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+     {"stdout": "con-ron: accepted 645 declarations (--verified)\n",
+    "judgement": "success"},
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"}},
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  {"output": {"str": {"string": ""}}, "judgement": "success"},
+  "check_axioms": {"output": {"str": {"string": ""}}, "judgement": "success"},
+   "judgement": "success"},
+   "judgement": "success"}},
+ "judgement": "accepted"}
+PASS
+7808286720
+0
+Wed Dec 23 17:35:12 UTC 2026

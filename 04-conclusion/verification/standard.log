@@ -1,0 +1,302 @@
+Running as unit: run-p2736078-i2749818.scope; invocation ID: cdb41f4038c34fbfa8233911eb47fa06
+25769803776
+0
+Wed Dec 23 17:25:32 UTC 2026
+bounded Lean build: exact topological plan contains 262 modules
+bounded Lean build: dependency selection contains 262 modules
+bounded Lean build: [1/262] cached TetraStereo/Replication/Geometry.lean
+bounded Lean build: [2/262] cached TetraStereo/Config.lean
+bounded Lean build: [3/262] cached TetraStereo/NormFaces.lean
+bounded Lean build: [4/262] cached TetraStereo/NoExtra.lean
+bounded Lean build: [5/262] cached TetraStereo/Complete.lean
+bounded Lean build: [6/262] cached TetraStereo/Reverse.lean
+bounded Lean build: [7/262] cached TetraStereo/Proof.lean
+bounded Lean build: [8/262] cached TetraStereo/Primal.lean
+bounded Lean build: [9/262] cached TetraStereo/Height.lean
+bounded Lean build: [10/262] cached TetraStereo/Geometry.lean
+bounded Lean build: [11/262] cached TetraStereo/Lift.lean
+bounded Lean build: [12/262] cached TetraStereo/Contacts.lean
+bounded Lean build: [13/262] cached TetraStereo/Measure.lean
+bounded Lean build: [14/262] cached TetraStereo/Faces.lean
+bounded Lean build: [15/262] cached TetraStereo/Determinant.lean
+bounded Lean build: [16/262] cached TetraStereo/Index.lean
+bounded Lean build: [17/262] cached TetraStereo/ResidueIndex.lean
+bounded Lean build: [18/262] cached TetraStereo/Incident.lean
+bounded Lean build: [19/262] cached TetraStereo/Transport.lean
+bounded Lean build: [20/262] cached TetraStereo/TransportProof.lean
+bounded Lean build: [21/262] cached TetraStereo/Adapter.lean
+bounded Lean build: [22/262] cached TetraStereo/Sieve.lean
+bounded Lean build: [23/262] cached TetraStereo/Case103.lean
+bounded Lean build: [24/262] cached TetraStereo/Case108.lean
+bounded Lean build: [25/262] cached TetraStereo/Case117.lean
+bounded Lean build: [26/262] cached TetraStereo/Case15.lean
+bounded Lean build: [27/262] cached TetraStereo/Case28.lean
+bounded Lean build: [28/262] cached TetraStereo/Case56.lean
+bounded Lean build: [29/262] cached TetraStereo/Case65.lean
+bounded Lean build: [30/262] cached TetraStereo/Case67.lean
+bounded Lean build: [31/262] cached TetraStereo/Case78.lean
+bounded Lean build: [32/262] cached TetraStereo/Case82.lean
+bounded Lean build: [33/262] cached TetraStereo/Case99.lean
+bounded Lean build: [34/262] cached TetraStereo/All0.lean
+bounded Lean build: [35/262] cached TetraStereo/Case0.lean
+bounded Lean build: [36/262] cached TetraStereo/Case100.lean
+bounded Lean build: [37/262] cached TetraStereo/Case109.lean
+bounded Lean build: [38/262] cached TetraStereo/Case119.lean
+bounded Lean build: [39/262] cached TetraStereo/Case33.lean
+bounded Lean build: [40/262] cached TetraStereo/Case36.lean
+bounded Lean build: [41/262] cached TetraStereo/Case51.lean
+bounded Lean build: [42/262] cached TetraStereo/Case68.lean
+bounded Lean build: [43/262] cached TetraStereo/Case69.lean
+bounded Lean build: [44/262] cached TetraStereo/Case76.lean
+bounded Lean build: [45/262] cached TetraStereo/Case79.lean
+bounded Lean build: [46/262] cached TetraStereo/Case83.lean
+bounded Lean build: [47/262] cached TetraStereo/All1.lean
+bounded Lean build: [48/262] cached TetraStereo/Case104.lean
+bounded Lean build: [49/262] cached TetraStereo/Case112.lean
+bounded Lean build: [50/262] cached TetraStereo/Case121.lean
+bounded Lean build: [51/262] cached TetraStereo/Case131.lean
+bounded Lean build: [52/262] cached TetraStereo/Case137.lean
+bounded Lean build: [53/262] cached TetraStereo/Case22.lean
+bounded Lean build: [54/262] cached TetraStereo/Case26.lean
+bounded Lean build: [55/262] cached TetraStereo/Case31.lean
+bounded Lean build: [56/262] cached TetraStereo/Case62.lean
+bounded Lean build: [57/262] cached TetraStereo/Case88.lean
+bounded Lean build: [58/262] cached TetraStereo/Case97.lean
+bounded Lean build: [59/262] cached TetraStereo/All10.lean
+bounded Lean build: [60/262] cached TetraStereo/Case102.lean
+bounded Lean build: [61/262] cached TetraStereo/Case110.lean
+bounded Lean build: [62/262] cached TetraStereo/Case114.lean
+bounded Lean build: [63/262] cached TetraStereo/Case125.lean
+bounded Lean build: [64/262] cached TetraStereo/Case132.lean
+bounded Lean build: [65/262] cached TetraStereo/Case138.lean
+bounded Lean build: [66/262] cached TetraStereo/Case23.lean
+bounded Lean build: [67/262] cached TetraStereo/Case37.lean
+bounded Lean build: [68/262] cached TetraStereo/Case47.lean
+bounded Lean build: [69/262] cached TetraStereo/Case63.lean
+bounded Lean build: [70/262] cached TetraStereo/Case89.lean
+bounded Lean build: [71/262] cached TetraStereo/All11.lean
+bounded Lean build: [72/262] cached TetraStereo/Case10.lean
+bounded Lean build: [73/262] cached TetraStereo/Case101.lean
+bounded Lean build: [74/262] cached TetraStereo/Case113.lean
+bounded Lean build: [75/262] cached TetraStereo/Case123.lean
+bounded Lean build: [76/262] cached TetraStereo/Case128.lean
+bounded Lean build: [77/262] cached TetraStereo/Case34.lean
+bounded Lean build: [78/262] cached TetraStereo/Case61.lean
+bounded Lean build: [79/262] cached TetraStereo/Case70.lean
+bounded Lean build: [80/262] cached TetraStereo/Case72.lean
+bounded Lean build: [81/262] cached TetraStereo/Case80.lean
+bounded Lean build: [82/262] cached TetraStereo/Case84.lean
+bounded Lean build: [83/262] cached TetraStereo/Case92.lean
+bounded Lean build: [84/262] cached TetraStereo/All2.lean
+bounded Lean build: [85/262] cached TetraStereo/Case11.lean
+bounded Lean build: [86/262] cached TetraStereo/Case115.lean
+bounded Lean build: [87/262] cached TetraStereo/Case124.lean
+bounded Lean build: [88/262] cached TetraStereo/Case129.lean
+bounded Lean build: [89/262] cached TetraStereo/Case35.lean
+bounded Lean build: [90/262] cached TetraStereo/Case66.lean
+bounded Lean build: [91/262] cached TetraStereo/Case7.lean
+bounded Lean build: [92/262] cached TetraStereo/Case73.lean
+bounded Lean build: [93/262] cached TetraStereo/Case74.lean
+bounded Lean build: [94/262] cached TetraStereo/Case85.lean
+bounded Lean build: [95/262] cached TetraStereo/Case94.lean
+bounded Lean build: [96/262] cached TetraStereo/Case95.lean
+bounded Lean build: [97/262] cached TetraStereo/All3.lean
+bounded Lean build: [98/262] cached TetraStereo/Case105.lean
+bounded Lean build: [99/262] cached TetraStereo/Case126.lean
+bounded Lean build: [100/262] cached TetraStereo/Case135.lean
+bounded Lean build: [101/262] cached TetraStereo/Case14.lean
+bounded Lean build: [102/262] cached TetraStereo/Case2.lean
+bounded Lean build: [103/262] cached TetraStereo/Case32.lean
+bounded Lean build: [104/262] cached TetraStereo/Case38.lean
+bounded Lean build: [105/262] cached TetraStereo/Case5.lean
+bounded Lean build: [106/262] cached TetraStereo/Case55.lean
+bounded Lean build: [107/262] cached TetraStereo/Case77.lean
+bounded Lean build: [108/262] cached TetraStereo/Case90.lean
+bounded Lean build: [109/262] cached TetraStereo/Case93.lean
+bounded Lean build: [110/262] cached TetraStereo/All4.lean
+bounded Lean build: [111/262] cached TetraStereo/Case1.lean
+bounded Lean build: [112/262] cached TetraStereo/Case118.lean
+bounded Lean build: [113/262] cached TetraStereo/Case13.lean
+bounded Lean build: [114/262] cached TetraStereo/Case139.lean
+bounded Lean build: [115/262] cached TetraStereo/Case19.lean
+bounded Lean build: [116/262] cached TetraStereo/Case21.lean
+bounded Lean build: [117/262] cached TetraStereo/Case42.lean
+bounded Lean build: [118/262] cached TetraStereo/Case54.lean
+bounded Lean build: [119/262] cached TetraStereo/Case59.lean
+bounded Lean build: [120/262] cached TetraStereo/Case71.lean
+bounded Lean build: [121/262] cached TetraStereo/Case75.lean
+bounded Lean build: [122/262] cached TetraStereo/Case9.lean
+bounded Lean build: [123/262] cached TetraStereo/All5.lean
+bounded Lean build: [124/262] cached TetraStereo/Case127.lean
+bounded Lean build: [125/262] cached TetraStereo/Case133.lean
+bounded Lean build: [126/262] cached TetraStereo/Case39.lean
+bounded Lean build: [127/262] cached TetraStereo/Case41.lean
+bounded Lean build: [128/262] cached TetraStereo/Case43.lean
+bounded Lean build: [129/262] cached TetraStereo/Case46.lean
+bounded Lean build: [130/262] cached TetraStereo/Case50.lean
+bounded Lean build: [131/262] cached TetraStereo/Case53.lean
+bounded Lean build: [132/262] cached TetraStereo/Case57.lean
+bounded Lean build: [133/262] cached TetraStereo/Case6.lean
+bounded Lean build: [134/262] cached TetraStereo/Case8.lean
+bounded Lean build: [135/262] cached TetraStereo/Case91.lean
+bounded Lean build: [136/262] cached TetraStereo/All6.lean
+bounded Lean build: [137/262] cached TetraStereo/Case106.lean
+bounded Lean build: [138/262] cached TetraStereo/Case116.lean
+bounded Lean build: [139/262] cached TetraStereo/Case17.lean
+bounded Lean build: [140/262] cached TetraStereo/Case20.lean
+bounded Lean build: [141/262] cached TetraStereo/Case27.lean
+bounded Lean build: [142/262] cached TetraStereo/Case4.lean
+bounded Lean build: [143/262] cached TetraStereo/Case40.lean
+bounded Lean build: [144/262] cached TetraStereo/Case44.lean
+bounded Lean build: [145/262] cached TetraStereo/Case48.lean
+bounded Lean build: [146/262] cached TetraStereo/Case58.lean
+bounded Lean build: [147/262] cached TetraStereo/Case81.lean
+bounded Lean build: [148/262] cached TetraStereo/Case98.lean
+bounded Lean build: [149/262] cached TetraStereo/All7.lean
+bounded Lean build: [150/262] cached TetraStereo/Case107.lean
+bounded Lean build: [151/262] cached TetraStereo/Case122.lean
+bounded Lean build: [152/262] cached TetraStereo/Case134.lean
+bounded Lean build: [153/262] cached TetraStereo/Case16.lean
+bounded Lean build: [154/262] cached TetraStereo/Case18.lean
+bounded Lean build: [155/262] cached TetraStereo/Case24.lean
+bounded Lean build: [156/262] cached TetraStereo/Case3.lean
+bounded Lean build: [157/262] cached TetraStereo/Case45.lean
+bounded Lean build: [158/262] cached TetraStereo/Case49.lean
+bounded Lean build: [159/262] cached TetraStereo/Case52.lean
+bounded Lean build: [160/262] cached TetraStereo/Case60.lean
+bounded Lean build: [161/262] cached TetraStereo/Case64.lean
+bounded Lean build: [162/262] cached TetraStereo/All8.lean
+bounded Lean build: [163/262] cached TetraStereo/Case111.lean
+bounded Lean build: [164/262] cached TetraStereo/Case12.lean
+bounded Lean build: [165/262] cached TetraStereo/Case120.lean
+bounded Lean build: [166/262] cached TetraStereo/Case130.lean
+bounded Lean build: [167/262] cached TetraStereo/Case136.lean
+bounded Lean build: [168/262] cached TetraStereo/Case25.lean
+bounded Lean build: [169/262] cached TetraStereo/Case29.lean
+bounded Lean build: [170/262] cached TetraStereo/Case30.lean
+bounded Lean build: [171/262] cached TetraStereo/Case86.lean
+bounded Lean build: [172/262] cached TetraStereo/Case87.lean
+bounded Lean build: [173/262] cached TetraStereo/Case96.lean
+bounded Lean build: [174/262] cached TetraStereo/All9.lean
+bounded Lean build: [175/262] cached TetraStereo/Core.lean
+bounded Lean build: [176/262] cached TetraStereo/Signed.lean
+bounded Lean build: [177/262] cached TetraStereo/BasisNormalize.lean
+bounded Lean build: [178/262] cached TetraStereo/Descent.lean
+bounded Lean build: [179/262] cached TetraStereo/Reduction.lean
+bounded Lean build: [180/262] cached TetraStereo/Check.lean
+bounded Lean build: [181/262] cached TetraStereo/Coverage.lean
+bounded Lean build: [182/262] cached TetraStereo/Batch0.lean
+bounded Lean build: [183/262] cached TetraStereo/Batch1.lean
+bounded Lean build: [184/262] cached TetraStereo/Batch10.lean
+bounded Lean build: [185/262] cached TetraStereo/Batch11.lean
+bounded Lean build: [186/262] cached TetraStereo/Batch12.lean
+bounded Lean build: [187/262] cached TetraStereo/Batch13.lean
+bounded Lean build: [188/262] cached TetraStereo/Batch14.lean
+bounded Lean build: [189/262] cached TetraStereo/Batch15.lean
+bounded Lean build: [190/262] cached TetraStereo/Batch16.lean
+bounded Lean build: [191/262] cached TetraStereo/Batch17.lean
+bounded Lean build: [192/262] cached TetraStereo/Batch18.lean
+bounded Lean build: [193/262] cached TetraStereo/Batch19.lean
+bounded Lean build: [194/262] cached TetraStereo/Batch2.lean
+bounded Lean build: [195/262] cached TetraStereo/Batch3.lean
+bounded Lean build: [196/262] cached TetraStereo/Batch4.lean
+bounded Lean build: [197/262] cached TetraStereo/Batch5.lean
+bounded Lean build: [198/262] cached TetraStereo/Batch6.lean
+bounded Lean build: [199/262] cached TetraStereo/Batch7.lean
+bounded Lean build: [200/262] cached TetraStereo/Batch8.lean
+bounded Lean build: [201/262] cached TetraStereo/Batch9.lean
+bounded Lean build: [202/262] cached TetraStereo/Offsets.lean
+bounded Lean build: [203/262] cached TetraStereo/Tables.lean
+bounded Lean build: [204/262] cached TetraStereo/Residue0.lean
+bounded Lean build: [205/262] cached TetraStereo/Residue1.lean
+bounded Lean build: [206/262] cached TetraStereo/Residue10.lean
+bounded Lean build: [207/262] cached TetraStereo/Residue11.lean
+bounded Lean build: [208/262] cached TetraStereo/Residue12.lean
+bounded Lean build: [209/262] cached TetraStereo/Residue13.lean
+bounded Lean build: [210/262] cached TetraStereo/Residue14.lean
+bounded Lean build: [211/262] cached TetraStereo/Residue15.lean
+bounded Lean build: [212/262] cached TetraStereo/Residue16.lean
+bounded Lean build: [213/262] cached TetraStereo/Residue17.lean
+bounded Lean build: [214/262] cached TetraStereo/Residue18.lean
+bounded Lean build: [215/262] cached TetraStereo/Residue19.lean
+bounded Lean build: [216/262] cached TetraStereo/Residue2.lean
+bounded Lean build: [217/262] cached TetraStereo/Residue20.lean
+bounded Lean build: [218/262] cached TetraStereo/Residue3.lean
+bounded Lean build: [219/262] cached TetraStereo/Residue4.lean
+bounded Lean build: [220/262] cached TetraStereo/Residue5.lean
+bounded Lean build: [221/262] cached TetraStereo/Residue6.lean
+bounded Lean build: [222/262] cached TetraStereo/Residue7.lean
+bounded Lean build: [223/262] cached TetraStereo/Residue8.lean
+bounded Lean build: [224/262] cached TetraStereo/Residue9.lean
+bounded Lean build: [225/262] cached TetraStereo/Residual.lean
+bounded Lean build: [226/262] cached TetraStereo/Bridge.lean
+bounded Lean build: [227/262] cached TetraStereo/Cyclic.lean
+bounded Lean build: [228/262] cached TetraStereo/Start.lean
+bounded Lean build: [229/262] cached TetraStereo/Classes.lean
+bounded Lean build: [230/262] cached TetraStereo/Layers.lean
+bounded Lean build: [231/262] cached TetraStereo/Canonical.lean
+bounded Lean build: [232/262] cached TetraStereo/SmoothJoin.lean
+bounded Lean build: [233/262] cached TetraStereo/Classification.lean
+bounded Lean build: [234/262] cached TetraStereo/EdgeCap.lean
+bounded Lean build: [235/262] cached TetraStereo/Width.lean
+bounded Lean build: [236/262] cached TetraStereo/Normalize.lean
+bounded Lean build: [237/262] cached TetraStereo/Connect.lean
+bounded Lean build: [238/262] cached TetraStereo/PriceCell.lean
+bounded Lean build: [239/262] cached TetraStereo/ContactPrice.lean
+bounded Lean build: [240/262] cached TetraStereo/Weighted.lean
+bounded Lean build: [241/262] cached TetraStereo/Joined.lean
+bounded Lean build: [242/262] cached TetraStereo/PriceLift.lean
+bounded Lean build: [243/262] cached TetraStereo/Reindex.lean
+bounded Lean build: [244/262] cached TetraStereo/Scale.lean
+bounded Lean build: [245/262] cached TetraStereo/Pivot.lean
+bounded Lean build: [246/262] cached TetraStereo/TransferParity.lean
+bounded Lean build: [247/262] cached TetraStereo/DigitTransfer.lean
+bounded Lean build: [248/262] cached TetraStereo/TransferFixed.lean
+bounded Lean build: [249/262] cached TetraStereo/TransferSlot.lean
+bounded Lean build: [250/262] cached TetraStereo/TransferSpan.lean
+bounded Lean build: [251/262] cached TetraStereo/Transfer.lean
+bounded Lean build: [252/262] cached TetraStereo/Geometric.lean
+bounded Lean build: [253/262] cached TetraStereo/NoOrigin.lean
+bounded Lean build: [254/262] cached TetraStereo/Exposed.lean
+bounded Lean build: [255/262] cached TetraStereo/Orthant.lean
+bounded Lean build: [256/262] cached TetraStereo/SmoothFrame.lean
+bounded Lean build: [257/262] cached TetraStereo/SmoothHull.lean
+bounded Lean build: [258/262] cached TetraStereo/SmoothScores.lean
+bounded Lean build: [259/262] cached TetraStereo/Witness.lean
+bounded Lean build: [260/262] cached TetraStereo/Original.lean
+bounded Lean build: [261/262] cached TetraStereo/UnitBasis.lean
+bounded Lean build: [262/262] cached TetraStereo/Conclusion.lean
+bounded Lean build: completed [262/262] modules
+
+real	0m4.096s
+user	0m4.054s
+sys	0m0.039s
+Lake version 5.0.0-src+6be762c (Lean version 4.37.1)
+2242a9c340f63af2aab8b8475030e2fcffaa3f24a46ce6851747a797e9e6b429  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/lake
+d42bdbe506509e88ecadfef183c0df6f55ddb4dd0c7a9933cb224000c0688490  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/lean
+437c52be453b0bd769f2c9f852f4a8f1668888a8e7c50b063722e534c5993dd0  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/leanchecker
+4f5226680a15811444273975284fcb78cf7f8e6af7afa6312ab41a5b945b8542  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/leanexport
+ef7244959fe53aa85dfab5ce08ae0d53c3830f24258871620c8c10957287d5de  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/con-ron
+5c34d6124b19dfd23c7d0377b520893cf8adec5c23fa0c809dde9e38eb201ffe  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/nanoda_bin
+Wed Dec 23 17:25:40 UTC 2026
+
+real	21m41.363s
+user	0m10.787s
+sys	0m0.422s
+1e0151a0b7af7800741449fbe28e833e83d1f61df8cb31026946c9cd4a646785  /mnt/nvme0n1/stereochemistry_prover/graviterra-release-23/retry/jobs/04-conclusion/report.json
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+     {"stdout": "con-ron: accepted 43045 declarations (--verified)\n",
+    "judgement": "success"},
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"}},
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  {"output": {"str": {"string": ""}}, "judgement": "success"},
+  "check_axioms": {"output": {"str": {"string": ""}}, "judgement": "success"},
+   "judgement": "success"},
+   "judgement": "success"}},
+ "judgement": "accepted"}
+PASS
+17742258176
+0
+Wed Dec 23 17:47:22 UTC 2026

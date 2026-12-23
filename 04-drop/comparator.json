@@ -1,0 +1,18 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Graviterra.Four.four_upper",
+    "Graviterra.Four.witnessed",
+    "Graviterra.Four.first_drop",
+    "Graviterra.Four.at5",
+    "Graviterra.Four.recovery"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

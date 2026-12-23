@@ -1,0 +1,52 @@
+Running as unit: run-p2758940-i2810672.scope; invocation ID: e181f075b4544a7280ab71329e7b1a6c
+7516192768
+0
+Wed Dec 23 17:30:43 UTC 2026
+bounded Lean build: exact topological plan contains 3 modules
+bounded Lean build: dependency selection contains 3 modules
+bounded Lean build: [1/3] TetraStereo/Census.lean
+Build completed successfully (372 jobs).
+bounded Lean build: [2/3] TetraStereo/Interval.lean
+ℹ [373/374] Replayed TetraStereo.Interval
+info: TetraStereo/Interval.lean:81:0: 'Graviterra.Sieve.interval_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (374 jobs).
+bounded Lean build: [3/3] TetraStereo/Total.lean
+ℹ [373/376] Replayed TetraStereo.Interval
+info: TetraStereo/Interval.lean:81:0: 'Graviterra.Sieve.interval_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [375/376] Replayed TetraStereo.Total
+info: TetraStereo/Total.lean:600:0: 'Graviterra.Sieve.layer_census' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (376 jobs).
+bounded Lean build: completed [3/3] modules
+
+real	0m2.889s
+user	0m1.978s
+sys	0m0.885s
+Lake version 5.0.0-src+6be762c (Lean version 4.37.1)
+2242a9c340f63af2aab8b8475030e2fcffaa3f24a46ce6851747a797e9e6b429  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/lake
+d42bdbe506509e88ecadfef183c0df6f55ddb4dd0c7a9933cb224000c0688490  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/lean
+437c52be453b0bd769f2c9f852f4a8f1668888a8e7c50b063722e534c5993dd0  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/leanchecker
+4f5226680a15811444273975284fcb78cf7f8e6af7afa6312ab41a5b945b8542  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/leanexport
+ef7244959fe53aa85dfab5ce08ae0d53c3830f24258871620c8c10957287d5de  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/con-ron
+5c34d6124b19dfd23c7d0377b520893cf8adec5c23fa0c809dde9e38eb201ffe  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/nanoda_bin
+Wed Dec 23 17:30:46 UTC 2026
+
+real	0m59.378s
+user	0m0.249s
+sys	0m0.060s
+f18c475bff208b75e52183164aeef150daa2a9d69a96970c81411d66ce545095  /mnt/nvme0n1/stereochemistry_prover/graviterra-release-23/jobs/04-census/report.json
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+     {"stdout": "con-ron: accepted 2141 declarations (--verified)\n",
+    "judgement": "success"},
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"}},
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  {"output": {"str": {"string": ""}}, "judgement": "success"},
+  "check_axioms": {"output": {"str": {"string": ""}}, "judgement": "success"},
+   "judgement": "success"},
+   "judgement": "success"}},
+ "judgement": "accepted"}
+PASS
+1740455936
+0
+Wed Dec 23 17:31:45 UTC 2026

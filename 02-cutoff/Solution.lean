@@ -1,0 +1,3 @@
+module
+public import TetraStereo.Gaussian.AbstractSignal
+public import TetraStereo.Gaussian.RationalExperiments

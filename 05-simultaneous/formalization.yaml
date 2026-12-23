@@ -1,0 +1,132 @@
+version: v0.4
+project:
+  name: Simultaneous neighbor-prefix bounds on arbitrary finite graphs
+  description: For every legal table and every strictly winning word there is one finite law of orders
+    bounding the expected loaded count at each vertex by its exact positive prefix against neighbor
+    losses. The law works for all rows simultaneously. The result allows cycles, unequal gains, repeated
+    probes and any nonnegative integer row thresholds.
+  authors:
+  - Michael J Reale
+  responsible_maintainers:
+  - Michael J Reale
+  license: Apache-2.0
+classification:
+  arxiv:
+  - math.CO
+  - math.OC
+  msc2020:
+  - 05C20
+  - 05C38
+  - 90C05
+sources:
+- title: Weighted paths, joint margins and integer delay
+  authors: &id001
+  - Michael J Reale
+  contributors: &id002
+  - name: ChatGPT Astra (AI)
+    role: AI collaborator credited on the Graviterra research edition
+  type: paper
+  id: https://github.com/graviterra/mathematics/blob/340eb06d84a75202bb7d98f8c9bbce17e10fc7d3/preprints/reconstruction/2026-12-22/delay/article.pdf
+  location: Section 10, Theorem 17 and the question on cycles
+  relationship: formalizes
+  note: The statement here includes cyclic graphs under the original multiset legality condition.
+- title: A cut test for integer delay with unequal gains
+  authors: *id001
+  contributors: *id002
+  type: paper
+  id: https://github.com/graviterra/mathematics/blob/4b218a02a14317b460354ce7febdc3dc3324ba85/preprints/reconstruction/2026-12-22/CUTS.md
+  location: Prefix equivalence, integer price separation and pruning losses on nonneighbors.
+  relationship: formalizes
+  note: Companion written supplement to Paper 5.
+- title: The exact integer delay under pairwise exclusions
+  type: paper
+  authors:
+  - Michael J Reale
+  contributors:
+  - name: ChatGPT Astra (AI)
+    role: AI collaborator credited on the research edition
+  id: Graviterra preprint, 23 December 2026, TeX SHA-256 780900cbe2535f4161c71e969032e98f572cab786e92db67cd7c2d7ca1581c79
+  location: Theorem 1 and its ordered lower bound
+  relationship: formalizes
+  note: This proof imports the ordered lower bound as a supporting theorem. The comparison targets
+    are the consequences for prefix costs.
+related_formalizations:
+- id: https://github.com/graviterra/stereolib/blob/416ef296bbcfe1cd9a39bcbd6043dd874c7225f2/TetraStereo/Replication/DelayPrefix.lean
+  relationship: adapts
+  note: Extends the zero-threshold prefix law to integer thresholds. Reuses and adapts the DelayRace
+    and DelayPrefixCap arguments.
+- id: https://github.com/graviterra/stereolib/blob/416ef296bbcfe1cd9a39bcbd6043dd874c7225f2/TetraStereo/Replication/FiberDual.lean
+  relationship: adapts
+  note: Adapts the support function separation argument to expected costs and integer prices.
+- id: https://github.com/graviterra/stereolib/tree/416ef296bbcfe1cd9a39bcbd6043dd874c7225f2/TetraStereo/Replication
+  relationship: adapts
+  note: Ports the weighted path recurrence, legal table and integer price arguments in Graph and Bounds.
+status:
+  scope: Paper 5, Section 10. Extension of the simultaneous expected count bound to all finite graphs
+    under the multiset legality hypothesis.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+  main_results:
+  - declaration: Graviterra.Delay.Prefix.all_graphs
+    file: TetraStereo/Simultaneous.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: &id003
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.Delay.Prefix.all_hits
+    file: TetraStereo/Simultaneous.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id003
+    literature_dependencies: []
+  - declaration: Graviterra.Delay.Prefix.simultaneous
+    file: TetraStereo/Simultaneous.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id003
+    literature_dependencies: []
+  - declaration: Graviterra.Delay.Prefix.arbitrary_word
+    file: TetraStereo/Simultaneous.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id003
+    literature_dependencies: []
+  - declaration: Graviterra.Delay.Prefix.priced_neighbors
+    file: TetraStereo/Simultaneous.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id003
+    literature_dependencies: []
+automation:
+  methods:
+  - method: agent
+    models:
+    - ChatGPT Astra
+    framework: ChatGPT
+    tool_setup: Mathematical exploration, proof development, Lean formalization and manuscript preparation.
+    prompting_notes: Michael J Reale directed the reconstruction research at Graviterra.
+  - method: agent
+    models:
+    - GPT-6
+    framework: Codex
+    tool_setup: Lean proof development, preparation of the statement-only Challenge, bounded build
+      and local verification.
+    prompting_notes: Prepare the independent statement and checked proof for Palomar.
+  notes: The manuscript credits Michael J Reale, Ph.D. and ChatGPT Astra (AI). Human direction came
+    from Michael J Reale. AI agents developed the arguments, code and text.
+fidelity:
+  divergences: The extension uses full multiset legality. The forest theorem also allows a weaker,
+    subset-only formulation. The general proof yields existence of an order distribution. It does not
+    require specified edge marginals or imply that a prescribed sampler realizes it.
+review:
+  status: self-assessed
+  notes: Local verification and self-review. No claim of external peer review.
+repository:
+  role: substantive-development

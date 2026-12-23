@@ -1,0 +1,38 @@
+module,role
+TetraStereo.Gaussian.AbstractTools,General order optimization and analytic hinge representation
+TetraStereo.Gaussian.AbstractRank,Greatest maximizing observation
+TetraStereo.Gaussian.AbstractCurve,Gain-line extension and integer boundaries
+TetraStereo.Gaussian.AbstractLaw,Convexity and unique degree law
+TetraStereo.Gaussian.AbstractWords,Projection and extension for arbitrary words
+TetraStereo.Gaussian.AbstractWidth,Finite lane decomposition and product attainment
+TetraStereo.Gaussian.AbstractGraph,Distance to the nearest observed relation and point mass criterion
+TetraStereo.Gaussian.AbstractPrediction,Abstract fractional law
+TetraStereo.Gaussian.AbstractReach,Invariance and residual image at a ranked chain limit
+TetraStereo.Gaussian.AbstractResidual,Exact residual rank and input cost
+TetraStereo.Gaussian.AbstractExperiment,Avoidance and the optimal quotient bound
+TetraStereo.Gaussian.AbstractPaths,Forward gain inequality and reverse vanishing estimate
+TetraStereo.Gaussian.AbstractReadout,Projected scores and exact onset
+TetraStereo.Gaussian.AbstractCutoff,Conditional operational estimate
+TetraStereo.Gaussian.AbstractMetric,Rank distance limits on chains
+TetraStereo.Gaussian.AbstractComplete,Observed complete lattice and chain continuity
+TetraStereo.Gaussian.AbstractLayer,Rank optimization layer and the reachable limit
+TetraStereo.Gaussian.AbstractSystem,Marked trajectory spaces on finite powers
+TetraStereo.Gaussian.AbstractColumns,Consecutive coordinate projections and gluing
+TetraStereo.Gaussian.AbstractParallel,Additivity of rank over independent lanes
+TetraStereo.Gaussian.AbstractLanes,All width assumptions from coordinate maps
+TetraStereo.Gaussian.AbstractQuotient,Saturation and converse representation of arbitrary quotient tests
+TetraStereo.Gaussian.AbstractRate,Operational infimum over all tests and avoidance at zero
+TetraStereo.Gaussian.AbstractEdges,Marked paths through an observed quotient relation
+TetraStereo.Gaussian.AbstractPrefix,Domain and vertical bounds for prefix ranks
+TetraStereo.Gaussian.AbstractTransport,Derived cutoff and score estimate for arbitrary coordinate readouts
+TetraStereo.Gaussian.AbstractDefect,Rank-nullity for graph-defined marked differences
+TetraStereo.Gaussian.AbstractPhysical,Projected success and fractional prefix cost
+TetraStereo.Gaussian.AbstractUniversal,Independently compared degree law
+TetraStereo.Gaussian.AbstractHull,Least observed hulls of arbitrary sets by decreasing intersections
+TetraStereo.Gaussian.AbstractHistory,Histories of every preserving endomorphism and their projections
+TetraStereo.Gaussian.AbstractMarginal,Reference lower bound and residual upper bound for each increment
+TetraStereo.Gaussian.AbstractWitness,Bound for histories prior to the readout
+TetraStereo.Gaussian.AbstractExpense,Intrinsic cost bounds and convergence to the reference score
+TetraStereo.Gaussian.AbstractTerminal,Decreasing increments and exact cost of an initial readout
+TetraStereo.Gaussian.AbstractRecovery,Optimal intrinsic gain and attainment at every width
+TetraStereo.Gaussian.AbstractSignal,Independently compared readout optimization

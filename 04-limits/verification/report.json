@@ -1,0 +1,75 @@
+{"version": "0.1.0",
+ "sandboxed": true,
+ "report":
+ {"resolve_dependencies":
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  "kernel_reports":
+  {"nanoda":
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+   "con-ron":
+   {"output":
+    {"proc":
+     {"stdout": "con-ron: accepted 56047 declarations (--verified)\n",
+      "stderr":
+      "con-ron: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul\n"}},
+    "judgement": "success"},
+   "Lean default":
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"}},
+  "export_solution":
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  "export_challenge":
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  "config":
+  {"theorem_names":
+   ["Graviterra.Uniform.budget",
+    "Graviterra.Uniform.basic",
+    "Graviterra.Uniform.le_H",
+    "Graviterra.Uniform.le_J",
+    "Graviterra.Uniform.upper",
+    "Graviterra.Uniform.certify",
+    "Graviterra.Uniform.early",
+    "Graviterra.Uniform.separate",
+    "Graviterra.Uniform.hullBound",
+    "Graviterra.Uniform.thin_of_premise",
+    "Graviterra.Uniform.characterization",
+    "Graviterra.Uniform.cube",
+    "Graviterra.Uniform.commonMixed",
+    "Graviterra.Uniform.common",
+    "Graviterra.Uniform.blocks",
+    "Graviterra.Uniform.top",
+    "Graviterra.Uniform.one",
+    "Graviterra.Uniform.two_lower",
+    "Graviterra.Uniform.two",
+    "Graviterra.Uniform.random_band",
+    "Graviterra.Uniform.uniform",
+    "Graviterra.Uniform.exponential",
+    "Graviterra.Uniform.transition",
+    "Graviterra.Uniform.below_half",
+    "Graviterra.Uniform.fixed"],
+   "solution_module": "Solution",
+   "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"],
+   "external_kernels":
+   {"nanoda":
+    ["/mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/nanoda_bin"],
+    "con-ron":
+    ["/mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/con-ron"]},
+   "definition_names": [],
+   "challenge_module": "Challenge"},
+  "compare_statements":
+  {"output": {"str": {"string": ""}}, "judgement": "success"},
+  "check_axioms": {"output": {"str": {"string": ""}}, "judgement": "success"},
+  "build_solution":
+  {"output":
+   {"proc":
+    {"stdout":
+     "ℹ [3265/3593] Replayed TetraStereo.Parity\ninfo: TetraStereo/Parity.lean:106:0: 'Replication.FiniteBudget.contacts' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Parity.lean:320:0: 'Replication.FiniteBudget.budget_helly' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Parity.lean:321:0: 'Replication.FiniteBudget.premise_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Parity.lean:322:0: 'Replication.FiniteBudget.parity_injection' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Parity.lean:323:0: 'Replication.FiniteBudget.finite_helly' depends on axioms: [propext, Classical.choice, Quot.sound]\nBuild completed successfully (6852 jobs).\n",
+     "stderr": ""}},
+   "judgement": "success"},
+  "build_challenge":
+  {"output":
+   {"proc":
+    {"stdout":
+     "⚠ [6537/6539] Replayed Challenge\nwarning: Challenge.lean:87:8: declaration uses `sorry`\nwarning: Challenge.lean:92:8: declaration uses `sorry`\nwarning: Challenge.lean:95:8: declaration uses `sorry`\nwarning: Challenge.lean:99:8: declaration uses `sorry`\nwarning: Challenge.lean:103:8: declaration uses `sorry`\nwarning: Challenge.lean:113:8: declaration uses `sorry`\nwarning: Challenge.lean:118:8: declaration uses `sorry`\nwarning: Challenge.lean:123:8: declaration uses `sorry`\nwarning: Challenge.lean:138:8: declaration uses `sorry`\nwarning: Challenge.lean:144:8: declaration uses `sorry`\nwarning: Challenge.lean:148:8: declaration uses `sorry`\nwarning: Challenge.lean:155:8: declaration uses `sorry`\nwarning: Challenge.lean:175:8: declaration uses `sorry`\nwarning: Challenge.lean:180:8: declaration uses `sorry`\nwarning: Challenge.lean:184:8: declaration uses `sorry`\nwarning: Challenge.lean:190:8: declaration uses `sorry`\nwarning: Challenge.lean:194:8: declaration uses `sorry`\nwarning: Challenge.lean:197:8: declaration uses `sorry`\nwarning: Challenge.lean:200:8: declaration uses `sorry`\nwarning: Challenge.lean:203:8: declaration uses `sorry`\nwarning: Challenge.lean:209:8: declaration uses `sorry`\nwarning: Challenge.lean:216:8: declaration uses `sorry`\nwarning: Challenge.lean:223:8: declaration uses `sorry`\nwarning: Challenge.lean:229:8: declaration uses `sorry`\nwarning: Challenge.lean:235:8: declaration uses `sorry`\nBuild completed successfully (6539 jobs).\n",
+     "stderr": ""}},
+   "judgement": "success"}},
+ "judgement": "accepted"}

@@ -1,0 +1,22 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Graviterra.EdgeIndex.card_cosets",
+    "Graviterra.EdgeIndex.class_iff",
+    "Graviterra.EdgeIndex.residue_equiv",
+    "Graviterra.EdgeIndex.residue_card",
+    "Graviterra.EdgeIndex.simple_determinant",
+    "Graviterra.EdgeIndex.simple_cap",
+    "Graviterra.EdgeIndex.top_first",
+    "Graviterra.EdgeIndex.index_obstruction",
+    "Graviterra.EdgeIndex.index_bound"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": true
+}

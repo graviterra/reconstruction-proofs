@@ -1,0 +1,39 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Graviterra.FirstWin.support_order",
+    "Graviterra.FirstWin.contacts_many",
+    "Graviterra.FirstWin.dual_digits",
+    "Graviterra.FirstWin.lattice_vanish",
+    "Graviterra.FirstWin.dual_positive",
+    "Graviterra.FirstWin.span_contacts",
+    "Graviterra.FirstWin.cone_interior",
+    "Graviterra.FirstWin.cone_interior_of_span",
+    "Graviterra.FirstWin.grid_contacts",
+    "Graviterra.FirstWin.interior_body_subset_slab",
+    "Graviterra.FirstWin.body_boundary",
+    "Graviterra.FirstWin.compact_lifts",
+    "Graviterra.FirstWin.first_win_body",
+    "Graviterra.FirstWin.polar_test",
+    "Graviterra.FirstWin.real_width",
+    "Graviterra.FirstWin.polar_compact",
+    "Graviterra.FirstWin.polar_interval",
+    "Graviterra.FirstWin.polar_by_contacts",
+    "Graviterra.FirstWin.width_interval"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "external_kernels": {
+    "nanoda": [
+      "/mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/nanoda_bin"
+    ],
+    "con-ron": [
+      "/mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/con-ron"
+    ]
+  }
+}

@@ -1,0 +1,66 @@
+{"version": "0.1.0",
+ "sandboxed": true,
+ "report":
+ {"resolve_dependencies":
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  "kernel_reports":
+  {"nanoda":
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+   "con-ron":
+   {"output":
+    {"proc":
+     {"stdout": "con-ron: accepted 18638 declarations (--verified)\n",
+      "stderr": ""}},
+    "judgement": "success"},
+   "Lean default":
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"}},
+  "export_solution":
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  "export_challenge":
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  "config":
+  {"theorem_names":
+   ["Replication.antiExchange_iff_leastBases",
+    "Replication.independent_iff_antiExchange",
+    "Graviterra.Panels.forced_iff",
+    "Graviterra.Panels.positive_certificate",
+    "Graviterra.Panels.doubled",
+    "Graviterra.Panels.rank_budget",
+    "Graviterra.Panels.fourteen_rivals",
+    "Graviterra.Capacity.capacity",
+    "Graviterra.Capacity.no_ties_lower",
+    "Graviterra.Capacity.spare_iff",
+    "Graviterra.Capacity.spare_root_two",
+    "Graviterra.Capacity.tangent",
+    "Graviterra.Capacity.needed",
+    "Graviterra.Double.cutoff",
+    "Graviterra.Double.common",
+    "Graviterra.Double.extra",
+    "Graviterra.Double.sign_winner"],
+   "solution_module": "Solution",
+   "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"],
+   "external_kernels":
+   {"nanoda":
+    ["/mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/nanoda_bin"],
+    "con-ron":
+    ["/mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/con-ron"]},
+   "definition_names": [],
+   "challenge_module": "Challenge"},
+  "compare_statements":
+  {"output": {"str": {"string": ""}}, "judgement": "success"},
+  "check_axioms": {"output": {"str": {"string": ""}}, "judgement": "success"},
+  "build_solution":
+  {"output":
+   {"proc":
+    {"stdout":
+     "ℹ [3716/3722] Replayed TetraStereo.Replication.Geometry\ninfo: TetraStereo/Replication/Geometry.lean:106:0: 'Replication.FiniteBudget.contacts' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Replication/Geometry.lean:320:0: 'Replication.FiniteBudget.budget_helly' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Replication/Geometry.lean:321:0: 'Replication.FiniteBudget.premise_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Replication/Geometry.lean:322:0: 'Replication.FiniteBudget.parity_injection' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Replication/Geometry.lean:323:0: 'Replication.FiniteBudget.finite_helly' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Replication/Geometry.lean:442:0: 'Replication.FiniteBudget.first_parity' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Replication/Geometry.lean:549:0: 'Replication.FiniteBudget.rank_le_parities' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Replication/Geometry.lean:550:0: 'Replication.FiniteBudget.first_rank' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Replication/Geometry.lean:649:0: 'Replication.FiniteBudget.missing_parity' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Replication/Geometry.lean:650:0: 'Replication.FiniteBudget.strict_parity' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Replication/Geometry.lean:780:0: 'Replication.Descent.descend' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Replication/Geometry.lean:781:0: 'Replication.Descent.Trace.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Replication/Geometry.lean:782:0: 'Replication.Descent.Trace.unique' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Replication/Geometry.lean:849:0: 'Replication.Descent.endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Replication/Geometry.lean:850:0: 'Replication.Descent.firstWin' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Replication/Geometry.lean:851:0: 'Replication.Descent.strictify' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Replication/Geometry.lean:852:0: 'Replication.Descent.distinct' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Replication/Geometry.lean:877:0: 'Replication.Descent.adjusted_exit' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Replication/Geometry.lean:956:0: 'Replication.Fourteen.signs' depends on axioms: [propext]\ninfo: TetraStereo/Replication/Geometry.lean:957:0: 'Replication.Fourteen.box' depends on axioms: [propext, Quot.sound]\ninfo: TetraStereo/Replication/Geometry.lean:1015:0: 'Replication.Fourteen.cut_exact' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Replication/Geometry.lean:1016:0: 'Replication.Fourteen.covered' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Replication/Geometry.lean:1068:0: 'Replication.Fourteen.coordinate_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Replication/Geometry.lean:1226:0: 'Replication.Fourteen.fourteen' depends on axioms: [propext, Classical.choice, Quot.sound]\nBuild completed successfully (3722 jobs).\n",
+     "stderr": ""}},
+   "judgement": "success"},
+  "build_challenge":
+  {"output":
+   {"proc":
+    {"stdout":
+     "⚠ [3701/3703] Replayed Challenge\nwarning: Challenge.lean:36:8: declaration uses `sorry`\nwarning: Challenge.lean:43:8: declaration uses `sorry`\nwarning: Challenge.lean:75:8: declaration uses `sorry`\nwarning: Challenge.lean:85:8: declaration uses `sorry`\nwarning: Challenge.lean:94:8: declaration uses `sorry`\nwarning: Challenge.lean:119:8: declaration uses `sorry`\nwarning: Challenge.lean:135:8: declaration uses `sorry`\nwarning: Challenge.lean:165:8: declaration uses `sorry`\nwarning: Challenge.lean:172:8: declaration uses `sorry`\nwarning: Challenge.lean:186:8: declaration uses `sorry`\nwarning: Challenge.lean:196:8: declaration uses `sorry`\nwarning: Challenge.lean:201:8: declaration uses `sorry`\nwarning: Challenge.lean:212:8: declaration uses `sorry`\nwarning: Challenge.lean:248:8: declaration uses `sorry`\nwarning: Challenge.lean:259:8: declaration uses `sorry`\nwarning: Challenge.lean:267:8: declaration uses `sorry`\nwarning: Challenge.lean:276:8: declaration uses `sorry`\nBuild completed successfully (3703 jobs).\n",
+     "stderr": ""}},
+   "judgement": "success"}},
+ "judgement": "accepted"}

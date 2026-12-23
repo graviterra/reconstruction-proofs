@@ -1,0 +1,32 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Replication.additive_exp",
+    "Replication.additive_antiExchange",
+    "Replication.additive_missing_empty",
+    "Replication.additive_classification",
+    "Replication.seen_iff_hull",
+    "Replication.winner_iff_extreme",
+    "Replication.reconstruction",
+    "Replication.winning_generator",
+    "Graviterra.Opening.opening_witnesses",
+    "Graviterra.Opening.opening_hidden",
+    "Graviterra.Opening.generators",
+    "Graviterra.Opening.forced_three_five"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "external_kernels": {
+    "nanoda": [
+      "/mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/nanoda_bin"
+    ],
+    "con-ron": [
+      "/mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/con-ron"
+    ]
+  }
+}

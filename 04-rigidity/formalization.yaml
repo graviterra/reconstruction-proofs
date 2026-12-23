@@ -1,0 +1,126 @@
+version: v0.4
+project:
+  name: Rigidity of the first wins at even budgets
+  description: For k + 1 probes and every even budget 2B ≥ 2k with k positive, we construct nonnegative
+    integer profiles with exactly 2^(k + 1) − (k + 1) indispensable rivals and exactly k independent
+    first winning words. Every real additive system respecting the specified contacts and prescribed
+    wins has this same first winning layer.
+  authors:
+  - Michael J Reale
+  responsible_maintainers:
+  - Michael J Reale
+  license: Apache-2.0
+classification:
+  arxiv:
+  - math.CO
+  msc2020:
+  - 06A15
+  - 52A01
+sources:
+- title: One more copy. How independent tests reveal hidden generators
+  authors: &id001
+  - Michael J Reale
+  contributors: &id002
+  - name: ChatGPT Astra (AI)
+    role: AI collaborator credited on the Graviterra research edition
+  type: paper
+  id: https://github.com/graviterra/mathematics/blob/340eb06d84a75202bb7d98f8c9bbce17e10fc7d3/preprints/reconstruction/2026-12-22/composition/article.pdf
+  location: Sections 17 and 18, attaining the rank bound and forcing the entire first winning layer
+  relationship: formalizes
+  note: Graviterra research edition of 22 December 2026. The formalization and manuscript are part
+    of the same project.
+- title: When the first winning words are forced
+  authors: *id001
+  contributors: *id002
+  type: paper
+  id: https://github.com/graviterra/mathematics/blob/340eb06d84a75202bb7d98f8c9bbce17e10fc7d3/preprints/reconstruction/2026-12-22/research/replication-reconstruction/FIRST-WINS.md
+  location: Sections 2 and 3
+  relationship: formalizes
+  note: The companion note describes the signed contact vectors and explicit separators.
+related_formalizations:
+- id: https://github.com/graviterra/stereolib/blob/416ef296bbcfe1cd9a39bcbd6043dd874c7225f2/TetraStereo/Replication/Descent.lean
+  relationship: adapts
+  note: The conversion from integral gains to nonnegative integer profiles uses the same translation
+    principle as in the signed descent development.
+status:
+  scope: Sections 17 and 18, attaining the rank bound and forcing the entire first winning layer
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+  main_results:
+  - declaration: Graviterra.Rigidity.rigid
+    file: TetraStereo/Rigidity.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: &id003
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: &id004 []
+  - declaration: Graviterra.Rigidity.expose
+    file: TetraStereo/Expose.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id003
+    literature_dependencies: *id004
+  - declaration: Graviterra.Rigidity.strict_rows
+    file: TetraStereo/Expose.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id003
+    literature_dependencies: *id004
+  - declaration: Graviterra.Rigidity.count
+    file: TetraStereo/Physical.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id003
+    literature_dependencies: *id004
+  - declaration: Graviterra.Rigidity.rank
+    file: TetraStereo/Physical.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id003
+    literature_dependencies: *id004
+  - declaration: Graviterra.Rigidity.physical_rigid
+    file: TetraStereo/Physical.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id003
+    literature_dependencies: *id004
+  - declaration: Graviterra.Rigidity.sharp
+    file: TetraStereo/Physical.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id003
+    literature_dependencies: *id004
+automation:
+  methods:
+  - method: agent
+    models:
+    - ChatGPT Astra
+    framework: ChatGPT
+    tool_setup: Mathematical exploration, proof development, Lean formalization and manuscript preparation.
+    prompting_notes: Michael J Reale directed the reconstruction research at Graviterra.
+  - method: agent
+    models:
+    - GPT-6
+    framework: Codex
+    tool_setup: Lean proof development, preparation of the statement-only Challenge, bounded build
+      and local verification.
+    prompting_notes: Prepare the independent statement and checked proof for Palomar.
+  notes: The manuscript credits Michael J Reale, Ph.D. and ChatGPT Astra (AI). Human direction came
+    from Michael J Reale. AI agents developed the arguments, code and text.
+fidelity:
+  divergences: The proof uses explicit integer forms and an integral midpoint descent. It establishes
+    the construction and rigidity directly, without the intermediate cone and auxiliary-cut lemmas
+    in the paper. The rank upper bound belongs to the separate finite-budget geometry proof. The numerical
+    table in Section 19 is outside this comparison.
+review:
+  status: unchecked
+  notes: Local Comparator compared statements and checked axioms. Lean, NanoDa and con-ron accepted
+    the solution exports. No independent human review or registry decision is asserted.
+repository:
+  role: substantive-development

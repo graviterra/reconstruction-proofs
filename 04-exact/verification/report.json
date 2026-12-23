@@ -1,0 +1,59 @@
+{"version": "0.1.0",
+ "sandboxed": true,
+ "report":
+ {"resolve_dependencies":
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  "kernel_reports":
+  {"nanoda":
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+   "con-ron":
+   {"output":
+    {"proc":
+     {"stdout": "con-ron: accepted 14316 declarations (--verified)\n",
+      "stderr":
+      "con-ron: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul\n"}},
+    "judgement": "success"},
+   "Lean default":
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"}},
+  "export_solution":
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  "export_challenge":
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  "config":
+  {"theorem_names":
+   ["Graviterra.Four.upper_eight",
+    "Graviterra.Four.at_eight",
+    "Graviterra.Four.upper_nine",
+    "Graviterra.Four.at_nine",
+    "Graviterra.Four.upper_ten",
+    "Graviterra.Four.at_ten",
+    "Graviterra.Four.upper_eleven",
+    "Graviterra.Four.at_eleven",
+    "Graviterra.Four.all_four"],
+   "solution_module": "Solution",
+   "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"],
+   "external_kernels":
+   {"nanoda":
+    ["/mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/nanoda_bin"],
+    "con-ron":
+    ["/mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/con-ron"]},
+   "definition_names": [],
+   "challenge_module": "Challenge"},
+  "compare_statements":
+  {"output": {"str": {"string": ""}}, "judgement": "success"},
+  "check_axioms": {"output": {"str": {"string": ""}}, "judgement": "success"},
+  "build_solution":
+  {"output":
+   {"proc":
+    {"stdout":
+     "ℹ [3265/3457] Replayed TetraStereo.Parity\ninfo: TetraStereo/Parity.lean:106:0: 'Replication.FiniteBudget.contacts' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Parity.lean:320:0: 'Replication.FiniteBudget.budget_helly' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Parity.lean:321:0: 'Replication.FiniteBudget.premise_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Parity.lean:322:0: 'Replication.FiniteBudget.parity_injection' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Parity.lean:323:0: 'Replication.FiniteBudget.finite_helly' depends on axioms: [propext, Classical.choice, Quot.sound]\nℹ [3267/3457] Replayed TetraStereo.Obstruction\ninfo: TetraStereo/Obstruction.lean:167:0: 'Graviterra.Four.check_four' does not depend on any axioms\nℹ [4910/5068] Replayed TetraStereo.Dip\ninfo: TetraStereo/Dip.lean:204:0: 'Graviterra.Four.four_upper' depends on axioms: [propext, Classical.choice, Quot.sound]\nℹ [4918/5068] Replayed TetraStereo.Examples\ninfo: TetraStereo/Examples.lean:118:0: 'Graviterra.Tables.fourteen_verified' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Examples.lean:203:0: 'Graviterra.Tables.thirteen_verified' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Examples.lean:473:0: 'Graviterra.Tables.fiftyEight_verified' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Examples.lean:746:0: 'Graviterra.Tables.fiftyNine_verified' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Examples.lean:1112:0: 'Graviterra.Tables.sixtyTwo_verified' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Examples.lean:1510:0: 'Graviterra.Tables.rankFour_verified' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Examples.lean:1771:0: 'Graviterra.Tables.fiftyThree_verified' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Examples.lean:1982:0: 'Graviterra.Tables.earlier_verified' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Examples.lean:2229:0: 'Graviterra.Tables.fortyThree_verified' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Examples.lean:2280:0: 'Graviterra.Tables.budget1_verified' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Examples.lean:2347:0: 'Graviterra.Tables.budget2_verified' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Examples.lean:2433:0: 'Graviterra.Tables.budget3_verified' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Examples.lean:2508:0: 'Graviterra.Tables.budget4_verified' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Examples.lean:2592:0: 'Graviterra.Tables.budget5_verified' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Examples.lean:2670:0: 'Graviterra.Tables.budget6_verified' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Examples.lean:2752:0: 'Graviterra.Tables.budget8_verified' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Examples.lean:2831:0: 'Graviterra.Tables.budget9_verified' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Examples.lean:2904:0: 'Graviterra.Tables.budget10_verified' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Examples.lean:2983:0: 'Graviterra.Tables.budget11_verified' depends on axioms: [propext, Classical.choice, Quot.sound]\nℹ [4920/5068] Replayed TetraStereo.Bounds\ninfo: TetraStereo/Bounds.lean:114:0: 'Graviterra.Four.witnessed' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Bounds.lean:115:0: 'Graviterra.Four.first_drop' depends on axioms: [propext, Classical.choice, Quot.sound]\nℹ [4922/5068] Replayed TetraStereo.Perm\ninfo: TetraStereo/Perm.lean:131:0: 'Graviterra.Four.moved_ready' depends on axioms: [propext, Classical.choice, Quot.sound]\nℹ [4924/5068] Replayed TetraStereo.Select\ninfo: TetraStereo/Select.lean:301:0: 'Graviterra.Four.select_path' depends on axioms: [propext, Classical.choice, Quot.sound]\nℹ [4928/5068] Replayed TetraStereo.Multiple\ninfo: TetraStereo/Multiple.lean:49:0: 'Graviterra.Four.Bits.multiple_at' depends on axioms: [propext, Classical.choice, Quot.sound]\nℹ [4930/5068] Replayed TetraStereo.Combo\ninfo: TetraStereo/Combo.lean:68:0: 'Graviterra.Four.Bits.good_at' depends on axioms: [propext, Classical.choice, Quot.sound]\nℹ [4934/5068] Replayed TetraStereo.Layer\ninfo: TetraStereo/Layer.lean:75:0: 'Graviterra.Four.separate_layer' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Layer.lean:76:0: 'Graviterra.Four.no_extra' depends on axioms: [propext, Classical.choice, Quot.sound]\nℹ [4936/5068] Replayed TetraStereo.Swap\ninfo: TetraStereo/Swap.lean:181:0: 'Graviterra.Four.Bits.symmOK_at' depends on axioms: [propext, Classical.choice, Quot.sound]\nℹ [4938/5068] Replayed TetraStereo.Reject\ninfo: TetraStereo/Reject.lean:112:0: 'Graviterra.Four.Bits.reject_at' depends on axioms: [propext, Classical.choice, Quot.sound]\nℹ [4940/5068] Replayed TetraStereo.Scan\ninfo: TetraStereo/Scan.lean:227:0: 'Graviterra.Four.Bits.Scan.packed' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Scan.lean:228:0: 'Graviterra.Four.Bits.Scan.Span.finish' depends on axioms: [propext, Classical.choice, Quot.sound]\nℹ [5064/5068] Replayed TetraStereo.Final\ninfo: TetraStereo/Final.lean:105:0: 'Graviterra.Four.upper_eight' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Final.lean:106:0: 'Graviterra.Four.at_eight' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Final.lean:107:0: 'Graviterra.Four.upper_nine' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Final.lean:108:0: 'Graviterra.Four.at_nine' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Final.lean:109:0: 'Graviterra.Four.upper_ten' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Final.lean:110:0: 'Graviterra.Four.at_ten' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Final.lean:111:0: 'Graviterra.Four.upper_eleven' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Final.lean:112:0: 'Graviterra.Four.at_eleven' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Final.lean:113:0: 'Graviterra.Four.all_four' depends on axioms: [propext, Classical.choice, Quot.sound]\nBuild completed successfully (5068 jobs).\n",
+     "stderr": ""}},
+   "judgement": "success"},
+  "build_challenge":
+  {"output":
+   {"proc":
+    {"stdout":
+     "⚠ [4903/4905] Replayed Challenge\nwarning: Challenge.lean:85:8: declaration uses `sorry`\nwarning: Challenge.lean:88:8: declaration uses `sorry`\nwarning: Challenge.lean:91:8: declaration uses `sorry`\nwarning: Challenge.lean:94:8: declaration uses `sorry`\nwarning: Challenge.lean:97:8: declaration uses `sorry`\nwarning: Challenge.lean:100:8: declaration uses `sorry`\nwarning: Challenge.lean:103:8: declaration uses `sorry`\nwarning: Challenge.lean:106:8: declaration uses `sorry`\nwarning: Challenge.lean:109:8: declaration uses `sorry`\nBuild completed successfully (4905 jobs).\n",
+     "stderr": ""}},
+   "judgement": "success"}},
+ "judgement": "accepted"}

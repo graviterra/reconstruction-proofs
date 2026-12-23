@@ -1,0 +1,30 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Graviterra.Ties.rank_iff",
+    "Graviterra.Ties.forcing_vertices",
+    "Graviterra.Ties.recovery_vertices",
+    "Graviterra.Ties.envelope_bounds",
+    "Graviterra.Ties.tighten",
+    "Graviterra.Ties.envelope_reduction",
+    "Graviterra.Ties.base_bound",
+    "Graviterra.Ties.base_examples",
+    "Graviterra.Ties.small_minima",
+    "Graviterra.Ties.cyclic_reduction"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "external_kernels": {
+    "nanoda": [
+      "/mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/nanoda_bin"
+    ],
+    "con-ron": [
+      "/mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/con-ron"
+    ]
+  }
+}

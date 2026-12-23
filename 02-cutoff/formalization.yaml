@@ -1,0 +1,137 @@
+version: v0.4
+project:
+  name: Fractional degree and intrinsic readout optimization on complete rank diagrams
+  description: For every complete rank diagram satisfying the stated closure rules, the fractional prediction
+    curve has a largest optimizing unary relation, scales exactly by finite width and admits a unique
+    hinge representation by a subprobability on degrees at least one. The theorem gives the distance from
+    the graph to the nearest observed relation and detects observed graphs by unit mass at one. With an
+    avoiding reference it identifies the exact zero interval using the infimum over every observed quotient
+    test, and it bounds every projected score difference. Under the decreasing-intersection condition,
+    the observed hull of every response history defines an intrinsic cost. The optimal net readout gain
+    equals the trajectory maximum, with a first-entry readout attaining both.
+  authors:
+  - Michael J Reale
+  responsible_maintainers:
+  - Michael J Reale
+  license: Apache-2.0
+classification:
+  arxiv:
+  - math.CO
+  - math.CA
+  msc2020:
+  - 06B35
+  - 26A51
+sources:
+- title: Prediction and fractional degree in Gaussian rank geometry
+  authors:
+  - Michael J Reale
+  contributors:
+  - name: ChatGPT Astra (AI)
+    role: AI collaborator credited on the Graviterra research edition
+  type: paper
+  id: https://github.com/graviterra/mathematics/blob/340eb06d84a75202bb7d98f8c9bbce17e10fc7d3/preprints/reconstruction/2026-12-22/prediction/article.pdf
+  location: Abstract fractional degree law, unrestricted quotient cutoff, projected scores, graph detection
+    and intrinsic readout optimization
+  relationship: formalizes
+  note: Graviterra research edition of 22 December 2026. The formalization and manuscript are part of
+    the same project.
+related_formalizations:
+- id: https://github.com/graviterra/stereolib/blob/416ef296bbcfe1cd9a39bcbd6043dd874c7225f2/TetraStereo/Gaussian/PrimaryMinimum.lean
+  relationship: adapts
+  note: The abstract project reuses the general PrimaryMinimum lemmas from the Graviterra development
+    in a separate namespace.
+- id: https://github.com/graviterra/stereolib/blob/416ef296bbcfe1cd9a39bcbd6043dd874c7225f2/TetraStereo/Gaussian/RealDegreeProfile.lean
+  relationship: adapts
+  note: The abstract project reuses the general RealDegreeProfile lemmas from the Graviterra development
+    in a separate namespace.
+- id: https://github.com/graviterra/stereolib/blob/416ef296bbcfe1cd9a39bcbd6043dd874c7225f2/TetraStereo/Gaussian/RealDegreeKernel.lean
+  relationship: adapts
+  note: The abstract project reuses the general RealDegreeKernel lemmas from the Graviterra development
+    in a separate namespace.
+- id: https://github.com/graviterra/stereolib/blob/416ef296bbcfe1cd9a39bcbd6043dd874c7225f2/TetraStereo/Gaussian/RealDegree.lean
+  relationship: adapts
+  note: The abstract project reuses the general RealDegree lemmas from the Graviterra development in a
+    separate namespace.
+status:
+  scope: Abstract fractional degree law, unrestricted quotient cutoff, projected scores, graph detection
+    and intrinsic readout optimization and the supplementary comparisons described under fidelity
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+  main_results:
+  - declaration: Graviterra.General.Reach.degree_law
+    file: TetraStereo/Gaussian/AbstractUniversal.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: &id001
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: &id002 []
+  - declaration: Graviterra.General.Reach.Signal.readout_optimization
+    file: TetraStereo/Gaussian/AbstractSignal.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.General.Reach.matrix_rules
+    file: TetraStereo/Gaussian/RationalExperiments.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.General.Reach.matrix_experiment
+    file: TetraStereo/Gaussian/RationalExperiments.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.General.Reach.matrix_bound
+    file: TetraStereo/Gaussian/RationalExperiments.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+automation:
+  methods:
+  - method: agent
+    models:
+    - ChatGPT Astra
+    framework: ChatGPT
+    tool_setup: Mathematical exploration, proof development, Lean formalization and manuscript preparation.
+    prompting_notes: Michael J Reale directed the reconstruction research at Graviterra.
+  - method: agent
+    models:
+    - GPT-6
+    framework: Codex
+    tool_setup: Lean port, independent statement, internal review and verification.
+    prompting_notes: Prepare the independent statement and checked proof for Palomar.
+  notes: The manuscript credits Michael J Reale, Ph.D. and ChatGPT Astra (AI). Human direction came from
+    Michael J Reale. AI agents developed the arguments, code and text.
+fidelity:
+  divergences: The proof uses additive subgroups of finite powers. It requires strict modular rank on
+    distinguished relations, normalized full rank, coordinate closure and coordinate rank-nullity, and
+    closure under a special family of arithmetic matrix pullbacks. The observed subfamily is complete
+    for rank distance. These hypotheses use the consequences of the rational-system axioms needed for
+    the proof. In particular arithmetic pullback by the two outputs vᵢ and vⱼ − vₖ suffices in addition
+    to coordinate selections. The marked difference maps, finite product ranks, trajectory spaces, path
+    estimates and quotient coverage are derived. The final two conclusions of the degree law require a
+    preserving reference mark whose quotient rate is zero. The proof is independent of the Gaussian realization.
+    A separate package treats that application. The readout theorem also assumes that decreasing sequences
+    of observations have observed set-theoretic intersections. This follows in the paper from the decreasing-limit
+    axiom and closedness. The hull takes all preserving additive endomorphisms, which are rational-linear
+    on rational vector spaces. It includes preservers without arithmetic graphs. RationalExperiments derives
+    the contrast pullback and decreasing-intersection rule from rational matrix closure and literal limits
+    for decreasing arithmetic sequences. For arbitrary rational matrices B, A, L it realizes the entire
+    response family by one coordinate experiment, preserving the charged input subgroup exactly. The projected
+    bound holds simultaneously for those tests with the optimizing degree curve and an avoiding reference.
+    The ambient additive rank system remains a hypothesis.
+review:
+  status: self-assessed
+  notes: Codex checked the statement, source dependencies, axiom reports and local comparison. These checks
+    do not constitute human peer review or registry approval.
+repository:
+  role: substantive-development

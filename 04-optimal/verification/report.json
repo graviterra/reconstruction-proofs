@@ -1,0 +1,64 @@
+{"version": "0.1.0",
+ "sandboxed": true,
+ "report":
+ {"resolve_dependencies":
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  "kernel_reports":
+  {"nanoda":
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+   "con-ron":
+   {"output":
+    {"proc":
+     {"stdout": "con-ron: accepted 22288 declarations (--verified)\n",
+      "stderr":
+      "con-ron: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul\n"}},
+    "judgement": "success"},
+   "Lean default":
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"}},
+  "export_solution":
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  "export_challenge":
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  "config":
+  {"theorem_names":
+   ["Graviterra.Ties.triangle_rank",
+    "Graviterra.Ties.triangle_extra",
+    "Graviterra.Ties.triangular",
+    "Graviterra.Ties.binomial_split",
+    "Graviterra.Ties.split_count",
+    "Graviterra.Ties.fiber_count",
+    "Graviterra.Ties.vertex_full",
+    "Graviterra.Ties.anti_vertex",
+    "Graviterra.Ties.positive_weights",
+    "Graviterra.Ties.anti_positive",
+    "Graviterra.Ties.sparse_rank_coefficients",
+    "Graviterra.Ties.sparse_coefficients",
+    "Graviterra.Ties.word_bound",
+    "Graviterra.Ties.exact_minima"],
+   "solution_module": "Solution",
+   "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"],
+   "external_kernels":
+   {"nanoda":
+    ["/mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/nanoda_bin"],
+    "con-ron":
+    ["/mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/con-ron"]},
+   "definition_names": [],
+   "challenge_module": "Challenge"},
+  "compare_statements":
+  {"output": {"str": {"string": ""}}, "judgement": "success"},
+  "check_axioms": {"output": {"str": {"string": ""}}, "judgement": "success"},
+  "build_solution":
+  {"output":
+   {"proc":
+    {"stdout":
+     "ℹ [3962/4118] Replayed TetraStereo.TieRank\ninfo: TetraStereo/TieRank.lean:123:0: 'Graviterra.Ties.basis_words' depends on axioms: [propext, Classical.choice, Quot.sound]\nℹ [3964/4118] Replayed TetraStereo.TiePayment\ninfo: TetraStereo/TiePayment.lean:148:0: 'Graviterra.Ties.strict_lower' depends on axioms: [propext, Classical.choice, Quot.sound]\nℹ [3966/4118] Replayed TetraStereo.TieLower\ninfo: TetraStereo/TieLower.lean:145:0: 'Graviterra.Ties.rows_lower' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/TieLower.lean:146:0: 'Graviterra.Ties.joint_lower' depends on axioms: [propext, Classical.choice, Quot.sound]\nℹ [3968/4118] Replayed TetraStereo.TieUpper\ninfo: TetraStereo/TieUpper.lean:163:0: 'Graviterra.Ties.gather' depends on axioms: [propext, Classical.choice, Quot.sound]\nℹ [3970/4118] Replayed TetraStereo.TieCounts\ninfo: TetraStereo/TieCounts.lean:86:0: 'Graviterra.Ties.shared_counts' depends on axioms: [propext, Classical.choice, Quot.sound]\nℹ [4024/4118] Replayed TetraStereo.Vertices\ninfo: TetraStereo/Vertices.lean:212:0: 'Graviterra.Ties.envelope_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Vertices.lean:213:0: 'Graviterra.Ties.forcing_vertices' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Vertices.lean:214:0: 'Graviterra.Ties.recovery_vertices' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Vertices.lean:293:0: 'Graviterra.Ties.tighten' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Vertices.lean:294:0: 'Graviterra.Ties.envelope_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Vertices.lean:406:0: 'Graviterra.Ties.base_examples' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Vertices.lean:407:0: 'Graviterra.Ties.base_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Vertices.lean:460:0: 'Graviterra.Ties.small_minima' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Vertices.lean:461:0: 'Graviterra.Ties.cyclic_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]\nℹ [4026/4118] Replayed TetraStereo.Roots\ninfo: TetraStereo/Roots.lean:192:0: 'Graviterra.Cyclic.patterns' depends on axioms: [propext, Classical.choice, Quot.sound]\nℹ [4028/4118] Replayed TetraStereo.Sign\ninfo: TetraStereo/Sign.lean:98:0: 'Graviterra.Sign.signs' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Sign.lean:99:0: 'Graviterra.Sign.margin' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Sign.lean:100:0: 'Graviterra.Sign.polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]\nℹ [4090/4118] Replayed TetraStereo.Actual\ninfo: TetraStereo/Actual.lean:72:0: 'Graviterra.Ties.panels_exist' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Actual.lean:73:0: 'Graviterra.Ties.vertex_realization' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Actual.lean:74:0: 'Graviterra.Ties.cyclic_minima' depends on axioms: [propext, Classical.choice, Quot.sound]\nℹ [4092/4118] Replayed TetraStereo.Active\ninfo: TetraStereo/Active.lean:117:0: 'Graviterra.Ties.eval_U' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Active.lean:118:0: 'Graviterra.Ties.sparse_rank' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Active.lean:119:0: 'Graviterra.Ties.sparse' depends on axioms: [propext, Classical.choice, Quot.sound]\nℹ [4094/4118] Replayed TetraStereo.Anti\ninfo: TetraStereo/Anti.lean:262:0: 'Graviterra.Ties.anti_vertex' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Anti.lean:263:0: 'Graviterra.Ties.anti_positive' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Anti.lean:264:0: 'Graviterra.Ties.anti' depends on axioms: [propext, Classical.choice, Quot.sound]\nℹ [4112/4118] Replayed TetraStereo.Partition\ninfo: TetraStereo/Partition.lean:75:0: 'Graviterra.Ties.fiber_count' depends on axioms: [propext, Classical.choice, Quot.sound]\nℹ [4114/4118] Replayed TetraStereo.Optimal\ninfo: TetraStereo/Optimal.lean:85:0: 'Graviterra.Ties.word_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Optimal.lean:86:0: 'Graviterra.Ties.exact_minima' depends on axioms: [propext, Classical.choice, Quot.sound]\nBuild completed successfully (4118 jobs).\n",
+     "stderr": ""}},
+   "judgement": "success"},
+  "build_challenge":
+  {"output":
+   {"proc":
+    {"stdout":
+     "⚠ [4007/4009] Replayed Challenge\nwarning: Challenge.lean:106:8: declaration uses `sorry`\nwarning: Challenge.lean:115:8: declaration uses `sorry`\nwarning: Challenge.lean:134:8: declaration uses `sorry`\nwarning: Challenge.lean:146:8: declaration uses `sorry`\nwarning: Challenge.lean:155:8: declaration uses `sorry`\nwarning: Challenge.lean:164:8: declaration uses `sorry`\nwarning: Challenge.lean:181:8: declaration uses `sorry`\nwarning: Challenge.lean:187:8: declaration uses `sorry`\nwarning: Challenge.lean:193:8: declaration uses `sorry`\nwarning: Challenge.lean:199:8: declaration uses `sorry`\nwarning: Challenge.lean:217:8: declaration uses `sorry`\nwarning: Challenge.lean:224:8: declaration uses `sorry`\nwarning: Challenge.lean:230:8: declaration uses `sorry`\nwarning: Challenge.lean:237:8: declaration uses `sorry`\nBuild completed successfully (4009 jobs).\n",
+     "stderr": ""}},
+   "judgement": "success"}},
+ "judgement": "accepted"}

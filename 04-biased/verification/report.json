@@ -1,0 +1,67 @@
+{"version": "0.1.0",
+ "sandboxed": true,
+ "report":
+ {"resolve_dependencies":
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  "kernel_reports":
+  {"nanoda":
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+   "con-ron":
+   {"output":
+    {"proc":
+     {"stdout": "con-ron: accepted 26194 declarations (--verified)\n",
+      "stderr":
+      "con-ron: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul\n"}},
+    "judgement": "success"},
+   "Lean default":
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"}},
+  "export_solution":
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  "export_challenge":
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  "config":
+  {"theorem_names":
+   ["Graviterra.Uniform.Biased.miss_iff",
+    "Graviterra.Uniform.Biased.singles_iff",
+    "Graviterra.Uniform.Biased.miss_ratio",
+    "Graviterra.Uniform.Biased.single_ratio",
+    "Graviterra.Uniform.Biased.singleton_probability",
+    "Graviterra.Uniform.Biased.exclusion",
+    "Graviterra.Uniform.Biased.no_single",
+    "Graviterra.Uniform.Biased.binomial",
+    "Graviterra.Uniform.Biased.cost",
+    "Graviterra.Uniform.Biased.escape",
+    "Graviterra.Uniform.Biased.power",
+    "Graviterra.Uniform.Biased.power_exp",
+    "Graviterra.Uniform.Biased.loss_bound",
+    "Graviterra.Uniform.Biased.explicit",
+    "Graviterra.Uniform.Biased.retain",
+    "Graviterra.Uniform.Biased.lower",
+    "Graviterra.Uniform.Biased.full_band"],
+   "solution_module": "Solution",
+   "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"],
+   "external_kernels":
+   {"nanoda":
+    ["/mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/nanoda_bin"],
+    "con-ron":
+    ["/mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/con-ron"]},
+   "definition_names": [],
+   "challenge_module": "Challenge"},
+  "compare_statements":
+  {"output": {"str": {"string": ""}}, "judgement": "success"},
+  "check_axioms": {"output": {"str": {"string": ""}}, "judgement": "success"},
+  "build_solution":
+  {"output":
+   {"proc":
+    {"stdout":
+     "ℹ [3265/3673] Replayed TetraStereo.Parity\ninfo: TetraStereo/Parity.lean:106:0: 'Replication.FiniteBudget.contacts' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Parity.lean:320:0: 'Replication.FiniteBudget.budget_helly' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Parity.lean:321:0: 'Replication.FiniteBudget.premise_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Parity.lean:322:0: 'Replication.FiniteBudget.parity_injection' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Parity.lean:323:0: 'Replication.FiniteBudget.finite_helly' depends on axioms: [propext, Classical.choice, Quot.sound]\nBuild completed successfully (5236 jobs).\n",
+     "stderr": ""}},
+   "judgement": "success"},
+  "build_challenge":
+  {"output":
+   {"proc":
+    {"stdout":
+     "⚠ [5221/5223] Replayed Challenge\nwarning: Challenge.lean:119:8: declaration uses `sorry`\nwarning: Challenge.lean:123:8: declaration uses `sorry`\nwarning: Challenge.lean:127:8: declaration uses `sorry`\nwarning: Challenge.lean:130:8: declaration uses `sorry`\nwarning: Challenge.lean:134:8: declaration uses `sorry`\nwarning: Challenge.lean:138:8: declaration uses `sorry`\nwarning: Challenge.lean:142:8: declaration uses `sorry`\nwarning: Challenge.lean:147:8: declaration uses `sorry`\nwarning: Challenge.lean:150:8: declaration uses `sorry`\nwarning: Challenge.lean:155:8: declaration uses `sorry`\nwarning: Challenge.lean:160:8: declaration uses `sorry`\nwarning: Challenge.lean:163:8: declaration uses `sorry`\nwarning: Challenge.lean:167:8: declaration uses `sorry`\nwarning: Challenge.lean:171:8: declaration uses `sorry`\nwarning: Challenge.lean:175:8: declaration uses `sorry`\nwarning: Challenge.lean:184:8: declaration uses `sorry`\nwarning: Challenge.lean:190:8: declaration uses `sorry`\nBuild completed successfully (5223 jobs).\n",
+     "stderr": ""}},
+   "judgement": "success"}},
+ "judgement": "accepted"}

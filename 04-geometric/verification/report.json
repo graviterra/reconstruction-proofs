@@ -1,0 +1,49 @@
+{"version": "0.1.0",
+ "sandboxed": true,
+ "report":
+ {"resolve_dependencies":
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  "kernel_reports":
+  {"nanoda":
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+   "con-ron":
+   {"output":
+    {"proc":
+     {"stdout": "con-ron: accepted 42162 declarations (--verified)\n",
+      "stderr": ""}},
+    "judgement": "success"},
+   "Lean default":
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"}},
+  "export_solution":
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  "export_challenge":
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  "config":
+  {"theorem_names": ["Graviterra.Pivot.index_one", "Graviterra.Pivot.edge_gap"],
+   "solution_module": "Solution",
+   "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"],
+   "external_kernels":
+   {"nanoda":
+    ["/mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/nanoda_bin"],
+    "con-ron":
+    ["/mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/con-ron"]},
+   "definition_names": [],
+   "challenge_module": "Challenge"},
+  "compare_statements":
+  {"output": {"str": {"string": ""}}, "judgement": "success"},
+  "check_axioms": {"output": {"str": {"string": ""}}, "judgement": "success"},
+  "build_solution":
+  {"output":
+   {"proc":
+    {"stdout":
+     "ℹ [3529/3665] Replayed TetraStereo.Canonical\ninfo: TetraStereo/Canonical.lean:190:0: 'Graviterra.SmallIndex.canonical' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Canonical.lean:191:0: 'Graviterra.SmallIndex.integer_form' depends on axioms: [propext, Classical.choice, Quot.sound]\nℹ [5946/5968] Replayed TetraStereo.Joined\ninfo: TetraStereo/Joined.lean:51:0: 'Graviterra.Join.weighted_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]\nℹ [5948/5968] Replayed TetraStereo.Reindex\ninfo: TetraStereo/Reindex.lean:96:0: 'Graviterra.Height.reindex' depends on axioms: [propext, Classical.choice, Quot.sound]\nℹ [5964/5968] Replayed TetraStereo.Geometric\ninfo: TetraStereo/Geometric.lean:70:0: 'Graviterra.Pivot.index_one' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Geometric.lean:71:0: 'Graviterra.Pivot.edge_gap' depends on axioms: [propext, Classical.choice, Quot.sound]\n✔ [5966/5968] Built Solution (528ms)\nBuild completed successfully (5968 jobs).\n",
+     "stderr": ""}},
+   "judgement": "success"},
+  "build_challenge":
+  {"output":
+   {"proc":
+    {"stdout":
+     "⚠ [5541/5543] Built Challenge (690ms)\nwarning: Challenge.lean:103:8: declaration uses `sorry`\nwarning: Challenge.lean:109:8: declaration uses `sorry`\nBuild completed successfully (5543 jobs).\n",
+     "stderr": ""}},
+   "judgement": "success"}},
+ "judgement": "accepted"}

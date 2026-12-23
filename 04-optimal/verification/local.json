@@ -1,0 +1,34 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Graviterra.Ties.triangle_rank",
+    "Graviterra.Ties.triangle_extra",
+    "Graviterra.Ties.triangular",
+    "Graviterra.Ties.binomial_split",
+    "Graviterra.Ties.split_count",
+    "Graviterra.Ties.fiber_count",
+    "Graviterra.Ties.vertex_full",
+    "Graviterra.Ties.anti_vertex",
+    "Graviterra.Ties.positive_weights",
+    "Graviterra.Ties.anti_positive",
+    "Graviterra.Ties.sparse_rank_coefficients",
+    "Graviterra.Ties.sparse_coefficients",
+    "Graviterra.Ties.word_bound",
+    "Graviterra.Ties.exact_minima"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "external_kernels": {
+    "nanoda": [
+      "/mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/nanoda_bin"
+    ],
+    "con-ron": [
+      "/mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/con-ron"
+    ]
+  }
+}

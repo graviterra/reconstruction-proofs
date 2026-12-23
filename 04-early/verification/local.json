@@ -1,0 +1,33 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Graviterra.Uniform.simultaneous_extension",
+    "Graviterra.Uniform.maximum_attained",
+    "Graviterra.Uniform.simultaneous_natural",
+    "Graviterra.Uniform.single_probe_permanent",
+    "Graviterra.Uniform.single_probe_exact",
+    "Graviterra.Uniform.mass_rank",
+    "Graviterra.Uniform.winning_layer",
+    "Graviterra.Uniform.affine_penalty",
+    "Graviterra.Uniform.frequency_normalized",
+    "Graviterra.Uniform.frequency_score",
+    "Graviterra.Uniform.normalize_iff",
+    "Graviterra.Uniform.frequency_hull",
+    "Graviterra.Uniform.frequency_maximum"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "external_kernels": {
+    "nanoda": [
+      "/mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/nanoda_bin"
+    ],
+    "con-ron": [
+      "/mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/con-ron"
+    ]
+  }
+}

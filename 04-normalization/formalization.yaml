@@ -1,0 +1,131 @@
+version: v0.4
+project:
+  name: Smooth four-probe tops in the original count lattice
+  description: Starting with the convex geometric criterion and an arbitrary signed integral basis of
+    exposed top edges, the budget is at least 29. Through budget 29 the original top has cost 30. A cost-preserving
+    integral change of coordinates orders the top as (3,7,9,11) and identifies the contacts with exactly
+    one of three tables. Each table realizes the original geometric and smoothness hypotheses.
+  authors:
+  - Michael J Reale
+  responsible_maintainers:
+  - Michael J Reale
+  license: Apache-2.0
+classification:
+  arxiv:
+  - math.CO
+  msc2020:
+  - 06A15
+  - 52A01
+sources:
+- title: One more copy. How independent tests reveal hidden generators
+  authors: &id001
+  - Michael J Reale
+  contributors: &id002
+  - name: ChatGPT Astra (AI)
+    role: AI collaborator credited on the Graviterra research edition
+  type: paper
+  id: https://github.com/graviterra/mathematics/blob/340eb06d84a75202bb7d98f8c9bbce17e10fc7d3/preprints/reconstruction/2026-12-22/composition/article.pdf
+  location: Section 26. From a signed lattice basis of exposed edges to the complete smooth classification,
+    with all three models.
+  relationship: formalizes
+  note: Graviterra research edition of 22 December 2026. The formalization and manuscript are part of
+    the same project.
+- title: A four-probe threshold at a smooth top vertex
+  authors: *id001
+  contributors: *id002
+  type: paper
+  id: https://github.com/graviterra/mathematics/blob/340eb06d84a75202bb7d98f8c9bbce17e10fc7d3/preprints/reconstruction/2026-12-22/research/replication-reconstruction/SMOOTH-FOUR.md
+  location: Forced coordinates, lower bound, equality cases and the three smooth witnesses.
+  relationship: formalizes
+  note: The contact deficits follow the accompanying search log in parity order.
+related_formalizations:
+- id: https://github.com/graviterra/stereolib/blob/416ef296bbcfe1cd9a39bcbd6043dd874c7225f2/TetraStereo/Replication/Contact.lean
+  relationship: adapts
+  note: Includes the earlier Graviterra contact and parity development. The component sources are identified
+    in TetraStereo/Replication/Geometry.lean.
+status:
+  scope: Section 26. From a signed lattice basis of exposed edges to the complete smooth classification,
+    with all three models.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: &id003
+  - propext
+  - Classical.choice
+  - Quot.sound
+  main_results:
+  - declaration: Graviterra.Normal.pair_floor
+    file: TetraStereo/Signed.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id003
+    literature_dependencies: &id004 []
+  - declaration: Graviterra.Normal.positive_contacts
+    file: TetraStereo/Signed.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id003
+    literature_dependencies: *id004
+  - declaration: Graviterra.Normal.primitive_anchors
+    file: TetraStereo/Signed.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id003
+    literature_dependencies: *id004
+  - declaration: Graviterra.Normal.normalize
+    file: TetraStereo/Normalize.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id003
+    literature_dependencies: *id004
+  - declaration: Graviterra.Normal.support_of_edges
+    file: TetraStereo/Exposed.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id003
+    literature_dependencies: *id004
+  - declaration: Graviterra.Normal.smooth_iff
+    file: TetraStereo/Orthant.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id003
+    literature_dependencies: *id004
+  - declaration: Graviterra.Normal.smooth_classification
+    file: TetraStereo/Original.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id003
+    literature_dependencies: *id004
+  - declaration: Graviterra.Normal.all_rows
+    file: TetraStereo/Original.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id003
+    literature_dependencies: *id004
+automation:
+  methods:
+  - method: agent
+    models:
+    - ChatGPT Astra
+    framework: ChatGPT
+    tool_setup: Mathematical exploration, proof development, Lean formalization and manuscript preparation.
+    prompting_notes: Michael J Reale directed the reconstruction research at Graviterra.
+  - method: agent
+    models:
+    - GPT-6
+    framework: Codex
+    tool_setup: Lean port, independent statement, internal review and verification.
+    prompting_notes: Prepare the independent statement and checked proof for Palomar.
+  notes: The manuscript credits Michael J Reale, Ph.D. and ChatGPT Astra (AI). Human direction came from
+    Michael J Reale. AI agents developed the arguments, code and text.
+fidelity:
+  divergences: An exposed top edge is specified by an additive real support functional tying exactly the
+    two endpoints on the digit set. The lattice basis is a signed additive equivalence on four integer
+    coordinates. The primitive tests and the use of coordinate sums follow from the geometric criterion
+    and exposed directions. This package classifies lattice configurations. Inequivalence and the realization
+    as actual score tables are separately compared in the companion smooth project.
+review:
+  status: self-assessed
+  notes: Local comparison on the supplied targets. The manuscript has additional arguments. No external
+    review or registration is claimed.
+repository:
+  role: substantive-development

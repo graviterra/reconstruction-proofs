@@ -1,0 +1,74 @@
+Running as unit: run-p1297567-i1275277.scope; invocation ID: 2cdcf38e05a647c7a02ca88611497e67
+8589934592
+0
+Wed Dec 23 15:36:51 UTC 2026
+replaying TetraStereo.Panels
+REPLAYED TetraStereo.Panels
+replaying TetraStereo.TieRank
+REPLAYED TetraStereo.TieRank
+replaying TetraStereo.Capacity
+REPLAYED TetraStereo.Capacity
+replaying TetraStereo.Active
+REPLAYED TetraStereo.Active
+replaying TetraStereo.Anti
+REPLAYED TetraStereo.Anti
+replaying TetraStereo.Cyclic
+REPLAYED TetraStereo.Cyclic
+replaying TetraStereo.Proof
+REPLAYED TetraStereo.Proof
+replaying TetraStereo.Faces
+REPLAYED TetraStereo.Faces
+replaying TetraStereo.Facets
+REPLAYED TetraStereo.Facets
+replaying TetraStereo.Parity
+REPLAYED TetraStereo.Parity
+replaying TetraStereo.Uniform
+REPLAYED TetraStereo.Uniform
+replaying TetraStereo.Natural
+REPLAYED TetraStereo.Natural
+replaying TetraStereo.Hull
+REPLAYED TetraStereo.Hull
+replaying TetraStereo.Polar
+REPLAYED TetraStereo.Polar
+replaying TetraStereo.Enclose
+REPLAYED TetraStereo.Enclose
+replaying TetraStereo.Generic
+REPLAYED TetraStereo.Generic
+replaying TetraStereo.Needed
+REPLAYED TetraStereo.Needed
+replaying TetraStereo.Radial
+REPLAYED TetraStereo.Radial
+replaying TetraStereo.Minimum
+REPLAYED TetraStereo.Minimum
+replaying TetraStereo.Signs
+REPLAYED TetraStereo.Signs
+replaying TetraStereo.TriangleRank
+REPLAYED TetraStereo.TriangleRank
+replaying TetraStereo.Partition
+REPLAYED TetraStereo.Partition
+replaying TetraStereo.RealRows
+REPLAYED TetraStereo.RealRows
+replaying TetraStereo.Polytope
+REPLAYED TetraStereo.Polytope
+replaying TetraStereo.Roots
+REPLAYED TetraStereo.Roots
+replaying TetraStereo.Sign
+REPLAYED TetraStereo.Sign
+replaying TetraStereo.Words
+REPLAYED TetraStereo.Words
+replaying TetraStereo.Spectrum
+REPLAYED TetraStereo.Spectrum
+replaying TetraStereo.Inclusion
+REPLAYED TetraStereo.Inclusion
+replaying TetraStereo.SpareMoment
+REPLAYED TetraStereo.SpareMoment
+replaying TetraStereo.Whole
+REPLAYED TetraStereo.Whole
+replaying TetraStereo.Maximum
+REPLAYED TetraStereo.Maximum
+replaying Solution
+REPLAYED Solution
+PASS
+363286528
+0
+Wed Dec 23 15:37:16 UTC 2026

@@ -1,0 +1,33 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Graviterra.Decoder.prefix_words",
+    "Graviterra.Decoder.prefix_axes",
+    "Graviterra.Decoder.vertex_unique",
+    "Graviterra.Decoder.finite_vertices",
+    "Graviterra.Decoder.vertex_test",
+    "Graviterra.Decoder.vertex_bound",
+    "Graviterra.Decoder.vertex_extension",
+    "Graviterra.Decoder.exposes",
+    "Graviterra.Decoder.pool_safe",
+    "Graviterra.Decoder.avoid_vertex",
+    "Graviterra.Decoder.realization",
+    "Graviterra.Decoder.avoids",
+    "Graviterra.Decoder.forced_iff",
+    "Graviterra.Decoder.forced_basis",
+    "Graviterra.Decoder.determines_iff",
+    "Graviterra.Decoder.decode",
+    "Graviterra.Decoder.common_envelope",
+    "Graviterra.Decoder.unrestricted",
+    "Graviterra.Decoder.unrestricted_pool",
+    "Graviterra.Decoder.decoder"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

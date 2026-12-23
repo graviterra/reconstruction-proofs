@@ -1,0 +1,39 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Graviterra.Facets.remove_strict",
+    "Graviterra.Facets.upper",
+    "Graviterra.Facets.lower",
+    "Graviterra.Facets.sharp",
+    "Graviterra.Facets.reduce",
+    "Graviterra.Facets.indexed",
+    "Graviterra.Facets.finite_facets",
+    "Graviterra.Facets.facet_cost",
+    "Graviterra.Facets.all_facets",
+    "Graviterra.Facets.downward",
+    "Graviterra.Facets.vertices_subset",
+    "Graviterra.Facets.vertices",
+    "Graviterra.Facets.extend_face",
+    "Graviterra.Facets.facets_iff",
+    "Graviterra.Facets.spare_facets",
+    "Graviterra.Facets.cuts_finite",
+    "Graviterra.Facets.panel_iff_normals",
+    "Graviterra.Facets.exact_price",
+    "Graviterra.Facets.expose_vertex"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "external_kernels": {
+    "nanoda": [
+      "/mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/nanoda_bin"
+    ],
+    "con-ron": [
+      "/mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/con-ron"
+    ]
+  }
+}

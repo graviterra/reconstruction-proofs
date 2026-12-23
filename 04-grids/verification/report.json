@@ -1,0 +1,55 @@
+{"version": "0.1.0",
+ "sandboxed": true,
+ "report":
+ {"resolve_dependencies":
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  "kernel_reports":
+  {"nanoda":
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+   "con-ron":
+   {"output":
+    {"proc":
+     {"stdout": "con-ron: accepted 10433 declarations (--verified)\n",
+      "stderr":
+      "con-ron: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul\n"}},
+    "judgement": "success"},
+   "Lean default":
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"}},
+  "export_solution":
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  "export_challenge":
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  "config":
+  {"theorem_names":
+   ["Graviterra.Grids.future",
+    "Graviterra.Grids.sizes",
+    "Graviterra.Grids.examples",
+    "Graviterra.Grids.fifth",
+    "Graviterra.Grids.every_win"],
+   "solution_module": "Solution",
+   "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"],
+   "external_kernels":
+   {"nanoda":
+    ["/mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/nanoda_bin"],
+    "con-ron":
+    ["/mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/con-ron"]},
+   "definition_names": [],
+   "challenge_module": "Challenge"},
+  "compare_statements":
+  {"output": {"str": {"string": ""}}, "judgement": "success"},
+  "check_axioms": {"output": {"str": {"string": ""}}, "judgement": "success"},
+  "build_solution":
+  {"output":
+   {"proc":
+    {"stdout":
+     "ℹ [2021/2257] Replayed TetraStereo.Table\ninfo: TetraStereo/Table.lean:239:0: 'Graviterra.Ceiling.faces' depends on axioms: [propext]\ninfo: TetraStereo/Table.lean:240:0: 'Graviterra.Ceiling.box' depends on axioms: [propext, Quot.sound]\ninfo: TetraStereo/Table.lean:241:0: 'Graviterra.Ceiling.parity' depends on axioms: [propext, Quot.sound]\nℹ [2712/2766] Replayed TetraStereo.Parity\ninfo: TetraStereo/Parity.lean:195:0: 'Graviterra.Ceiling.population' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Parity.lean:196:0: 'Graviterra.Ceiling.card_contacts' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Parity.lean:197:0: 'Graviterra.Ceiling.pairs' depends on axioms: [propext, Classical.choice, Quot.sound]\nℹ [2718/2766] Replayed TetraStereo.Empty\ninfo: TetraStereo/Empty.lean:127:0: 'Graviterra.Ceiling.lattice_empty' depends on axioms: [propext, Classical.choice, Quot.sound]\nℹ [2720/2766] Replayed TetraStereo.Expose\ninfo: TetraStereo/Expose.lean:141:0: 'Graviterra.Ceiling.exposed_rays' depends on axioms: [propext, Classical.choice, Quot.sound]\n✔ [2764/2766] Built Solution (954ms)\nBuild completed successfully (2766 jobs).\n",
+     "stderr": ""}},
+   "judgement": "success"},
+  "build_challenge":
+  {"output":
+   {"proc":
+    {"stdout":
+     "⚠ [2681/2683] Built Challenge (1.9s)\nwarning: Challenge.lean:85:8: declaration uses `sorry`\nwarning: Challenge.lean:96:8: declaration uses `sorry`\nwarning: Challenge.lean:100:8: declaration uses `sorry`\nwarning: Challenge.lean:128:8: declaration uses `sorry`\nwarning: Challenge.lean:133:8: declaration uses `sorry`\nBuild completed successfully (2683 jobs).\n",
+     "stderr": ""}},
+   "judgement": "success"}},
+ "judgement": "accepted"}

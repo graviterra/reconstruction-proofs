@@ -1,0 +1,53 @@
+{"version": "0.1.0",
+ "sandboxed": true,
+ "report":
+ {"resolve_dependencies":
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  "kernel_reports":
+  {"nanoda":
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+   "con-ron":
+   {"output":
+    {"proc":
+     {"stdout": "con-ron: accepted 3744 declarations (--verified)\n",
+      "stderr":
+      "con-ron: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul\n"}},
+    "judgement": "success"},
+   "Lean default":
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"}},
+  "export_solution":
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  "export_challenge":
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  "config":
+  {"theorem_names":
+   ["Replication.GraphMargin.split_order_weighted",
+    "Replication.GraphMargin.split_order",
+    "Replication.GraphMargin.split_budget"],
+   "solution_module": "Solution",
+   "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"],
+   "external_kernels":
+   {"nanoda":
+    ["/mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/nanoda_bin"],
+    "con-ron":
+    ["/mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/con-ron"]},
+   "definition_names": [],
+   "challenge_module": "Challenge"},
+  "compare_statements":
+  {"output": {"str": {"string": ""}}, "judgement": "success"},
+  "check_axioms": {"output": {"str": {"string": ""}}, "judgement": "success"},
+  "build_solution":
+  {"output":
+   {"proc":
+    {"stdout":
+     "ℹ [1806/1810] Replayed TetraStereo.SplitOrder\ninfo: TetraStereo/SplitOrder.lean:356:0: 'Replication.GraphMargin.split_order_weighted' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/SplitOrder.lean:357:0: 'Replication.GraphMargin.split_order' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/SplitOrder.lean:358:0: 'Replication.GraphMargin.split_budget' depends on axioms: [propext, Classical.choice, Quot.sound]\n✔ [1808/1810] Built Solution (335ms)\nBuild completed successfully (1810 jobs).\n",
+     "stderr": ""}},
+   "judgement": "success"},
+  "build_challenge":
+  {"output":
+   {"proc":
+    {"stdout":
+     "⚠ [1629/1631] Built Challenge (425ms)\nwarning: Challenge.lean:21:8: declaration uses `sorry`\nwarning: Challenge.lean:29:8: declaration uses `sorry`\nwarning: Challenge.lean:37:8: declaration uses `sorry`\nBuild completed successfully (1631 jobs).\n",
+     "stderr": ""}},
+   "judgement": "success"}},
+ "judgement": "accepted"}

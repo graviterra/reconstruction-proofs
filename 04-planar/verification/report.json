@@ -1,0 +1,53 @@
+{"version": "0.1.0",
+ "sandboxed": true,
+ "report":
+ {"resolve_dependencies":
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  "kernel_reports":
+  {"nanoda":
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+   "con-ron":
+   {"output":
+    {"proc":
+     {"stdout": "con-ron: accepted 20630 declarations (--verified)\n",
+      "stderr":
+      "con-ron: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul\n"}},
+    "judgement": "success"},
+   "Lean default":
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"}},
+  "export_solution":
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  "export_challenge":
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  "config":
+  {"theorem_names":
+   ["Graviterra.Ties.planar_bound",
+    "Graviterra.Ties.planar_examples",
+    "Graviterra.Ties.planar_minima"],
+   "solution_module": "Solution",
+   "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"],
+   "external_kernels":
+   {"nanoda":
+    ["/mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/nanoda_bin"],
+    "con-ron":
+    ["/mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/con-ron"]},
+   "definition_names": [],
+   "challenge_module": "Challenge"},
+  "compare_statements":
+  {"output": {"str": {"string": ""}}, "judgement": "success"},
+  "check_axioms": {"output": {"str": {"string": ""}}, "judgement": "success"},
+  "build_solution":
+  {"output":
+   {"proc":
+    {"stdout":
+     "ℹ [3962/4030] Replayed TetraStereo.TieRank\ninfo: TetraStereo/TieRank.lean:123:0: 'Graviterra.Ties.basis_words' depends on axioms: [propext, Classical.choice, Quot.sound]\nℹ [3964/4030] Replayed TetraStereo.TiePayment\ninfo: TetraStereo/TiePayment.lean:148:0: 'Graviterra.Ties.strict_lower' depends on axioms: [propext, Classical.choice, Quot.sound]\nℹ [3966/4030] Replayed TetraStereo.TieLower\ninfo: TetraStereo/TieLower.lean:145:0: 'Graviterra.Ties.rows_lower' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/TieLower.lean:146:0: 'Graviterra.Ties.joint_lower' depends on axioms: [propext, Classical.choice, Quot.sound]\nℹ [3968/4030] Replayed TetraStereo.TieUpper\ninfo: TetraStereo/TieUpper.lean:163:0: 'Graviterra.Ties.gather' depends on axioms: [propext, Classical.choice, Quot.sound]\nℹ [3970/4030] Replayed TetraStereo.TieCounts\ninfo: TetraStereo/TieCounts.lean:86:0: 'Graviterra.Ties.shared_counts' depends on axioms: [propext, Classical.choice, Quot.sound]\nℹ [4024/4030] Replayed TetraStereo.Vertices\ninfo: TetraStereo/Vertices.lean:212:0: 'Graviterra.Ties.envelope_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Vertices.lean:213:0: 'Graviterra.Ties.forcing_vertices' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Vertices.lean:214:0: 'Graviterra.Ties.recovery_vertices' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Vertices.lean:293:0: 'Graviterra.Ties.tighten' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Vertices.lean:294:0: 'Graviterra.Ties.envelope_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Vertices.lean:406:0: 'Graviterra.Ties.base_examples' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Vertices.lean:407:0: 'Graviterra.Ties.base_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\nBuild completed successfully (4030 jobs).\n",
+     "stderr": ""}},
+   "judgement": "success"},
+  "build_challenge":
+  {"output":
+   {"proc":
+    {"stdout":
+     "⚠ [4007/4009] Replayed Challenge\nwarning: Challenge.lean:95:8: declaration uses `sorry`\nwarning: Challenge.lean:102:8: declaration uses `sorry`\nwarning: Challenge.lean:107:8: declaration uses `sorry`\nBuild completed successfully (4009 jobs).\n",
+     "stderr": ""}},
+   "judgement": "success"}},
+ "judgement": "accepted"}

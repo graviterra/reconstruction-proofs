@@ -1,0 +1,88 @@
+version: v0.4
+project:
+  name: Counting the ordered smooth tops and the parity certificates
+  description: There are 973 candidate ordered integer tops in the specified box. A verified list of 1028
+    certificates covers the explicit residual inputs. Of these 1023 use a single parity and five use a
+    pair of distinct parities.
+  authors:
+  - Michael J Reale
+  responsible_maintainers:
+  - Michael J Reale
+  license: Apache-2.0
+classification:
+  arxiv:
+  - math.CO
+  msc2020:
+  - 06A15
+  - 52A01
+sources:
+- title: A four-probe threshold at a smooth top vertex
+  authors:
+  - Michael J Reale
+  contributors:
+  - name: ChatGPT Astra (AI)
+    role: AI collaborator credited on the Graviterra research edition
+  type: paper
+  id: https://github.com/graviterra/mathematics/blob/340eb06d84a75202bb7d98f8c9bbce17e10fc7d3/preprints/reconstruction/2026-12-22/research/replication-reconstruction/SMOOTH-FOUR.md
+  location: Ordered smooth top coordinates in the classification proof.
+  relationship: formalizes
+  note: The companion count covers the unfiltered ordered search box used in the checked proof of Appendix
+    A.
+- title: Quotient geometry of the first win
+  authors:
+  - Michael J Reale
+  contributors:
+  - name: ChatGPT Astra (AI)
+    role: AI collaborator credited on the Graviterra research edition
+  type: paper
+  id: https://github.com/graviterra/mathematics/blob/340eb06d84a75202bb7d98f8c9bbce17e10fc7d3/preprints/reconstruction/2026-12-22/research/replication-reconstruction/QUOTIENT-FOUR.md
+  location: Excluding the first five nonsmooth indices
+  relationship: formalizes
+  note: New independent two-slot argument. The original enumeration used a different reduction and 113500
+    complete assignments.
+status:
+  scope: Counts the smooth search space and the two kinds of residual witnesses in Appendices A and D
+    of Paper 4. Counts describe this proof and do not assert that two slots are necessary for any configuration.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: &id001
+  - propext
+  - Classical.choice
+  - Quot.sound
+  main_results:
+  - declaration: Graviterra.Simple.slot_tally
+    file: TetraStereo/Tally.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: &id002 []
+  - declaration: Graviterra.Smooth.box_tally
+    file: TetraStereo/Tally.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+automation:
+  methods:
+  - method: agent
+    models:
+    - ChatGPT Astra
+    framework: ChatGPT
+    tool_setup: Mathematical exploration, proof development, Lean formalization and manuscript preparation.
+    prompting_notes: Michael J Reale directed the reconstruction research at Graviterra.
+  - method: agent
+    models:
+    - GPT-6
+    framework: Codex
+    tool_setup: Lean port, independent statement, internal review and verification.
+    prompting_notes: Prepare the independent statement and checked proof for Palomar.
+  notes: The manuscript credits Michael J Reale, Ph.D. and ChatGPT Astra (AI). Human direction came from
+    Michael J Reale. AI agents developed the arguments, code and text.
+fidelity:
+  divergences: The quotient note used an earlier search. This verifies the replacement counts for the
+    explicit enumeration and certificate format. The geometric reduction and the coverage proofs are separate.
+review:
+  status: self-assessed
+  notes: Local proof and statement review. No external review or registration is claimed.
+repository:
+  role: substantive-development

@@ -1,0 +1,58 @@
+Running as unit: run-p1463763-i1403783.scope; invocation ID: 0294a4c90d294a49943f5b0289260ffb
+9663676416
+0
+Wed Dec 23 15:40:57 UTC 2026
+bounded Lean build: exact topological plan contains 3 modules
+bounded Lean build: dependency selection contains 3 modules
+bounded Lean build: [1/3] TetraStereo/Rigidity.lean
+ℹ [2391/2392] Replayed TetraStereo.Rigidity
+info: TetraStereo/Rigidity.lean:275:0: 'Graviterra.Rigidity.rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2392 jobs).
+bounded Lean build: [2/3] TetraStereo/Expose.lean
+ℹ [2391/2394] Replayed TetraStereo.Rigidity
+info: TetraStereo/Rigidity.lean:275:0: 'Graviterra.Rigidity.rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2393/2394] Replayed TetraStereo.Expose
+info: TetraStereo/Expose.lean:279:0: 'Graviterra.Rigidity.strict_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2394 jobs).
+bounded Lean build: [3/3] TetraStereo/Physical.lean
+ℹ [2391/2396] Replayed TetraStereo.Rigidity
+info: TetraStereo/Rigidity.lean:275:0: 'Graviterra.Rigidity.rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2393/2396] Replayed TetraStereo.Expose
+info: TetraStereo/Expose.lean:279:0: 'Graviterra.Rigidity.strict_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2395/2396] Replayed TetraStereo.Physical
+info: TetraStereo/Physical.lean:247:0: 'Graviterra.Rigidity.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2396 jobs).
+bounded Lean build: completed [3/3] modules
+
+real	0m3.645s
+user	0m2.537s
+sys	0m1.178s
+Lake version 5.0.0-src+6be762c (Lean version 4.37.1)
+2242a9c340f63af2aab8b8475030e2fcffaa3f24a46ce6851747a797e9e6b429  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/lake
+d42bdbe506509e88ecadfef183c0df6f55ddb4dd0c7a9933cb224000c0688490  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/lean
+437c52be453b0bd769f2c9f852f4a8f1668888a8e7c50b063722e534c5993dd0  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/leanchecker
+4f5226680a15811444273975284fcb78cf7f8e6af7afa6312ab41a5b945b8542  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/leanexport
+ef7244959fe53aa85dfab5ce08ae0d53c3830f24258871620c8c10957287d5de  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/con-ron
+5c34d6124b19dfd23c7d0377b520893cf8adec5c23fa0c809dde9e38eb201ffe  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/nanoda_bin
+Wed Dec 23 15:41:01 UTC 2026
+
+real	0m14.815s
+user	0m2.293s
+sys	0m0.262s
+d8715746e655204edafd6b9f02ef9814eb89c80a16513fa758fa37f43968c48b  /mnt/nvme0n1/stereochemistry_prover/graviterra-completion-23/jobs/04-rigidity/report.json
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+     {"stdout": "con-ron: accepted 10723 declarations (--verified)\n",
+    "judgement": "success"},
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"}},
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  {"output": {"str": {"string": ""}}, "judgement": "success"},
+  "check_axioms": {"output": {"str": {"string": ""}}, "judgement": "success"},
+   "judgement": "success"},
+   "judgement": "success"}},
+ "judgement": "accepted"}
+PASS
+552759296
+0
+Wed Dec 23 15:41:16 UTC 2026

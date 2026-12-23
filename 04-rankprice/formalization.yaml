@@ -1,0 +1,97 @@
+version: v0.4
+project:
+  name: The exact extremum with an affine first-layer constraint
+  description: At every even budget N at least 2(d−1), with d at least two, the greatest number of indispensable
+    rivals whose first winning layer has affine dimension at least d−2 is 2^d−d. For six probes at budget
+    ten this number is 58.
+  authors:
+  - Michael J Reale
+  responsible_maintainers:
+  - Michael J Reale
+  license: Apache-2.0
+classification:
+  arxiv:
+  - math.CO
+  msc2020:
+  - 06A15
+  - 52A01
+sources:
+- title: One more copy. How independent tests reveal hidden generators
+  authors:
+  - Michael J Reale
+  contributors:
+  - name: ChatGPT Astra (AI)
+    role: AI collaborator credited on the Graviterra research edition
+  type: paper
+  id: https://github.com/graviterra/mathematics/blob/340eb06d84a75202bb7d98f8c9bbce17e10fc7d3/preprints/reconstruction/2026-12-22/composition/article.pdf
+  location: Sections 16–19. The affine extremum stated as an attained greatest element, including its
+    six-probe specialization.
+  relationship: formalizes
+  note: Graviterra research edition of 22 December 2026. The formalization and manuscript are part of
+    the same project.
+related_formalizations:
+- id: https://github.com/graviterra/stereolib/blob/416ef296bbcfe1cd9a39bcbd6043dd874c7225f2/TetraStereo/Replication/Descent.lean
+  relationship: adapts
+  note: The conversion from integral gains to nonnegative integer profiles uses the same translation
+    principle as in the signed descent development.
+status:
+  scope: Sections 16–19. The affine extremum stated as an attained greatest element, including its six-probe
+    specialization.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: &id001
+  - propext
+  - Classical.choice
+  - Quot.sound
+  main_results:
+  - declaration: Graviterra.RankPrice.upper_bound
+    file: TetraStereo/RankPrice.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: []
+  - declaration: Graviterra.RankPrice.attained
+    file: TetraStereo/RankPrice.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: []
+  - declaration: Graviterra.RankPrice.affine_optimum
+    file: TetraStereo/RankPrice.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: []
+  - declaration: Graviterra.RankPrice.six_probe_affine
+    file: TetraStereo/RankPrice.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: []
+automation:
+  methods:
+  - method: agent
+    models:
+    - ChatGPT Astra
+    framework: ChatGPT
+    tool_setup: Mathematical exploration, proof development, Lean formalization and manuscript preparation.
+    prompting_notes: Michael J Reale directed the reconstruction research at Graviterra.
+  - method: agent
+    models:
+    - GPT-6
+    framework: Codex
+    tool_setup: Lean proof development, preparation of the statement-only Challenge, bounded build and
+      local verification.
+    prompting_notes: Prepare the independent statement and checked proof for Palomar.
+  notes: The manuscript credits Michael J Reale, Ph.D. and ChatGPT Astra (AI). Human direction came
+    from Michael J Reale. AI agents developed the arguments, code and text.
+fidelity:
+  divergences: First wins are measured by their real count vectors. Their affine dimension is the dimension
+    of the direction of their affine span. The lower bound uses the signed two-layer construction converted
+    to natural counts. The maximum without the rank requirement is a separate question.
+review:
+  status: unchecked
+  notes: Local Comparator compared statements and checked axioms. Lean, NanoDa and con-ron accepted
+    the solution exports. No independent human review or registry decision is asserted.
+repository:
+  role: substantive-development

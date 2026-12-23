@@ -1,0 +1,104 @@
+version: v0.4
+project:
+  name: Small-index superlattices of the empty four-dimensional simplex
+  description: A superlattice of the integer four-space whose unit simplex has no extra lattice points
+    has a cyclic quotient modulo integers whenever the index is at most six. We construct generator
+    digits and prove the scaled residue exclusions for all nonzero rows.
+  authors:
+  - Michael J Reale
+  responsible_maintainers:
+  - Michael J Reale
+  license: Apache-2.0
+classification:
+  arxiv:
+  - math.CO
+  msc2020:
+  - 06A15
+  - 52A01
+sources:
+- title: One more copy. How independent tests reveal hidden generators
+  authors: &id001
+  - Michael J Reale
+  contributors: &id002
+  - name: ChatGPT Astra (AI)
+    role: AI collaborator credited on the Graviterra research edition
+  type: paper
+  id: https://github.com/graviterra/mathematics/blob/340eb06d84a75202bb7d98f8c9bbce17e10fc7d3/preprints/reconstruction/2026-12-22/composition/article.pdf
+  location: Section 26, extension from smooth tops to simple tops.
+  relationship: formalizes
+  note: Graviterra research edition of 22 December 2026. The formalization and manuscript are part
+    of the same project.
+- title: Quotient geometry of the first win
+  authors: *id001
+  contributors: *id002
+  type: paper
+  id: https://github.com/graviterra/mathematics/blob/340eb06d84a75202bb7d98f8c9bbce17e10fc7d3/preprints/reconstruction/2026-12-22/research/replication-reconstruction/QUOTIENT-FOUR.md
+  location: Excluding the first five nonsmooth indices, steps 1 and 2.
+  relationship: formalizes
+  note: We derive the cyclicity and the residue bound before enumeration.
+status:
+  scope: Paper 4 supplement. Cyclicity for index up to six and the strict simplex bound on each nonzero
+    residue row.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: &id003
+  - propext
+  - Classical.choice
+  - Quot.sound
+  main_results:
+  - declaration: Graviterra.SmallIndex.quotient_card
+    file: TetraStereo/Cyclic.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id003
+    literature_dependencies: &id004 []
+  - declaration: Graviterra.SmallIndex.no_two_exponent
+    file: TetraStereo/Cyclic.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id003
+    literature_dependencies: *id004
+  - declaration: Graviterra.SmallIndex.cyclic
+    file: TetraStereo/Cyclic.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id003
+    literature_dependencies: *id004
+  - declaration: Graviterra.SmallIndex.generator
+    file: TetraStereo/Cyclic.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id003
+    literature_dependencies: *id004
+  - declaration: Graviterra.SmallIndex.rows
+    file: TetraStereo/Cyclic.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id003
+    literature_dependencies: *id004
+automation:
+  methods:
+  - method: agent
+    models:
+    - ChatGPT Astra
+    framework: ChatGPT
+    tool_setup: Mathematical exploration, proof development, Lean formalization and manuscript preparation.
+    prompting_notes: Michael J Reale directed the reconstruction research at Graviterra.
+  - method: agent
+    models:
+    - GPT-6
+    framework: Codex
+    tool_setup: Lean port, independent statement, internal review and verification.
+    prompting_notes: Prepare the independent statement and checked proof for Palomar.
+  notes: The manuscript credits Michael J Reale, Ph.D. and ChatGPT Astra (AI). Human direction came
+    from Michael J Reale. AI agents developed the arguments, code and text.
+fidelity:
+  divergences: The input is the superlattice with a complete list of residues and the empty unit simplex
+    condition. The output gives generator digits before normalization by units and permutations. No
+    enumeration or exclusion of top points is assumed or concluded.
+review:
+  status: self-assessed
+  notes: Local comparison on the supplied targets. The manuscript has additional arguments. No external
+    review or registration is claimed.
+repository:
+  role: substantive-development

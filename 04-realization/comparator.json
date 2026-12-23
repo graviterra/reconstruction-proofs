@@ -1,0 +1,24 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Graviterra.Cyclic.even_count",
+    "Graviterra.Cyclic.alternating_count",
+    "Graviterra.Cyclic.patterns",
+    "Graviterra.Sign.signs",
+    "Graviterra.Sign.margin",
+    "Graviterra.Sign.polynomial",
+    "Graviterra.Ties.moment_realization",
+    "Graviterra.Ties.signed_selection",
+    "Graviterra.Ties.vertex_realization",
+    "Graviterra.Ties.panels_exist",
+    "Graviterra.Ties.cyclic_minima"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

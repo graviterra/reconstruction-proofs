@@ -1,0 +1,8 @@
+Graviterra.Normal.pair_floor
+Graviterra.Normal.positive_contacts
+Graviterra.Normal.primitive_anchors
+Graviterra.Normal.normalize
+Graviterra.Normal.support_of_edges
+Graviterra.Normal.smooth_iff
+Graviterra.Normal.smooth_classification
+Graviterra.Normal.all_rows

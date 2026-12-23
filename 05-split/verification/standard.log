@@ -1,0 +1,46 @@
+Running as unit: run-p2573661-i2594874.scope; invocation ID: bf4b57ffc1664530843d422f81ba2138
+6442450944
+0
+Wed Dec 23 17:08:19 UTC 2026
+bounded Lean build: exact topological plan contains 1 modules
+bounded Lean build: dependency selection contains 1 modules
+bounded Lean build: [1/1] TetraStereo/SplitOrder.lean
+ℹ [1805/1806] Replayed TetraStereo.SplitOrder
+info: TetraStereo/SplitOrder.lean:356:0: 'Replication.GraphMargin.split_order_weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/SplitOrder.lean:357:0: 'Replication.GraphMargin.split_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/SplitOrder.lean:358:0: 'Replication.GraphMargin.split_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1806 jobs).
+bounded Lean build: completed [1/1] modules
+
+real	0m1.918s
+user	0m1.448s
+sys	0m0.501s
+Lake version 5.0.0-src+6be762c (Lean version 4.37.1)
+2242a9c340f63af2aab8b8475030e2fcffaa3f24a46ce6851747a797e9e6b429  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/lake
+d42bdbe506509e88ecadfef183c0df6f55ddb4dd0c7a9933cb224000c0688490  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/lean
+437c52be453b0bd769f2c9f852f4a8f1668888a8e7c50b063722e534c5993dd0  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/leanchecker
+4f5226680a15811444273975284fcb78cf7f8e6af7afa6312ab41a5b945b8542  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/leanexport
+ef7244959fe53aa85dfab5ce08ae0d53c3830f24258871620c8c10957287d5de  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/con-ron
+5c34d6124b19dfd23c7d0377b520893cf8adec5c23fa0c809dde9e38eb201ffe  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/nanoda_bin
+Wed Dec 23 17:08:21 UTC 2026
+
+real	0m6.225s
+user	0m0.505s
+sys	0m0.074s
+08e7f801b842bd8520e13c9bc66d2bfd86513ae0dcc663359b70ac0cbb3172e3  /mnt/nvme0n1/stereochemistry_prover/graviterra-release-23/jobs/05-split/report.json
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+     {"stdout": "con-ron: accepted 3744 declarations (--verified)\n",
+    "judgement": "success"},
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"}},
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  {"output": {"str": {"string": ""}}, "judgement": "success"},
+  "check_axioms": {"output": {"str": {"string": ""}}, "judgement": "success"},
+   "judgement": "success"},
+   "judgement": "success"}},
+ "judgement": "accepted"}
+PASS
+453005312
+0
+Wed Dec 23 17:08:28 UTC 2026

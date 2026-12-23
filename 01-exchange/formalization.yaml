@@ -1,0 +1,132 @@
+version: v0.4
+project:
+  name: Scalar exchange on the seven-reading Gaussian quotient
+  description: The ordinary multipliers outside the orbit of the tensor shear form a countable set. For
+    every remaining multiplier a rational involution exchanges it with the explicit tensor shear. The
+    involution preserves every predicate in a common family containing all the specified score cuts and
+    commutes with the partial frame selectors. Every ordinary multiplier differs bijectively from the
+    shear. Their centrality roles reverse in the transported arithmetic structure.
+  authors:
+  - Michael J Reale
+  responsible_maintainers:
+  - Michael J Reale
+  license: Apache-2.0
+classification:
+  arxiv:
+  - math.RA
+  msc2020:
+  - 15A03
+  - 20K30
+sources:
+- title: Scalar exchange in the seven-reading Gaussian geometry
+  authors:
+  - Michael J Reale
+  contributors:
+  - name: ChatGPT Astra (AI)
+    role: AI collaborator credited on the Graviterra research edition
+  type: paper
+  id: https://github.com/graviterra/mathematics/blob/340eb06d84a75202bb7d98f8c9bbce17e10fc7d3/preprints/reconstruction/2026-12-22/exchange/article.pdf
+  location: Section 1, Scalar exchange, including the original quotient, all frame cuts and centrality
+  relationship: formalizes
+  note: Graviterra research edition of 22 December 2026. The formalization and manuscript are part of
+    the same project.
+related_formalizations:
+- id: https://github.com/graviterra/stereolib/blob/416ef296bbcfe1cd9a39bcbd6043dd874c7225f2/TetraStereo/Gaussian/ScalarIntrinsic.lean
+  relationship: adapts
+  note: Graviterra ports the named Gaussian module and its dependencies to Lean 4.37.1. The challenge
+    states the concrete model directly.
+status:
+  scope: Section 1, Scalar exchange, including the original quotient, all frame cuts and centrality and
+    the supplementary comparisons described under fidelity
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+  main_results:
+  - declaration: Graviterra.Reconstruction.ExchangeData.gaussian_exchange
+    file: TetraStereo/Gaussian/Exchange.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: &id001
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: &id002 []
+  - declaration: Graviterra.Dyadic.padic_coordinates
+    file: TetraStereo/Gaussian/Coordinates.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.Reconstruction.ExchangeData.exterior_tensor
+    file: TetraStereo/Gaussian/ExteriorTensor.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.Reconstruction.ExchangeData.lift_correspondence
+    file: TetraStereo/Gaussian/LiftCorrespondence.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.Reconstruction.ExchangeData.parameter_budget
+    file: TetraStereo/Gaussian/ParameterBudget.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.Reconstruction.ExchangeData.Laws.matrices
+    file: TetraStereo/Gaussian/LeastExchange.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.Reconstruction.ExchangeData.LeastDiagram.unique
+    file: TetraStereo/Gaussian/LeastExchange.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.Reconstruction.ExchangeData.least_exchange
+    file: TetraStereo/Gaussian/LeastExchange.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+automation:
+  methods:
+  - method: agent
+    models:
+    - ChatGPT Astra
+    framework: ChatGPT
+    tool_setup: Mathematical exploration, proof development, Lean formalization and manuscript preparation.
+    prompting_notes: Michael J Reale directed the reconstruction research at Graviterra.
+  - method: agent
+    models:
+    - GPT-6
+    framework: Codex
+    tool_setup: Lean port, independent statement, internal review and verification.
+    prompting_notes: Prepare the independent statement and checked proof for Palomar.
+  notes: The manuscript credits Michael J Reale, Ph.D. and ChatGPT Astra (AI). Human direction came from
+    Michael J Reale. AI agents developed the arguments, code and text.
+fidelity:
+  divergences: The quotient is specified by its surjection and kernel. The least_exchange target strengthens
+    gaussian_exchange with the calibrated rank and the least rank-closed arithmetic diagram containing
+    every physical cut and selector. LeastDiagram.unique and Laws.matrices give finite-arity uniqueness
+    and the rational matrix rules. In parameter_budget the estimated domains include the closed extension
+    by the full ordinary field. The bound is attained. The lift_correspondence theorem implements every
+    pairing of arithmetic labels preserving the stated operations, rational equations and ranks, in particular
+    any diagram isomorphism. The exterior_tensor comparison identifies every component with the tensor
+    power of the exterior algebra, transports arbitrary frame matrices and intertwines both the shear
+    and scaling operators. The padic_coordinates comparison identifies compatible residues with the 2-adic
+    integers and their fraction field with the 2-adic field. Open questions about the exact exceptional
+    field are outside these claims.
+review:
+  status: self-assessed
+  notes: Codex checked the statement, source dependencies, axiom reports and local comparison. These checks
+    do not constitute human peer review or registry approval.
+repository:
+  role: substantive-development

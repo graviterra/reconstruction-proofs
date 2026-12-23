@@ -1,0 +1,7 @@
+Graviterra.Rigidity.rigid
+Graviterra.Rigidity.expose
+Graviterra.Rigidity.strict_rows
+Graviterra.Rigidity.count
+Graviterra.Rigidity.rank
+Graviterra.Rigidity.physical_rigid
+Graviterra.Rigidity.sharp
