@@ -2,6 +2,8 @@
 
 **Michael J Reale, Ph.D. and ChatGPT Astra (AI)** · 22 December 2026
 
+[Project](README.md) · [Paper 4 on Hexagon](https://hexagonmath.org/2612.06669v1) · [Research edition](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/composition/article.pdf) · [Proof index](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/palomar/composition.md)
+
 Paper 4, sections 5 through 7. [Statement](Challenge.lean) · [Proof](TetraStereo/TieResults.lean)
 
 | Mathematical step | Lean evidence |

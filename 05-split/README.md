@@ -2,6 +2,8 @@
 
 **Michael J Reale, Ph.D. and ChatGPT Astra (AI)** · Graviterra · 23 December 2026
 
+[Paper 5 on Hexagon](https://hexagonmath.org/2612.06670v1) · [Research edition](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/delay/article.pdf) · [Proof index](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/palomar/delay.md) · [Preflight source](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/05-split) · [Registration scope](../README.md#palomar-preflight-and-intake)
+
 Paper 5, *Weighted paths, joint margins and integer delay*, asks in Section 8 whether every winning word admits a simultaneous integer split. Proposition 14 in the companion forest project gives a counterexample. This project proves why such a split suffices whenever one exists.
 
 Let \(d_{ij}\) be nonnegative integers with zero diagonal and put \(X_i=1+\sum_j d_{ij}\le N_i\). Suppose every distinct pair satisfies

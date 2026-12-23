@@ -2,6 +2,8 @@
 
 **Michael J Reale, Ph.D. and ChatGPT Astra (AI)** · Graviterra · 23 December 2026
 
+[Paper 5 on Hexagon](https://hexagonmath.org/2612.06670v1) · [Research edition](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/delay/article.pdf) · [Proof index](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/palomar/delay.md) · [Preflight source](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/05-subsets) · [Registration scope](../README.md#palomar-preflight-and-intake)
+
 The [expanded-position theorem](TetraStereo/General.lean) removes the forest hypothesis of Theorem 17. It retains the assumption that pair exclusions hold on **subsets of the given positions**. No test can reuse a position. The graph is arbitrary, finite, symmetric and naturally weighted with zero diagonal.
 
 Write \(P_i\) for the positions with strictly positive gain at row \(i\). Assume gains at most one, at most one positive row per position, and total gain above the nonnegative integer threshold \(r_i\) for each row. For distinct \(i,k\), each subset of size at most \(q_{ik}+1\) gives at least one of those two rows a nonpositive total.
@@ -36,4 +38,3 @@ The capacity bound on each column is preserved through the argument. Expanding a
 [Independent statements](Challenge.lean) · [Comparator](verification/report.json) · [Kernel replay](verification/checker.log)
 
 The result is existential. It gives no guarantee for a particular prescribed sampling procedure or for fixed edge marginals.
-

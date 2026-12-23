@@ -2,7 +2,9 @@
 
 **Michael J Reale, Ph.D. and ChatGPT Astra (AI)** · Graviterra · 22 December 2026
 
-[One more copy](https://github.com/graviterra/mathematics/blob/340eb06d84a75202bb7d98f8c9bbce17e10fc7d3/preprints/reconstruction/2026-12-22/composition/article.pdf) · [Statements](Challenge.lean) · [Proofs](TetraStereo/Decoder.lean) · [Verification](verification/README.md)
+[Paper 4 on Hexagon](https://hexagonmath.org/2612.06669v1) · [Research edition](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/composition/article.pdf) · [Proof index](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/palomar/composition.md) · [Preflight source](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/04-decoder) · [Registration scope](../README.md#palomar-preflight-and-intake)
+
+[Statements](Challenge.lean) · [Proofs](TetraStereo/Decoder.lean) · [Verification](verification/README.md)
 
 A panel records the largest value of each measured linear score. Competitors may choose up to m profiles anywhere in real coordinate space. The [20 checked theorems](verification/targets.txt) prove the finite hitting-set decoder mentioned in Section 9 of the paper and detailed in Section 1 of the companion decoder note.
 
@@ -32,4 +34,4 @@ The predicate Test checks a finite hitting number against m. The formalization u
 
 The proof is an exact reduction over real numbers. It does not provide a numerical implementation or a complexity bound for solving the subsystems.
 
-The authors used AI assistance in developing and checking the proofs. Verification records local kernel checks. Publication and registry submission remain on hold.
+The authors used AI assistance in developing and checking the proofs. Verification records local kernel checks.

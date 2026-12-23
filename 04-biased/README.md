@@ -2,7 +2,9 @@
 
 **Michael J Reale, Ph.D. and ChatGPT Astra (AI)** · Graviterra · 22 December 2026
 
-[One more copy](https://github.com/graviterra/mathematics/blob/340eb06d84a75202bb7d98f8c9bbce17e10fc7d3/preprints/reconstruction/2026-12-22/composition/article.pdf) · [Statements](Challenge.lean) · [Proofs](TetraStereo/Biased.lean) · [Verification](verification/README.md)
+[Paper 4 on Hexagon](https://hexagonmath.org/2612.06669v1) · [Research edition](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/composition/article.pdf) · [Proof index](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/palomar/composition.md) · [Preflight source](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/04-biased) · [Registration scope](../README.md#palomar-preflight-and-intake)
+
+[Statements](Challenge.lean) · [Proofs](TetraStereo/Biased.lean) · [Verification](verification/README.md)
 
 This is the variable-width construction of Section 14. For integers L ≥ 1 and 2L < N < d, take any family F of subsets of d probes, each of size between N−L and N inclusive. The theorem `Graviterra.Uniform.Biased.retain` gives a subfamily G and a collection of blocks with three simultaneous guarantees.
 
@@ -41,4 +43,4 @@ $$
 
 The [17 comparison targets](verification/targets.txt) include the event identities, the prescribed number of draws, the exponential estimate on qᴺ⁻ᴸ, the loss estimates and both selection theorems. The companion Graviterra uniform asymptotics package uses independent fair blocks to prove the asymptotic theorem.
 
-The authors used AI assistance in developing and checking the proofs. Verification records local kernel checks. Publication and registry submission remain on hold.
+The authors used AI assistance in developing and checking the proofs. Verification records local kernel checks.

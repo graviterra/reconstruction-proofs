@@ -2,17 +2,27 @@
 
 **Michael J Reale, Ph.D. and ChatGPT Astra (AI)** · Graviterra · 23 December 2026
 
-This standalone source tree contains independent Lean 4.37.1 projects. The first two digits give the paper. [Browse the project guide](CATALOGUE.md) or [find a declaration](proof-index.csv). The latter lists the exact proof file, its SHA-256 digest and the corresponding report. Material that accompanied earlier comparisons and the separate integer-delay reference are excluded.
+Hexagon published these [six papers](https://github.com/graviterra/mathematics/tree/main/preprints/reconstruction/2026-12-22) on 23 December 2026. The [source guide](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/SUBMISSIONS.md) pairs the submitted files with the Graviterra research editions.
 
-| Paper | Projects | Compared declarations |
-|---|---:|---:|
-| 1 · Scalar exchange | 2 | 9 |
-| 2 · Prediction and fractional degree | 2 | 6 |
-| 3 · One subspace | 1 | 1 |
-| 4 · Independent composition | 65 | 530 |
-| 5 · Weighted paths and integer delay | 8 | 71 |
-| 6 · Tensor powers and projector moments | 1 | 53 |
-| **Total** | **79** | **670** |
+This repository contains independent Lean 4.37.1 projects. The first two digits give the paper. [Browse the project guide](CATALOGUE.md) or [find a declaration](proof-index.csv). The latter lists the exact proof file, its SHA-256 digest and the corresponding report. Material that accompanied earlier comparisons and the separate integer-delay reference are excluded.
+
+| Paper | Hexagon | Projects | Compared declarations |
+|---|---|---:|---:|
+| 1 · [Scalar exchange](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/palomar/exchange.md) | [2612.06666v1](https://hexagonmath.org/2612.06666v1) | 2 | 9 |
+| 2 · [Prediction and fractional degree](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/palomar/prediction.md) | [2612.06667v1](https://hexagonmath.org/2612.06667v1) | 2 | 6 |
+| 3 · [One subspace](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/palomar/probe.md) | [2612.06668v1](https://hexagonmath.org/2612.06668v1) | 1 | 1 |
+| 4 · [Independent composition](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/palomar/composition.md) | [2612.06669v1](https://hexagonmath.org/2612.06669v1) | 65 | 530 |
+| 5 · [Weighted paths and integer delay](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/palomar/delay.md) | [2612.06670v1](https://hexagonmath.org/2612.06670v1) | 8 | 71 |
+| 6 · [Tensor powers and projector moments](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/palomar/tensors.md) | [2612.06671v1](https://hexagonmath.org/2612.06671v1) | 1 | 53 |
+| **Total** | **6 papers** | **79** | **670** |
+
+The [exact integer delay under pairwise exclusions](https://hexagonmath.org/2612.06621v1) is a separate publication. Its [eight comparison targets](https://github.com/graviterra/mathematics/tree/95ee6f9ea5f17c69b340275c7c0a0652d7a280b3) fall outside the counts above.
+
+## Palomar preflight and intake
+
+The exact source revision for the Palomar preflight and intake is [`654c1c689c39da5369dfa3bb295b27db235e8499`](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499). The current guides link to the published papers. To reproduce the submitted files, use the [original source tree](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499) and its [checksums](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/SHA256SUMS). The verification records preserve the local checks as they ran.
+
+Hexagon publishes the papers. Palomar assesses each formalization separately. A local comparison checks a named statement against its proof. Hosted preflight runs the registry’s mechanical checks. Intake starts a separate review. Only a public Palomar entry establishes registration for the formalization it identifies.
 
 ## Reading the proofs
 
@@ -28,6 +38,6 @@ This is the repository root. Preserve all numbered folders, the license, the hid
 
 The [manual workflow](.github/workflows/palomar.yml) has no automatic push trigger or submission step. It pins the [Palomar submission workflow](https://github.com/PalomarRegistry/PalomarSubmission/tree/da3848c7ad9afbcc0b500209447885d2578bd38a) at the same revision in both required fields. It requests full mode with the palomar-standard-v1 profile on the exact repository and selected commit. Run it only after authorization, in the repository containing these files, as a responsible author or maintainer confirming that relationship.
 
-The [preflight paths](preflight.csv) identify 58 candidate projects and 21 supporting projects. The labels are for planning only. The support group includes independently checkable parts of the combined proof and enumeration diagnostics. They remain available to reproduce each step. Several independent configurations covering the same proof stages need not be registered separately.
+The [preflight paths](preflight.csv) identify 58 candidate projects and 21 supporting projects. Those labels describe the original planning groups. The support group includes independently checkable parts of the combined proof and enumeration diagnostics. They remain available to reproduce each step. Several independent configurations covering the same proof stages need not be registered separately.
 
-Use one configuration per run. Read the hosted reports before any intake. The [official instructions](https://submit.palomar-registry.org/llms.txt) cover authentication, resource exceptions and review. The largest local comparisons exceeded 15 GiB of peak aggregate memory. The hosted workflow runs its checkers on a different schedule, so local peaks neither predict its exact requirements nor guarantee it will finish. The hosted run, independent review, intake and publication remain separate from this local evidence.
+Use one configuration per run. Read the hosted reports before any intake. The [official instructions](https://submit.palomar-registry.org/llms.txt) cover authentication, resource exceptions and review. The largest local comparisons exceeded 15 GiB of peak aggregate memory. The hosted workflow runs its checkers on a different schedule, so local peaks neither predict its exact requirements nor guarantee it will finish. For the exact run inputs, use the [preflight and intake revision](#palomar-preflight-and-intake).

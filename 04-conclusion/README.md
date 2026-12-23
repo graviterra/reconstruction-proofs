@@ -2,6 +2,8 @@
 
 **Michael J Reale, Ph.D. and ChatGPT Astra (AI)** · Graviterra
 
+[Paper 4 on Hexagon](https://hexagonmath.org/2612.06669v1) · [Research edition](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/composition/article.pdf) · [Proof index](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/palomar/composition.md) · [Preflight source](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/04-conclusion) · [Registration scope](../README.md#palomar-preflight-and-intake)
+
 Take a four-dimensional geometric configuration with fourteen contacts and last blocked budget \(N\le29\). Suppose the displacements from the four neighboring vertices to the top form the columns of a nonsingular integral matrix \(A\). Write \(p=|\det A|\). Then
 
 * either \(p=1\), \(N=29\), the top costs 30, and a total-preserving lattice isomorphism sends the configuration to one of three ordered tables with top \((3,7,9,11)\),

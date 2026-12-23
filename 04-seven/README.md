@@ -2,7 +2,9 @@
 
 **Michael J Reale, Ph.D. and ChatGPT Astra (AI)** · Graviterra
 
-[One more copy. How independent tests reveal hidden generators](https://github.com/graviterra/mathematics/blob/340eb06d84a75202bb7d98f8c9bbce17e10fc7d3/preprints/reconstruction/2026-12-22/composition/article.pdf) · [Comparison statements](Challenge.lean) · [Metadata](formalization.yaml) · [Verification](verification/README.md)
+[Paper 4 on Hexagon](https://hexagonmath.org/2612.06669v1) · [Research edition](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/composition/article.pdf) · [Proof index](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/palomar/composition.md) · [Preflight source](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/04-seven) · [Registration scope](../README.md#palomar-preflight-and-intake)
+
+[Comparison statements](Challenge.lean) · [Metadata](formalization.yaml) · [Verification](verification/README.md)
 
 Section 20, four probes and seven copies
 
@@ -21,4 +23,4 @@ The lower bounds use the [same explicit tables](TetraStereo/Examples.lean) as th
 
 This comparison covers the stated budget. The individual decision trees replace the original external search by a direct kernel proof. It makes no assertion about larger budgets.
 
-This is a local preparation for Palomar. The research byline credits Michael J Reale and ChatGPT Astra. The human contributor directed the work. AI assistance included mathematics, formalization, writing and verification. No registration or publication is asserted.
+The research byline credits Michael J Reale and ChatGPT Astra. The human contributor directed the work. AI assistance included mathematics, formalization, writing and verification.

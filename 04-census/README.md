@@ -2,6 +2,8 @@
 
 **Michael J Reale, Ph.D. and ChatGPT Astra (AI)** · Graviterra
 
+[Paper 4 on Hexagon](https://hexagonmath.org/2612.06669v1) · [Research edition](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/composition/article.pdf) · [Proof index](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/palomar/composition.md) · [Preflight source](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/04-census) · [Registration scope](../README.md#palomar-preflight-and-intake)
+
 [Independent statements](Challenge.lean) · [Metadata](formalization.yaml) · [Comparator](verification/report.json) · [Independent replay](verification/checker.log)
 
 Paper 4, Appendix D enumerates simple tops at indices two through six. This project checks the numerical size of that enumeration and counts rows rejected by the price test before testing the anchor cell.

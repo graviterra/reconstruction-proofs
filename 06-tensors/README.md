@@ -2,7 +2,9 @@
 
 **Michael J Reale, Ph.D. and ChatGPT Astra (AI)** · Graviterra · 22 December 2026
 
-[Research edition](https://github.com/graviterra/mathematics/blob/340eb06d84a75202bb7d98f8c9bbce17e10fc7d3/preprints/reconstruction/2026-12-22/tensors/article.pdf) · [Statements](Challenge.lean) · [Base development](TetraStereo/Proof.lean) · [Further proofs](TetraStereo/Paper.lean) · [Verification](verification/README.md) · [Metadata](formalization.yaml)
+[Paper 6 on Hexagon](https://hexagonmath.org/2612.06671v1) · [Research edition](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/tensors/article.pdf) · [Proof index](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/palomar/tensors.md) · [Preflight source](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/06-tensors) · [Registration scope](../README.md#palomar-preflight-and-intake)
+
+[Statements](Challenge.lean) · [Base development](TetraStereo/Proof.lean) · [Further proofs](TetraStereo/Paper.lean) · [Verification](verification/README.md) · [Metadata](formalization.yaml)
 
 What can repeated observations recover when every slot uses the same hidden choice? For tensor subspaces the answer depends on the maximal alternatives. For the full moment of a random orthogonal projector the answer includes every atom and its probability, even for nested image spaces or mass at zero. The finite thresholds have explicit counterexamples at smaller orders.
 
@@ -39,6 +41,6 @@ The 53 targets in [the comparison](comparator.json) cover all four numbered theo
 
 ## Provenance and status
 
-[The earlier Graviterra sources](https://github.com/graviterra/stereolib/blob/416ef296bbcfe1cd9a39bcbd6043dd874c7225f2/TetraStereo/Gaussian/TensorDetection.lean) contain 25 modules with the prefix `TensorDetection`. This package adapts them to Lean 4.37.1 and adds proofs of manuscript arguments, including the determinant bound, interpolation with a line at infinity, explicit probability laws and finite determination. The historical Lean evidence paragraph in the linked paper describes the earlier proof set.
+[The earlier Graviterra sources](https://github.com/graviterra/stereolib/blob/416ef296bbcfe1cd9a39bcbd6043dd874c7225f2/TetraStereo/Gaussian/TensorDetection.lean) contain 25 modules with the prefix `TensorDetection`. This package adapts them to Lean 4.37.1 and adds proofs of manuscript arguments, including the determinant bound, interpolation with a line at infinity, explicit probability laws and finite determination. The Lean evidence paragraph in the [earlier manuscript](https://github.com/graviterra/mathematics/blob/340eb06d84a75202bb7d98f8c9bbce17e10fc7d3/preprints/reconstruction/2026-12-22/tensors/article.pdf) describes that original proof set.
 
-Michael J Reale directed the research. ChatGPT Astra and Codex agents contributed to the mathematics, Lean proofs, verification and writing. The structured author and maintainer fields identify the human contributor. The automation metadata describes the AI contributions. This local candidate has no claim to human peer review or registry acceptance.
+Michael J Reale directed the research. ChatGPT Astra and Codex agents contributed to the mathematics, Lean proofs, verification and writing. The structured author and maintainer fields identify the human contributor. The automation metadata describes the AI contributions.

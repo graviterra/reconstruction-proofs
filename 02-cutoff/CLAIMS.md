@@ -2,6 +2,8 @@
 
 **Michael J Reale, Ph.D. and ChatGPT Astra (AI)** · 22 December 2026
 
+[Project](README.md) · [Paper 2 on Hexagon](https://hexagonmath.org/2612.06667v1) · [Research edition](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/prediction/article.pdf) · [Proof index](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/palomar/prediction.md)
+
 The first compared theorem is [`Graviterra.General.Reach.degree_law`](TetraStereo/Gaussian/AbstractUniversal.lean). [Challenge.lean](Challenge.lean) spells out the data, assumptions, gain, graph, quotient tests, operational infimum and scores independently of the proof. The cited proofs below live in [TetraStereo/Gaussian](TetraStereo/Gaussian). The [module inventory](verification/modules.csv) lists the entire local import closure.
 
 ## Starting hypotheses

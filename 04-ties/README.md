@@ -2,11 +2,11 @@
 
 **Michael J Reale, Ph.D. and ChatGPT Astra (AI)** · Graviterra · 22 December 2026
 
-**Local verification package. Publication and registration remain on hold.**
+[Paper 4 on Hexagon](https://hexagonmath.org/2612.06669v1) · [Research edition](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/composition/article.pdf) · [Proof index](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/palomar/composition.md) · [Preflight source](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/04-ties) · [Registration scope](../README.md#palomar-preflight-and-intake)
 
 We determine the smallest number of observed maxima required to recover two indispensable real profiles against competing lists of size at most two. If the nonnegative integer tie words have real span of rank r, the minimum is min(2d, 2d − r + 2). For any indispensable finite family in dimension at least two, the two optimal panel counts are exact minima over finite selections of multiply won words. A single finite pool suffices, with at most the rank of each exact winner class in that class. We also prove the irrational-switch example, the rational pair formula, the simultaneous worst-case bounds and the exact planar count at capacity. The two tasks are forcing every true profile without a competitor size bound and determining the list at its original capacity.
 
-[Independent statement](Challenge.lean) · [Proof](TetraStereo/TieResults.lean) · [Metadata](formalization.yaml) · [Comparison](verification/README.md) · [Original paper](https://github.com/graviterra/mathematics/blob/340eb06d84a75202bb7d98f8c9bbce17e10fc7d3/preprints/reconstruction/2026-12-22/composition/article.pdf)
+[Independent statement](Challenge.lean) · [Proof](TetraStereo/TieResults.lean) · [Metadata](formalization.yaml) · [Comparison](verification/README.md)
 
 ## Verification boundary
 

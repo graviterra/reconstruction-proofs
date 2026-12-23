@@ -2,7 +2,9 @@
 
 **Michael J Reale, Ph.D. and ChatGPT Astra (AI)** · Graviterra · 22 December 2026
 
-[One more copy](https://github.com/graviterra/mathematics/blob/340eb06d84a75202bb7d98f8c9bbce17e10fc7d3/preprints/reconstruction/2026-12-22/composition/article.pdf) · [Statements](Challenge.lean) · [Verification](verification/README.md) · [All 25 targets](verification/targets.txt)
+[Paper 4 on Hexagon](https://hexagonmath.org/2612.06669v1) · [Research edition](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/composition/article.pdf) · [Proof index](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/palomar/composition.md) · [Preflight source](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/04-limits) · [Registration scope](../README.md#palomar-preflight-and-intake)
+
+[Statements](Challenge.lean) · [Verification](verification/README.md) · [All 25 targets](verification/targets.txt)
 
 A root loses access to a strict win when all its rivals are present. The premise is minimal if deleting any rival restores a strict win on an affordable word. In d probes with word lengths from one to N, H is the largest size of such a premise. The stricter quantity J also requires a private win for each rival and a strict win for the root at N+1.
 
@@ -36,4 +38,4 @@ In the subcritical regime a telescoping identity reduces the error to a sum of e
 
 The proof of the uniform theorem uses a fixed band for each target error and fair blocks. The manuscript's alternative variable-width estimate with biased blocks lies outside this comparison. The permanent size theorem and finite rounding results are in the companion Graviterra packages on sharp bounds and natural scores.
 
-The authors used AI assistance in developing and checking the proofs. Verification records local kernel checks. Publication and registry submission remain on hold.
+The authors used AI assistance in developing and checking the proofs. Verification records local kernel checks.

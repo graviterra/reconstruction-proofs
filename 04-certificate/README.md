@@ -2,7 +2,9 @@
 
 **Michael J Reale, Ph.D. and ChatGPT Astra (AI)** · Graviterra · 22 December 2026
 
-[One more copy](https://github.com/graviterra/mathematics/blob/340eb06d84a75202bb7d98f8c9bbce17e10fc7d3/preprints/reconstruction/2026-12-22/composition/article.pdf) · [Statements](Challenge.lean) · [Verification](verification/README.md) · [All 15 targets](verification/targets.txt)
+[Paper 4 on Hexagon](https://hexagonmath.org/2612.06669v1) · [Research edition](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/composition/article.pdf) · [Proof index](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/palomar/composition.md) · [Preflight source](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/04-certificate) · [Registration scope](../README.md#palomar-preflight-and-intake)
+
+[Statements](Challenge.lean) · [Verification](verification/README.md) · [All 15 targets](verification/targets.txt)
 
 A finite catalogue assigns each measurement word the largest linear score attained by a catalogue point. A panel forces a point when every nonempty finite catalogue realizing its observed heights contains that point. The words here are nonzero vectors of nonnegative integer counts. In dimension d at least two, every forcing panel has at least d+1 entries. Given any forcing panel, at most 2d−1 of its original measurements suffice. Pairing some of these words by addition yields a forcing panel of exactly d+1 entries.
 
@@ -16,4 +18,4 @@ The example requiring all 2d−1 original measurements appears in the companion 
 
 ## Status
 
-The authors used AI assistance in developing and checking these proofs. The linked verification records local kernel checks of the formal statements. This package is staged for review. Publication and registry submission remain on hold.
+The authors used AI assistance in developing and checking these proofs. The linked verification records local kernel checks of the formal statements.

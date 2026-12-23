@@ -2,11 +2,11 @@
 
 **Michael J Reale, Ph.D. and ChatGPT Astra (AI)** · Graviterra · 22 December 2026
 
-**Local Palomar candidate. Publication and registration are on hold.**
+[Paper 1 on Hexagon](https://hexagonmath.org/2612.06666v1) · [Research edition](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/exchange/article.pdf) · [Proof index](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/palomar/exchange.md) · [Preflight source](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/01-catalogue) · [Registration scope](../README.md#palomar-preflight-and-intake)
 
 A rational change of coordinates that preserves every observed relation conjugates the shear to an arithmetic candidate precisely when the candidate passes a family of finite error tests. The comparison operators are ordinary multiplications by strictly positive integers. The same countable catalogue works for every candidate.
 
-[Paper 1](https://github.com/graviterra/mathematics/blob/340eb06d84a75202bb7d98f8c9bbce17e10fc7d3/preprints/reconstruction/2026-12-22/exchange/article.pdf) · [Independent statement](Challenge.lean) · [Proof](TetraStereo/Gaussian/Catalogue.lean) · [Claim map](CLAIMS.md) · [Metadata](formalization.yaml) · [Verification](verification/README.md)
+[Independent statement](Challenge.lean) · [Proof](TetraStereo/Gaussian/Catalogue.lean) · [Claim map](CLAIMS.md) · [Metadata](formalization.yaml) · [Verification](verification/README.md)
 
 ## Compared result
 

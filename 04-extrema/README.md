@@ -2,7 +2,9 @@
 
 **Michael J Reale, Ph.D. and ChatGPT Astra (AI)** · Graviterra · 22 December 2026
 
-This local Palomar companion concerns Sections 2–3, 10–11 and 28 of [One more copy](https://github.com/graviterra/mathematics/blob/340eb06d84a75202bb7d98f8c9bbce17e10fc7d3/preprints/reconstruction/2026-12-22/composition/article.pdf). Publication is on hold.
+[Paper 4 on Hexagon](https://hexagonmath.org/2612.06669v1) · [Research edition](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/composition/article.pdf) · [Proof index](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/palomar/composition.md) · [Preflight source](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/04-extrema) · [Registration scope](../README.md#palomar-preflight-and-intake)
+
+This project covers Sections 2–3, 10–11 and 28 of Paper 4.
 
 [Standalone statements](Challenge.lean) · [Proofs](TetraStereo/Proof.lean) · [Verification](verification/README.md) · [Metadata](formalization.yaml)
 
@@ -39,4 +41,4 @@ Three more targets use `Graviterra.PrefixPanel`. Here d is one plus the number o
 
 ## Status
 
-The independent challenge includes 13 intentional placeholders. The solution imports the proved module and has none. The linked verification files record the local checks. Michael J Reale directed the work. ChatGPT Astra and Codex agents contributed mathematical arguments, writing and Lean development. The structured metadata identifies the human author and maintainer and separately credits AI contributions. No registry approval or external peer review is asserted.
+The independent challenge includes 13 intentional placeholders. The solution imports the proved module and has none. The linked verification files record the local checks. Michael J Reale directed the work. ChatGPT Astra and Codex agents contributed mathematical arguments, writing and Lean development. The structured metadata identifies the human author and maintainer and separately credits AI contributions.

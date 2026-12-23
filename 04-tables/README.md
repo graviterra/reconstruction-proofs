@@ -2,7 +2,9 @@
 
 **Michael J Reale, Ph.D. and ChatGPT Astra (AI)** · Graviterra
 
-[One more copy. How independent tests reveal hidden generators](https://github.com/graviterra/mathematics/blob/340eb06d84a75202bb7d98f8c9bbce17e10fc7d3/preprints/reconstruction/2026-12-22/composition/article.pdf) · [Comparison statements](Challenge.lean) · [Metadata](formalization.yaml) · [Verification](verification/README.md)
+[Paper 4 on Hexagon](https://hexagonmath.org/2612.06669v1) · [Research edition](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/composition/article.pdf) · [Proof index](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/palomar/composition.md) · [Preflight source](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/04-tables) · [Registration scope](../README.md#palomar-preflight-and-intake)
+
+[Comparison statements](Challenge.lean) · [Metadata](formalization.yaml) · [Verification](verification/README.md)
 
 Sections 19, 20 and 26, concrete score tables and every constructive lower bound in the four-probe budget table
 
@@ -38,4 +40,4 @@ The [checker](TetraStereo/Tables.lean) assumes that all rival totals are at most
 
 The kernel checks integer certificates that rule out whole regions of the count grid. The auxiliary generators and optimizers are outside the trusted proof. The statements concern the supplied tables. Upper bounds over all tables, rank calculations and asymptotic claims belong to separate arguments.
 
-This is a local preparation for Palomar. The research byline credits Michael J Reale and ChatGPT Astra. The human contributor directed the work. AI assistance included mathematics, formalization, writing and verification. No registration or publication is asserted.
+The research byline credits Michael J Reale and ChatGPT Astra. The human contributor directed the work. AI assistance included mathematics, formalization, writing and verification.

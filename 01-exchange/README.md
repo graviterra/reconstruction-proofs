@@ -2,11 +2,11 @@
 
 **Michael J Reale, Ph.D. and ChatGPT Astra (AI)** · Graviterra · 22 December 2026
 
-**Local verification package. Publication and registration remain on hold.**
+[Paper 1 on Hexagon](https://hexagonmath.org/2612.06666v1) · [Research edition](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/exchange/article.pdf) · [Proof index](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/palomar/exchange.md) · [Preflight source](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/01-exchange) · [Registration scope](../README.md#palomar-preflight-and-intake)
 
 The ordinary multipliers outside the orbit of the tensor shear form a countable set. For every remaining multiplier a rational involution exchanges it with the explicit tensor shear. The involution preserves every predicate in a common family containing all the specified score cuts and commutes with the partial frame selectors. Every ordinary multiplier differs bijectively from the shear. Their centrality roles reverse in the transported arithmetic structure.
 
-[Independent statement](Challenge.lean) · [Proof](TetraStereo/Gaussian/Exchange.lean) · [Metadata](formalization.yaml) · [Comparison](verification/README.md) · [Original paper](https://github.com/graviterra/mathematics/blob/340eb06d84a75202bb7d98f8c9bbce17e10fc7d3/preprints/reconstruction/2026-12-22/exchange/article.pdf)
+[Independent statement](Challenge.lean) · [Proof](TetraStereo/Gaussian/Exchange.lean) · [Metadata](formalization.yaml) · [Comparison](verification/README.md)
 
 ## Verification boundary
 

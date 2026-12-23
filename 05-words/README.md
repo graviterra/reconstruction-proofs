@@ -2,7 +2,7 @@
 
 Michael J Reale, Ph.D. and ChatGPT Astra (AI) · Graviterra
 
-Local Palomar candidate for [Weighted paths, joint margins and integer delay](https://github.com/graviterra/mathematics/blob/340eb06d84a75202bb7d98f8c9bbce17e10fc7d3/preprints/reconstruction/2026-12-22/delay/article.pdf). Publication is on hold.
+[Paper 5 on Hexagon](https://hexagonmath.org/2612.06670v1) · [Research edition](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/delay/article.pdf) · [Proof index](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/palomar/delay.md) · [Preflight source](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/05-words) · [Registration scope](../README.md#palomar-preflight-and-intake)
 
 The proof expands each column into its occurrences, proves that selecting occurrences is equivalent to selecting a subword and transfers the whole forest result back to the original counts. The adapted MIT-licensed fixed point proof and attribution appear in TetraStereo/Kakutani.lean.
 

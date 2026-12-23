@@ -2,11 +2,11 @@
 
 **Michael J Reale, Ph.D. and ChatGPT Astra (AI)** · Graviterra · 22 December 2026
 
-**Local verification package. Publication and registration remain on hold.**
+[Paper 2 on Hexagon](https://hexagonmath.org/2612.06667v1) · [Research edition](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/prediction/article.pdf) · [Proof index](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/palomar/prediction.md) · [Preflight source](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/02-cutoff) · [Registration scope](../README.md#palomar-preflight-and-intake)
 
 For every complete rank diagram satisfying the stated closure rules, the fractional prediction curve has a largest optimizing unary relation, scales exactly by finite width and admits a unique hinge representation by a subprobability on degrees at least one. The theorem gives the distance from the graph to the nearest observed relation and detects observed graphs by unit mass at one. With an avoiding reference it identifies the exact zero interval using the infimum over every observed quotient test, and it bounds every projected score difference. Under the decreasing-intersection condition, the observed hull of every response history defines an intrinsic cost. The optimal net readout gain equals the trajectory maximum, with a first-entry readout attaining both.
 
-[Independent statements](Challenge.lean) · [Degree proof](TetraStereo/Gaussian/AbstractUniversal.lean) · [Readout proof](TetraStereo/Gaussian/AbstractSignal.lean) · [Metadata](formalization.yaml) · [Comparison](verification/README.md) · [Original paper](https://github.com/graviterra/mathematics/blob/340eb06d84a75202bb7d98f8c9bbce17e10fc7d3/preprints/reconstruction/2026-12-22/prediction/article.pdf)
+[Independent statements](Challenge.lean) · [Degree proof](TetraStereo/Gaussian/AbstractUniversal.lean) · [Readout proof](TetraStereo/Gaussian/AbstractSignal.lean) · [Metadata](formalization.yaml) · [Comparison](verification/README.md)
 
 ## Verification boundary
 

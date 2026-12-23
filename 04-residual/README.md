@@ -2,6 +2,8 @@
 
 **Michael J Reale, Ph.D. and ChatGPT Astra (AI)** · Graviterra · 23 December 2026
 
+[Paper 4 on Hexagon](https://hexagonmath.org/2612.06669v1) · [Research edition](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/composition/article.pdf) · [Proof index](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/palomar/composition.md) · [Preflight source](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/04-residual) · [Registration scope](../README.md#palomar-preflight-and-intake)
+
 The [independent statements](Challenge.lean) give two exclusions for an explicit list of 1,028 scaled four-dimensional tops. Each has one of the indices 2 through 6. In 1,023 cases one absent parity class settles the question. Five cases need a pair of classes. The [certificate checker](TetraStereo/Tables.lean) never assigns all fourteen contacts.
 
 ## Coordinates and the conclusion

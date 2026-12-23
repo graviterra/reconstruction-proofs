@@ -2,6 +2,8 @@
 
 **Michael J Reale, Ph.D. and ChatGPT Astra (AI)** · 22 December 2026
 
+[Project](README.md) · [Paper 2 on Hexagon](https://hexagonmath.org/2612.06667v1) · [Research edition](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/prediction/article.pdf) · [Proof index](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/palomar/prediction.md)
+
 The three Gaussian papers share one arithmetic quotient. In each project the independent statement gives its finite alphabets, negligible functions, quotient map, tensor shear, score cuts and arithmetic labels. Surjectivity and the kernel condition determine the quotient up to isomorphism. The observation family is an existential witness containing every displayed score cut. Its concrete construction is in the solution. This distinction matters when reading the quantifiers over observed operators. Each project's verification/modules.csv identifies the source modules and the evidence recorded with the original manuscripts. The current replay and independent comparison are separate checks.
 
 ## Paper 2 · Fractional prediction

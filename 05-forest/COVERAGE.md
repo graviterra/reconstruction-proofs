@@ -2,7 +2,7 @@
 
 **Michael J Reale, Ph.D. and ChatGPT Astra (AI)** · Graviterra
 
-[Manuscript](https://github.com/graviterra/mathematics/blob/340eb06d84a75202bb7d98f8c9bbce17e10fc7d3/preprints/reconstruction/2026-12-22/delay/article.pdf) · [Earlier Lean archive](https://github.com/graviterra/stereolib/tree/416ef296bbcfe1cd9a39bcbd6043dd874c7225f2/TetraStereo/Replication) · [Cut supplement](https://github.com/graviterra/mathematics/blob/4b218a02a14317b460354ce7febdc3dc3324ba85/preprints/reconstruction/2026-12-22/CUTS.md)
+[Paper 5 on Hexagon](https://hexagonmath.org/2612.06670v1) · [Research edition](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/delay/article.pdf) · [Proof index](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/palomar/delay.md) · [Earlier Lean archive](https://github.com/graviterra/stereolib/tree/416ef296bbcfe1cd9a39bcbd6043dd874c7225f2/TetraStereo/Replication) · [Cut supplement](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/CUTS.md) · [Original cut argument](https://github.com/graviterra/mathematics/blob/4b218a02a14317b460354ce7febdc3dc3324ba85/preprints/reconstruction/2026-12-22/CUTS.md)
 
 The archive references use the file stem followed by the short declaration name. These identify evidence from the Lean 4.28 development. They include supporting lemmas. The separate Lean 4.37.1 project in this directory adds proofs of Example 2, the geometric interpretation of Theorem 11, the 3-sun calculation, the results in Sections 8 through 10 and the cut supplement. The independent rounding argument of Lemma 5 has a separate comparison target. The package contains the full 3-sun development and copies of the graph and bounds libraries from the companion Paper 5 project. Numbering includes Example 2.
 
@@ -35,4 +35,4 @@ The [Kakutani proof](https://github.com/harfe/fixed-point-theorems-lean4/tree/93
 
 The archived graph and bounds libraries are also present in the extension project as dependencies. The principal comparisons for Theorems 1 through 13 are in the companion graph package. A named archive lemma does not imply that it was a top-level comparator target.
 
-No publication or registry action was performed.
+See [Theorem 18](../05-subsets/README.md) for the extension to arbitrary finite graphs. The [integer-delay equality](https://hexagonmath.org/2612.06621v1) has a separate publication. The [registration guide](../README.md#palomar-preflight-and-intake) explains the scope of the Palomar checks.

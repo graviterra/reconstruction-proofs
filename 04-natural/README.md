@@ -2,7 +2,9 @@
 
 **Michael J Reale, Ph.D. and ChatGPT Astra (AI)** · Graviterra · 22 December 2026
 
-[One more copy](https://github.com/graviterra/mathematics/blob/340eb06d84a75202bb7d98f8c9bbce17e10fc7d3/preprints/reconstruction/2026-12-22/composition/article.pdf) · [Statements](Challenge.lean) · [Proofs](TetraStereo/Natural.lean) · [Verification](verification/README.md)
+[Paper 4 on Hexagon](https://hexagonmath.org/2612.06669v1) · [Research edition](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/composition/article.pdf) · [Proof index](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/palomar/composition.md) · [Preflight source](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/04-natural) · [Registration scope](../README.md#palomar-preflight-and-intake)
+
+[Statements](Challenge.lean) · [Proofs](TetraStereo/Natural.lean) · [Verification](verification/README.md)
 
 These five results concern the score tables used in the finite and permanent premise problems.
 
@@ -13,4 +15,4 @@ These five results concern the score tables used in the finite and permanent pre
 
 The integer approximation preserves the indicated comparisons with the root. No statement about the relative order of every pair of rivals is required. Supporting definitions and proofs are shared with the Graviterra uniform-size package.
 
-The authors used AI assistance in developing and checking the proofs. Verification records local kernel checks. Publication and registry submission remain on hold.
+The authors used AI assistance in developing and checking the proofs. Verification records local kernel checks.

@@ -2,6 +2,8 @@
 
 **Michael J Reale, Ph.D. and ChatGPT Astra (AI)** · Graviterra
 
+[Paper 4 on Hexagon](https://hexagonmath.org/2612.06669v1) · [Research edition](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/composition/article.pdf) · [Proof index](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/palomar/composition.md) · [Preflight source](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/04-index) · [Registration scope](../README.md#palomar-preflight-and-intake)
+
 [Independent statements](Challenge.lean) · [Proof index](formalization.yaml) · [Comparator](verification/report.json) · [Kernel replay](verification/checker.log)
 
 Let \(A\) be the integral matrix of independent top-edge deficits. In edge coordinates the lattice is the preimage \(L=A^{-1}\mathbb Z^4\). Let \(P=L\cap[0,1)^4\), let \(H\) consist of those representatives whose coordinate sum is an integer and write \(m=\sum_i q_i-1\).

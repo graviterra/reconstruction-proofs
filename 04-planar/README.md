@@ -2,7 +2,9 @@
 
 **Michael J Reale, Ph.D. and ChatGPT Astra (AI)** · Graviterra · 22 December 2026
 
-[One more copy](https://github.com/graviterra/mathematics/blob/340eb06d84a75202bb7d98f8c9bbce17e10fc7d3/preprints/reconstruction/2026-12-22/composition/article.pdf) · [Statements](Challenge.lean) · [Planar proofs](TetraStereo/Planar.lean) · [Verification](verification/README.md)
+[Paper 4 on Hexagon](https://hexagonmath.org/2612.06669v1) · [Research edition](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/composition/article.pdf) · [Proof index](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/palomar/composition.md) · [Preflight source](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/04-planar) · [Registration scope](../README.md#palomar-preflight-and-intake)
+
+[Statements](Challenge.lean) · [Planar proofs](TetraStereo/Planar.lean) · [Verification](verification/README.md)
 
 There are k ≥ 1 indispensable real profiles on two probes. A measurement is a pair of nonnegative counts. Its value is the largest scalar product with a profile. The theorem **Graviterra.Ties.planar_minima** proves the two sharp minima in Section 7 over all such families.
 
@@ -31,4 +33,4 @@ The slack in row j is (j−i)(j−i−1), which is nonnegative for integral j. T
 
 The [three comparison targets](verification/targets.txt) cover the vertex lower bound, its construction and the two minima together. The three statements include both arbitrary finite index types and arbitrary two-element probe types as appropriate.
 
-The authors used AI assistance in developing and checking the proofs. Verification records local kernel checks. Publication and registry submission remain on hold.
+The authors used AI assistance in developing and checking the proofs. Verification records local kernel checks.

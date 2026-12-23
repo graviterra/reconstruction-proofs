@@ -2,7 +2,7 @@
 
 Michael J Reale, Ph.D. and ChatGPT Astra (AI) · Graviterra
 
-Local Palomar candidate for [Weighted paths, joint margins and integer delay](https://github.com/graviterra/mathematics/blob/340eb06d84a75202bb7d98f8c9bbce17e10fc7d3/preprints/reconstruction/2026-12-22/delay/article.pdf). Publication is on hold.
+[Paper 5 on Hexagon](https://hexagonmath.org/2612.06670v1) · [Research edition](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/delay/article.pdf) · [Proof index](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/palomar/delay.md) · [Preflight source](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/05-delay) · [Registration scope](../README.md#palomar-preflight-and-intake)
 
 Weighted increasing paths in a vertex order give the optimal simultaneous margin under pairwise exclusions. This project also treats delay formulas for two graph classes, the integer target, equivalent global bounds and the exact trade test.
 
@@ -19,7 +19,7 @@ Weighted increasing paths in a vertex order give the optimal simultaneous margin
 
 ## Scope
 
-The equivalences and dichotomy do not decide the unrestricted order inequality on arbitrary graphs. A companion project handles stars, cuts and the failure of integral splits. This comparison does not certify the forest existence proof.
+The equivalences and dichotomy do not decide the unrestricted order inequality on arbitrary graphs. The [forest project](../05-forest/README.md) handles stars, cuts, the failure of integral splits and the forest existence proof. See the [subset theorem](../05-subsets/README.md) for simultaneous bounds on arbitrary graphs and the [separate equality paper](https://hexagonmath.org/2612.06621v1) for unrestricted integer delay.
 
 ## Verification
 

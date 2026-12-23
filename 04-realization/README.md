@@ -2,7 +2,7 @@
 
 Michael J Reale, Ph.D. and ChatGPT Astra (AI) · Graviterra
 
-Local Palomar candidate for [One more copy. How independent tests reveal hidden generators](https://github.com/graviterra/mathematics/blob/340eb06d84a75202bb7d98f8c9bbce17e10fc7d3/preprints/reconstruction/2026-12-22/composition/article.pdf). Publication is on hold.
+[Paper 4 on Hexagon](https://hexagonmath.org/2612.06669v1) · [Research edition](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/composition/article.pdf) · [Proof index](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/palomar/composition.md) · [Preflight source](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/04-realization) · [Registration scope](../README.md#palomar-preflight-and-intake)
 
 An explicit moment construction realizes the Section 7 panel sizes. Choose distinct sets of roots on integer nodes with constant gap parity. Each signed polynomial f is nonnegative there. Its normalization is twice the sum of its values at the first d nodes minus its leading coefficient. This is positive once the initial root set is excluded. The proof constructs integral rows in common coordinates. Each normalized polynomial determines one extreme point, and tightening to observed maxima preserves the selected vertices.
 

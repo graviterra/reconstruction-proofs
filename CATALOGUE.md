@@ -2,9 +2,11 @@
 
 Michael J Reale, Ph.D. and ChatGPT Astra (AI) · Graviterra · 23 December 2026
 
-The [proof index](proof-index.csv) gives individual declarations, source files and hashes. The last column below links to the saved local Comparator report. Candidate and supporting are local editorial labels.
+The [proof index](proof-index.csv) gives individual declarations, source files and hashes. The last column below links to the saved local Comparator report. Candidate and supporting are local editorial labels. See the [published series](https://github.com/graviterra/mathematics/tree/main/preprints/reconstruction/2026-12-22) and [Palomar preflight and intake](README.md#palomar-preflight-and-intake) for the distinction between a publication and a proof registration.
 
 ## 01 · Scalar exchange in the seven-reading Gaussian geometry
+
+[Paper 1 on Hexagon](https://hexagonmath.org/2612.06666v1) · [Research edition](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/exchange/article.pdf) · [Proof index](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/palomar/exchange.md)
 
 | Project | Result | Role | Targets |
 |---|---|---|---:|
@@ -13,6 +15,8 @@ The [proof index](proof-index.csv) gives individual declarations, source files a
 
 ## 02 · Prediction and fractional degree in Gaussian rank geometry
 
+[Paper 2 on Hexagon](https://hexagonmath.org/2612.06667v1) · [Research edition](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/prediction/article.pdf) · [Proof index](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/palomar/prediction.md)
+
 | Project | Result | Role | Targets |
 |---|---|---|---:|
 | [02-cutoff](02-cutoff/README.md) | [Fractional degree and intrinsic readout optimization on complete rank diagrams](02-cutoff/Challenge.lean) | candidate | [5](02-cutoff/verification/report.json) |
@@ -20,11 +24,15 @@ The [proof index](proof-index.csv) gives individual declarations, source files a
 
 ## 03 · One subspace detects a hidden rational function
 
+[Paper 3 on Hexagon](https://hexagonmath.org/2612.06668v1) · [Research edition](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/probe/article.pdf) · [Proof index](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/palomar/probe.md)
+
 | Project | Result | Role | Targets |
 |---|---|---|---:|
 | [03-probe](03-probe/README.md) | [A single half-rank probe on the Gaussian quotient](03-probe/Challenge.lean) | candidate | [1](03-probe/verification/report.json) |
 
 ## 04 · One more copy. How independent tests reveal hidden generators
+
+[Paper 4 on Hexagon](https://hexagonmath.org/2612.06669v1) · [Research edition](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/composition/article.pdf) · [Proof index](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/palomar/composition.md)
 
 | Project | Result | Role | Targets |
 |---|---|---|---:|
@@ -96,6 +104,8 @@ The [proof index](proof-index.csv) gives individual declarations, source files a
 
 ## 05 · Weighted paths, joint margins and integer delay
 
+[Paper 5 on Hexagon](https://hexagonmath.org/2612.06670v1) · [Research edition](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/delay/article.pdf) · [Proof index](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/palomar/delay.md)
+
 | Project | Result | Role | Targets |
 |---|---|---|---:|
 | [05-charges](05-charges/README.md) | [Supported activation charges and singleton cliques](05-charges/Challenge.lean) | candidate | [2](05-charges/verification/report.json) |
@@ -108,6 +118,8 @@ The [proof index](proof-index.csv) gives individual declarations, source files a
 | [05-words](05-words/README.md) | [The forest theorem for words with multiplicity](05-words/Challenge.lean) | candidate | [1](05-words/verification/report.json) |
 
 ## 06 · Sharp reconstruction from tensor powers and projector moments
+
+[Paper 6 on Hexagon](https://hexagonmath.org/2612.06671v1) · [Research edition](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/tensors/article.pdf) · [Proof index](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/palomar/tensors.md)
 
 | Project | Result | Role | Targets |
 |---|---|---|---:|

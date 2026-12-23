@@ -2,6 +2,8 @@
 
 **Michael J Reale, Ph.D. and ChatGPT Astra (AI)** · Graviterra · 23 December 2026
 
+[Paper 4 on Hexagon](https://hexagonmath.org/2612.06669v1) · [Research edition](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/composition/article.pdf) · [Proof index](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/palomar/composition.md) · [Preflight source](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/04-sieve09) · [Registration scope](../README.md#palomar-preflight-and-intake)
+
 This part checks 93,490 scaled tops in 11 residue layers. Only 88 require the final two-parity argument. Under the integer price restriction and the lattice-point inequality on the half-open anchor parallelepiped, every surviving top belongs to the explicit residual list. The checked root numbers, starting at zero, are 12, 25, 29, 30, 86, 87, 96, 111, 120, 130, 136.
 
 Write Q for the scaled top, p for the index, M for the sum of Q minus p and a for the residue generator. The coordinate sum of a must be divisible by p if the unit cost is the only possibility. Otherwise an extra unit of cost forces the sum of Q plus its smallest coordinate to be at most 30p.

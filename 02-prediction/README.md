@@ -2,11 +2,11 @@
 
 **Michael J Reale, Ph.D. and ChatGPT Astra (AI)** · Graviterra · 22 December 2026
 
-**Local verification package. Publication and registration remain on hold.**
+[Paper 2 on Hexagon](https://hexagonmath.org/2612.06667v1) · [Research edition](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/prediction/article.pdf) · [Proof index](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/palomar/prediction.md) · [Preflight source](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/02-prediction) · [Registration scope](../README.md#palomar-preflight-and-intake)
 
 For arithmetic marks preserving the observed relations, a unique measure gives optimal prediction gains at all real lengths above one and finite widths. Its lower support determines a rate defined by the infimum over observed quotient tests. Gain at length two fixes the distance from the graph to the nearest observed relation. With integer gains equal to max(5m/6 − 2, 0), the possible rates for bijective marks form the closed interval [5/12, 1/2]. For bijective arithmetic marks that preserve the observations and have these same integer gains, we determine the full range of real readings globally and within a single orbit. A one-parameter family realizes every rate, and one reading at 12/5 recovers the parameter.
 
-[Independent statement](Challenge.lean) · [Proof](TetraStereo/Gaussian/Extended.lean) · [Metadata](formalization.yaml) · [Comparison](verification/README.md) · [Original paper](https://github.com/graviterra/mathematics/blob/340eb06d84a75202bb7d98f8c9bbce17e10fc7d3/preprints/reconstruction/2026-12-22/prediction/article.pdf)
+[Independent statement](Challenge.lean) · [Proof](TetraStereo/Gaussian/Extended.lean) · [Metadata](formalization.yaml) · [Comparison](verification/README.md)
 
 ## Verification boundary
 

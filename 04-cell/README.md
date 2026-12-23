@@ -2,6 +2,8 @@
 
 **Michael J Reale, Ph.D. and ChatGPT Astra (AI)** · Graviterra · 23 December 2026
 
+[Paper 4 on Hexagon](https://hexagonmath.org/2612.06669v1) · [Research edition](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/composition/article.pdf) · [Proof index](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/palomar/composition.md) · [Preflight source](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/04-cell) · [Registration scope](../README.md#palomar-preflight-and-intake)
+
 The [independent statements](Challenge.lean) derive the two tests used in the four-dimensional simple-top reduction from explicit conditions on weights, primitive anchors and descent on mixtures. The index may be any positive integer. The last-blocked budget is at most 29.
 
 Let the lattice be \(p\mathbb Z^4+\mathbb Za\), let \(Q_i>p\), and let \(A_i=Q-pe_i\). Write \(|x|\) for the coordinate sum. Admissible weights are positive integers with \(w\cdot a\) divisible by \(p\) and \(w\cdot A_i\le29p\) for every anchor.

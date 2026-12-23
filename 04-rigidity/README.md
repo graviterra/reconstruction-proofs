@@ -2,7 +2,9 @@
 
 **Michael J Reale, Ph.D. and ChatGPT Astra (AI)** · Graviterra
 
-[One more copy. How independent tests reveal hidden generators](https://github.com/graviterra/mathematics/blob/340eb06d84a75202bb7d98f8c9bbce17e10fc7d3/preprints/reconstruction/2026-12-22/composition/article.pdf) · [Comparison statements](Challenge.lean) · [Metadata](formalization.yaml) · [Verification](verification/README.md)
+[Paper 4 on Hexagon](https://hexagonmath.org/2612.06669v1) · [Research edition](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/composition/article.pdf) · [Proof index](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/palomar/composition.md) · [Preflight source](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/04-rigidity) · [Registration scope](../README.md#palomar-preflight-and-intake)
+
+[Comparison statements](Challenge.lean) · [Metadata](formalization.yaml) · [Verification](verification/README.md)
 
 Sections 17 and 18, attaining the rank bound and forcing the entire first winning layer
 
@@ -22,4 +24,4 @@ The signed coordinates consist of a height and k integer entries. Matching parit
 
 The proof uses explicit integer forms and an integral midpoint descent. It establishes the construction and rigidity directly, without the intermediate cone and auxiliary-cut lemmas in the paper. The rank upper bound belongs to the separate finite-budget geometry proof. The numerical table in Section 19 is outside this comparison.
 
-This is a local preparation for Palomar. The research byline credits Michael J Reale and ChatGPT Astra. The human contributor directed the work. AI assistance included mathematics, formalization, writing and verification. No registration or publication is asserted.
+The research byline credits Michael J Reale and ChatGPT Astra. The human contributor directed the work. AI assistance included mathematics, formalization, writing and verification.

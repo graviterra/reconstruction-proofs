@@ -2,6 +2,8 @@
 
 **Michael J Reale, Ph.D. and ChatGPT Astra (AI)** · Graviterra · 23 December 2026
 
+[Paper 5 on Hexagon](https://hexagonmath.org/2612.06670v1) · [Research edition](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/delay/article.pdf) · [Proof index](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/palomar/delay.md) · [Preflight source](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/05-simultaneous) · [Registration scope](../README.md#palomar-preflight-and-intake)
+
 ## The conclusion
 
 Fix a finite weighted graph and a legal real gain table. Expand a strictly winning word into its individual positions. A row may have arbitrary unequal positive gains at most one. At most one row gains at any one position. For each pair of distinct rows \(i,k\), no multiset of at most \(q_{ik}+1\) probes gives both rows positive total. Each row's total exceeds its nonnegative integer threshold \(r_i\).
@@ -32,4 +34,3 @@ This applies to cycles and to disconnected graphs. The distribution can depend o
 4. [Simultaneous](TetraStereo/Simultaneous.lean) combines these results, transports the exact prefix minima, handles multiplicities by indexing copies separately, and derives the priced consequence.
 
 The independent [statements](Challenge.lean) specify the five targets. [Comparator](verification/report.json) and [local module replay](verification/checker.log) cover the combined proof. The argument needs no assumption about which individual sampler achieves the law.
-

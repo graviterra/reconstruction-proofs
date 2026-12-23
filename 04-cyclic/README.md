@@ -2,7 +2,9 @@
 
 **Michael J Reale, Ph.D. and ChatGPT Astra (AI)** · Graviterra · 22 December 2026
 
-[One more copy](https://github.com/graviterra/mathematics/blob/340eb06d84a75202bb7d98f8c9bbce17e10fc7d3/preprints/reconstruction/2026-12-22/composition/article.pdf) · [Statements](Challenge.lean) · [Proofs](TetraStereo/Cyclic.lean) · [Verification](verification/README.md)
+[Paper 4 on Hexagon](https://hexagonmath.org/2612.06669v1) · [Research edition](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/composition/article.pdf) · [Proof index](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/palomar/composition.md) · [Preflight source](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/04-cyclic) · [Registration scope](../README.md#palomar-preflight-and-intake)
+
+[Statements](Challenge.lean) · [Proofs](TetraStereo/Cyclic.lean) · [Verification](verification/README.md)
 
 Sections 7 and 8 of the paper use a binomial expression and its inverse. This package verifies the arithmetic of those expressions. Its [34 comparison targets](verification/targets.txt) cover dimensions d ≥ 2 and positive integral profile counts k.
 
@@ -38,4 +40,4 @@ The inverse estimate threshold_order places t = p_d(k)−d between the constrain
 
 The polyhedral upper bound theorem and the constructions realizing the bounds are outside this package. The numerical identities alone do not prove that a particular score family realizes any count.
 
-The authors used AI assistance in developing and checking the proofs. Verification records local kernel checks. Publication and registry submission remain on hold.
+The authors used AI assistance in developing and checking the proofs. Verification records local kernel checks.

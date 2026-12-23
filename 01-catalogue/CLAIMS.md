@@ -2,6 +2,8 @@
 
 Michael J Reale, Ph.D. and ChatGPT Astra (AI) · Graviterra
 
+[Project](README.md) · [Paper 1 on Hexagon](https://hexagonmath.org/2612.06666v1) · [Research edition](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/exchange/article.pdf) · [Proof index](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/palomar/exchange.md)
+
 The [independent statement](Challenge.lean) defines the 168 components, normalized logarithmic image size, arithmetic labels, calibrated rank, shear, cuts, rational orbit, and catalogue tests. The [solution](TetraStereo/Gaussian/Catalogue.lean) supplies the objects and proves each equivalence. The ultrafilter must contain the tails.
 
 | Manuscript condition | Formal content |

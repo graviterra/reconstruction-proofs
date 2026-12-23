@@ -2,7 +2,7 @@
 
 Michael J Reale, Ph.D. and ChatGPT Astra (AI) · Graviterra
 
-Local Palomar candidate for [One more copy. How independent tests reveal hidden generators](https://github.com/graviterra/mathematics/blob/340eb06d84a75202bb7d98f8c9bbce17e10fc7d3/preprints/reconstruction/2026-12-22/composition/article.pdf). Publication is on hold.
+[Paper 4 on Hexagon](https://hexagonmath.org/2612.06669v1) · [Research edition](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/composition/article.pdf) · [Proof index](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/palomar/composition.md) · [Preflight source](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/04-ceiling) · [Registration scope](../README.md#palomar-preflight-and-intake)
 
 At cost N+1 the sharp number of essential rivals is 2ᵈ−1−r when the first winning counts have rank at least r. The upper bound uses real gains. The matching construction gives nonnegative integer profiles, exactly r independent first winners, a unique nontrivial rule at N and the identity closure thereafter. The proof treats d ≥ 4 and N ≥ 9d+20.
 
