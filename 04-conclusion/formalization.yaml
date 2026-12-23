@@ -1,10 +1,19 @@
 version: v0.4
 project:
   name: The three smooth tables and the determinant gap for fourteen contacts
-  description: In the original nonnegative count coordinates, every simple top at budget at most 29
-    either has index one, budget 29, top cost 30 and one of exactly three ordered contact tables,
-    or has edge index between seven and 1806 inclusive. The proof starts with convex hulls and exposed
-    edges and composes the smooth and nonsmooth arguments.
+  description: >-
+    All three results concern the following configuration in four nonnegative integer coordinates.
+    Let N be a nonnegative integer. Cost is the sum of the coordinates. Fourteen contacts have costs from 1 through N and the top
+    has cost greater than N. Together with the origin they represent all sixteen coordinate
+    parity patterns and are the only nonnegative integer points in their convex hull. Divide
+    each contact and the top by its own cost. Each normalized contact lies outside the convex
+    hull of the other normalized contacts and the normalized top.
+    Under these hypotheses no exposed edge at the top joins it to the origin.
+    Assume further that N is at most 29 and that there are exactly four incident edges
+    with linearly independent displacements toward the top. The absolute determinant of the
+    four displacements is either one or between seven and 1806 inclusive. In the first case N
+    equals 29, the top costs 30, and a lattice automorphism preserving the coordinate sum
+    sends the top to (3,7,9,11) and the contacts to one of three specified tables.
   authors:
   - Michael J Reale
   responsible_maintainers:
@@ -25,10 +34,10 @@ sources:
   - name: ChatGPT Astra (AI)
     role: AI collaborator credited on the Graviterra research edition
   type: paper
-  id: https://github.com/graviterra/mathematics/blob/340eb06d84a75202bb7d98f8c9bbce17e10fc7d3/preprints/reconstruction/2026-12-22/composition/article.pdf
-  location: The geometric configuration in Section 23.
-  relationship: background
-  note: Graviterra research edition of 22 December 2026. The formalization and manuscript are part
+  id: https://hexagonmath.org/abs/2612.06669v1
+  location: Section 23 and Appendices A–D, including the simple-top alternative in Appendix D.
+  relationship: formalizes
+  note: Hexagon edition of 23 December 2026. The formalization and manuscript are part
     of the same project.
 - title: Quotient geometry of the first win
   authors:
@@ -58,8 +67,11 @@ related_formalizations:
   note: Includes both proof modules from the companion 04-height project and discharges its determinant
     hypothesis.
 status:
-  scope: Original geometric configurations of four probes and fourteen contacts with four independent
-    edges at the top. The origin is excluded as a neighboring vertex by proof.
+  scope: >-
+    Every theorem assumes Geometric N w q as detailed in the project description.
+    The origin exclusion holds at any budget without a simplicity assumption.
+    The determinant gap and the classification alternative also require N at most 29 and
+    a nonsingular integral matrix whose columns give all and only the incident edge displacements.
   sorry_count: 0
   sorry_in_definitions: 0
   axioms:

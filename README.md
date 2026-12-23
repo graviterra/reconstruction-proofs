@@ -20,7 +20,7 @@ The [exact integer delay under pairwise exclusions](https://hexagonmath.org/2612
 
 ## Palomar preflight and intake
 
-The exact source revision for the Palomar preflight and intake is [`654c1c689c39da5369dfa3bb295b27db235e8499`](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499). The current guides link to the published papers. To reproduce the submitted files, use the [original source tree](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499) and its [checksums](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/SHA256SUMS). The verification records preserve the local checks as they ran.
+The initial 79 Palomar preflights used [`654c1c689c39da5369dfa3bb295b27db235e8499`](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499). The current guides link to the published papers and make the geometric hypotheses in Paper 4 explicit. To reproduce the initial comparisons, use the [original source tree](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499) and its [checksums](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/SHA256SUMS). The verification records preserve the local checks as they ran.
 
 Hexagon publishes the papers. Palomar assesses each formalization separately. A local comparison checks a named statement against its proof. Hosted preflight runs the registry’s mechanical checks. Intake starts a separate review. Only a public Palomar entry establishes registration for the formalization it identifies.
 
