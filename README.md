@@ -4,7 +4,7 @@
 
 Hexagon published these [six papers](https://github.com/graviterra/mathematics/tree/main/preprints/reconstruction/2026-12-22) on 23 December 2026. The [source guide](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/SUBMISSIONS.md) pairs the submitted files with the Graviterra research editions.
 
-This repository contains independent Lean 4.37.1 projects. The first two digits give the paper. [Browse the project guide](CATALOGUE.md) or [find a declaration](proof-index.csv). The latter lists the exact proof file, its SHA-256 digest and the corresponding report. Material that accompanied earlier comparisons and the separate integer-delay reference are excluded.
+This repository contains independent Lean 4.37.1 projects. The first two digits give the paper. [Browse the project guide](CATALOGUE.md), [open the hosted results](#hosted-mechanical-preflight) or [find a declaration](proof-index.csv) with its proof file, SHA-256 digest and local report. Material that accompanied earlier comparisons and the separate integer-delay reference are excluded.
 
 | Paper | Hexagon | Projects | Compared declarations |
 |---|---|---:|---:|
@@ -34,10 +34,16 @@ All 79 local sandboxed Comparator reports record successful comparison and accep
 
 ## Hosted mechanical preflight
 
+**All 79 projects passed the hosted checks for 670 named declarations.** Each report records acceptance by Lean’s default kernel, con-ron and NanoDa. The declaration names match the [proof index](proof-index.csv). See the [hosted report index](hosted-checks.csv) for each project’s public workflow run, exact source revision, declaration count, mechanical result and SHA-256 digest of the report JSON.
+
+**Reviewing long statements.** The workflow flagged 24 `Challenge.lean` files for size. The preferred size is at most 32 KiB and 300 lines. Fourteen files exceeded only the byte threshold (`bytes`), eight exceeded only the line threshold (`lines`) and two exceeded both (`both`). The other 55 have no size warning (`none`). This advice helps reviewers plan their reading. All 24 flagged projects passed the same kernel checks.
+
+### Reproducing a check
+
 This is the repository root. Preserve all numbered folders, the license, the hidden workflow directory, project-local data files and their relative paths. Verify the contents with `sha256sum --quiet -c SHA256SUMS` here. In particular keep 04-exact's 802 compressed files in ordinary Git. Its reader needs gzip.
 
 The [manual workflow](.github/workflows/palomar.yml) has no automatic push trigger or submission step. It pins the [Palomar submission workflow](https://github.com/PalomarRegistry/PalomarSubmission/tree/da3848c7ad9afbcc0b500209447885d2578bd38a) at the same revision in both required fields. It requests full mode with the palomar-standard-v1 profile on the exact repository and selected commit. Run it only after authorization, in the repository containing these files, as a responsible author or maintainer confirming that relationship.
 
 The [preflight paths](preflight.csv) identify 58 candidate projects and 21 supporting projects. Those labels describe the original planning groups. The support group includes independently checkable parts of the combined proof and enumeration diagnostics. They remain available to reproduce each step. Several independent configurations covering the same proof stages need not be registered separately.
 
-Use one configuration per run. Read the hosted reports before any intake. The [official instructions](https://submit.palomar-registry.org/llms.txt) cover authentication, resource exceptions and review. The largest local comparisons exceeded 15 GiB of peak aggregate memory. The hosted workflow runs its checkers on a different schedule, so local peaks neither predict its exact requirements nor guarantee it will finish. For the exact run inputs, use the [preflight and intake revision](#palomar-preflight-and-intake).
+Use one configuration per run. Read the hosted reports before any intake. The [official instructions](https://submit.palomar-registry.org/llms.txt) cover authentication, resource exceptions and review. The largest local comparisons exceeded 15 GiB of peak aggregate memory. The hosted workflow schedules its checkers differently, so local peak memory can differ from the hosted peak. For the exact run inputs, use the [preflight and intake revision](#palomar-preflight-and-intake).
