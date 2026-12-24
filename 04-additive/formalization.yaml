@@ -20,13 +20,6 @@ classification:
   - 06A15
   - 52A01
 sources:
-- title: Sharp jumps of least generators under budgeted additive tests
-  type: original-proof
-  location: TetraStereo/Layers.lean, namespace Graviterra.Layers
-  relationship: other
-  note: Graviterra formal supplement. The budget jump theorems and the construction using quadratic
-    scores are presented here separately from the article. This designation describes provenance
-    and makes no claim of priority.
 - title: One more copy. How independent tests reveal hidden generators
   authors:
   - Michael J Reale
@@ -38,8 +31,10 @@ sources:
   location: Opening and Sections 1–2. Classification for arbitrary additive tests, recovery, the five-label
     example and the two-coordinate certificate.
   relationship: formalizes
-  note: Graviterra research edition of 22 December 2026. The formalization and manuscript are part of
-    the same project.
+  note: The original twelve targets formalize the Graviterra research edition of 22 December
+    2026. The eleven results in TetraStereo/Layers.lean extend that work. The budget jump
+    theorems and their quadratic score construction are presented in this formal supplement.
+    This description makes no claim of priority.
 related_formalizations:
 - id: https://github.com/graviterra/stereolib/blob/416ef296bbcfe1cd9a39bcbd6043dd874c7225f2/TetraStereo/Replication/Realize.lean
   relationship: adapts
