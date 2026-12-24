@@ -11,14 +11,16 @@ This repository contains independent Lean 4.37.1 projects. The first two digits 
 | 1 · [Scalar exchange](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/palomar/exchange.md) | [2612.06666v1](https://hexagonmath.org/2612.06666v1) | 2 | 9 |
 | 2 · [Prediction and fractional degree](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/palomar/prediction.md) | [2612.06667v1](https://hexagonmath.org/2612.06667v1) | 2 | 6 |
 | 3 · [One subspace](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/palomar/probe.md) | [2612.06668v1](https://hexagonmath.org/2612.06668v1) | 1 | 1 |
-| 4 · [Independent composition](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/palomar/composition.md) | [2612.06669v1](https://hexagonmath.org/2612.06669v1) | 65 | 530 |
+| 4 · [Independent composition](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/palomar/composition.md) | [2612.06669v1](https://hexagonmath.org/2612.06669v1) | 65 | 531 |
 | 5 · [Weighted paths and integer delay](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/palomar/delay.md) | [2612.06670v1](https://hexagonmath.org/2612.06670v1) | 8 | 71 |
 | 6 · [Tensor powers and projector moments](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/palomar/tensors.md) | [2612.06671v1](https://hexagonmath.org/2612.06671v1) | 1 | 53 |
-| **Total** | **6 papers** | **79** | **670** |
+| **Total** | **6 papers** | **79** | **671** |
 
 The [exact integer delay under pairwise exclusions](https://hexagonmath.org/2612.06621v1) is a separate publication. Its [eight comparison targets](https://github.com/graviterra/mathematics/tree/95ee6f9ea5f17c69b340275c7c0a0652d7a280b3) fall outside the counts above.
 
 ## Palomar preflight and intake
+
+The [Paper 4 quotient witness](04-quotient/README.md) realizes the full hypotheses of both determinant estimates on the same integer lattice. It gives a seventeenth comparison target for that project. The original sixteen statements are unchanged.
 
 The [revised Paper 2 statement](02-prediction/Challenge.lean) restricts the prediction rate to arithmetic marks preserving the observations. The [proof](02-prediction/TetraStereo/Gaussian/Extended.lean) establishes that 1 is admissible and the infimum is attained. The [local evidence](02-prediction/verification/README.md) and [proof index](proof-index.csv) refer to the revised statement.
 
@@ -32,11 +34,11 @@ Start with [scalar exchange](01-exchange/README.md), [fractional prediction](02-
 
 Each project includes its own `Challenge.lean` for the compared statements and `Solution.lean` importing the proof sources. Independent Challenge statements have intentional placeholders. Proof sources have none. The [metadata specification](https://github.com/mathlib-initiative/formalization.yaml) distinguishes human authors and maintainers from the AI tools credited for mathematical work, formalization and writing. Research editions of the manuscripts credit both collaborators.
 
-All 79 local sandboxed Comparator reports record successful comparison and acceptance by Lean's kernel, NanoDa and con-ron. The allowed axioms are `propext`, `Quot.sound` and `Classical.choice`. Separate leanchecker runs cover 1,712 supporting module instances and 79 Solution roots. A repeated module in two standalone projects counts twice. These runs used retained caches. Read `verification/README.md`, `verification/report.json` and `verification/checker.log` in each project. Paths in the saved machine logs describe the original execution environment. Portable inputs are at the project root.
+All 79 local sandboxed Comparator reports record successful comparison and acceptance by Lean's kernel, NanoDa and con-ron. The allowed axioms are `propext`, `Quot.sound` and `Classical.choice`. Separate leanchecker runs cover 1,732 supporting module instances and 79 Solution roots. A repeated module in two standalone projects counts twice. These runs used retained caches. Read `verification/README.md`, `verification/report.json` and `verification/checker.log` in each project. Paths in the saved machine logs describe the original execution environment. Portable inputs are at the project root.
 
 ## Hosted mechanical preflight
 
-**The original 79 projects passed the hosted checks for 670 named declarations at the initial revision.** Each report records acceptance by Lean’s default kernel, con-ron and NanoDa. The declaration names match the [proof index](proof-index.csv). See the [initial hosted report index](hosted-checks.csv) for each project’s public workflow run, exact source revision, declaration count, mechanical result and SHA-256 digest of the report JSON.
+**The original 79 projects passed the hosted checks for 670 named declarations at the initial revision.** Each report records acceptance by Lean’s default kernel, con-ron and NanoDa. The current [proof index](proof-index.csv) also includes the subsequent rank-four witness. See the [initial hosted report index](hosted-checks.csv) for each project’s public workflow run, exact source revision, declaration count, mechanical result and SHA-256 digest of the report JSON.
 
 **Reviewing long statements.** The workflow flagged 24 `Challenge.lean` files for size. The preferred size is at most 32 KiB and 300 lines. Fourteen files exceeded only the byte threshold (`bytes`), eight exceeded only the line threshold (`lines`) and two exceeded both (`both`). The other 55 have no size warning (`none`). This advice helps reviewers plan their reading. All 24 flagged projects passed the same kernel checks.
 

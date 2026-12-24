@@ -204,5 +204,19 @@ theorem simple_bound (a : Configuration L V (pole 3) c h)
 
 end
 
-end Graviterra.FirstWin
+/-- One integer lattice realizes every premise of both estimates at once.
+The supporting forms are indexed by contacts. No linear functional on the
+index space takes the constant value one on those contacts. -/
+theorem rank_four_witness :
+    ∃ (V : Set (Row 4)) (c : Row 4 →ₗ[ℝ] ℝ) (h : Row 4 → Row 4 →ₗ[ℝ] ℝ)
+      (D A : Sq 4) (x t : Row 4),
+      Configuration (grid 4) V (pole 3) c h ∧
+      drop 3 '' (grid 4 : Set (Row 4)) = (grid 3 : Set (Row 3)) ∧
+      x = ![3, 7, 9, 11] ∧ D.det = 1 ∧ D *ᵥ x = pole 3 ∧ D.det ≠ 0 ∧
+      (∀ i, 1 < x i) ∧ (∀ i, pole 3 - D.col i ∈ V) ∧
+      A = anchors D x ∧ A.det = -29 ∧ t = (29 : ℝ)⁻¹ • x ∧
+      (∀ i, A.col i ∈ V) ∧ A.det ≠ 0 ∧ (∀ i, 0 < t i) ∧ A *ᵥ t = pole 3 ∧
+      ¬ ∃ ℓ : Row 4 →ₗ[ℝ] ℝ, ∀ v ∈ V, ℓ v = 1 := by
+  sorry
 
+end Graviterra.FirstWin

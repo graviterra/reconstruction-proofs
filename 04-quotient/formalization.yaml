@@ -5,7 +5,9 @@ project:
     the intersection of the normalized supporting strips lifts uniquely to complementary contacts.
     This yields the dual width characterization and normalized volume bound. The projected parallelotope
     for a positive independent contact representation satisfies a strict determinant obstruction.
-    The four-dimensional specialization bounds the index of an anchor frame.
+    The four-dimensional specialization bounds the index of an anchor frame. An unconditional
+    example realizes both estimates on the same integer lattice. Each contact selects its own
+    linear form. No linear functional takes value one on all contacts in this example.
   authors:
   - Michael J Reale
   responsible_maintainers:
@@ -50,7 +52,8 @@ related_formalizations:
   note: Uses the strict and compact Minkowski convex body theorems in Mathlib.
 status:
   scope: Paper 4, quotient supplement. Includes the normalized simple-top bound. Finite exclusions
-    of indices two through six are separate.
+    of indices two through six are separate. The rank-four witness realizes the full hypotheses
+    with edge coordinates (3, 7, 9, 11), determinant one and anchor determinant minus 29.
   sorry_count: 0
   sorry_in_definitions: 0
   axioms:
@@ -202,6 +205,15 @@ status:
     - Classical.choice
     - Quot.sound
     literature_dependencies: []
+  - declaration: Graviterra.FirstWin.rank_four_witness
+    file: TetraStereo/RankFour.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
 automation:
   methods:
   - method: agent
@@ -224,7 +236,8 @@ fidelity:
     identifying its lattice with the standard integer lattice. The determinant statement takes the
     primitive top as the first basis vector. The proof uses a lower bound from disjoint open faces,
     sufficient without the equal-volume upper estimate. The specialization assumes the anchor columns
-    are contacts and the edge coordinates exceed one.
+    are contacts and the edge coordinates exceed one. The new realization uses the first smooth
+    model. Its supporting forms are linear in the point variable only. The contact is an index.
 review:
   status: self-assessed
   notes: Local comparison on the supplied targets. The manuscript has additional arguments. No external

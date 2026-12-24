@@ -6,6 +6,22 @@
 
 [Independent statements](Challenge.lean) · [Proof index](formalization.yaml) · [Comparison](verification/report.json) · [Kernel replay](verification/checker.log)
 
+## One configuration satisfies both sets of hypotheses
+
+[Theorem `rank_four_witness`](TetraStereo/RankFour.lean) has no hypotheses. It realizes both bounds on the same lattice $L=\mathbb Z^4$ with $q=e_0$ and quotient dimension three. The [independent statement](Challenge.lean) includes the full `Configuration` predicate and the projection identity. The original sixteen statements are unchanged.
+
+In Lean the type of the supports is `h : E → E →ₗ[ℝ] ℝ`. The first arrow selects a form by its contact. Only the map $y\mapsto h(v)(y)$ must be linear. The function $v\mapsto h(v)(q)$ need not be linear. In this example **no linear functional can take value one on all contacts**.
+
+Start with the [first smooth configuration](TetraStereo/SmoothFrame.lean), whose top is $x=(3,7,9,11)$. The [geometric certificate](TetraStereo/Witness.lean) supplies parity coverage, an empty lattice hull and exposing forms. A [change of lattice coordinates](TetraStereo/Normalize.lean) sends $x$ to $q$ by a matrix $D$ with determinant one. The [transport of supporting forms](TetraStereo/EdgeCap.lean) divides each form by its own positive value at the top.
+
+The four contacts $a_i=x-e_i$ become the columns of $A$ after that change of coordinates. Thus $\det A=-29$ and $At=q$ for $t=x/29>0$. In the same original coordinates a fifth contact $w=(2,6,7,9)$ satisfies
+
+$$
+29w=14a_0-6a_1+13a_2+3a_3.
+$$
+
+The relation survives multiplication by $D$. A linear functional assigning one to every transformed contact would give $29=24$. This also rules out a bilinear family of normalized supports for this example.
+
 ## Hypotheses
 
 Let $L$ be a discrete additive subgroup of a finite-dimensional real normed space. The digits $S=V\cup\{0,q\}$ consist of a finite contact set $V$, the origin and the top $q$. The predicate `Configuration` requires the following.

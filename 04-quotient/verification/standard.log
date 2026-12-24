@@ -1,28 +1,530 @@
-Running as unit: run-p2225865-i2170346.scope; invocation ID: d7dd39bd06bd446aa404ee78a8805b23
-10737418240
+Running as unit: run-p3350043-i3368257.scope; invocation ID: d8652b953c144f76a6d45f427c7c64df
+8589934592
 0
-Wed Dec 23 16:48:20 UTC 2026
-bounded Lean build: exact topological plan contains 7 modules
-bounded Lean build: dependency selection contains 7 modules
-bounded Lean build: [1/7] TetraStereo/Lift.lean
+Thu Dec 24 15:26:36 UTC 2026
+bounded Lean build: exact topological plan contains 27 modules
+bounded Lean build: dependency selection contains 27 modules
+bounded Lean build: [1/27] TetraStereo/Replication/Geometry.lean
+ℹ [4811/4812] Replayed TetraStereo.Replication.Geometry
+info: TetraStereo/Replication/Geometry.lean:109:0: 'Replication.FiniteBudget.contacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:323:0: 'Replication.FiniteBudget.budget_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:324:0: 'Replication.FiniteBudget.premise_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:325:0: 'Replication.FiniteBudget.parity_injection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:326:0: 'Replication.FiniteBudget.finite_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:445:0: 'Replication.FiniteBudget.first_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:552:0: 'Replication.FiniteBudget.rank_le_parities' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:553:0: 'Replication.FiniteBudget.first_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:652:0: 'Replication.FiniteBudget.missing_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:653:0: 'Replication.FiniteBudget.strict_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:783:0: 'Replication.Descent.descend' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:784:0: 'Replication.Descent.Trace.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:785:0: 'Replication.Descent.Trace.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:852:0: 'Replication.Descent.endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:853:0: 'Replication.Descent.firstWin' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:854:0: 'Replication.Descent.strictify' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:855:0: 'Replication.Descent.distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:880:0: 'Replication.Descent.adjusted_exit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:959:0: 'Replication.Fourteen.signs' depends on axioms: [propext]
+info: TetraStereo/Replication/Geometry.lean:960:0: 'Replication.Fourteen.box' depends on axioms: [propext, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:1018:0: 'Replication.Fourteen.cut_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:1019:0: 'Replication.Fourteen.covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:1071:0: 'Replication.Fourteen.coordinate_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:1229:0: 'Replication.Fourteen.fourteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (4812 jobs).
+bounded Lean build: [2/27] TetraStereo/Config.lean
+ℹ [4811/4814] Replayed TetraStereo.Replication.Geometry
+info: TetraStereo/Replication/Geometry.lean:109:0: 'Replication.FiniteBudget.contacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:323:0: 'Replication.FiniteBudget.budget_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:324:0: 'Replication.FiniteBudget.premise_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:325:0: 'Replication.FiniteBudget.parity_injection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:326:0: 'Replication.FiniteBudget.finite_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:445:0: 'Replication.FiniteBudget.first_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:552:0: 'Replication.FiniteBudget.rank_le_parities' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:553:0: 'Replication.FiniteBudget.first_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:652:0: 'Replication.FiniteBudget.missing_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:653:0: 'Replication.FiniteBudget.strict_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:783:0: 'Replication.Descent.descend' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:784:0: 'Replication.Descent.Trace.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:785:0: 'Replication.Descent.Trace.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:852:0: 'Replication.Descent.endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:853:0: 'Replication.Descent.firstWin' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:854:0: 'Replication.Descent.strictify' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:855:0: 'Replication.Descent.distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:880:0: 'Replication.Descent.adjusted_exit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:959:0: 'Replication.Fourteen.signs' depends on axioms: [propext]
+info: TetraStereo/Replication/Geometry.lean:960:0: 'Replication.Fourteen.box' depends on axioms: [propext, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:1018:0: 'Replication.Fourteen.cut_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:1019:0: 'Replication.Fourteen.covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:1071:0: 'Replication.Fourteen.coordinate_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:1229:0: 'Replication.Fourteen.fourteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (4814 jobs).
+bounded Lean build: [3/27] TetraStereo/NormFaces.lean
+ℹ [4811/4816] Replayed TetraStereo.Replication.Geometry
+info: TetraStereo/Replication/Geometry.lean:109:0: 'Replication.FiniteBudget.contacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:323:0: 'Replication.FiniteBudget.budget_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:324:0: 'Replication.FiniteBudget.premise_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:325:0: 'Replication.FiniteBudget.parity_injection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:326:0: 'Replication.FiniteBudget.finite_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:445:0: 'Replication.FiniteBudget.first_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:552:0: 'Replication.FiniteBudget.rank_le_parities' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:553:0: 'Replication.FiniteBudget.first_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:652:0: 'Replication.FiniteBudget.missing_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:653:0: 'Replication.FiniteBudget.strict_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:783:0: 'Replication.Descent.descend' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:784:0: 'Replication.Descent.Trace.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:785:0: 'Replication.Descent.Trace.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:852:0: 'Replication.Descent.endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:853:0: 'Replication.Descent.firstWin' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:854:0: 'Replication.Descent.strictify' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:855:0: 'Replication.Descent.distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:880:0: 'Replication.Descent.adjusted_exit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:959:0: 'Replication.Fourteen.signs' depends on axioms: [propext]
+info: TetraStereo/Replication/Geometry.lean:960:0: 'Replication.Fourteen.box' depends on axioms: [propext, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:1018:0: 'Replication.Fourteen.cut_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:1019:0: 'Replication.Fourteen.covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:1071:0: 'Replication.Fourteen.coordinate_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:1229:0: 'Replication.Fourteen.fourteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (4816 jobs).
+bounded Lean build: [4/27] TetraStereo/NoExtra.lean
+ℹ [4811/4818] Replayed TetraStereo.Replication.Geometry
+info: TetraStereo/Replication/Geometry.lean:109:0: 'Replication.FiniteBudget.contacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:323:0: 'Replication.FiniteBudget.budget_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:324:0: 'Replication.FiniteBudget.premise_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:325:0: 'Replication.FiniteBudget.parity_injection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:326:0: 'Replication.FiniteBudget.finite_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:445:0: 'Replication.FiniteBudget.first_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:552:0: 'Replication.FiniteBudget.rank_le_parities' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:553:0: 'Replication.FiniteBudget.first_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:652:0: 'Replication.FiniteBudget.missing_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:653:0: 'Replication.FiniteBudget.strict_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:783:0: 'Replication.Descent.descend' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:784:0: 'Replication.Descent.Trace.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:785:0: 'Replication.Descent.Trace.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:852:0: 'Replication.Descent.endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:853:0: 'Replication.Descent.firstWin' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:854:0: 'Replication.Descent.strictify' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:855:0: 'Replication.Descent.distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:880:0: 'Replication.Descent.adjusted_exit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:959:0: 'Replication.Fourteen.signs' depends on axioms: [propext]
+info: TetraStereo/Replication/Geometry.lean:960:0: 'Replication.Fourteen.box' depends on axioms: [propext, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:1018:0: 'Replication.Fourteen.cut_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:1019:0: 'Replication.Fourteen.covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:1071:0: 'Replication.Fourteen.coordinate_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:1229:0: 'Replication.Fourteen.fourteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (4818 jobs).
+bounded Lean build: [5/27] TetraStereo/Complete.lean
+ℹ [4811/4820] Replayed TetraStereo.Replication.Geometry
+info: TetraStereo/Replication/Geometry.lean:109:0: 'Replication.FiniteBudget.contacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:323:0: 'Replication.FiniteBudget.budget_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:324:0: 'Replication.FiniteBudget.premise_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:325:0: 'Replication.FiniteBudget.parity_injection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:326:0: 'Replication.FiniteBudget.finite_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:445:0: 'Replication.FiniteBudget.first_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:552:0: 'Replication.FiniteBudget.rank_le_parities' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:553:0: 'Replication.FiniteBudget.first_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:652:0: 'Replication.FiniteBudget.missing_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:653:0: 'Replication.FiniteBudget.strict_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:783:0: 'Replication.Descent.descend' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:784:0: 'Replication.Descent.Trace.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:785:0: 'Replication.Descent.Trace.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:852:0: 'Replication.Descent.endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:853:0: 'Replication.Descent.firstWin' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:854:0: 'Replication.Descent.strictify' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:855:0: 'Replication.Descent.distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:880:0: 'Replication.Descent.adjusted_exit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:959:0: 'Replication.Fourteen.signs' depends on axioms: [propext]
+info: TetraStereo/Replication/Geometry.lean:960:0: 'Replication.Fourteen.box' depends on axioms: [propext, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:1018:0: 'Replication.Fourteen.cut_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:1019:0: 'Replication.Fourteen.covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:1071:0: 'Replication.Fourteen.coordinate_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:1229:0: 'Replication.Fourteen.fourteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (4820 jobs).
+bounded Lean build: [6/27] TetraStereo/Lift.lean
 Build completed successfully (5500 jobs).
-bounded Lean build: [2/7] TetraStereo/Contacts.lean
+bounded Lean build: [7/27] TetraStereo/Contacts.lean
 Build completed successfully (5502 jobs).
-bounded Lean build: [3/7] TetraStereo/Measure.lean
+bounded Lean build: [8/27] TetraStereo/Measure.lean
 Build completed successfully (5524 jobs).
-bounded Lean build: [4/7] TetraStereo/Faces.lean
+bounded Lean build: [9/27] TetraStereo/Faces.lean
 Build completed successfully (5526 jobs).
-bounded Lean build: [5/7] TetraStereo/Determinant.lean
+bounded Lean build: [10/27] TetraStereo/Determinant.lean
 Build completed successfully (5528 jobs).
-bounded Lean build: [6/7] TetraStereo/Index.lean
+bounded Lean build: [11/27] TetraStereo/Height.lean
+Build completed successfully (2254 jobs).
+bounded Lean build: [12/27] TetraStereo/Geometry.lean
+Build completed successfully (2320 jobs).
+bounded Lean build: [13/27] TetraStereo/Index.lean
 Build completed successfully (5532 jobs).
-bounded Lean build: [7/7] TetraStereo/Width.lean
+bounded Lean build: [14/27] TetraStereo/ResidueIndex.lean
+Build completed successfully (5558 jobs).
+bounded Lean build: [15/27] TetraStereo/EdgeCap.lean
+Build completed successfully (5560 jobs).
+bounded Lean build: [16/27] TetraStereo/Width.lean
 Build completed successfully (5504 jobs).
-bounded Lean build: completed [7/7] modules
+bounded Lean build: [17/27] TetraStereo/Normalize.lean
+Build completed successfully (5564 jobs).
+bounded Lean build: [18/27] TetraStereo/Reverse.lean
+ℹ [4811/4816] Replayed TetraStereo.Replication.Geometry
+info: TetraStereo/Replication/Geometry.lean:109:0: 'Replication.FiniteBudget.contacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:323:0: 'Replication.FiniteBudget.budget_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:324:0: 'Replication.FiniteBudget.premise_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:325:0: 'Replication.FiniteBudget.parity_injection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:326:0: 'Replication.FiniteBudget.finite_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:445:0: 'Replication.FiniteBudget.first_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:552:0: 'Replication.FiniteBudget.rank_le_parities' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:553:0: 'Replication.FiniteBudget.first_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:652:0: 'Replication.FiniteBudget.missing_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:653:0: 'Replication.FiniteBudget.strict_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:783:0: 'Replication.Descent.descend' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:784:0: 'Replication.Descent.Trace.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:785:0: 'Replication.Descent.Trace.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:852:0: 'Replication.Descent.endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:853:0: 'Replication.Descent.firstWin' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:854:0: 'Replication.Descent.strictify' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:855:0: 'Replication.Descent.distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:880:0: 'Replication.Descent.adjusted_exit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:959:0: 'Replication.Fourteen.signs' depends on axioms: [propext]
+info: TetraStereo/Replication/Geometry.lean:960:0: 'Replication.Fourteen.box' depends on axioms: [propext, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:1018:0: 'Replication.Fourteen.cut_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:1019:0: 'Replication.Fourteen.covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:1071:0: 'Replication.Fourteen.coordinate_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:1229:0: 'Replication.Fourteen.fourteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4815/4816] Replayed TetraStereo.Reverse
+info: TetraStereo/Reverse.lean:125:0: 'Graviterra.Criterion.reverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (4816 jobs).
+bounded Lean build: [19/27] TetraStereo/Proof.lean
+ℹ [4811/4824] Replayed TetraStereo.Replication.Geometry
+info: TetraStereo/Replication/Geometry.lean:109:0: 'Replication.FiniteBudget.contacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:323:0: 'Replication.FiniteBudget.budget_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:324:0: 'Replication.FiniteBudget.premise_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:325:0: 'Replication.FiniteBudget.parity_injection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:326:0: 'Replication.FiniteBudget.finite_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:445:0: 'Replication.FiniteBudget.first_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:552:0: 'Replication.FiniteBudget.rank_le_parities' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:553:0: 'Replication.FiniteBudget.first_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:652:0: 'Replication.FiniteBudget.missing_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:653:0: 'Replication.FiniteBudget.strict_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:783:0: 'Replication.Descent.descend' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:784:0: 'Replication.Descent.Trace.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:785:0: 'Replication.Descent.Trace.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:852:0: 'Replication.Descent.endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:853:0: 'Replication.Descent.firstWin' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:854:0: 'Replication.Descent.strictify' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:855:0: 'Replication.Descent.distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:880:0: 'Replication.Descent.adjusted_exit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:959:0: 'Replication.Fourteen.signs' depends on axioms: [propext]
+info: TetraStereo/Replication/Geometry.lean:960:0: 'Replication.Fourteen.box' depends on axioms: [propext, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:1018:0: 'Replication.Fourteen.cut_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:1019:0: 'Replication.Fourteen.covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:1071:0: 'Replication.Fourteen.coordinate_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:1229:0: 'Replication.Fourteen.fourteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4821/4824] Replayed TetraStereo.Reverse
+info: TetraStereo/Reverse.lean:125:0: 'Graviterra.Criterion.reverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4823/4824] Replayed TetraStereo.Proof
+info: TetraStereo/Proof.lean:102:0: 'Graviterra.Criterion.global_equivalence' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Proof.lean:103:0: 'Graviterra.Criterion.by_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Proof.lean:104:0: 'Graviterra.Criterion.immediate' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (4824 jobs).
+bounded Lean build: [20/27] TetraStereo/Primal.lean
+ℹ [4811/4826] Replayed TetraStereo.Replication.Geometry
+info: TetraStereo/Replication/Geometry.lean:109:0: 'Replication.FiniteBudget.contacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:323:0: 'Replication.FiniteBudget.budget_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:324:0: 'Replication.FiniteBudget.premise_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:325:0: 'Replication.FiniteBudget.parity_injection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:326:0: 'Replication.FiniteBudget.finite_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:445:0: 'Replication.FiniteBudget.first_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:552:0: 'Replication.FiniteBudget.rank_le_parities' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:553:0: 'Replication.FiniteBudget.first_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:652:0: 'Replication.FiniteBudget.missing_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:653:0: 'Replication.FiniteBudget.strict_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:783:0: 'Replication.Descent.descend' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:784:0: 'Replication.Descent.Trace.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:785:0: 'Replication.Descent.Trace.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:852:0: 'Replication.Descent.endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:853:0: 'Replication.Descent.firstWin' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:854:0: 'Replication.Descent.strictify' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:855:0: 'Replication.Descent.distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:880:0: 'Replication.Descent.adjusted_exit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:959:0: 'Replication.Fourteen.signs' depends on axioms: [propext]
+info: TetraStereo/Replication/Geometry.lean:960:0: 'Replication.Fourteen.box' depends on axioms: [propext, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:1018:0: 'Replication.Fourteen.cut_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:1019:0: 'Replication.Fourteen.covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:1071:0: 'Replication.Fourteen.coordinate_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:1229:0: 'Replication.Fourteen.fourteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4821/4826] Replayed TetraStereo.Reverse
+info: TetraStereo/Reverse.lean:125:0: 'Graviterra.Criterion.reverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4823/4826] Replayed TetraStereo.Proof
+info: TetraStereo/Proof.lean:102:0: 'Graviterra.Criterion.global_equivalence' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Proof.lean:103:0: 'Graviterra.Criterion.by_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Proof.lean:104:0: 'Graviterra.Criterion.immediate' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4825/4826] Replayed TetraStereo.Primal
+info: TetraStereo/Primal.lean:125:0: 'Graviterra.Criterion.characterization' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Primal.lean:126:0: 'Graviterra.Criterion.deadline' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Primal.lean:127:0: 'Graviterra.Criterion.next_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (4826 jobs).
+bounded Lean build: [21/27] TetraStereo/Transport.lean
+ℹ [4810/5320] Replayed TetraStereo.Replication.Geometry
+info: TetraStereo/Replication/Geometry.lean:109:0: 'Replication.FiniteBudget.contacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:323:0: 'Replication.FiniteBudget.budget_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:324:0: 'Replication.FiniteBudget.premise_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:325:0: 'Replication.FiniteBudget.parity_injection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:326:0: 'Replication.FiniteBudget.finite_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:445:0: 'Replication.FiniteBudget.first_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:552:0: 'Replication.FiniteBudget.rank_le_parities' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:553:0: 'Replication.FiniteBudget.first_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:652:0: 'Replication.FiniteBudget.missing_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:653:0: 'Replication.FiniteBudget.strict_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:783:0: 'Replication.Descent.descend' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:784:0: 'Replication.Descent.Trace.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:785:0: 'Replication.Descent.Trace.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:852:0: 'Replication.Descent.endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:853:0: 'Replication.Descent.firstWin' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:854:0: 'Replication.Descent.strictify' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:855:0: 'Replication.Descent.distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:880:0: 'Replication.Descent.adjusted_exit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:959:0: 'Replication.Fourteen.signs' depends on axioms: [propext]
+info: TetraStereo/Replication/Geometry.lean:960:0: 'Replication.Fourteen.box' depends on axioms: [propext, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:1018:0: 'Replication.Fourteen.cut_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:1019:0: 'Replication.Fourteen.covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:1071:0: 'Replication.Fourteen.coordinate_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:1229:0: 'Replication.Fourteen.fourteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4820/5320] Replayed TetraStereo.Reverse
+info: TetraStereo/Reverse.lean:125:0: 'Graviterra.Criterion.reverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4822/5320] Replayed TetraStereo.Proof
+info: TetraStereo/Proof.lean:102:0: 'Graviterra.Criterion.global_equivalence' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Proof.lean:103:0: 'Graviterra.Criterion.by_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Proof.lean:104:0: 'Graviterra.Criterion.immediate' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4824/5320] Replayed TetraStereo.Primal
+info: TetraStereo/Primal.lean:125:0: 'Graviterra.Criterion.characterization' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Primal.lean:126:0: 'Graviterra.Criterion.deadline' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Primal.lean:127:0: 'Graviterra.Criterion.next_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (5584 jobs).
+bounded Lean build: [22/27] TetraStereo/TransportProof.lean
+ℹ [4810/5046] Replayed TetraStereo.Replication.Geometry
+info: TetraStereo/Replication/Geometry.lean:109:0: 'Replication.FiniteBudget.contacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:323:0: 'Replication.FiniteBudget.budget_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:324:0: 'Replication.FiniteBudget.premise_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:325:0: 'Replication.FiniteBudget.parity_injection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:326:0: 'Replication.FiniteBudget.finite_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:445:0: 'Replication.FiniteBudget.first_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:552:0: 'Replication.FiniteBudget.rank_le_parities' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:553:0: 'Replication.FiniteBudget.first_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:652:0: 'Replication.FiniteBudget.missing_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:653:0: 'Replication.FiniteBudget.strict_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:783:0: 'Replication.Descent.descend' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:784:0: 'Replication.Descent.Trace.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:785:0: 'Replication.Descent.Trace.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:852:0: 'Replication.Descent.endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:853:0: 'Replication.Descent.firstWin' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:854:0: 'Replication.Descent.strictify' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:855:0: 'Replication.Descent.distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:880:0: 'Replication.Descent.adjusted_exit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:959:0: 'Replication.Fourteen.signs' depends on axioms: [propext]
+info: TetraStereo/Replication/Geometry.lean:960:0: 'Replication.Fourteen.box' depends on axioms: [propext, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:1018:0: 'Replication.Fourteen.cut_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:1019:0: 'Replication.Fourteen.covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:1071:0: 'Replication.Fourteen.coordinate_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:1229:0: 'Replication.Fourteen.fourteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4820/5046] Replayed TetraStereo.Reverse
+info: TetraStereo/Reverse.lean:125:0: 'Graviterra.Criterion.reverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4822/5046] Replayed TetraStereo.Proof
+info: TetraStereo/Proof.lean:102:0: 'Graviterra.Criterion.global_equivalence' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Proof.lean:103:0: 'Graviterra.Criterion.by_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Proof.lean:104:0: 'Graviterra.Criterion.immediate' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4824/5046] Replayed TetraStereo.Primal
+info: TetraStereo/Primal.lean:125:0: 'Graviterra.Criterion.characterization' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Primal.lean:126:0: 'Graviterra.Criterion.deadline' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Primal.lean:127:0: 'Graviterra.Criterion.next_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (5586 jobs).
+bounded Lean build: [23/27] TetraStereo/SmoothFrame.lean
+ℹ [4811/4814] Replayed TetraStereo.Replication.Geometry
+info: TetraStereo/Replication/Geometry.lean:109:0: 'Replication.FiniteBudget.contacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:323:0: 'Replication.FiniteBudget.budget_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:324:0: 'Replication.FiniteBudget.premise_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:325:0: 'Replication.FiniteBudget.parity_injection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:326:0: 'Replication.FiniteBudget.finite_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:445:0: 'Replication.FiniteBudget.first_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:552:0: 'Replication.FiniteBudget.rank_le_parities' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:553:0: 'Replication.FiniteBudget.first_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:652:0: 'Replication.FiniteBudget.missing_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:653:0: 'Replication.FiniteBudget.strict_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:783:0: 'Replication.Descent.descend' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:784:0: 'Replication.Descent.Trace.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:785:0: 'Replication.Descent.Trace.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:852:0: 'Replication.Descent.endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:853:0: 'Replication.Descent.firstWin' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:854:0: 'Replication.Descent.strictify' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:855:0: 'Replication.Descent.distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:880:0: 'Replication.Descent.adjusted_exit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:959:0: 'Replication.Fourteen.signs' depends on axioms: [propext]
+info: TetraStereo/Replication/Geometry.lean:960:0: 'Replication.Fourteen.box' depends on axioms: [propext, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:1018:0: 'Replication.Fourteen.cut_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:1019:0: 'Replication.Fourteen.covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:1071:0: 'Replication.Fourteen.coordinate_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:1229:0: 'Replication.Fourteen.fourteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (4814 jobs).
+bounded Lean build: [24/27] TetraStereo/SmoothHull.lean
+ℹ [4811/4816] Replayed TetraStereo.Replication.Geometry
+info: TetraStereo/Replication/Geometry.lean:109:0: 'Replication.FiniteBudget.contacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:323:0: 'Replication.FiniteBudget.budget_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:324:0: 'Replication.FiniteBudget.premise_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:325:0: 'Replication.FiniteBudget.parity_injection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:326:0: 'Replication.FiniteBudget.finite_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:445:0: 'Replication.FiniteBudget.first_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:552:0: 'Replication.FiniteBudget.rank_le_parities' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:553:0: 'Replication.FiniteBudget.first_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:652:0: 'Replication.FiniteBudget.missing_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:653:0: 'Replication.FiniteBudget.strict_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:783:0: 'Replication.Descent.descend' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:784:0: 'Replication.Descent.Trace.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:785:0: 'Replication.Descent.Trace.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:852:0: 'Replication.Descent.endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:853:0: 'Replication.Descent.firstWin' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:854:0: 'Replication.Descent.strictify' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:855:0: 'Replication.Descent.distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:880:0: 'Replication.Descent.adjusted_exit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:959:0: 'Replication.Fourteen.signs' depends on axioms: [propext]
+info: TetraStereo/Replication/Geometry.lean:960:0: 'Replication.Fourteen.box' depends on axioms: [propext, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:1018:0: 'Replication.Fourteen.cut_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:1019:0: 'Replication.Fourteen.covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:1071:0: 'Replication.Fourteen.coordinate_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:1229:0: 'Replication.Fourteen.fourteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4815/4816] Replayed TetraStereo.SmoothHull
+info: TetraStereo/SmoothHull.lean:91:0: 'Graviterra.Models.empty_hull' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (4816 jobs).
+bounded Lean build: [25/27] TetraStereo/SmoothScores.lean
+ℹ [4811/4818] Replayed TetraStereo.Replication.Geometry
+info: TetraStereo/Replication/Geometry.lean:109:0: 'Replication.FiniteBudget.contacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:323:0: 'Replication.FiniteBudget.budget_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:324:0: 'Replication.FiniteBudget.premise_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:325:0: 'Replication.FiniteBudget.parity_injection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:326:0: 'Replication.FiniteBudget.finite_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:445:0: 'Replication.FiniteBudget.first_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:552:0: 'Replication.FiniteBudget.rank_le_parities' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:553:0: 'Replication.FiniteBudget.first_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:652:0: 'Replication.FiniteBudget.missing_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:653:0: 'Replication.FiniteBudget.strict_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:783:0: 'Replication.Descent.descend' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:784:0: 'Replication.Descent.Trace.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:785:0: 'Replication.Descent.Trace.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:852:0: 'Replication.Descent.endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:853:0: 'Replication.Descent.firstWin' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:854:0: 'Replication.Descent.strictify' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:855:0: 'Replication.Descent.distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:880:0: 'Replication.Descent.adjusted_exit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:959:0: 'Replication.Fourteen.signs' depends on axioms: [propext]
+info: TetraStereo/Replication/Geometry.lean:960:0: 'Replication.Fourteen.box' depends on axioms: [propext, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:1018:0: 'Replication.Fourteen.cut_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:1019:0: 'Replication.Fourteen.covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:1071:0: 'Replication.Fourteen.coordinate_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:1229:0: 'Replication.Fourteen.fourteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4815/4818] Replayed TetraStereo.SmoothHull
+info: TetraStereo/SmoothHull.lean:91:0: 'Graviterra.Models.empty_hull' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4817/4818] Replayed TetraStereo.SmoothScores
+info: TetraStereo/SmoothScores.lean:178:0: 'Graviterra.Models.primitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/SmoothScores.lean:179:0: 'Graviterra.Models.exposure' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/SmoothScores.lean:180:0: 'Graviterra.Models.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/SmoothScores.lean:181:0: 'Graviterra.Models.realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (4818 jobs).
+bounded Lean build: [26/27] TetraStereo/Witness.lean
+ℹ [4811/4834] Replayed TetraStereo.Replication.Geometry
+info: TetraStereo/Replication/Geometry.lean:109:0: 'Replication.FiniteBudget.contacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:323:0: 'Replication.FiniteBudget.budget_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:324:0: 'Replication.FiniteBudget.premise_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:325:0: 'Replication.FiniteBudget.parity_injection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:326:0: 'Replication.FiniteBudget.finite_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:445:0: 'Replication.FiniteBudget.first_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:552:0: 'Replication.FiniteBudget.rank_le_parities' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:553:0: 'Replication.FiniteBudget.first_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:652:0: 'Replication.FiniteBudget.missing_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:653:0: 'Replication.FiniteBudget.strict_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:783:0: 'Replication.Descent.descend' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:784:0: 'Replication.Descent.Trace.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:785:0: 'Replication.Descent.Trace.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:852:0: 'Replication.Descent.endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:853:0: 'Replication.Descent.firstWin' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:854:0: 'Replication.Descent.strictify' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:855:0: 'Replication.Descent.distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:880:0: 'Replication.Descent.adjusted_exit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:959:0: 'Replication.Fourteen.signs' depends on axioms: [propext]
+info: TetraStereo/Replication/Geometry.lean:960:0: 'Replication.Fourteen.box' depends on axioms: [propext, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:1018:0: 'Replication.Fourteen.cut_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:1019:0: 'Replication.Fourteen.covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:1071:0: 'Replication.Fourteen.coordinate_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:1229:0: 'Replication.Fourteen.fourteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4815/4834] Replayed TetraStereo.SmoothHull
+info: TetraStereo/SmoothHull.lean:91:0: 'Graviterra.Models.empty_hull' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4817/4834] Replayed TetraStereo.SmoothScores
+info: TetraStereo/SmoothScores.lean:178:0: 'Graviterra.Models.primitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/SmoothScores.lean:179:0: 'Graviterra.Models.exposure' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/SmoothScores.lean:180:0: 'Graviterra.Models.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/SmoothScores.lean:181:0: 'Graviterra.Models.realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4827/4834] Replayed TetraStereo.Reverse
+info: TetraStereo/Reverse.lean:125:0: 'Graviterra.Criterion.reverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4829/4834] Replayed TetraStereo.Proof
+info: TetraStereo/Proof.lean:102:0: 'Graviterra.Criterion.global_equivalence' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Proof.lean:103:0: 'Graviterra.Criterion.by_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Proof.lean:104:0: 'Graviterra.Criterion.immediate' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4831/4834] Replayed TetraStereo.Primal
+info: TetraStereo/Primal.lean:125:0: 'Graviterra.Criterion.characterization' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Primal.lean:126:0: 'Graviterra.Criterion.deadline' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Primal.lean:127:0: 'Graviterra.Criterion.next_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4833/4834] Replayed TetraStereo.Witness
+info: TetraStereo/Witness.lean:110:0: 'Graviterra.Models.geometric' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (4834 jobs).
+bounded Lean build: [27/27] TetraStereo/RankFour.lean
+ℹ [5573/5602] Replayed TetraStereo.Replication.Geometry
+info: TetraStereo/Replication/Geometry.lean:109:0: 'Replication.FiniteBudget.contacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:323:0: 'Replication.FiniteBudget.budget_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:324:0: 'Replication.FiniteBudget.premise_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:325:0: 'Replication.FiniteBudget.parity_injection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:326:0: 'Replication.FiniteBudget.finite_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:445:0: 'Replication.FiniteBudget.first_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:552:0: 'Replication.FiniteBudget.rank_le_parities' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:553:0: 'Replication.FiniteBudget.first_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:652:0: 'Replication.FiniteBudget.missing_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:653:0: 'Replication.FiniteBudget.strict_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:783:0: 'Replication.Descent.descend' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:784:0: 'Replication.Descent.Trace.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:785:0: 'Replication.Descent.Trace.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:852:0: 'Replication.Descent.endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:853:0: 'Replication.Descent.firstWin' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:854:0: 'Replication.Descent.strictify' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:855:0: 'Replication.Descent.distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:880:0: 'Replication.Descent.adjusted_exit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:959:0: 'Replication.Fourteen.signs' depends on axioms: [propext]
+info: TetraStereo/Replication/Geometry.lean:960:0: 'Replication.Fourteen.box' depends on axioms: [propext, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:1018:0: 'Replication.Fourteen.cut_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:1019:0: 'Replication.Fourteen.covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:1071:0: 'Replication.Fourteen.coordinate_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Geometry.lean:1229:0: 'Replication.Fourteen.fourteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5583/5602] Replayed TetraStereo.Reverse
+info: TetraStereo/Reverse.lean:125:0: 'Graviterra.Criterion.reverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5585/5602] Replayed TetraStereo.Proof
+info: TetraStereo/Proof.lean:102:0: 'Graviterra.Criterion.global_equivalence' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Proof.lean:103:0: 'Graviterra.Criterion.by_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Proof.lean:104:0: 'Graviterra.Criterion.immediate' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5587/5602] Replayed TetraStereo.Primal
+info: TetraStereo/Primal.lean:125:0: 'Graviterra.Criterion.characterization' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Primal.lean:126:0: 'Graviterra.Criterion.deadline' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Primal.lean:127:0: 'Graviterra.Criterion.next_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5595/5602] Replayed TetraStereo.SmoothHull
+info: TetraStereo/SmoothHull.lean:91:0: 'Graviterra.Models.empty_hull' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5597/5602] Replayed TetraStereo.SmoothScores
+info: TetraStereo/SmoothScores.lean:178:0: 'Graviterra.Models.primitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/SmoothScores.lean:179:0: 'Graviterra.Models.exposure' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/SmoothScores.lean:180:0: 'Graviterra.Models.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/SmoothScores.lean:181:0: 'Graviterra.Models.realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5599/5602] Replayed TetraStereo.Witness
+info: TetraStereo/Witness.lean:110:0: 'Graviterra.Models.geometric' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5601/5602] Replayed TetraStereo.RankFour
+info: TetraStereo/RankFour.lean:128:0: 'Graviterra.FirstWin.rank_four_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (5602 jobs).
+bounded Lean build: completed [27/27] modules
 
-real	0m10.658s
-user	0m6.879s
-sys	0m4.380s
+real	0m31.427s
+user	0m20.284s
+sys	0m12.942s
 Lake version 5.0.0-src+6be762c (Lean version 4.37.1)
 2242a9c340f63af2aab8b8475030e2fcffaa3f24a46ce6851747a797e9e6b429  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/lake
 d42bdbe506509e88ecadfef183c0df6f55ddb4dd0c7a9933cb224000c0688490  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/lean
@@ -30,15 +532,15 @@ d42bdbe506509e88ecadfef183c0df6f55ddb4dd0c7a9933cb224000c0688490  /mnt/nvme0n1/s
 4f5226680a15811444273975284fcb78cf7f8e6af7afa6312ab41a5b945b8542  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/leanexport
 ef7244959fe53aa85dfab5ce08ae0d53c3830f24258871620c8c10957287d5de  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/con-ron
 5c34d6124b19dfd23c7d0377b520893cf8adec5c23fa0c809dde9e38eb201ffe  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/nanoda_bin
-Wed Dec 23 16:48:30 UTC 2026
+Thu Dec 24 15:27:08 UTC 2026
 
-real	0m59.347s
-user	0m9.853s
-sys	0m0.832s
-6ae551eed00683543222d0610e177288ca0eedd4843f17878ffc848765798a01  /mnt/nvme0n1/stereochemistry_prover/graviterra-release-23/jobs/04-quotient/report.json
+real	1m0.101s
+user	0m9.470s
+sys	0m0.869s
+c64ed9bc54aa86a8f1fd6bd4737ccde39ca4e3900ef5f6f520d9a7bc3259ee25  /mnt/nvme0n1/stereochemistry_prover/graviterra-release-23/quotient-fix-24/jobs/verify-01/report.json
   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
    {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
-     {"stdout": "con-ron: accepted 38056 declarations (--verified)\n",
+     {"stdout": "con-ron: accepted 39326 declarations (--verified)\n",
     "judgement": "success"},
    {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"}},
   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
@@ -49,6 +551,6 @@ sys	0m0.832s
    "judgement": "success"}},
  "judgement": "accepted"}
 PASS
-1820352512
+2016194560
 0
-Wed Dec 23 16:49:30 UTC 2026
+Thu Dec 24 15:28:08 UTC 2026

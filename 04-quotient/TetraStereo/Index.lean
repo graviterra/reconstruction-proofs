@@ -15,20 +15,20 @@ variable {L : AddSubgroup (Row 4)} [DiscreteTopology L] {V : Set (Row 4)}
   {c : Row 4 →ₗ[ℝ] ℝ} {h : Row 4 → Row 4 →ₗ[ℝ] ℝ} {D : Sq 4} {x : Row 4}
 
 
-private theorem det_anchors (D : Sq 4) (x : Row 4) :
+theorem det_anchors (D : Sq 4) (x : Row 4) :
     (anchors D x).det = -D.det * height x := by
   rw [anchors,det_neg,det_mul,det_one_add_replicateCol_mul_replicateRow]
   simp [dotProduct,height]
   ring
 
-private theorem col_anchors (D : Sq 4) (x : Row 4) (i : Fin 4) :
+theorem col_anchors (D : Sq 4) (x : Row 4) (i : Fin 4) :
     (anchors D x).col i = D *ᵥ x - D.col i := by
   ext j
   rw [anchors, Matrix.mul_add, Matrix.mul_one]
   simp [Matrix.mul_apply,Matrix.mulVec,dotProduct]
   ring
 
-private theorem sum_anchors (D : Sq 4) (x : Row 4) :
+theorem sum_anchors (D : Sq 4) (x : Row 4) :
     anchors D x *ᵥ x = height x • (D *ᵥ x) := by
   ext j
   have e (i) : anchors D x j i = (D *ᵥ x) j - D j i := by

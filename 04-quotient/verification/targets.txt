@@ -14,3 +14,4 @@ Graviterra.FirstWin.volume_zone
 Graviterra.FirstWin.zone_avoids
 Graviterra.FirstWin.determinant_bound
 Graviterra.FirstWin.simple_bound
+Graviterra.FirstWin.rank_four_witness

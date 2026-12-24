@@ -1,24 +1,64 @@
-Running as unit: run-p2243585-i2286300.scope; invocation ID: 41de27fb80964ccbb75325645c5fecf5
-8589934592
+Running as unit: run-p3371022-i3368418.scope; invocation ID: b67b1664d510438a9304423dd0be2400
+5368709120
 0
-Wed Dec 23 16:49:30 UTC 2026
-replaying TetraStereo.Contacts
+Thu Dec 24 15:28:08 UTC 2026
+replaying TetraStereo.Replication.Geometry
+REPLAYED TetraStereo.Replication.Geometry
+replaying TetraStereo.Config
+REPLAYED TetraStereo.Config
+replaying TetraStereo.NormFaces
+REPLAYED TetraStereo.NormFaces
+replaying TetraStereo.NoExtra
+REPLAYED TetraStereo.NoExtra
+replaying TetraStereo.Complete
+REPLAYED TetraStereo.Complete
 replaying TetraStereo.Lift
-REPLAYED TetraStereo.Contacts
 REPLAYED TetraStereo.Lift
+replaying TetraStereo.Contacts
+REPLAYED TetraStereo.Contacts
 replaying TetraStereo.Measure
 REPLAYED TetraStereo.Measure
 replaying TetraStereo.Faces
 REPLAYED TetraStereo.Faces
-replaying TetraStereo.Index
-REPLAYED TetraStereo.Index
 replaying TetraStereo.Determinant
 REPLAYED TetraStereo.Determinant
+replaying TetraStereo.Height
+REPLAYED TetraStereo.Height
+replaying TetraStereo.Geometry
+REPLAYED TetraStereo.Geometry
+replaying TetraStereo.Index
+REPLAYED TetraStereo.Index
+replaying TetraStereo.ResidueIndex
+REPLAYED TetraStereo.ResidueIndex
+replaying TetraStereo.EdgeCap
+REPLAYED TetraStereo.EdgeCap
 replaying TetraStereo.Width
 REPLAYED TetraStereo.Width
+replaying TetraStereo.Normalize
+REPLAYED TetraStereo.Normalize
+replaying TetraStereo.Reverse
+REPLAYED TetraStereo.Reverse
+replaying TetraStereo.Proof
+REPLAYED TetraStereo.Proof
+replaying TetraStereo.Primal
+REPLAYED TetraStereo.Primal
+replaying TetraStereo.Transport
+REPLAYED TetraStereo.Transport
+replaying TetraStereo.TransportProof
+REPLAYED TetraStereo.TransportProof
+replaying TetraStereo.SmoothFrame
+REPLAYED TetraStereo.SmoothFrame
+replaying TetraStereo.SmoothHull
+REPLAYED TetraStereo.SmoothHull
+replaying TetraStereo.SmoothScores
+REPLAYED TetraStereo.SmoothScores
+replaying TetraStereo.Witness
+REPLAYED TetraStereo.Witness
+replaying TetraStereo.RankFour
+REPLAYED TetraStereo.RankFour
 replaying Solution
 REPLAYED Solution
 PASS
-1428078592
+338759680
 0
-Wed Dec 23 16:49:42 UTC 2026
+Thu Dec 24 15:29:12 UTC 2026
