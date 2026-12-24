@@ -9,8 +9,8 @@ project:
     The least budget deciding permanent blockage for every table and rival set is the largest of
     1 and all these costs. It equals 2H−1 for U=V=H≥2. Conversely, through budget N, any finite
     list of real candidate-minus-rival gains admits a shared candidate and integer rivals preserving
-    strict wins and strict losses in each comparison and turning ties into strict losses. The optimal universal score range is 0 through 2·max(N,2N−3),
-    already necessary with two rivals and no ties.
+    strict wins and strict losses in each comparison and turning ties into strict losses. The optimal
+    universal score range is 0 through 2·max(N,2N−3), already necessary with two rivals and no ties.
   authors:
   - Michael J Reale
   responsible_maintainers:
@@ -30,12 +30,12 @@ sources:
   - name: ChatGPT Astra (AI)
     role: AI collaborator credited on the Graviterra research edition
   type: paper
-  id: https://github.com/graviterra/mathematics/blob/340eb06d84a75202bb7d98f8c9bbce17e10fc7d3/preprints/reconstruction/2026-12-22/composition/article.pdf
+  id: https://github.com/graviterra/mathematics/blob/fc66338f1598f41f04ff10ee2f64c2ed2b97fdb1/preprints/reconstruction/2026-12-22/composition/article.pdf
   location: Sections 10–12 of Paper 4. Natural score tables, prescribed wins, permanent domination
     and qualitative stabilization.
   relationship: formalizes
   note: The five results in TetraStereo/Natural.lean formalize the Graviterra research edition
-    of 22 December 2026. The fourteen results in TetraStereo/Axis.lean and TetraStereo/Palette.lean
+    of 23 December 2026. The fourteen results in TetraStereo/Axis.lean and TetraStereo/Palette.lean
     are a subsequent formal supplement. No priority claim is made.
 status:
   scope: Two-probe least wins, their two-rival certificates, exact rectangular and square

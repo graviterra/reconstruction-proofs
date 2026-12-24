@@ -29,11 +29,11 @@ sources:
   - name: ChatGPT Astra (AI)
     role: AI collaborator credited on the Graviterra research edition
   type: paper
-  id: https://github.com/graviterra/mathematics/blob/340eb06d84a75202bb7d98f8c9bbce17e10fc7d3/preprints/reconstruction/2026-12-22/composition/article.pdf
-  location: Sections 22 and 26. The four-probe budgets of the offset family, their maxima and the exact
-    identification of the smooth example.
+  id: https://github.com/graviterra/mathematics/blob/fc66338f1598f41f04ff10ee2f64c2ed2b97fdb1/preprints/reconstruction/2026-12-22/composition/article.pdf
+  location: Sections 12, 22 and 26 and Appendix A. The four-probe upper bound, attainment by the
+    offset family and identification of the unshifted example with row III of the smooth tables.
   relationship: formalizes
-  note: Graviterra research edition of 22 December 2026. The formalization and manuscript are part of
+  note: Graviterra research edition of 23 December 2026. The formalization and manuscript are part of
     the same project.
 related_formalizations:
 - id: https://github.com/graviterra/stereolib/blob/416ef296bbcfe1cd9a39bcbd6043dd874c7225f2/TetraStereo/Replication/Contact.lean
@@ -41,8 +41,8 @@ related_formalizations:
   note: Includes the earlier Graviterra contact and parity development. The component sources are identified
     in TetraStereo/Replication/Geometry.lean.
 status:
-  scope: Sections 22 and 26. The four-probe budgets of the offset family, their maxima and the exact
-    identification of the smooth example.
+  scope: Sections 12, 22 and 26 and Appendix A. The four-probe upper bound, attainment by the
+    offset family and identification of the unshifted example with row III of the smooth tables.
   sorry_count: 0
   sorry_in_definitions: 0
   axioms: &id001

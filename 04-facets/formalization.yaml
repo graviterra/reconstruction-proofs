@@ -31,11 +31,11 @@ sources:
   - name: ChatGPT Astra (AI)
     role: AI collaborator credited on the Graviterra research edition
   type: paper
-  id: https://github.com/graviterra/mathematics/blob/340eb06d84a75202bb7d98f8c9bbce17e10fc7d3/preprints/reconstruction/2026-12-22/composition/article.pdf
+  id: https://github.com/graviterra/mathematics/blob/fc66338f1598f41f04ff10ee2f64c2ed2b97fdb1/preprints/reconstruction/2026-12-22/composition/article.pdf
   location: Section 8. Downward hull, exposed vertices, finiteness criterion, the two tests and the
     exact count under spare capacity.
   relationship: formalizes
-  note: Graviterra research edition of 22 December 2026. The formalization and manuscript are part of
+  note: Graviterra research edition of 23 December 2026. The formalization and manuscript are part of
     the same project.
 status:
   scope: Section 8. Downward hull, exposed vertices, finiteness criterion, the two tests and the exact

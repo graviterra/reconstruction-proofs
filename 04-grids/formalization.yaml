@@ -31,19 +31,20 @@ sources:
   - name: ChatGPT Astra (AI)
     role: AI collaborator credited on the Graviterra research edition
   type: paper
-  id: https://github.com/graviterra/mathematics/blob/340eb06d84a75202bb7d98f8c9bbce17e10fc7d3/preprints/reconstruction/2026-12-22/composition/article.pdf
+  id: https://github.com/graviterra/mathematics/blob/fc66338f1598f41f04ff10ee2f64c2ed2b97fdb1/preprints/reconstruction/2026-12-22/composition/article.pdf
   location: Sections 19 and 26. Printed grid sizes, the range of the fifth coordinate, and all future
     strict wins.
   relationship: formalizes
-  note: Five results in TetraStereo/Grids.lean formalize the Graviterra research edition of 22 December
+  note: Five results in TetraStereo/Grids.lean formalize the Graviterra research edition of 23 December
     2026. The seventeen results in TetraStereo/Basins.lean extend this work. The tests for hull emptiness,
     unique coding, second minimizers and sharp decoding threshold are presented in this formal supplement.
     We make no priority claim.
 related_formalizations:
 - id: https://github.com/graviterra/stereolib/blob/416ef296bbcfe1cd9a39bcbd6043dd874c7225f2/TetraStereo/Replication/Contact.lean
   relationship: adapts
-  note: Includes the earlier Graviterra contact and parity development. The component sources are identified
-    in TetraStereo/Replication/Geometry.lean.
+  note: Adapts the contact and parity argument to signed cubes. See TetraStereo/Parity.lean
+    and TetraStereo/Descent.lean in this project. The earlier argument is also collected in
+    04-onset/TetraStereo/Replication/Geometry.lean in this repository.
 status:
   scope: Parity representatives, midpoint dynamics and a finite word test for lattice emptiness. Unique
     reduced expansions, simultaneous minimum, characterization of all second minimizers and sharp decoding
