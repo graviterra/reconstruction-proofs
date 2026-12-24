@@ -10,6 +10,7 @@ The three Gaussian papers share one arithmetic quotient. In each project the ind
 
 | Paper statement | Lean evidence | Scope |
 |---|---|---|
+| Least prediction constant | [Part15](TetraStereo/Gaussian/Part15.lean), `control_one`, `optimal`, `rate_le`, `rate_nonneg` and `rate_bound`, transferred to [gaussian_extended](TetraStereo/Gaussian/Extended.lean) | Every arithmetic mark preserving the observations admits constant 1. Its rate is the least admissible constant, lies in [0, 1] and equals the infimum over all quotient tests. |
 | Fractional degree law and optimization | Parts15–17 and 21, ScalarRealMaximum.optimal_width, ScalarRealCalibration.cutoff, ScalarSevenLaw.unique_law and Seven.marked. Independent gaussian_extended | Unique subprobability law, attained finite-width optima, onset and graph/orbit tests. MarkedLaw includes nearest graph distance and equality of scores. |
 | Predictions to trajectories and exact residual rank | ScalarColumnFraction.predict_paths, ScalarRealCalibration.affine_bound, ScalarReachLimit.canonical and ScalarColumnExcess.quotient_formula | The residual identity is expressed as a difference from the avoiding mark. |
 | Readout optimum | Part31, ScalarSignalPath through ScalarSignalRecovery, Signal.recovery and exact_cutoff | Uses the formal predicate Presents, with the hypotheses on the arithmetic system and observations in the theorem. |

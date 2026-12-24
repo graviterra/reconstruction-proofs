@@ -20,6 +20,8 @@ The [exact integer delay under pairwise exclusions](https://hexagonmath.org/2612
 
 ## Palomar preflight and intake
 
+The [revised Paper 2 statement](02-prediction/Challenge.lean) restricts the prediction rate to arithmetic marks preserving the observations. The [proof](02-prediction/TetraStereo/Gaussian/Extended.lean) establishes that 1 is admissible and the infimum is attained. The [local evidence](02-prediction/verification/README.md) and [proof index](proof-index.csv) refer to the revised statement.
+
 The initial 79 Palomar preflights used [`654c1c689c39da5369dfa3bb295b27db235e8499`](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499). The current guides link to the published papers and make the geometric hypotheses in Paper 4 explicit. To reproduce the initial comparisons, use the [original source tree](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499) and its [checksums](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/SHA256SUMS). The verification records preserve the local checks as they ran.
 
 Hexagon publishes the papers. Palomar assesses each formalization separately. A local comparison checks a named statement against its proof. Hosted preflight runs the registry’s mechanical checks. Intake starts a separate review. Only a public Palomar entry establishes registration for the formalization it identifies.
@@ -34,7 +36,7 @@ All 79 local sandboxed Comparator reports record successful comparison and accep
 
 ## Hosted mechanical preflight
 
-**All 79 projects passed the hosted checks for 670 named declarations.** Each report records acceptance by Lean’s default kernel, con-ron and NanoDa. The declaration names match the [proof index](proof-index.csv). See the [hosted report index](hosted-checks.csv) for each project’s public workflow run, exact source revision, declaration count, mechanical result and SHA-256 digest of the report JSON.
+**The original 79 projects passed the hosted checks for 670 named declarations at the initial revision.** Each report records acceptance by Lean’s default kernel, con-ron and NanoDa. The declaration names match the [proof index](proof-index.csv). See the [initial hosted report index](hosted-checks.csv) for each project’s public workflow run, exact source revision, declaration count, mechanical result and SHA-256 digest of the report JSON.
 
 **Reviewing long statements.** The workflow flagged 24 `Challenge.lean` files for size. The preferred size is at most 32 KiB and 300 lines. Fourteen files exceeded only the byte threshold (`bytes`), eight exceeded only the line threshold (`lines`) and two exceeded both (`both`). The other 55 have no size warning (`none`). This advice helps reviewers plan their reading. All 24 flagged projects passed the same kernel checks.
 

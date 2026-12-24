@@ -2,8 +2,9 @@ version: v0.4
 project:
   name: Operational prediction and exact uncertainty within one Gaussian orbit
   description: For arithmetic marks preserving the observed relations, a unique measure gives optimal
-    prediction gains at all real lengths above one and finite widths. Its lower support determines a
-    rate defined by the infimum over observed quotient tests. Gain at length two fixes the distance
+    prediction gains at all real lengths above one and finite widths. Its lower support determines the
+    least nonnegative constant for all observed quotient tests. For these same marks, 1 is admissible
+    and the rate attains the infimum in [0, 1]. Gain at length two fixes the distance
     from the graph to the nearest observed relation. With integer gains equal to max(5m/6 − 2, 0), the
     possible rates for bijective marks form the closed interval [5/12, 1/2]. For bijective arithmetic
     marks that preserve the observations and have these same integer gains, we determine the full range
@@ -73,7 +74,7 @@ automation:
   notes: The manuscript credits Michael J Reale, Ph.D. and ChatGPT Astra (AI). Human direction came
     from Michael J Reale. AI agents developed the arguments, code and text.
 fidelity:
-  divergences: This independent statement makes the operational infimum, onset, distance from the graph
+  divergences: This independent statement makes the least admissible rate, its infimum formula, onset, distance from the graph
     to the nearest observed relation, visibility and orbit tests explicit. It quantifies over an observation
     family containing every displayed score cut and consisting of arithmetic relations. The proof supplies
     the rank-closed catalogue and frame-selector family. The comparison alone does not characterize

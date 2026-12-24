@@ -358,10 +358,11 @@ def orbit {W : Type} [AddCommGroup W] [Module ℚ W] (D : Obs W) (X Y : W →+ W
   ∃ J : W ≃ₗ[ℚ] W, (∀ x, J (X x) = Y (J x)) ∧
     ∀ {K : Type} [Fintype K] {P : Set (K → W)}, D K P → ∀ v, v ∈ P ↔ J ∘ v ∈ P
 
-/-- The uniform prediction constant over observed partial maps on quotients.
-The first summand is the input, the second is the output. -/
-def operational {W : Type} [AddCommGroup W] (R : Rank W) (D : Obs W) (X : W →+ W) :=
-  sInf {a : ℝ | 0 ≤ a ∧
+/-- Nonnegative constants that control every observed quotient test.
+The first summand is the input and the second is the output. -/
+def admissibleRates {W : Type} [AddCommGroup W] (R : Rank W) (D : Obs W) (X : W →+ W) :
+    Set ℝ :=
+  {a : ℝ | 0 ≤ a ∧
     ∀ (J : Type) [Fintype J] (B : Set (J ⊕ J → W)) (Z : Set (J → W)),
       D (J ⊕ J) B → D J Z →
       (∀ v ∈ B, v ∘ Sum.inl = 0 → v ∘ Sum.inr ∈ Z) →
@@ -369,6 +370,11 @@ def operational {W : Type} [AddCommGroup W] (R : Rank W) (D : Obs W) (X : W →+
       let start := fun v : J ⊕ J → W => v ∘ Sum.inl
       let hits := {v ∈ B | (fun j => v (Sum.inr j) - X (v (Sum.inl j))) = 0}
       R J (start '' hits) - R J Z ≤ a * (R J (start '' B) - R J Z)}
+
+/-- For arithmetic marks preserving the observations, the theorem below shows
+that this infimum belongs to the set of admissible constants. -/
+def operational {W : Type} [AddCommGroup W] (R : Rank W) (D : Obs W) (X : W →+ W) :=
+  sInf (admissibleRates R D X)
 
 /-- The observable integer data and the class of marks under comparison. -/
 def matchesGrid {W : Type} [AddCommGroup W] (q : Raw →+ W) (D : Obs W)
@@ -416,7 +422,9 @@ theorem gaussian_extended (u : Ultrafilter ℕ) (hu : (u : Filter ℕ) ≤ atTop
       (∀ K [Fintype K] P, D K P → arithmetic q P) ∧
       (∀ X : W →+ W, arithmetic q (graph X) → stable D X →
         ∃! μ, profile R D U X (F X) (r X) μ) ∧
-      (∀ X, r X = operational R D X) ∧
+      (∀ X : W →+ W, arithmetic q (graph X) → stable D X →
+        1 ∈ admissibleRates R D X ∧ IsLeast (admissibleRates R D X) (r X) ∧
+        0 ≤ r X ∧ r X ≤ 1 ∧ r X = operational R D X) ∧
       (∀ a : ℝ, (∃ X, matchesGrid q D F X ∧ r X = a) ↔ a ∈ Param) ∧
       (∀ x y : ℝ, (∃ X, matchesGrid q D F X ∧ F X x = y) ↔
         y ∈ Set.Icc (max (x*(5/6)-2) 0) (max (x*(1/2)-1) 0 + max (x*(1/3)-1) 0)) ∧
