@@ -1,7 +1,9 @@
-Running as unit: run-p1678044-i1645815.scope; invocation ID: 926b84bfd58f4316a35e0847cb969d6c
-8589934592
+Running as unit: run-p3826627-i3812874.scope; invocation ID: 1b13270da9544c6e9d663dc01b1871c1
+5368709120
 0
-Wed Dec 23 15:46:17 UTC 2026
+Thu Dec 24 22:33:12 UTC 2026
+replaying TetraStereo.Table
+REPLAYED TetraStereo.Table
 replaying TetraStereo.Cube
 REPLAYED TetraStereo.Cube
 replaying TetraStereo.Descent
@@ -14,17 +16,17 @@ replaying TetraStereo.Projection
 REPLAYED TetraStereo.Projection
 replaying TetraStereo.Empty
 REPLAYED TetraStereo.Empty
-replaying TetraStereo.Table
-REPLAYED TetraStereo.Table
 replaying TetraStereo.Expose
 REPLAYED TetraStereo.Expose
 replaying TetraStereo.Parity
 REPLAYED TetraStereo.Parity
 replaying TetraStereo.Grids
 REPLAYED TetraStereo.Grids
+replaying TetraStereo.Basins
+REPLAYED TetraStereo.Basins
 replaying Solution
 REPLAYED Solution
 PASS
-899309568
+465457152
 0
-Wed Dec 23 15:46:28 UTC 2026
+Thu Dec 24 22:33:41 UTC 2026

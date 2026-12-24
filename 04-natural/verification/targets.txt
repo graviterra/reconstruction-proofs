@@ -3,3 +3,17 @@ Graviterra.Scores.realize
 Graviterra.Scores.permanent
 Graviterra.Scores.domination
 Graviterra.Scores.stabilize
+Graviterra.Scores.Binary.primitive
+Graviterra.Scores.Binary.certificate
+Graviterra.Scores.Binary.mixed_bounds
+Graviterra.Scores.Binary.least_counts
+Graviterra.Scores.Binary.forced_corners
+Graviterra.Scores.Binary.axial_model
+Graviterra.Scores.Binary.spectrum
+Graviterra.Scores.Binary.stable_iff
+Graviterra.Scores.Binary.square
+Graviterra.Scores.Binary.coprime_box
+Graviterra.Scores.Binary.finite_domination
+Graviterra.Scores.Binary.shared_root
+Graviterra.Scores.Binary.sharp_palette
+Graviterra.Scores.Binary.palette_iff

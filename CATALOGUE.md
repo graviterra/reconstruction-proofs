@@ -56,16 +56,16 @@ The [proof index](proof-index.csv) gives individual declarations, source files a
 | [04-extrema](04-extrema/README.md) | [Sharp margins, permanent premises and the cost of certifying a point](04-extrema/Challenge.lean) | candidate | [13](04-extrema/verification/report.json) |
 | [04-facets](04-facets/README.md) | [One spare profile, the downward hull and the exact facet cost](04-facets/Challenge.lean) | candidate | [19](04-facets/verification/report.json) |
 | [04-geometric](04-geometric/README.md) | [The determinant gap for simple tops through budget 29](04-geometric/Challenge.lean) | supporting | [2](04-geometric/verification/report.json) |
-| [04-grids](04-grids/README.md) | [Integer grid counts and future winning words](04-grids/Challenge.lean) | candidate | [5](04-grids/verification/report.json) |
+| [04-grids](04-grids/README.md) | [Parity transversals and the second optimum in open lattice cones](04-grids/Challenge.lean) | candidate | [22](04-grids/verification/report.json) |
 | [04-height](04-height/README.md) | [Integral heights in the quotient geometry of a simple top](04-height/Challenge.lean) | candidate | [20](04-height/verification/report.json) |
 | [04-index](04-index/README.md) | [The simple-top index in arbitrary integral coordinates](04-index/Challenge.lean) | candidate | [9](04-index/verification/report.json) |
 | [04-interior](04-interior/README.md) | [Interior and real polar width of the first-win body](04-interior/Challenge.lean) | candidate | [19](04-interior/verification/report.json) |
 | [04-joined](04-joined/README.md) | [Excluding simple tops of indices two through six in canonical coordinates](04-joined/Challenge.lean) | supporting | [1](04-joined/verification/report.json) |
 | [04-limits](04-limits/README.md) | [Uniform asymptotics of minimal finite premises](04-limits/Challenge.lean) | candidate | [25](04-limits/verification/report.json) |
 | [04-minimum](04-minimum/README.md) | [Sharp spare-capacity minima with nonnegative integer profiles](04-minimum/Challenge.lean) | candidate | [15](04-minimum/verification/report.json) |
-| [04-natural](04-natural/README.md) | [Natural score tables and permanent domination](04-natural/Challenge.lean) | candidate | [5](04-natural/verification/report.json) |
+| [04-natural](04-natural/README.md) | [Sharp stabilization and integer realization for two probes](04-natural/Challenge.lean) | candidate | [19](04-natural/verification/report.json) |
 | [04-normalization](04-normalization/README.md) | [Smooth four-probe tops in the original count lattice](04-normalization/Challenge.lean) | candidate | [8](04-normalization/verification/report.json) |
-| [04-onset](04-onset/README.md) | [Four-probe attainment at 29 and all budgets from 38](04-onset/Challenge.lean) | candidate | [6](04-onset/verification/report.json) |
+| [04-onset](04-onset/README.md) | [Four-probe attainment at 29 and all budgets from 38](04-onset/Challenge.lean) | candidate | [7](04-onset/verification/report.json) |
 | [04-optimal](04-optimal/README.md) | [Sharp minimum measurement counts in every dimension](04-optimal/Challenge.lean) | candidate | [14](04-optimal/verification/report.json) |
 | [04-parity](04-parity/README.md) | [The geometric criterion for parity extremizers](04-parity/Challenge.lean) | candidate | [18](04-parity/verification/report.json) |
 | [04-planar](04-planar/README.md) | [Planar forcing and determination extrema](04-planar/Challenge.lean) | candidate | [3](04-planar/verification/report.json) |

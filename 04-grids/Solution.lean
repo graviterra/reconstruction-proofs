@@ -1,2 +1,2 @@
 module
-public import TetraStereo.Grids
+public import TetraStereo.Basins

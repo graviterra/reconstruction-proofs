@@ -164,5 +164,27 @@ theorem four_onset (N : ℕ) (h : N = 29 ∨ N = 32 ∨ N = 35 ∨ N = 36 ∨ 38
   have cmp := (upper 4 N).1
   omega
 
+/-- For each budget, compare the two rival counts. At every budget in the
+offset family, the bound is an attained maximum in both classes. -/
+theorem rival_maxima (N : ℕ) :
+    Uniform.J 4 N ≤ Uniform.H 4 N ∧ Uniform.H 4 N ≤ 14 ∧
+    ((N = 29 ∨ N = 32 ∨ N = 35 ∨ N = 36 ∨ 38 ≤ N) →
+      IsGreatest {n : ℕ | ∃ g : Fin n → Fin 4 → ℝ, Uniform.Premise N g} 14 ∧
+      IsGreatest {n : ℕ | ∃ g : Fin n → Fin 4 → ℝ, Exits N g} 14) := by
+  refine ⟨(upper 4 N).1, upper_four N, fun h => ?_⟩
+  obtain ⟨a, b, c, e⟩ := (offset_spectrum N).mpr h
+  have witness := explicit_exit N a b c e
+  have bound : ∀ n : ℕ, ∀ g : Fin n → Fin 4 → ℝ, Uniform.Premise N g → n ≤ 14 := by
+    intro n g hg
+    have hn : n ≤ Uniform.H 4 N := by simpa using Uniform.le_H g hg
+    exact hn.trans (upper_four N)
+  constructor
+  · refine ⟨⟨rowReal a b c, Uniform.basic _ witness⟩, ?_⟩
+    rintro n ⟨g, hg⟩
+    exact bound n g hg
+  · refine ⟨⟨rowReal a b c, witness⟩, ?_⟩
+    rintro n ⟨g, hg⟩
+    exact bound n g (Uniform.basic g hg)
+
 end Graviterra.Onset
 end

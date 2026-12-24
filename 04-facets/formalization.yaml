@@ -1,11 +1,17 @@
 version: v0.4
 project:
   name: One spare profile, the downward hull and the exact facet cost
-  description: The count inequalities define the downward convex hull of the observed profiles. Each
-    extreme point admits a positive integral strict win. We prove the exact facet and coordinate tests
-    for a panel, including the case when no finite panel works. The proof of sufficiency follows a ray
-    to the boundary, extends the boundary face to a maximal proper face, and obtains a violated measurement
-    from that facet.
+  description: >-
+    A finite nonempty set A of k real profiles in d dimensions realizes H on every nonnegative
+    integer count vector by taking the maximum dot product. Each profile wins strictly at
+    some vector with all coordinates positive. At profile cap m > k, a panel determines H
+    if every set of at most m real profiles matching H on the panel matches H everywhere,
+    even if the set differs from A. This holds exactly when each facet of the downward
+    convex hull is the full contact set of a measured vector and, for each a in A and
+    coordinate subset T with |T| + k ≤ m + 1, a single measured vector makes a the strict
+    winner in A and is positive throughout T. For d ≥ 2 a budget of n measurements suffices
+    exactly when every facet admits a nonnegative integer normal and the facet count plus
+    k is at most n.
   authors:
   - Michael J Reale
   responsible_maintainers:

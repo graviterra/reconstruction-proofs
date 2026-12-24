@@ -9,7 +9,7 @@
    "con-ron":
    {"output":
     {"proc":
-     {"stdout": "con-ron: accepted 10433 declarations (--verified)\n",
+     {"stdout": "con-ron: accepted 10724 declarations (--verified)\n",
       "stderr":
       "con-ron: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul\n"}},
     "judgement": "success"},
@@ -25,7 +25,24 @@
     "Graviterra.Grids.sizes",
     "Graviterra.Grids.examples",
     "Graviterra.Grids.fifth",
-    "Graviterra.Grids.every_win"],
+    "Graviterra.Grids.every_win",
+    "Graviterra.Basins.weighted",
+    "Graviterra.Basins.cycle_hull",
+    "Graviterra.Basins.rigid_of_exposed",
+    "Graviterra.Basins.empty_iff",
+    "Graviterra.Basins.unique_code",
+    "Graviterra.Basins.coding_iff",
+    "Graviterra.Basins.trapped_lattice",
+    "Graviterra.Basins.win_code",
+    "Graviterra.Basins.simultaneous",
+    "Graviterra.Basins.reflection",
+    "Graviterra.Basins.second_iff",
+    "Graviterra.Basins.window",
+    "Graviterra.Basins.sharp_window",
+    "Graviterra.GridApplication.cube_rule",
+    "Graviterra.GridApplication.mass_top",
+    "Graviterra.GridApplication.cube_seed",
+    "Graviterra.GridApplication.cube_optimizer"],
    "solution_module": "Solution",
    "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"],
    "external_kernels":
@@ -42,14 +59,14 @@
   {"output":
    {"proc":
     {"stdout":
-     "ℹ [2021/2257] Replayed TetraStereo.Table\ninfo: TetraStereo/Table.lean:239:0: 'Graviterra.Ceiling.faces' depends on axioms: [propext]\ninfo: TetraStereo/Table.lean:240:0: 'Graviterra.Ceiling.box' depends on axioms: [propext, Quot.sound]\ninfo: TetraStereo/Table.lean:241:0: 'Graviterra.Ceiling.parity' depends on axioms: [propext, Quot.sound]\nℹ [2712/2766] Replayed TetraStereo.Parity\ninfo: TetraStereo/Parity.lean:195:0: 'Graviterra.Ceiling.population' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Parity.lean:196:0: 'Graviterra.Ceiling.card_contacts' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Parity.lean:197:0: 'Graviterra.Ceiling.pairs' depends on axioms: [propext, Classical.choice, Quot.sound]\nℹ [2718/2766] Replayed TetraStereo.Empty\ninfo: TetraStereo/Empty.lean:127:0: 'Graviterra.Ceiling.lattice_empty' depends on axioms: [propext, Classical.choice, Quot.sound]\nℹ [2720/2766] Replayed TetraStereo.Expose\ninfo: TetraStereo/Expose.lean:141:0: 'Graviterra.Ceiling.exposed_rays' depends on axioms: [propext, Classical.choice, Quot.sound]\n✔ [2764/2766] Built Solution (954ms)\nBuild completed successfully (2766 jobs).\n",
+     "ℹ [2021/2473] Replayed TetraStereo.Table\ninfo: TetraStereo/Table.lean:239:0: 'Graviterra.Ceiling.faces' depends on axioms: [propext]\ninfo: TetraStereo/Table.lean:240:0: 'Graviterra.Ceiling.box' depends on axioms: [propext, Quot.sound]\ninfo: TetraStereo/Table.lean:241:0: 'Graviterra.Ceiling.parity' depends on axioms: [propext, Quot.sound]\nℹ [2712/2768] Replayed TetraStereo.Parity\ninfo: TetraStereo/Parity.lean:195:0: 'Graviterra.Ceiling.population' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Parity.lean:196:0: 'Graviterra.Ceiling.card_contacts' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Parity.lean:197:0: 'Graviterra.Ceiling.pairs' depends on axioms: [propext, Classical.choice, Quot.sound]\nℹ [2718/2768] Replayed TetraStereo.Empty\ninfo: TetraStereo/Empty.lean:127:0: 'Graviterra.Ceiling.lattice_empty' depends on axioms: [propext, Classical.choice, Quot.sound]\nℹ [2720/2768] Replayed TetraStereo.Expose\ninfo: TetraStereo/Expose.lean:141:0: 'Graviterra.Ceiling.exposed_rays' depends on axioms: [propext, Classical.choice, Quot.sound]\n✔ [2766/2768] Built Solution (380ms)\nBuild completed successfully (2768 jobs).\n",
      "stderr": ""}},
    "judgement": "success"},
   "build_challenge":
   {"output":
    {"proc":
     {"stdout":
-     "⚠ [2681/2683] Built Challenge (1.9s)\nwarning: Challenge.lean:85:8: declaration uses `sorry`\nwarning: Challenge.lean:96:8: declaration uses `sorry`\nwarning: Challenge.lean:100:8: declaration uses `sorry`\nwarning: Challenge.lean:128:8: declaration uses `sorry`\nwarning: Challenge.lean:133:8: declaration uses `sorry`\nBuild completed successfully (2683 jobs).\n",
+     "⚠ [2681/2683] Built Challenge (1.6s)\nwarning: Challenge.lean:88:8: declaration uses `sorry`\nwarning: Challenge.lean:99:8: declaration uses `sorry`\nwarning: Challenge.lean:103:8: declaration uses `sorry`\nwarning: Challenge.lean:131:8: declaration uses `sorry`\nwarning: Challenge.lean:136:8: declaration uses `sorry`\nwarning: Challenge.lean:176:8: declaration uses `sorry`\nwarning: Challenge.lean:179:8: declaration uses `sorry`\nwarning: Challenge.lean:182:8: declaration uses `sorry`\nwarning: Challenge.lean:186:8: declaration uses `sorry`\nwarning: Challenge.lean:192:8: declaration uses `sorry`\nwarning: Challenge.lean:195:8: declaration uses `sorry`\nwarning: Challenge.lean:198:8: declaration uses `sorry`\nwarning: Challenge.lean:218:8: declaration uses `sorry`\nwarning: Challenge.lean:222:8: declaration uses `sorry`\nwarning: Challenge.lean:226:8: declaration uses `sorry`\nwarning: Challenge.lean:230:8: declaration uses `sorry`\nwarning: Challenge.lean:234:8: declaration uses `sorry`\nwarning: Challenge.lean:240:8: declaration uses `sorry`\nwarning: Challenge.lean:253:8: declaration uses `sorry`\nwarning: Challenge.lean:266:8: declaration uses `sorry`\nwarning: Challenge.lean:272:8: declaration uses `sorry`\nwarning: Challenge.lean:276:8: declaration uses `sorry`\nBuild completed successfully (2683 jobs).\n",
      "stderr": ""}},
    "judgement": "success"}},
  "judgement": "accepted"}

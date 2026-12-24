@@ -1,2 +1,2 @@
 module
-public import TetraStereo.Natural
+public import TetraStereo.Palette

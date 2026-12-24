@@ -190,5 +190,14 @@ theorem four_onset (N : ℕ) (h : N = 29 ∨ N = 32 ∨ N = 35 ∨ N = 36 ∨ 38
     Uniform.J 4 N = 14 ∧ Uniform.H 4 N = 14 := by
   sorry
 
+/-- For each budget, compare the two rival counts. At every budget in the
+offset family, the bound is an attained maximum in both classes. -/
+theorem rival_maxima (N : ℕ) :
+    Uniform.J 4 N ≤ Uniform.H 4 N ∧ Uniform.H 4 N ≤ 14 ∧
+    ((N = 29 ∨ N = 32 ∨ N = 35 ∨ N = 36 ∨ 38 ≤ N) →
+      IsGreatest {n : ℕ | ∃ g : Fin n → Fin 4 → ℝ, Uniform.Premise N g} 14 ∧
+      IsGreatest {n : ℕ | ∃ g : Fin n → Fin 4 → ℝ, Exits N g} 14) := by
+  sorry
+
 end Graviterra.Onset
 end

@@ -12,7 +12,6 @@ public import Mathlib.Analysis.Real.Sqrt
 public import Mathlib.Algebra.Order.Floor.Ring
 public import Mathlib.Tactic.LinearCombination
 public import Mathlib.LinearAlgebra.Dimension.Constructions
-
 public import Mathlib.Data.Set.Card
 public import Mathlib.Analysis.Convex.Extreme
 public import Mathlib.Analysis.Convex.Combination
@@ -21,7 +20,7 @@ public import Mathlib.Order.Lattice.Nat
 @[expose] public section
 /-!
 # Graviterra · Sharp minimum under spare capacity
-Michael J Reale, Ph.D. and ChatGPT Astra (AI) 
+Michael J Reale, Ph.D. and ChatGPT Astra (AI)
 -/
 noncomputable section
 namespace Graviterra.Capacity
@@ -138,8 +137,7 @@ theorem sweep (d p k : ℕ) (hd : 2 ≤ d) (hk : d < k) (hp : d < p)
     ∃ n : ℕ, d+1 < n ∧ n ≤ p ∧ ∃ a : ℕ → Fin (d+1) → ℤ,
       (∀ T ⊆ Finset.range n, T.card = d+1 → ∀ x, (∀ i ∈ T, value a x i = 0) → x = 0) ∧
       ∃ V : Finset (Finset ℕ), (∀ S, S ∈ V ↔ S ⊆ Finset.range n ∧ S.card = d ∧ valid a n S) ∧
-      k < V.card ∧ ∃ D ⊆ Finset.range n, D.card = d+1 ∧ V.card - k ≤ (V.filter (· ⊆ D)).card := by
-  sorry
+      k < V.card ∧ ∃ D ⊆ Finset.range n, D.card = d+1 ∧ V.card - k ≤ (V.filter (· ⊆ D)).card := by sorry
 
 end Graviterra.Sweep
 namespace Graviterra.Sweep
@@ -155,8 +153,7 @@ theorem transform :
       (∀ i j : ↥D, i ≠ j → b i j = 0) ∧
       (∀ i ∈ Finset.range n, i ∉ D → ∀ j : ↥D, b i j ≠ 0) ∧
       (∀ T ⊆ Finset.range n, T.card = d+1 → ∀ x, (∀ i ∈ T, valD b x i = 0) → x = 0) ∧
-      (∀ S, valid a n S ↔ validD b n S) := by
-  sorry
+      (∀ S, valid a n S ↔ validD b n S) := by sorry
 
 end Graviterra.Sweep
 namespace Graviterra.Sweep
@@ -170,8 +167,7 @@ theorem slopes (sub : D ⊆ range n)
     ∃ w : Rest j → ℕ,
       (∀ t : Rest j, w t = 0 ↔ D.erase t.val.val ∈ T) ∧
       (∀ i ∈ range n, ∀ t : Rest j, 0 ≤ b i t.val + (w t : ℤ)*b i j) ∧
-      (∀ i ∈ range n, i ∉ D → ∀ t : Rest j, 0 < b i t.val + (w t : ℤ)*b i j) := by
-  sorry
+      (∀ i ∈ range n, i ∉ D → ∀ t : Rest j, 0 < b i t.val + (w t : ℤ)*b i j) := by sorry
 
 end Graviterra.Sweep
 namespace Graviterra.Sweep
@@ -185,8 +181,7 @@ theorem count_slice (hd : D.card = d+1) (hn : d+1 ≤ n)
     (spec : ∀ S, S ∈ U ↔ S ⊆ range n ∧ S.card = d ∧ ∃ s, elev j w s = 1 ∧
       (∀ i ∈ S, valD b s i = 0) ∧ ∀ i ∈ range n, i ∉ S → 0 < valD b s i) :
     ∃ V : Finset (Rest j → ℝ), V.card = U.card ∧
-      (V : Set (Rest j → ℝ)) = (region n (chartRow b j w) (rhs b j)).extremePoints ℝ := by
-  sorry
+      (V : Set (Rest j → ℝ)) = (region n (chartRow b j w) (rhs b j)).extremePoints ℝ := by sorry
 
 end Graviterra.Sweep
 namespace Graviterra.Sweep
@@ -195,8 +190,7 @@ open scoped Classical
 variable {I : Type} [Fintype I] {n : ℕ}
 theorem region_words (n : ℕ) (r : ℕ → I → ℕ) (g : ℕ → ℝ) :
     ∃ G : (I → ℕ) → ℝ, region n r g =
-      {x : I → ℝ | ∀ w ∈ (range n).image r, eval x w ≤ G w} := by
-  sorry
+      {x : I → ℝ | ∀ w ∈ (range n).image r, eval x w ≤ G w} := by sorry
 
 end Graviterra.Sweep
 namespace Graviterra.Facets
@@ -206,16 +200,14 @@ variable {D : Type} [Fintype D]
 theorem improve (G : (D → ℕ) → ℝ) (Q : Finset (D → ℕ))
     (rows : ∀ j, coord j ∈ Q) (x : D → ℝ) (hx : ∀ w ∈ Q, eval x w ≤ G w) (p : D → ℕ) :
     ∃ z ∈ ({y : D → ℝ | ∀ w ∈ Q, eval y w ≤ G w} : Set _).extremePoints ℝ,
-      eval x p ≤ eval z p := by
-  sorry
+      eval x p ≤ eval z p := by sorry
 
 theorem attainment (G : (D → ℕ) → ℝ) (Q : Finset (D → ℕ)) (V : Finset (D → ℝ))
     (ne : V.Nonempty) (rows : ∀ j, coord j ∈ Q)
     (vertices : (V : Set (D → ℝ)) =
       ({x : D → ℝ | ∀ w ∈ Q, eval x w ≤ G w} : Set _).extremePoints ℝ) :
     ∃ H : (D → ℕ) → ℝ, covers H Set.univ V ∧
-      (∀ a ∈ V, ∃ w, strictAt V a w ∧ ∀ j, 0 < w j) ∧ CompletePanel H Q := by
-  sorry
+      (∀ a ∈ V, ∃ w, strictAt V a w ∧ ∀ j, 0 < w j) ∧ CompletePanel H Q := by sorry
 
 end Graviterra.Facets
 namespace Graviterra.Sweep
@@ -231,8 +223,7 @@ theorem trim {k : ℕ} (hk : 0 < k) (hn : d+1 ≤ n)
     (room : V.card - k ≤ (V.filter (· ⊆ D)).card) :
     ∃ (j : ↥D) (A : Finset (Rest j → ℝ)) (H : (Rest j → ℕ) → ℝ) (E : Finset (Rest j → ℕ)),
       A.card = k ∧ covers H Set.univ A ∧ (∀ a ∈ A, ∃ w, strictAt A a w ∧ ∀ i, 0 < w i) ∧
-      CompletePanel H E ∧ E.card ≤ n ∧ (∀ a ∈ A, ∀ t, ∃ q : ℚ, a t = q) := by
-  sorry
+      CompletePanel H E ∧ E.card ≤ n ∧ (∀ a ∈ A, ∀ t, ∃ q : ℚ, a t = q) := by sorry
 
 end Graviterra.Sweep
 namespace Graviterra.Facets
@@ -246,8 +237,7 @@ theorem transfer (e : Fintype.card I = Fintype.card D)
     (le : E.card ≤ p) :
     ∃ (A : Finset (D → ℝ)) (G : (D → ℕ) → ℝ) (Q : Finset (D → ℕ)),
       A.card = k ∧ covers G Set.univ A ∧
-      (∀ a ∈ A, ∃ w, strictAt A a w ∧ ∀ j, 0 < w j) ∧ CompletePanel G Q ∧ Q.card ≤ p := by
-  sorry
+      (∀ a ∈ A, ∃ w, strictAt A a w ∧ ∀ j, 0 < w j) ∧ CompletePanel G Q ∧ Q.card ≤ p := by sorry
 
 end Graviterra.Facets
 namespace Graviterra.Facets
@@ -260,8 +250,7 @@ theorem whole_basis (V : Finset (I → ℝ)) (H : (I → ℕ) → ℝ) (E : Fins
     (rat : ∀ a ∈ V, ∀ j, ∃ q : ℚ, a j = q) :
     ∃ (A : Finset (I → ℝ)) (G : (I → ℕ) → ℝ), A.card = V.card ∧ covers G Set.univ A ∧
       (∀ a ∈ A, ∃ w, strictAt A a w ∧ ∀ j, 0 < w j) ∧ CompletePanel G E ∧
-      ∀ a ∈ A, ∀ j, ∃ n : ℕ, a j = n := by
-  sorry
+      ∀ a ∈ A, ∀ j, ∃ n : ℕ, a j = n := by sorry
 
 theorem transfer_whole (e : Fintype.card I = Fintype.card D)
     (V : Finset (I → ℝ)) (H : (I → ℕ) → ℝ) (E : Finset (I → ℕ))
@@ -271,8 +260,7 @@ theorem transfer_whole (e : Fintype.card I = Fintype.card D)
     ∃ (A : Finset (D → ℝ)) (G : (D → ℕ) → ℝ) (Q : Finset (D → ℕ)),
       A.card = k ∧ covers G Set.univ A ∧
       (∀ a ∈ A, ∃ w, strictAt A a w ∧ ∀ j, 0 < w j) ∧ CompletePanel G Q ∧ Q.card ≤ p ∧
-      ∀ a ∈ A, ∀ j, ∃ n : ℕ, a j = n := by
-  sorry
+      ∀ a ∈ A, ∀ j, ∃ n : ℕ, a j = n := by sorry
 
 end Graviterra.Facets
 namespace Graviterra.Facets
@@ -284,23 +272,20 @@ theorem fill_gaps (k p : ℕ) (large : Fintype.card D < k)
     ∃ (A : Finset (D → ℝ)) (H : (D → ℕ) → ℝ) (Q : Finset (D → ℕ)),
       A.card = k ∧ covers H Set.univ A ∧
       (∀ a ∈ A, ∃ w, strictAt A a w ∧ ∀ j, 0 < w j) ∧ CompletePanel H Q ∧ Q.card ≤ p ∧
-      ∀ a ∈ A, ∀ i, ∃ z : ℕ, a i = z := by
-  sorry
+      ∀ a ∈ A, ∀ i, ∃ z : ℕ, a i = z := by sorry
 
 theorem spare_minimum [DecidableEq D] {k m : ℕ} (positive : 0 < k) (spare : k < m) :
     IsLeast {n | ∃ (A : Finset (D → ℝ)) (H : (D → ℕ) → ℝ) (E : Finset (D → ℕ)),
       A.card = k ∧ covers H Set.univ A ∧
       (∀ a ∈ A, ∃ w, strictAt A a w ∧ ∀ j, 0 < w j) ∧ Determines H m E ∧ E.card = n}
-      (k + threshold (Fintype.card D) k) := by
-  sorry
+      (k + threshold (Fintype.card D) k) := by sorry
 
 theorem integer_panel (k : ℕ) (hk : 0 < k) :
     ∃ (A : Finset (D → ℝ)) (H : (D → ℕ) → ℝ) (E : Finset (D → ℕ)),
       A.card = k ∧ covers H Set.univ A ∧
       (∀ a ∈ A, ∃ w, strictAt A a w ∧ ∀ j, 0 < w j) ∧
       CompletePanel H E ∧ E.card ≤ threshold (Fintype.card D) k ∧
-      ∀ a ∈ A, ∀ i, ∃ z : ℕ, a i = z := by
-  sorry
+      ∀ a ∈ A, ∀ i, ∃ z : ℕ, a i = z := by sorry
 
 theorem integer_minimum [DecidableEq D] {k m : ℕ} (positive : 0 < k) (spare : k < m) :
     ∃ (A : Finset (D → ℝ)) (H : (D → ℕ) → ℝ),
@@ -309,8 +294,7 @@ theorem integer_minimum [DecidableEq D] {k m : ℕ} (positive : 0 < k) (spare : 
       (∀ a ∈ A, ∀ i, ∃ z : ℕ, a i = z) ∧
       {S | Facet H S}.ncard = threshold (Fintype.card D) k ∧
       IsLeast {t | ∃ E : Finset (D → ℕ), Determines H m E ∧ E.card = t}
-        (k + threshold (Fintype.card D) k) := by
-  sorry
+        (k + threshold (Fintype.card D) k) := by sorry
 
 end Graviterra.Facets
 end

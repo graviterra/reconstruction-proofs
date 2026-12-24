@@ -1,80 +1,80 @@
-Running as unit: run-p1645523-i1676437.scope; invocation ID: d3153c4cd7864d59a2a2a50f36ace4be
-9663676416
+Running as unit: run-p3816122-i3616229.scope; invocation ID: d8133a44af064ec89dbb7a1ee2124826
+8589934592
 0
-Wed Dec 23 15:45:27 UTC 2026
-bounded Lean build: exact topological plan contains 10 modules
-bounded Lean build: dependency selection contains 10 modules
-bounded Lean build: [1/10] TetraStereo/Table.lean
-ℹ [2021/2022] Replayed TetraStereo.Table
+Thu Dec 24 22:32:23 UTC 2026
+bounded Lean build: exact topological plan contains 11 modules
+bounded Lean build: dependency selection contains 11 modules
+bounded Lean build: [1/11] TetraStereo/Table.lean
+ℹ [2021/2022] Built TetraStereo.Table (5.7s)
 info: TetraStereo/Table.lean:239:0: 'Graviterra.Ceiling.faces' depends on axioms: [propext]
 info: TetraStereo/Table.lean:240:0: 'Graviterra.Ceiling.box' depends on axioms: [propext, Quot.sound]
 info: TetraStereo/Table.lean:241:0: 'Graviterra.Ceiling.parity' depends on axioms: [propext, Quot.sound]
 Build completed successfully (2022 jobs).
-bounded Lean build: [2/10] TetraStereo/Cube.lean
-ℹ [2020/2526] Replayed TetraStereo.Table
+bounded Lean build: [2/11] TetraStereo/Cube.lean
+ℹ [2020/2058] Replayed TetraStereo.Table
 info: TetraStereo/Table.lean:239:0: 'Graviterra.Ceiling.faces' depends on axioms: [propext]
 info: TetraStereo/Table.lean:240:0: 'Graviterra.Ceiling.box' depends on axioms: [propext, Quot.sound]
 info: TetraStereo/Table.lean:241:0: 'Graviterra.Ceiling.parity' depends on axioms: [propext, Quot.sound]
-✔ [2559/2560] Built TetraStereo.Cube (1.2s)
+✔ [2559/2560] Built TetraStereo.Cube (455ms)
 Build completed successfully (2560 jobs).
-bounded Lean build: [3/10] TetraStereo/Descent.lean
-ℹ [2020/2514] Replayed TetraStereo.Table
+bounded Lean build: [3/11] TetraStereo/Descent.lean
+ℹ [2020/2298] Replayed TetraStereo.Table
 info: TetraStereo/Table.lean:239:0: 'Graviterra.Ceiling.faces' depends on axioms: [propext]
 info: TetraStereo/Table.lean:240:0: 'Graviterra.Ceiling.box' depends on axioms: [propext, Quot.sound]
 info: TetraStereo/Table.lean:241:0: 'Graviterra.Ceiling.parity' depends on axioms: [propext, Quot.sound]
-✔ [2587/2588] Built TetraStereo.Descent (831ms)
+✔ [2587/2588] Built TetraStereo.Descent (587ms)
 Build completed successfully (2588 jobs).
-bounded Lean build: [4/10] TetraStereo/Dyadic.lean
-ℹ [2020/2312] Replayed TetraStereo.Table
+bounded Lean build: [4/11] TetraStereo/Dyadic.lean
+ℹ [2020/2412] Replayed TetraStereo.Table
 info: TetraStereo/Table.lean:239:0: 'Graviterra.Ceiling.faces' depends on axioms: [propext]
 info: TetraStereo/Table.lean:240:0: 'Graviterra.Ceiling.box' depends on axioms: [propext, Quot.sound]
 info: TetraStereo/Table.lean:241:0: 'Graviterra.Ceiling.parity' depends on axioms: [propext, Quot.sound]
-✔ [2637/2638] Built TetraStereo.Dyadic (537ms)
+✔ [2637/2638] Built TetraStereo.Dyadic (496ms)
 Build completed successfully (2638 jobs).
-bounded Lean build: [5/10] TetraStereo/Helpers.lean
-ℹ [2020/2228] Replayed TetraStereo.Table
+bounded Lean build: [5/11] TetraStereo/Helpers.lean
+ℹ [2020/2412] Replayed TetraStereo.Table
 info: TetraStereo/Table.lean:239:0: 'Graviterra.Ceiling.faces' depends on axioms: [propext]
 info: TetraStereo/Table.lean:240:0: 'Graviterra.Ceiling.box' depends on axioms: [propext, Quot.sound]
 info: TetraStereo/Table.lean:241:0: 'Graviterra.Ceiling.parity' depends on axioms: [propext, Quot.sound]
-✔ [2561/2562] Built TetraStereo.Helpers (754ms)
+✔ [2561/2562] Built TetraStereo.Helpers (647ms)
 Build completed successfully (2562 jobs).
-bounded Lean build: [6/10] TetraStereo/Projection.lean
-ℹ [2020/2372] Replayed TetraStereo.Table
+bounded Lean build: [6/11] TetraStereo/Projection.lean
+ℹ [2020/2234] Replayed TetraStereo.Table
 info: TetraStereo/Table.lean:239:0: 'Graviterra.Ceiling.faces' depends on axioms: [propext]
 info: TetraStereo/Table.lean:240:0: 'Graviterra.Ceiling.box' depends on axioms: [propext, Quot.sound]
 info: TetraStereo/Table.lean:241:0: 'Graviterra.Ceiling.parity' depends on axioms: [propext, Quot.sound]
-✔ [2563/2564] Built TetraStereo.Projection (1.2s)
+✔ [2563/2564] Built TetraStereo.Projection (942ms)
 Build completed successfully (2564 jobs).
-bounded Lean build: [7/10] TetraStereo/Empty.lean
-ℹ [2020/2318] Replayed TetraStereo.Table
+bounded Lean build: [7/11] TetraStereo/Empty.lean
+ℹ [2020/2308] Replayed TetraStereo.Table
 info: TetraStereo/Table.lean:239:0: 'Graviterra.Ceiling.faces' depends on axioms: [propext]
 info: TetraStereo/Table.lean:240:0: 'Graviterra.Ceiling.box' depends on axioms: [propext, Quot.sound]
 info: TetraStereo/Table.lean:241:0: 'Graviterra.Ceiling.parity' depends on axioms: [propext, Quot.sound]
-ℹ [2565/2566] Built TetraStereo.Empty (684ms)
+ℹ [2565/2566] Built TetraStereo.Empty (552ms)
 info: TetraStereo/Empty.lean:127:0: 'Graviterra.Ceiling.lattice_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
 Build completed successfully (2566 jobs).
-bounded Lean build: [8/10] TetraStereo/Expose.lean
-ℹ [2020/2214] Replayed TetraStereo.Table
+bounded Lean build: [8/11] TetraStereo/Expose.lean
+ℹ [2020/2388] Replayed TetraStereo.Table
 info: TetraStereo/Table.lean:239:0: 'Graviterra.Ceiling.faces' depends on axioms: [propext]
 info: TetraStereo/Table.lean:240:0: 'Graviterra.Ceiling.box' depends on axioms: [propext, Quot.sound]
 info: TetraStereo/Table.lean:241:0: 'Graviterra.Ceiling.parity' depends on axioms: [propext, Quot.sound]
 ℹ [2565/2568] Replayed TetraStereo.Empty
 info: TetraStereo/Empty.lean:127:0: 'Graviterra.Ceiling.lattice_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [2567/2568] Built TetraStereo.Expose (807ms)
+ℹ [2567/2568] Built TetraStereo.Expose (510ms)
 info: TetraStereo/Expose.lean:141:0: 'Graviterra.Ceiling.exposed_rays' depends on axioms: [propext, Classical.choice, Quot.sound]
 Build completed successfully (2568 jobs).
-bounded Lean build: [9/10] TetraStereo/Parity.lean
-ℹ [2020/2528] Replayed TetraStereo.Table
+bounded Lean build: [9/11] TetraStereo/Parity.lean
+ℹ [2020/2305] Replayed TetraStereo.Table
 info: TetraStereo/Table.lean:239:0: 'Graviterra.Ceiling.faces' depends on axioms: [propext]
 info: TetraStereo/Table.lean:240:0: 'Graviterra.Ceiling.box' depends on axioms: [propext, Quot.sound]
 info: TetraStereo/Table.lean:241:0: 'Graviterra.Ceiling.parity' depends on axioms: [propext, Quot.sound]
-ℹ [2669/2670] Built TetraStereo.Parity (857ms)
+ℹ [2669/2670] Built TetraStereo.Parity (629ms)
 info: TetraStereo/Parity.lean:195:0: 'Graviterra.Ceiling.population' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: TetraStereo/Parity.lean:196:0: 'Graviterra.Ceiling.card_contacts' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: TetraStereo/Parity.lean:197:0: 'Graviterra.Ceiling.pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
 Build completed successfully (2670 jobs).
-bounded Lean build: [10/10] TetraStereo/Grids.lean
-ℹ [2020/2298] Replayed TetraStereo.Table
+bounded Lean build: [10/11] TetraStereo/Grids.lean
+ℹ [2020/2174] Replayed TetraStereo.Table
 info: TetraStereo/Table.lean:239:0: 'Graviterra.Ceiling.faces' depends on axioms: [propext]
 info: TetraStereo/Table.lean:240:0: 'Graviterra.Ceiling.box' depends on axioms: [propext, Quot.sound]
 info: TetraStereo/Table.lean:241:0: 'Graviterra.Ceiling.parity' depends on axioms: [propext, Quot.sound]
@@ -86,13 +86,28 @@ info: TetraStereo/Parity.lean:197:0: 'Graviterra.Ceiling.pairs' depends on axiom
 info: TetraStereo/Empty.lean:127:0: 'Graviterra.Ceiling.lattice_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
 ℹ [2719/2762] Replayed TetraStereo.Expose
 info: TetraStereo/Expose.lean:141:0: 'Graviterra.Ceiling.exposed_rays' depends on axioms: [propext, Classical.choice, Quot.sound]
-✔ [2761/2762] Built TetraStereo.Grids (2.3s)
+✔ [2761/2762] Built TetraStereo.Grids (2.0s)
 Build completed successfully (2762 jobs).
-bounded Lean build: completed [10/10] modules
+bounded Lean build: [11/11] TetraStereo/Basins.lean
+ℹ [2020/2306] Replayed TetraStereo.Table
+info: TetraStereo/Table.lean:239:0: 'Graviterra.Ceiling.faces' depends on axioms: [propext]
+info: TetraStereo/Table.lean:240:0: 'Graviterra.Ceiling.box' depends on axioms: [propext, Quot.sound]
+info: TetraStereo/Table.lean:241:0: 'Graviterra.Ceiling.parity' depends on axioms: [propext, Quot.sound]
+ℹ [2711/2764] Replayed TetraStereo.Parity
+info: TetraStereo/Parity.lean:195:0: 'Graviterra.Ceiling.population' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:196:0: 'Graviterra.Ceiling.card_contacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:197:0: 'Graviterra.Ceiling.pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2717/2764] Replayed TetraStereo.Empty
+info: TetraStereo/Empty.lean:127:0: 'Graviterra.Ceiling.lattice_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2719/2764] Replayed TetraStereo.Expose
+info: TetraStereo/Expose.lean:141:0: 'Graviterra.Ceiling.exposed_rays' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2763/2764] Built TetraStereo.Basins (1.0s)
+Build completed successfully (2764 jobs).
+bounded Lean build: completed [11/11] modules
 
-real	0m19.405s
-user	0m15.079s
-sys	0m8.354s
+real	0m24.664s
+user	0m25.901s
+sys	0m7.482s
 Lake version 5.0.0-src+6be762c (Lean version 4.37.1)
 2242a9c340f63af2aab8b8475030e2fcffaa3f24a46ce6851747a797e9e6b429  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/lake
 d42bdbe506509e88ecadfef183c0df6f55ddb4dd0c7a9933cb224000c0688490  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/lean
@@ -100,15 +115,15 @@ d42bdbe506509e88ecadfef183c0df6f55ddb4dd0c7a9933cb224000c0688490  /mnt/nvme0n1/s
 4f5226680a15811444273975284fcb78cf7f8e6af7afa6312ab41a5b945b8542  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/leanexport
 ef7244959fe53aa85dfab5ce08ae0d53c3830f24258871620c8c10957287d5de  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/con-ron
 5c34d6124b19dfd23c7d0377b520893cf8adec5c23fa0c809dde9e38eb201ffe  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/nanoda_bin
-Wed Dec 23 15:45:46 UTC 2026
+Thu Dec 24 22:32:48 UTC 2026
 
-real	0m30.254s
-user	0m1.965s
-sys	0m0.480s
-04cee9173ffb1139994cbc38feb91ec159846b0d8981f1975bb3c2a9d09fc46e  /mnt/nvme0n1/stereochemistry_prover/graviterra-completion-23/jobs/04-grids/report.json
+real	0m23.945s
+user	0m1.807s
+sys	0m0.129s
+5688da9ecf8f2af135462da1143c55620a671709b1824e4c5dd7958594ac7d46  /mnt/nvme0n1/stereochemistry_prover/graviterra-release-23/five-revisions-24/jobs/04-grids/report.json
   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
    {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
-     {"stdout": "con-ron: accepted 10433 declarations (--verified)\n",
+     {"stdout": "con-ron: accepted 10724 declarations (--verified)\n",
     "judgement": "success"},
    {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"}},
   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
@@ -119,6 +134,6 @@ sys	0m0.480s
    "judgement": "success"}},
  "judgement": "accepted"}
 PASS
-1425887232
+2315587584
 0
-Wed Dec 23 15:46:17 UTC 2026
+Thu Dec 24 22:33:12 UTC 2026

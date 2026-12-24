@@ -4,3 +4,4 @@ Graviterra.Onset.explicit_exit
 Graviterra.Onset.shifted_floor
 Graviterra.Onset.upper_four
 Graviterra.Onset.four_onset
+Graviterra.Onset.rival_maxima

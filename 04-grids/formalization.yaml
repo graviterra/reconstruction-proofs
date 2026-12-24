@@ -1,9 +1,16 @@
 version: v0.4
 project:
-  name: Integer grid counts and future winning words
-  description: We count nonempty count vectors up to a budget and count vectors on a fixed layer. For the signed
-    cubes every later winning vector dominates the designated first win in every count coordinate, with
-    all offsets. The fifth row on the original 34 labels has exact range endpoints 14 and 27.
+  name: Parity transversals and the second optimum in open lattice cones
+  description: Take one digit per parity class in the integer lattice. Suppose their hull contains no
+    other lattice points. Let a finite family of integer linear forms be nonnegative on every
+    digit and simultaneously positive at just one digit q. Every integer linear cost strictly maximized at q on the digits has q
+    as unique minimum on the strict lattice solutions. All second minimizers are exactly the cheapest
+    strict reflections 2q−a for digits a distinct from q. An excess cost below 2ⁿ times the second gap
+    permits decoding in n midpoint steps, with a sharp strict threshold. We give a finite criterion for
+    hull emptiness and characterize it by unique reduced binary expansions under a reflection condition.
+    The results apply to the signed cubes of Paper 4 with any finite number of tail coordinates and
+    all nonnegative integer offsets. The package also includes the paper’s grid counts, fifth coordinate
+    bounds and simultaneous count inequalities.
   authors:
   - Michael J Reale
   responsible_maintainers:
@@ -12,9 +19,10 @@ project:
 classification:
   arxiv:
   - math.CO
+  - math.MG
   msc2020:
-  - 06A15
-  - 52A01
+  - 52B20
+  - 90C10
 sources:
 - title: One more copy. How independent tests reveal hidden generators
   authors:
@@ -27,16 +35,21 @@ sources:
   location: Sections 19 and 26. Printed grid sizes, the range of the fifth coordinate, and all future
     strict wins.
   relationship: formalizes
-  note: Graviterra research edition of 22 December 2026. The formalization and manuscript are part of
-    the same project.
+  note: Five results in TetraStereo/Grids.lean formalize the Graviterra research edition of 22 December
+    2026. The seventeen results in TetraStereo/Basins.lean extend this work. The tests for hull emptiness,
+    unique coding, second minimizers and sharp decoding threshold are presented in this formal supplement.
+    We make no priority claim.
 related_formalizations:
 - id: https://github.com/graviterra/stereolib/blob/416ef296bbcfe1cd9a39bcbd6043dd874c7225f2/TetraStereo/Replication/Contact.lean
   relationship: adapts
   note: Includes the earlier Graviterra contact and parity development. The component sources are identified
     in TetraStereo/Replication/Geometry.lean.
 status:
-  scope: Sections 19 and 26. Printed grid sizes, the range of the fifth coordinate, and all future strict
-    wins.
+  scope: Parity representatives, midpoint dynamics and a finite word test for lattice emptiness. Unique
+    reduced expansions, simultaneous minimum, characterization of all second minimizers and sharp decoding
+    depth. Existence of separating systems and application to every such system for the signed cubes.
+    Also the grid counts, fifth coordinate bounds and winning-vector inequalities of Sections 19 and
+    26.
   sorry_count: 0
   sorry_in_definitions: 0
   axioms:
@@ -77,6 +90,108 @@ status:
     sorry_count: 0
     axioms: *id001
     literature_dependencies: *id002
+  - declaration: Graviterra.Basins.weighted
+    file: TetraStereo/Basins.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.Basins.cycle_hull
+    file: TetraStereo/Basins.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.Basins.rigid_of_exposed
+    file: TetraStereo/Basins.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.Basins.empty_iff
+    file: TetraStereo/Basins.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.Basins.unique_code
+    file: TetraStereo/Basins.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.Basins.coding_iff
+    file: TetraStereo/Basins.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.Basins.trapped_lattice
+    file: TetraStereo/Basins.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.Basins.win_code
+    file: TetraStereo/Basins.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.Basins.simultaneous
+    file: TetraStereo/Basins.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.Basins.reflection
+    file: TetraStereo/Basins.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.Basins.second_iff
+    file: TetraStereo/Basins.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.Basins.window
+    file: TetraStereo/Basins.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.Basins.sharp_window
+    file: TetraStereo/Basins.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.GridApplication.cube_rule
+    file: TetraStereo/Basins.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.GridApplication.mass_top
+    file: TetraStereo/Basins.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.GridApplication.cube_seed
+    file: TetraStereo/Basins.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
+  - declaration: Graviterra.GridApplication.cube_optimizer
+    file: TetraStereo/Basins.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: *id002
 automation:
   methods:
   - method: agent
@@ -89,14 +204,18 @@ automation:
     models:
     - GPT-6
     framework: Codex
-    tool_setup: Lean port, independent statement, internal review and verification.
+    tool_setup: Lean port, mathematical development of the supplement, proof and independent statement
+      preparation, internal review and verification.
     prompting_notes: Prepare the independent statement and checked proof for Palomar.
-  notes: The manuscript credits Michael J Reale, Ph.D. and ChatGPT Astra (AI). Human direction came
-    from Michael J Reale. AI agents developed the arguments, code and text.
+  notes: The manuscript credits Michael J Reale, Ph.D. and ChatGPT Astra (AI). Human direction came from
+    Michael J Reale. AI agents developed the arguments, code and text.
 fidelity:
-  divergences: Counts are of count vectors, with order forgotten. The fifth coordinate has minimum 14
-    on the 34 rows. The constructed family uses five plus the number of tail coordinates. The smooth
-    project covers the four-coordinate examples.
+  divergences: Hull means the integer points satisfying every integral supporting inequality. The abstract
+    results use explicit midpoint identities and finite orbits where needed. Trapping follows for finite
+    digit sets in finite-dimensional integer lattices. Vertex exposure suffices for the reflection condition
+    in the converse to unique coding. Second minimization excludes q and retains all ties. For the signed
+    cubes the cost is the sum of the transformed count coordinates. The fifth coordinate endpoints refer
+    to the original unshifted expression on the 34 specified rows. Grid counts forget order.
 review:
   status: self-assessed
   notes: Graviterra internal review. No independent human review or registration is claimed.

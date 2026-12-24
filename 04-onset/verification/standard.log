@@ -1,11 +1,11 @@
-Running as unit: run-p1826538-i1805327.scope; invocation ID: ef0db00cefbd4ef8b68d950add0e8588
+Running as unit: run-p3755327-i3798215.scope; invocation ID: 005091e6647a4d1cba8df4e205342ec0
 8589934592
 0
-Wed Dec 23 15:51:02 UTC 2026
+Thu Dec 24 22:23:01 UTC 2026
 bounded Lean build: exact topological plan contains 4 modules
 bounded Lean build: dependency selection contains 4 modules
 bounded Lean build: [1/4] TetraStereo/Replication/Geometry.lean
-ℹ [3265/3266] Replayed TetraStereo.Replication.Geometry
+ℹ [3265/3266] Built TetraStereo.Replication.Geometry (4.6s)
 info: TetraStereo/Replication/Geometry.lean:106:0: 'Replication.FiniteBudget.contacts' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: TetraStereo/Replication/Geometry.lean:320:0: 'Replication.FiniteBudget.budget_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: TetraStereo/Replication/Geometry.lean:321:0: 'Replication.FiniteBudget.premise_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -57,9 +57,10 @@ info: TetraStereo/Replication/Geometry.lean:1015:0: 'Replication.Fourteen.cut_ex
 info: TetraStereo/Replication/Geometry.lean:1016:0: 'Replication.Fourteen.covered' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: TetraStereo/Replication/Geometry.lean:1068:0: 'Replication.Fourteen.coordinate_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: TetraStereo/Replication/Geometry.lean:1226:0: 'Replication.Fourteen.fourteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3267/3268] Built TetraStereo.SmoothFrame (1.4s)
 Build completed successfully (3268 jobs).
 bounded Lean build: [3/4] TetraStereo/Uniform.lean
-ℹ [3264/3426] Replayed TetraStereo.Replication.Geometry
+ℹ [3264/3490] Replayed TetraStereo.Replication.Geometry
 info: TetraStereo/Replication/Geometry.lean:106:0: 'Replication.FiniteBudget.contacts' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: TetraStereo/Replication/Geometry.lean:320:0: 'Replication.FiniteBudget.budget_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: TetraStereo/Replication/Geometry.lean:321:0: 'Replication.FiniteBudget.premise_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -84,9 +85,10 @@ info: TetraStereo/Replication/Geometry.lean:1015:0: 'Replication.Fourteen.cut_ex
 info: TetraStereo/Replication/Geometry.lean:1016:0: 'Replication.Fourteen.covered' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: TetraStereo/Replication/Geometry.lean:1068:0: 'Replication.Fourteen.coordinate_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: TetraStereo/Replication/Geometry.lean:1226:0: 'Replication.Fourteen.fourteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [4905/4906] Built TetraStereo.Uniform (1.7s)
 Build completed successfully (4906 jobs).
 bounded Lean build: [4/4] TetraStereo/Onset.lean
-ℹ [3264/3798] Replayed TetraStereo.Replication.Geometry
+ℹ [3264/3532] Replayed TetraStereo.Replication.Geometry
 info: TetraStereo/Replication/Geometry.lean:106:0: 'Replication.FiniteBudget.contacts' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: TetraStereo/Replication/Geometry.lean:320:0: 'Replication.FiniteBudget.budget_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: TetraStereo/Replication/Geometry.lean:321:0: 'Replication.FiniteBudget.premise_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -111,12 +113,13 @@ info: TetraStereo/Replication/Geometry.lean:1015:0: 'Replication.Fourteen.cut_ex
 info: TetraStereo/Replication/Geometry.lean:1016:0: 'Replication.Fourteen.covered' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: TetraStereo/Replication/Geometry.lean:1068:0: 'Replication.Fourteen.coordinate_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: TetraStereo/Replication/Geometry.lean:1226:0: 'Replication.Fourteen.fourteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [4909/4910] Built TetraStereo.Onset (1.2s)
 Build completed successfully (4910 jobs).
 bounded Lean build: completed [4/4] modules
 
-real	0m6.833s
-user	0m4.210s
-sys	0m2.928s
+real	0m16.127s
+user	0m15.162s
+sys	0m5.542s
 Lake version 5.0.0-src+6be762c (Lean version 4.37.1)
 2242a9c340f63af2aab8b8475030e2fcffaa3f24a46ce6851747a797e9e6b429  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/lake
 d42bdbe506509e88ecadfef183c0df6f55ddb4dd0c7a9933cb224000c0688490  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/lean
@@ -124,15 +127,15 @@ d42bdbe506509e88ecadfef183c0df6f55ddb4dd0c7a9933cb224000c0688490  /mnt/nvme0n1/s
 4f5226680a15811444273975284fcb78cf7f8e6af7afa6312ab41a5b945b8542  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/leanexport
 ef7244959fe53aa85dfab5ce08ae0d53c3830f24258871620c8c10957287d5de  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/con-ron
 5c34d6124b19dfd23c7d0377b520893cf8adec5c23fa0c809dde9e38eb201ffe  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/nanoda_bin
-Wed Dec 23 15:51:09 UTC 2026
+Thu Dec 24 22:23:17 UTC 2026
 
-real	0m22.303s
-user	0m2.037s
-sys	0m0.234s
-665971547855f57fe98c3b5acba4d6fcaeb4aa936cb91c49eb56ba2a61d1345e  /mnt/nvme0n1/stereochemistry_prover/graviterra-completion-23/jobs/04-onset/report.json
+real	0m20.245s
+user	0m1.952s
+sys	0m0.149s
+fea717f0086e3b74f986b2f0d68162fc304920cb301e70465e2bfbbe9b6a90e1  /mnt/nvme0n1/stereochemistry_prover/graviterra-release-23/five-revisions-24/jobs/04-onset/report.json
   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
    {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
-     {"stdout": "con-ron: accepted 10867 declarations (--verified)\n",
+     {"stdout": "con-ron: accepted 10868 declarations (--verified)\n",
     "judgement": "success"},
    {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"}},
   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
@@ -143,6 +146,6 @@ sys	0m0.234s
    "judgement": "success"}},
  "judgement": "accepted"}
 PASS
-595140608
+2525057024
 0
-Wed Dec 23 15:51:31 UTC 2026
+Thu Dec 24 22:23:37 UTC 2026

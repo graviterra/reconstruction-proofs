@@ -1,11 +1,16 @@
 version: v0.4
 project:
   name: Sharp spare-capacity minima with nonnegative integer profiles
-  description: The moving polynomial evaluation is sampled at integer steps. The first crossing localizes
-    the surplus patterns. A change to coordinates indexed by a row basis and a projective slice remove
-    exactly that surplus. The surviving vertices yield the required complete panel. A rational linear
-    retraction recovers rational coordinates, then one common dilation and translation give nonnegative
-    integer profiles.
+  description: >-
+    Fix d ≥ 2 and 1 ≤ k < m. A set of k real profiles in d dimensions reports the maximum
+    dot product on every word of nonnegative integer counts. Each profile must win strictly
+    at some word with all coordinates positive. A panel determines the response if every set
+    of at most m real profiles matching these maxima on the panel matches them on all words.
+    Over all such irredundant families the sharp minimum number of measured words is k + p_d(k).
+    Here p_d(k) is the least integer p ≥ d with F(d,p) ≥ k+1. With C denoting binomial
+    coefficients, F(2j,p) = C(p−j,j) + C(p−j−1,j−1) and F(2j+1,p) = 2 C(p−j−1,j).
+    Nonnegative integer profiles attain the minimum with exactly p_d(k) facets in their
+    downward convex hull.
   authors:
   - Michael J Reale
   responsible_maintainers:
@@ -26,14 +31,15 @@ sources:
     role: AI collaborator credited on the Graviterra research edition
   type: paper
   id: https://github.com/graviterra/mathematics/blob/340eb06d84a75202bb7d98f8c9bbce17e10fc7d3/preprints/reconstruction/2026-12-22/composition/article.pdf
-  location: Section 8 and the companion facet-count argument. Both the sharp finite minimum over real
-    bases and its integer attainment are proved for every d ≥ 2, k ≥ 1 and m > k.
+  location: Sections 7 and 8. Section 7 defines the binomial threshold. Section 8 states
+    the minimum for spare capacity and refers to the companion construction.
   relationship: formalizes
   note: Graviterra research edition of 22 December 2026. The formalization and manuscript are part of
     the same project.
 status:
-  scope: Section 8 and the companion facet-count argument. Both the sharp finite minimum over real bases
-    and its integer attainment are proved for every d ≥ 2, k ≥ 1 and m > k.
+  scope: The minimum number of distinct measured words over all irredundant real families
+    of k profiles in dimension d ≥ 2 for 1 ≤ k < m, and attainment by nonnegative integer
+    profiles against real competitors. The formal proof includes the construction for k > d.
   sorry_count: 0
   sorry_in_definitions: 0
   axioms:

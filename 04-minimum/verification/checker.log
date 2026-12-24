@@ -1,13 +1,13 @@
-Running as unit: run-p1628067-i1687613.scope; invocation ID: 04f0b50808524cf39756f2b0f2e7081c
-8589934592
+Running as unit: run-p3788888-i3769473.scope; invocation ID: c3362248c3e348ca89ee4392d8bda6ab
+5368709120
 0
-Wed Dec 23 15:44:26 UTC 2026
+Thu Dec 24 22:24:26 UTC 2026
+replaying TetraStereo.Capacity
+REPLAYED TetraStereo.Capacity
 replaying TetraStereo.Panels
 REPLAYED TetraStereo.Panels
 replaying TetraStereo.TieRank
 REPLAYED TetraStereo.TieRank
-replaying TetraStereo.Capacity
-REPLAYED TetraStereo.Capacity
 replaying TetraStereo.Active
 REPLAYED TetraStereo.Active
 replaying TetraStereo.Anti
@@ -74,15 +74,15 @@ replaying TetraStereo.SweepRows
 REPLAYED TetraStereo.SweepRows
 replaying TetraStereo.SweepPack
 REPLAYED TetraStereo.SweepPack
-replaying TetraStereo.SweepTimes
-REPLAYED TetraStereo.SweepTimes
 replaying TetraStereo.SweepTransfer
 REPLAYED TetraStereo.SweepTransfer
+replaying TetraStereo.SweepTimes
+REPLAYED TetraStereo.SweepTimes
 replaying TetraStereo.Sweep
 REPLAYED TetraStereo.Sweep
 replaying TetraStereo.Slope
-replaying TetraStereo.Height
 REPLAYED TetraStereo.Slope
+replaying TetraStereo.Height
 REPLAYED TetraStereo.Height
 replaying TetraStereo.Transform
 REPLAYED TetraStereo.Transform
@@ -93,6 +93,6 @@ REPLAYED TetraStereo.Gap
 replaying Solution
 REPLAYED Solution
 PASS
-418197504
+171110400
 0
-Wed Dec 23 15:45:01 UTC 2026
+Thu Dec 24 22:26:04 UTC 2026
