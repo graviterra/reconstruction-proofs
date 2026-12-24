@@ -23,7 +23,7 @@ sources:
 - title: Sharp jumps of least generators under budgeted additive tests
   type: original-proof
   location: TetraStereo/Layers.lean, namespace Graviterra.Layers
-  relationship: formalizes
+  relationship: other
   note: Graviterra formal supplement. The budget jump theorems and the construction using quadratic
     scores are presented here separately from the article. This designation describes provenance
     and makes no claim of priority.
