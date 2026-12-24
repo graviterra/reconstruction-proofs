@@ -1,12 +1,13 @@
 version: v0.4
 project:
   name: Simultaneous next wins, normalized frequencies and affine rank
-  description: At every budget N strictly below the number of probes, one extremal table of nonnegative
-    integer scores gives the root all uniform wins on N+1 distinct probes. Every rival has a private
-    strict win on the old grid. The maximum equals the greatest size of an empty set of normalized frequencies.
-    A nonempty first winning layer has linear rank exactly one more than its affine dimension, with
-    the corresponding sharp upper inequality. A single probe permits one blocker and no disappearance
-    at any positive budget.
+  description: >-
+    For 1 ≤ N < d, a single extremal integer score table gives the root every uniform win on N+1
+    distinct probes, while each rival has a private strict win through N. The maximum minimal
+    premise size equals the largest barycentrically empty family of normalized frequencies. Whenever
+    a convex combination produces any frequency available through budget N, exactly one index must
+    have positive weight. A nonempty first winning layer has linear rank one more than its affine
+    dimension, giving the corresponding bound on rivals. The one-probe case is treated separately.
   authors:
   - Michael J Reale
   responsible_maintainers:

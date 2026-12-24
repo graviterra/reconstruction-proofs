@@ -9,8 +9,9 @@
    "con-ron":
    {"output":
     {"proc":
-     {"stdout": "con-ron: accepted 13985 declarations (--verified)\n",
-      "stderr": ""}},
+     {"stdout": "con-ron: accepted 14405 declarations (--verified)\n",
+      "stderr":
+      "con-ron: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul\n"}},
     "judgement": "success"},
    "Lean default":
    {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"}},
@@ -20,7 +21,18 @@
   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
   "config":
   {"theorem_names":
-   ["Replication.additive_exp",
+   ["Graviterra.Layers.least_iff",
+    "Graviterra.Layers.layer_bound",
+    "Graviterra.Layers.quadratic_gap",
+    "Graviterra.Layers.all_layers_sharp",
+    "Graviterra.Layers.select_jump",
+    "Graviterra.Layers.jump_iff",
+    "Graviterra.Layers.primitive_divides",
+    "Graviterra.Layers.first_iff",
+    "Graviterra.Layers.two_probe_count",
+    "Graviterra.Layers.two_probe_jump",
+    "Graviterra.Layers.opening_iff",
+    "Replication.additive_exp",
     "Replication.additive_antiExchange",
     "Replication.additive_missing_empty",
     "Replication.additive_classification",
@@ -48,14 +60,14 @@
   {"output":
    {"proc":
     {"stdout":
-     "✔ [4026/4028] Built Solution (511ms)\nBuild completed successfully (4028 jobs).\n",
+     "ℹ [4072/4076] Replayed TetraStereo.Layers\ninfo: TetraStereo/Layers.lean:469:0: 'Graviterra.Layers.two_probe_jump' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Layers.lean:470:0: 'Graviterra.Layers.all_layers_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Layers.lean:471:0: 'Graviterra.Layers.opening_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\n✔ [4074/4076] Built Solution (513ms)\nBuild completed successfully (4076 jobs).\n",
      "stderr": ""}},
    "judgement": "success"},
   "build_challenge":
   {"output":
    {"proc":
     {"stdout":
-     "⚠ [4019/4021] Built Challenge (799ms)\nwarning: Challenge.lean:59:8: declaration uses `sorry`\nwarning: Challenge.lean:64:8: declaration uses `sorry`\nwarning: Challenge.lean:70:8: declaration uses `sorry`\nwarning: Challenge.lean:76:8: declaration uses `sorry`\nwarning: Challenge.lean:122:8: declaration uses `sorry`\nwarning: Challenge.lean:128:8: declaration uses `sorry`\nwarning: Challenge.lean:132:8: declaration uses `sorry`\nwarning: Challenge.lean:136:8: declaration uses `sorry`\nwarning: Challenge.lean:160:8: declaration uses `sorry`\nwarning: Challenge.lean:167:8: declaration uses `sorry`\nwarning: Challenge.lean:173:8: declaration uses `sorry`\nwarning: Challenge.lean:177:8: declaration uses `sorry`\nBuild completed successfully (4021 jobs).\n",
+     "⚠ [4065/4067] Built Challenge (871ms)\nwarning: Challenge.lean:64:8: declaration uses `sorry`\nwarning: Challenge.lean:69:8: declaration uses `sorry`\nwarning: Challenge.lean:75:8: declaration uses `sorry`\nwarning: Challenge.lean:81:8: declaration uses `sorry`\nwarning: Challenge.lean:127:8: declaration uses `sorry`\nwarning: Challenge.lean:133:8: declaration uses `sorry`\nwarning: Challenge.lean:137:8: declaration uses `sorry`\nwarning: Challenge.lean:141:8: declaration uses `sorry`\nwarning: Challenge.lean:165:8: declaration uses `sorry`\nwarning: Challenge.lean:172:8: declaration uses `sorry`\nwarning: Challenge.lean:178:8: declaration uses `sorry`\nwarning: Challenge.lean:182:8: declaration uses `sorry`\nwarning: Challenge.lean:220:8: declaration uses `sorry`\nwarning: Challenge.lean:224:8: declaration uses `sorry`\nwarning: Challenge.lean:234:8: declaration uses `sorry`\nwarning: Challenge.lean:239:8: declaration uses `sorry`\nwarning: Challenge.lean:245:8: declaration uses `sorry`\nwarning: Challenge.lean:252:8: declaration uses `sorry`\nwarning: Challenge.lean:261:8: declaration uses `sorry`\nwarning: Challenge.lean:265:8: declaration uses `sorry`\nwarning: Challenge.lean:269:8: declaration uses `sorry`\nwarning: Challenge.lean:273:8: declaration uses `sorry`\nwarning: Challenge.lean:283:8: declaration uses `sorry`\nBuild completed successfully (4067 jobs).\n",
      "stderr": ""}},
    "judgement": "success"}},
  "judgement": "accepted"}

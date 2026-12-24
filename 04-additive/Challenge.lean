@@ -1,4 +1,9 @@
 module
+public import Mathlib.Algebra.BigOperators.Fin
+public import Mathlib.Data.Nat.Totient
+public import Mathlib.Algebra.BigOperators.Ring.Finset
+public import Mathlib.Data.Fintype.Pi
+public import Mathlib.Data.Nat.Factorial.Basic
 public import Mathlib.Algebra.BigOperators.Group.List.Basic
 public import Mathlib.Algebra.Order.Archimedean.Basic
 public import Mathlib.Algebra.Order.Archimedean.Real.Basic
@@ -13,7 +18,7 @@ public import Mathlib.Order.Closure
 public import Mathlib.Tactic.FinCases
 public import Mathlib.Tactic.Linarith
 
-/-! Graviterra · Real score tests and introductory examples. -/
+/-! Graviterra · Least generators under budgeted additive tests. -/
 @[expose] public section
 namespace Replication
 open Finset
@@ -180,3 +185,104 @@ theorem forced_three_five (S : Set (ℝ × ℝ))
   sorry
 
 end Graviterra.Opening
+
+/-! Graviterra · Sharp growth under a budget cutoff. -/
+noncomputable section
+namespace Graviterra.Layers
+open Finset
+open scoped Classical
+variable {D X : Type*} [Fintype D]
+
+def cost (p : D → ℕ) := ∑ i, p i
+def valid (n : ℕ) (p : D → ℕ) := 0 < cost p ∧ cost p ≤ n
+def score (s : X → D → ℝ) (p : D → ℕ) (x : X) := ∑ i, (p i : ℝ) * s x i
+
+def Covers (s : X → D → ℝ) (C : Finset X) (n : ℕ) (S : Finset X) :=
+  S ⊆ C ∧ ∀ p, valid n p → ∀ x ∈ C, ∃ y ∈ S, score s p x ≤ score s p y
+
+def Least (s : X → D → ℝ) (C : Finset X) (n : ℕ) (S : Finset X) :=
+  Covers s C n S ∧ ∀ T, Covers s C n T → S ⊆ T
+
+def Wins (s : X → D → ℝ) (C : Finset X) (p : D → ℕ) (x : X) :=
+  ∀ y ∈ C, y ≠ x → score s p y < score s p x
+
+def ray (K : ℕ) (p : D → ℕ) : D → ℕ := fun i => (K / cost p) * p i
+
+def rays (D : Type*) [Fintype D] (K n : ℕ) : Finset (D → ℕ) := by
+  classical
+  let v := fun x : D → Fin (n+1) => fun i => (x i).val
+  exact (univ.filter fun x => valid n (v x)).image (fun x => ray K (v x))
+
+def Common (K H : ℕ) := 0 < K ∧ ∀ m, 0 < m → m ≤ H → m ∣ K
+
+variable {s : X → D → ℝ} {C S T : Finset X} {a b H K : ℕ} {p : D → ℕ}
+
+theorem least_iff :
+    Least s C a S ↔ Covers s C a S ∧ ∀ x ∈ S, ∃ p, valid a p ∧ Wins s C p x := by
+  sorry
+
+theorem layer_bound [DecidableEq X] (hk : Common K H) (hab : a ≤ b) (hb : b ≤ H)
+    (old : Least s C a S) (new : Least s C b T) :
+    S ⊆ T ∧ (T \ S).card ≤ (rays D K b \ rays D K a).card := by
+  sorry
+
+def table (K : ℕ) (x : D → ℕ) (i : D) : ℕ :=
+  K^2 + 2*K*x i - ∑ j, (x j)^2
+
+def matrix (K : ℕ) (x : D → ℕ) (i : D) : ℝ := table K x i
+
+theorem quadratic_gap {u x : D → ℕ} (hu : cost u = K) (hx : cost x = K) :
+    score (matrix K) u u - score (matrix K) u x =
+      (K : ℝ) * ∑ i, ((u i:ℝ) - x i)^2 := by
+  sorry
+
+theorem all_layers_sharp (D : Type*) [Fintype D] (hk : Common K H) :
+    (∀ x ∈ rays D K H, ∀ i, table K x i ≤ 2*K^2) ∧
+    (∀ p : D → ℕ, valid H p → Wins (matrix K) (rays D K H) p (ray K p)) ∧
+    (∀ n ≤ H, Least (matrix K) (rays D K H) n (rays D K n)) := by
+  sorry
+
+theorem select_jump (hk : Common K b) (hab : a ≤ b)
+    {U : Finset (D → ℕ)} (sel : U ⊆ rays D K b \ rays D K a) :
+    let C := rays D K a ∪ U
+    (∀ n ≤ a, Least (matrix K) C n (rays D K n)) ∧
+      Least (matrix K) C b C ∧ C \ rays D K a = U := by
+  sorry
+
+theorem jump_iff (D : Type*) [Fintype D] (hab : a ≤ b) (j : ℕ) :
+    (∃ C S T : Finset (D → ℕ),
+        Least (matrix (Nat.factorial b)) C a S ∧
+        Least (matrix (Nat.factorial b)) C b T ∧ (T \ S).card = j) ↔
+      j ≤ (rays D (Nat.factorial b) b \ rays D (Nat.factorial b) a).card := by
+  sorry
+
+def Primitive (p : D → ℕ) : Prop := ∀ m : ℕ, (∀ i, m ∣ p i) → m = 1
+
+theorem primitive_divides (hk : Common K H) (hp : valid H p) (prim : Primitive p)
+    {q : D → ℕ} (hq : valid H q) (e : ray K p = ray K q) : cost p ∣ cost q := by
+  sorry
+
+theorem first_iff (hk : Common K H) (hp : valid H p) :
+    ray K p ∉ rays D K (cost p - 1) ↔ Primitive p := by
+  sorry
+
+theorem two_probe_count (hk : Common K H) (hn : 2 ≤ a) (ha : a ≤ H) :
+    (rays (Fin 2) K a \ rays (Fin 2) K (a - 1)).card = Nat.totient a := by
+  sorry
+
+theorem two_probe_jump (n j : ℕ) (hn : 2 ≤ n) :
+    (∃ C S T : Finset (Fin 2 → ℕ),
+        Least (matrix (Nat.factorial n)) C (n-1) S ∧
+        Least (matrix (Nat.factorial n)) C n T ∧ (T \ S).card = j) ↔
+      j ≤ Nat.totient n := by
+  sorry
+
+def opening (x : Fin 5) : Fin 3 → ℝ :=
+  ![Opening.totals 1 0 0 x,Opening.totals 0 1 0 x,Opening.totals 0 0 1 x]
+
+theorem opening_iff (n : ℕ) (U : Finset (Fin 5)) :
+    Least opening univ n U ↔ Opening.First n U := by
+  sorry
+
+end Graviterra.Layers
+end

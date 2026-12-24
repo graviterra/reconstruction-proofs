@@ -2,13 +2,15 @@
 
 **Michael J Reale, Ph.D. and ChatGPT Astra (AI)** · Graviterra
 
-[Paper 4 on Hexagon](https://hexagonmath.org/2612.06669v1) · [Research edition](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/composition/article.pdf) · [Proof index](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/palomar/composition.md) · [Preflight source](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/04-early) · [Registration scope](../README.md#palomar-preflight-and-intake)
+[Paper 4 on Hexagon](https://hexagonmath.org/2612.06669v1) · [Research edition](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/composition/article.pdf) · [Proof index](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/palomar/composition.md) · [Preflight configuration](comparator.json) · [Registration scope](../README.md#palomar-preflight-and-intake)
 
-At every budget N strictly below the number of probes, one extremal table of nonnegative integer scores gives the root all uniform wins on N+1 distinct probes. Every rival has a private strict win on the old grid. The maximum equals the greatest size of an empty set of normalized frequencies. A nonempty first winning layer has linear rank exactly one more than its affine dimension, with the corresponding sharp upper inequality. A single probe permits one blocker and no disappearance at any positive budget.
+For 1 ≤ N < d, a single extremal integer score table gives the root every uniform win on N+1 distinct probes, while each rival has a private strict win through N. The maximum minimal premise size equals the largest barycentrically empty family of normalized frequencies. Whenever a convex combination produces any frequency available through budget N, exactly one index must have positive weight. A nonempty first winning layer has linear rank one more than its affine dimension, giving the corresponding bound on rivals. The one-probe case is treated separately.
 
 Sections 11, 12, 16 and 22. Normalized discrete Helly formulation, simultaneous strict wins, affine rank penalty and the one-probe extremum.
 
-Each old word is assigned a row boosted on missing probes, then redundant rows are removed. The normalization uses barycentric emptiness and also proves the intersection criterion for the real convex hull. The one-probe statement concerns positive budgets. This package supplements the separate proofs of the general bounds.
+Each old word is assigned a row boosted on missing probes, then redundant rows are removed. Normalize a nonzero count vector by its cost to obtain a frequency. In `frequency_maximum`, barycentric emptiness means that every convex combination of the selected frequencies which equals any available frequency has exactly one positive weight. This applies even when the combination equals one of the selected points.
+
+The resulting convex hull contains no additional available frequencies, as `frequency_hull` proves. Checking for additional points alone would miss selected points that are mixtures of other selected points. With two probes at budget two, the two unit frequencies and their midpoint exhaust the grid. Their midpoint is already the half-and-half mixture of the endpoints, so the triple fails barycentric emptiness. The one-probe statement concerns positive budgets. This package supplements the separate proofs of the general bounds.
 
 ## Named statements
 

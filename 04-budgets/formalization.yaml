@@ -1,11 +1,18 @@
 version: v0.4
 project:
   name: The least determining budget and decoding from any full clique
-  description: The first budget R with a strict win and a full span of winning directions at every true
-    profile exists for every irredundant basis. The least determining budget lies between R and 2R.
-    Any full clique at R gives linear equations with unique solutions recovering the list, even against
-    shorter competitors. With spare capacity the determining budget equals the largest minimum cost
-    among the required facet normals and strict wins.
+  description: >-
+    Observations are maxima of linear scores in nonnegative integer directions. In positive
+    dimension, let R be the first budget at which every profile has a strict win and its
+    maximizing directions span, allowing ties in the span. For an irredundant list the least
+    determining budget lies between R and 2R. Any full clique of directions costing at most R
+    decodes the list up to permutation against lists no longer than the original, using
+    observations of sums through 2R. With capacity m above the true size k, assume every
+    profile wins strictly in an everywhere-positive integral direction and every facet has
+    a nonnegative integral supporting normal. The least budget determining all future maxima
+    is the largest of the minimum costs for these facet normals and for strict wins positive
+    on each prescribed subset of min(d, m+1−k) coordinates in dimension d. Each listed price
+    is attained by a feasible direction.
   authors:
   - Michael J Reale
   responsible_maintainers:
@@ -101,6 +108,12 @@ status:
     sorry_count: 0
     axioms: *id001
     literature_dependencies: []
+  - declaration: Graviterra.Budgets.prices_attained
+    file: TetraStereo/Spare.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: []
   - declaration: Graviterra.Budgets.prices_finite
     file: TetraStereo/Spare.lean
     comparator_config: comparator.json
@@ -139,7 +152,9 @@ fidelity:
   divergences: The capacity-k theorem uses indexed lists and recovers equality up to permutation. The
     spare-capacity theorem uses finite sets and matches all future observations. The panel includes
     the zero vector whose value is zero for all nonempty lists. Each facet cost is minimized over integral
-    representatives, and every minimizer is proved primitive. The earlier sharp family is separate.
+    representatives, and every minimizer is proved primitive. Infeasible requirements contribute
+    no price. The exact price formula assumes all facet and strict-win requirements are feasible.
+    The earlier sharp family is separate.
 review:
   status: self-assessed
   notes: Local comparison on the supplied targets. The manuscript has additional arguments. No external

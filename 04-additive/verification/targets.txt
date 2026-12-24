@@ -1,3 +1,14 @@
+Graviterra.Layers.least_iff
+Graviterra.Layers.layer_bound
+Graviterra.Layers.quadratic_gap
+Graviterra.Layers.all_layers_sharp
+Graviterra.Layers.select_jump
+Graviterra.Layers.jump_iff
+Graviterra.Layers.primitive_divides
+Graviterra.Layers.first_iff
+Graviterra.Layers.two_probe_count
+Graviterra.Layers.two_probe_jump
+Graviterra.Layers.opening_iff
 Replication.additive_exp
 Replication.additive_antiExchange
 Replication.additive_missing_empty

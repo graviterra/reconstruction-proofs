@@ -21,8 +21,10 @@ namespace Graviterra.Panels
 open Finset
 variable {X W I J : Type*}
 
-/-- If every matching nonempty list contains a, some observed face is
-a singleton. The converse needs just one maximizer on that face. -/
+/-- For a nonempty panel a point is forced exactly when some observed face is contained in {a}.
+For realizable data the face is nonempty, hence is the singleton {a}.
+An empty observed face precludes every matching list. In this case
+both universal conditions hold vacuously for every a. -/
 theorem forced_iff (s : X → W → ℝ) (E : Finset W) (H : W → ℝ)
     (ne : E.Nonempty) (a : X) :
     let feasible (x : X) := ∀ w ∈ E, s x w ≤ H w

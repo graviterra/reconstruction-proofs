@@ -2,9 +2,21 @@
 
 Michael J Reale, Ph.D. and ChatGPT Astra (AI) · Graviterra
 
-[Paper 4 on Hexagon](https://hexagonmath.org/2612.06669v1) · [Research edition](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/composition/article.pdf) · [Proof index](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/palomar/composition.md) · [Preflight source](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/04-bounds) · [Registration scope](../README.md#palomar-preflight-and-intake)
+[Paper 4 on Hexagon](https://hexagonmath.org/2612.06669v1) · [Research edition](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/composition/article.pdf) · [Proof index](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/palomar/composition.md) · [Preflight configuration](comparator.json) · [Registration scope](../README.md#palomar-preflight-and-intake)
 
-Independent polynomial counting gives a bound for real halfspaces. Normalized essential rows and the origin are polar vertices. The converse follows by maximizing on the compact polar. The integer moment example attains the upper bound and the exact spare-capacity panel cost.
+For k > 0 profiles in dimension d ≥ 2, each strictly exposed by a positive integral direction, consider determining panels against competitors with up to m > k profiles. When a finite panel exists, its least size lies between k plus the inverse cyclic facet threshold and k plus the cyclic facet count on k+d vertices minus one. Integer profiles attain the upper bound. In the plane the sharp minimum is 2k+1. The polar argument uses a base point with strictly positive slack. The facet count requires every facet to admit a supporting equality in a nonnegative integral direction.
+
+## Assumptions and bounds
+
+A measurement word p is a nonnegative integer vector. Its value H(p) is the maximum dot product with a profile. The least panel size counts words, regardless of their lengths. For k strictly exposed profiles and capacity m > k, write F(d,p) for the cyclic facet count and t for the least p ≥ d with F(d,p) ≥ k+1. The compared inequality is
+
+$$
+k+t \le n \le k+F(d,k+d)-1.
+$$
+
+Here n is the smallest size of a finite determining panel, when one exists. The upper endpoint is attained, and the least possible n in dimension two is 2k+1.
+
+The base point z in `polar_vertices` and `panel_hull` must satisfy $H(p)-\langle z,p\rangle>0$ for every nonzero word p. This slack is the denominator in the normalization. The converse results `needed_below` and `enclose` use the stronger condition $z_j<a_j$ in every coordinate j for every profile a. For the count of actual facets, each facet must be the equality set of a supporting inequality in a natural-word direction. Exposure of each profile alone does not provide those directions.
 
 ## Compared targets
 
@@ -14,7 +26,7 @@ Independent polynomial counting gives a bound for real halfspaces. Normalized es
 - Graviterra.Facets.Polar.needed_below — Every nonzero polar vertex comes from a measured word.
 - Graviterra.Facets.Polar.enclose — Covering all nonzero polar vertices suffices for completeness.
 - Graviterra.Facets.bounds — Bound an essential panel from both sides.
-- Graviterra.Facets.facet_interval — Bound the actual number of facets.
+- Graviterra.Facets.facet_interval — Bound the number of facets when every facet is cut out by a supporting equality in a natural-word direction.
 - Graviterra.Facets.panel_interval — Bound the least finite determining cost.
 - Graviterra.Facets.dual_bound — Apply the halfspace bound to the polar.
 - Graviterra.Facets.mandatory — Equality at the upper count forces the full irredundant list.

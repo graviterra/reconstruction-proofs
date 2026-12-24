@@ -1,4 +1,4 @@
 module
-public import TetraStereo.Opening
+public import TetraStereo.Layers
 
-/-! Graviterra · Real score tests and introductory examples. -/
+/-! Graviterra · Sharp jumps of least generators under budgeted additive tests. -/

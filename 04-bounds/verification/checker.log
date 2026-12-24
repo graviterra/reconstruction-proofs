@@ -1,13 +1,13 @@
-Running as unit: run-p1297567-i1275277.scope; invocation ID: 2cdcf38e05a647c7a02ca88611497e67
-8589934592
+Running as unit: run-p3643246-i3607478.scope; invocation ID: a09552ffbc5b4d579b9e93db0b0eec4e
+5368709120
 0
-Wed Dec 23 15:36:51 UTC 2026
+Thu Dec 24 18:57:23 UTC 2026
+replaying TetraStereo.Capacity
+REPLAYED TetraStereo.Capacity
 replaying TetraStereo.Panels
 REPLAYED TetraStereo.Panels
 replaying TetraStereo.TieRank
 REPLAYED TetraStereo.TieRank
-replaying TetraStereo.Capacity
-REPLAYED TetraStereo.Capacity
 replaying TetraStereo.Active
 REPLAYED TetraStereo.Active
 replaying TetraStereo.Anti
@@ -69,6 +69,6 @@ REPLAYED TetraStereo.Maximum
 replaying Solution
 REPLAYED Solution
 PASS
-363286528
+235651072
 0
-Wed Dec 23 15:37:16 UTC 2026
+Thu Dec 24 18:58:39 UTC 2026

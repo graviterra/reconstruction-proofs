@@ -50,8 +50,9 @@ theorem rank_budget {I J : Type*} [Fintype I] [Fintype J]
   refine ⟨budget_helly mh, ?_, fun _ => strict_parity mh⟩
   exact (Nat.add_le_add_left (Submodule.finrank_mono sub) _).trans (first_rank mh)
 
-/-- A family on four letters with a unique first win and fourteen
-essential rivals. All costs are sums of coordinates. -/
+/-- Fourteen essential rivals with strictly positive witnesses. Uniqueness
+and the no-ties conclusion hold for every signed integer vector with
+coordinate sum in (0,T], hence also for nonnegative counts in that range. -/
 theorem fourteen_rivals (a b c : ℕ) :
     let T : ℤ := 30 + 11 * (a : ℤ) + 7 * b + 3 * c
     let cost (x : Fin 4 → ℤ) := ∑ j, x j

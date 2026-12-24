@@ -1,9 +1,12 @@
 version: v0.4
 project:
   name: Disjoint pair sums and optimal point certificates
-  description: This Graviterra development proves the partition of a minimal positive spanning family
-    into disjoint pairs and singletons with strictly positive span. Applied to a forced point, the construction
-    gives a sharp d+1 certificate built from at most 2d−1 original measurements.
+  description: >-
+    A finite catalogue reports its largest score in each measured direction. For a nonempty panel of
+    nonzero count vectors with realizable heights that forces a point, one original measurement
+    suffices in dimension one. In dimension d ≥ 2, at most 2d−1 original measurements suffice.
+    Disjoint pair sums compress the certificate to the sharp size d+1. The proof pairs vectors in a
+    minimal positive spanning family and verifies the coordinate and height conditions.
   authors:
   - Michael J Reale
   responsible_maintainers:
@@ -191,7 +194,8 @@ automation:
   notes: The manuscript credits Michael J Reale, Ph.D. and ChatGPT Astra (AI). Human direction came from
     Michael J Reale. AI agents developed the arguments, code and text.
 fidelity:
-  divergences: The words are nonnegative integer vectors and scores are real. Dimension is at least two.
+  divergences: The words are nonnegative integer vectors and scores are real. The pairing bounds use dimension at least two.
+    The separate oneProbe theorem treats dimension one.
     Restriction to the kernel of a tight exposing functional represents projection. The panel uses the
     true catalogue heights, including on the new summed words. The sharp lower example for the original
     2d−1 measurements is in a companion package.

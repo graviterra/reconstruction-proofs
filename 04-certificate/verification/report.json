@@ -51,13 +51,15 @@
   "build_solution":
   {"output":
    {"proc":
-    {"stdout": "Build completed successfully (4912 jobs).\n", "stderr": ""}},
+    {"stdout":
+     "✔ [4910/4912] Built Solution (694ms)\nBuild completed successfully (4912 jobs).\n",
+     "stderr": ""}},
    "judgement": "success"},
   "build_challenge":
   {"output":
    {"proc":
     {"stdout":
-     "⚠ [3955/3957] Replayed Challenge\nwarning: Challenge.lean:37:8: declaration uses `sorry`\nwarning: Challenge.lean:46:8: declaration uses `sorry`\nwarning: Challenge.lean:77:8: declaration uses `sorry`\nwarning: Challenge.lean:112:8: declaration uses `sorry`\nwarning: Challenge.lean:116:8: declaration uses `sorry`\nwarning: Challenge.lean:121:8: declaration uses `sorry`\nwarning: Challenge.lean:127:8: declaration uses `sorry`\nwarning: Challenge.lean:132:8: declaration uses `sorry`\nwarning: Challenge.lean:137:8: declaration uses `sorry`\nwarning: Challenge.lean:157:8: declaration uses `sorry`\nwarning: Challenge.lean:163:8: declaration uses `sorry`\nwarning: Challenge.lean:171:8: declaration uses `sorry`\nwarning: Challenge.lean:187:8: declaration uses `sorry`\nwarning: Challenge.lean:195:8: declaration uses `sorry`\nwarning: Challenge.lean:200:8: declaration uses `sorry`\nBuild completed successfully (3957 jobs).\n",
+     "⚠ [3955/3957] Built Challenge (802ms)\nwarning: Challenge.lean:37:8: declaration uses `sorry`\nwarning: Challenge.lean:46:8: declaration uses `sorry`\nwarning: Challenge.lean:77:8: declaration uses `sorry`\nwarning: Challenge.lean:112:8: declaration uses `sorry`\nwarning: Challenge.lean:116:8: declaration uses `sorry`\nwarning: Challenge.lean:121:8: declaration uses `sorry`\nwarning: Challenge.lean:127:8: declaration uses `sorry`\nwarning: Challenge.lean:132:8: declaration uses `sorry`\nwarning: Challenge.lean:137:8: declaration uses `sorry`\nwarning: Challenge.lean:157:8: declaration uses `sorry`\nwarning: Challenge.lean:163:8: declaration uses `sorry`\nwarning: Challenge.lean:171:8: declaration uses `sorry`\nwarning: Challenge.lean:187:8: declaration uses `sorry`\nwarning: Challenge.lean:195:8: declaration uses `sorry`\nwarning: Challenge.lean:200:8: declaration uses `sorry`\nBuild completed successfully (3957 jobs).\n",
      "stderr": ""}},
    "judgement": "success"}},
  "judgement": "accepted"}

@@ -1,20 +1,29 @@
-Running as unit: run-p1689633-i1706216.scope; invocation ID: 2401f7f9583a45d39d4424ec0d81efa2
-9663676416
+Running as unit: run-p3644052-i3452432.scope; invocation ID: 3e5512acc622413fa1a23ed39327ac2a
+8589934592
 0
-Wed Dec 23 15:46:44 UTC 2026
-bounded Lean build: exact topological plan contains 3 modules
-bounded Lean build: dependency selection contains 3 modules
-bounded Lean build: [1/3] TetraStereo/Classification.lean
+Thu Dec 24 18:57:25 UTC 2026
+bounded Lean build: exact topological plan contains 4 modules
+bounded Lean build: dependency selection contains 4 modules
+bounded Lean build: [1/4] TetraStereo/Classification.lean
+✔ [2109/2110] Built TetraStereo.Classification (587ms)
 Build completed successfully (2110 jobs).
-bounded Lean build: [2/3] TetraStereo/Additive.lean
+bounded Lean build: [2/4] TetraStereo/Additive.lean
+✔ [4021/4022] Built TetraStereo.Additive (591ms)
 Build completed successfully (4022 jobs).
-bounded Lean build: [3/3] TetraStereo/Opening.lean
+bounded Lean build: [3/4] TetraStereo/Opening.lean
+✔ [4023/4024] Built TetraStereo.Opening (836ms)
 Build completed successfully (4024 jobs).
-bounded Lean build: completed [3/3] modules
+bounded Lean build: [4/4] TetraStereo/Layers.lean
+ℹ [4071/4072] Built TetraStereo.Layers (1.1s)
+info: TetraStereo/Layers.lean:469:0: 'Graviterra.Layers.two_probe_jump' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Layers.lean:470:0: 'Graviterra.Layers.all_layers_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Layers.lean:471:0: 'Graviterra.Layers.opening_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (4072 jobs).
+bounded Lean build: completed [4/4] modules
 
-real	0m4.858s
-user	0m3.272s
-sys	0m1.798s
+real	0m8.305s
+user	0m7.398s
+sys	0m2.903s
 Lake version 5.0.0-src+6be762c (Lean version 4.37.1)
 2242a9c340f63af2aab8b8475030e2fcffaa3f24a46ce6851747a797e9e6b429  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/lake
 d42bdbe506509e88ecadfef183c0df6f55ddb4dd0c7a9933cb224000c0688490  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/lean
@@ -22,15 +31,15 @@ d42bdbe506509e88ecadfef183c0df6f55ddb4dd0c7a9933cb224000c0688490  /mnt/nvme0n1/s
 4f5226680a15811444273975284fcb78cf7f8e6af7afa6312ab41a5b945b8542  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/leanexport
 ef7244959fe53aa85dfab5ce08ae0d53c3830f24258871620c8c10957287d5de  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/con-ron
 5c34d6124b19dfd23c7d0377b520893cf8adec5c23fa0c809dde9e38eb201ffe  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/nanoda_bin
-Wed Dec 23 15:46:49 UTC 2026
+Thu Dec 24 18:57:34 UTC 2026
 
-real	0m21.223s
-user	0m3.114s
-sys	0m0.382s
-4c96df3d8e5e991bb770ac373972c6fd258f917bdf7a2eb34acaa7d7d5616dca  /mnt/nvme0n1/stereochemistry_prover/graviterra-completion-23/jobs/04-additive/report.json
+real	0m19.756s
+user	0m3.028s
+sys	0m0.184s
+541b885e6ca4397c398c1cf9a6252fa18806da915881de93d21d4f61ae8815fa  /mnt/nvme0n1/stereochemistry_prover/graviterra-release-23/nine-fixes-24/jobs/04-additive/report.json
   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
    {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
-     {"stdout": "con-ron: accepted 13985 declarations (--verified)\n",
+     {"stdout": "con-ron: accepted 14405 declarations (--verified)\n",
     "judgement": "success"},
    {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"}},
   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
@@ -41,6 +50,6 @@ sys	0m0.382s
    "judgement": "success"}},
  "judgement": "accepted"}
 PASS
-611340288
+660180992
 0
-Wed Dec 23 15:47:10 UTC 2026
+Thu Dec 24 18:57:54 UTC 2026

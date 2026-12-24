@@ -21,10 +21,11 @@ def cheapest (P : (D → ℕ) → Prop) : ℕ := sInf {n | ∃ p, P p ∧ cost p
 def needs (A : Finset (D → ℝ)) (a : D → ℝ) (T : Finset D) (p : D → ℕ) :=
   strictAt A a p ∧ ∀ j ∈ T, 0 < p j
 
+/-- Exclude empty requirements before reading the natural-number infimum. -/
 def prices (A : Finset (D → ℝ)) (H : (D → ℕ) → ℝ) (m : ℕ) : Set ℕ :=
-  {n | (∃ S, Facet H S ∧ n = cheapest (fun p => S = Cut H p)) ∨
+  {n | (∃ S, Facet H S ∧ (∃ p, S = Cut H p) ∧ n = cheapest (fun p => S = Cut H p)) ∨
     (∃ a ∈ A, ∃ T : Finset D, T.card = min (Fintype.card D) (m+1-A.card) ∧
-      n = cheapest (needs A a T))}
+      (∃ p, needs A a T p) ∧ n = cheapest (needs A a T))}
 
 lemma cheapest_mem {P : (D → ℕ) → Prop} (ne : ∃ p, P p) :
     ∃ p, P p ∧ cost p = cheapest P := by
@@ -74,7 +75,35 @@ theorem primitive_minimum (data : covers H Set.univ A)
   have ku : k ≤ 1 := Nat.le_of_mul_le_mul_right (by simpa using le : k * cost q ≤ 1 * cost q) qpos
   omega
 
+/-- A price is exactly the attained minimum of a feasible requirement.
+This characterization needs no global assumption on the profiles or facets. -/
+theorem prices_attained (n : ℕ) :
+    n ∈ prices A H m ↔
+      (∃ S, Facet H S ∧ ∃ p, S = Cut H p ∧ cost p = n ∧
+        ∀ q, S = Cut H q → n ≤ cost q) ∨
+      (∃ a ∈ A, ∃ T : Finset D, T.card = min (Fintype.card D) (m+1-A.card) ∧
+        ∃ p, needs A a T p ∧ cost p = n ∧ ∀ q, needs A a T q → n ≤ cost q) := by
+  have least (P : (D → ℕ) → Prop) :
+      ((∃ p, P p) ∧ n = cheapest P) ↔
+      ∃ p, P p ∧ cost p = n ∧ ∀ q, P q → n ≤ cost q := by
+    constructor
+    · rintro ⟨feasible,hn⟩
+      obtain ⟨p,hp,eq⟩ := cheapest_mem feasible
+      exact ⟨p,hp,eq.trans hn.symm,fun _ hq => hn.trans_le (cheapest_min hq)⟩
+    rintro ⟨p,hp,eq,lower⟩
+    obtain ⟨q,hq,hmin⟩ := cheapest_mem (P := P) ⟨p,hp⟩
+    exact ⟨⟨p,hp⟩,le_antisymm ((lower q hq).trans_eq hmin)
+      ((cheapest_min hp).trans_eq eq)⟩
+  constructor
+  · rintro (⟨S,hS,h⟩|⟨a,ha,T,hT,h⟩)
+    · exact Or.inl ⟨S,hS,(least (fun p => S = Cut H p)).mp h⟩
+    exact Or.inr ⟨a,ha,T,hT,(least (needs A a T)).mp h⟩
+  rintro (⟨S,hS,h⟩|⟨a,ha,T,hT,h⟩)
+  · exact Or.inl ⟨S,hS,(least (fun p => S = Cut H p)).mpr h⟩
+  exact Or.inr ⟨a,ha,T,hT,(least (needs A a T)).mpr h⟩
+
 theorem prices_finite (data : covers H Set.univ A)
+    (wins : ∀ a ∈ A, ∃ w, strictAt A a w ∧ ∀ j, 0 < w j)
     (normals : ∀ S, Facet H S → ∃ p, S = Cut H p) (m : ℕ) :
     (prices A H m).Finite ∧ (prices A H m).Nonempty := by
   have hf : {S | Facet H S}.Finite := (cuts_finite data).subset (by
@@ -85,13 +114,14 @@ theorem prices_finite (data : covers H Set.univ A)
   have hu := (hf.image (fun S => cheapest (fun p => S = Cut H p))).union (Set.finite_range g)
   constructor
   · apply hu.subset
-    rintro n (⟨S,hS,rfl⟩|⟨a,ha,T,_,rfl⟩)
+    rintro n (⟨S,hS,_,rfl⟩|⟨a,ha,T,_,_,rfl⟩)
     · exact Or.inl ⟨S,hS,rfl⟩
     exact Or.inr ⟨(⟨a,ha⟩,T),rfl⟩
   obtain ⟨a,ha,_⟩ := data.2 0 trivial
   obtain ⟨T,_,hT⟩ := exists_subset_card_eq (show min (Fintype.card D) (m+1-A.card) ≤
     (univ : Finset D).card by rw [card_univ]; exact min_le_left _ _)
-  exact ⟨_,Or.inr ⟨a,ha,T,hT,rfl⟩⟩
+  obtain ⟨w,strict,pos⟩ := wins a ha
+  exact ⟨_,Or.inr ⟨a,ha,T,hT,⟨w,strict,fun j _ => pos j⟩,rfl⟩⟩
 
 variable [DecidableEq D]
 
@@ -105,7 +135,7 @@ theorem spare_at (room : A.card < m) (data : covers H Set.univ A)
     refine ⟨fun S hS => ?_,?_⟩
     · obtain ⟨p,_,hp⟩ := fac S hS
       exact ⟨p,hp⟩
-    rintro n (⟨S,hS,rfl⟩|⟨a,hA,T,hT,rfl⟩)
+    rintro n (⟨S,hS,_,rfl⟩|⟨a,hA,T,hT,_,rfl⟩)
     · obtain ⟨p,hle,hp⟩ := fac S hS
       exact (cheapest_min (P := fun w => S = Cut H w) hp).trans (mem_panel.mp hle)
     obtain ⟨w,hw,hwin⟩ := win a hA T (by omega)
@@ -114,7 +144,7 @@ theorem spare_at (room : A.card < m) (data : covers H Set.univ A)
   constructor
   · intro S hS
     obtain ⟨w,hw,e⟩ := cheapest_mem (P := fun w => S = Cut H w) (normals _ hS)
-    exact ⟨w,mem_panel.mpr (ub _ (Or.inl ⟨S,hS,e⟩)),hw⟩
+    exact ⟨w,mem_panel.mpr (ub _ (Or.inl ⟨S,hS,⟨w,hw⟩,e⟩)),hw⟩
   intro a hA T hT
   let s := min (Fintype.card D) (m+1-A.card)
   have ts : T.card ≤ s := le_min (card_le_univ _) (by omega)
@@ -122,13 +152,13 @@ theorem spare_at (room : A.card < m) (data : covers H Set.univ A)
     (by rw [card_univ]; exact min_le_left _ _)
   obtain ⟨p,hp,pos⟩ := ha _ hA
   obtain ⟨w,⟨hwin,hpos⟩,eq⟩ := cheapest_mem (P := needs A a U) ⟨p,hp,fun j _ => pos j⟩
-  exact ⟨w,mem_panel.mpr (ub _ (Or.inr ⟨a,hA,U,he,eq⟩)),hwin,fun j hj => hpos _ (tu hj)⟩
+  exact ⟨w,mem_panel.mpr (ub _ (Or.inr ⟨a,hA,U,he,⟨w,hwin,hpos⟩,eq⟩)),hwin,fun j hj => hpos _ (tu hj)⟩
 
 theorem spare_budget (room : A.card < m) (data : covers H Set.univ A)
     (ha : ∀ a ∈ A, ∃ w, strictAt A a w ∧ ∀ j, 0 < w j)
     (normals : ∀ S, Facet H S → ∃ p, S = Cut H p) :
     ∃ N, IsGreatest (prices A H m) N ∧ IsLeast {n | Determines H m (panel D n)} N := by
-  obtain ⟨fin,ne⟩ := prices_finite data normals m
+  obtain ⟨fin,ne⟩ := prices_finite data ha normals m
   let N := sSup (prices A H m)
   have mem : N ∈ prices A H m := Nat.sSup_mem ne fin.bddAbove
   have ub : ∀ n ∈ prices A H m, n ≤ N := fun _ h => le_csSup fin.bddAbove h

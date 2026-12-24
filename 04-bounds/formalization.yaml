@@ -1,9 +1,14 @@
 version: v0.4
 project:
   name: Sharp maximum and two-sided panel bounds with spare capacity
-  description: Independent polynomial counting gives a bound for real halfspaces. Normalized essential
-    rows and the origin are polar vertices. The converse follows by maximizing on the compact polar.
-    The integer moment example attains the upper bound and the exact spare-capacity panel cost.
+  description: >-
+    For k > 0 profiles in dimension d ≥ 2, each strictly exposed by a positive integral direction,
+    consider determining panels against competitors with up to m > k profiles. When a finite panel
+    exists, its least size lies between k plus the inverse cyclic facet threshold and k plus the
+    cyclic facet count on k+d vertices minus one. Integer profiles attain the upper bound. In the
+    plane the sharp minimum is 2k+1. The polar argument uses a base point with strictly positive
+    slack. The facet count requires every facet to admit a supporting equality in a nonnegative
+    integral direction.
   authors:
   - Michael J Reale
   responsible_maintainers:

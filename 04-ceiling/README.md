@@ -2,16 +2,20 @@
 
 Michael J Reale, Ph.D. and ChatGPT Astra (AI) · Graviterra
 
-[Paper 4 on Hexagon](https://hexagonmath.org/2612.06669v1) · [Research edition](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/composition/article.pdf) · [Proof index](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/palomar/composition.md) · [Preflight source](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/04-ceiling) · [Registration scope](../README.md#palomar-preflight-and-intake)
+[Paper 4 on Hexagon](https://hexagonmath.org/2612.06669v1) · [Research edition](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/composition/article.pdf) · [Proof index](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/palomar/composition.md) · [Preflight configuration](comparator.json) · [Registration scope](../README.md#palomar-preflight-and-intake)
 
-At cost N+1 the sharp number of essential rivals is 2ᵈ−1−r when the first winning counts have rank at least r. The upper bound uses real gains. The matching construction gives nonnegative integer profiles, exactly r independent first winners, a unique nontrivial rule at N and the identity closure thereafter. The proof treats d ≥ 4 and N ≥ 9d+20.
+With d probes a positive-cost count vector wins if its gain against every rival is strictly positive. No vector wins through cost N, but deleting any one rival permits a win within that budget. For d ≥ 4, N ≥ 9d+20 and 1 ≤ r ≤ d, the sharp maximum number of these essential rivals is 2ᵈ−1−r when the first wins at N+1 span at least r dimensions. Nonnegative integer profiles attain the real upper bound. In this construction, at N the only possible addition to a set is the distinguished candidate, added exactly when missing and all rivals are present. Scores are distinct through N+1. Anti-exchange holds at every positive budget.
+
+A word records how many times each probe is used. Its cost is the sum of the counts, and gain is the candidate’s score minus the rival’s score. For each essential rival there is a word of cost between 1 and N on which the candidate strictly beats every other rival. The rival in question prevents that win.
+
+Closure adds a profile when, on each affordable word, some member of the set ties or beats it. In the extremal construction, the set of all rivals forces the candidate through budget N. No proper subset does so at N. At T = N+1 there are exactly r linearly independent first wins. From that budget onward every set is closed. Distinctness of scores is guaranteed only through T.
 
 ## Compared targets
 
 - Graviterra.Extension.one_more — Raise the rank by one while adding a coordinate and exactly 2ⁿ−1 contacts.
 - Graviterra.Extension.raise_many — Iterate the rank extension with a reserve for each step.
 - Graviterra.Extension.four_starts — Reduce all ranks to four families of starting configurations.
-- Graviterra.Extension.realize — Convert a signed configuration into nonnegative integer scores with strict priorities and anti-exchange at all budgets.
+- Graviterra.Extension.realize — Convert a signed configuration into nonnegative integer scores with pairwise distinct scores on words of positive cost through T and anti-exchange at every positive budget.
 - Graviterra.Extension.all_ranks — Combine extension and realization under the four seed hypotheses.
 - Graviterra.Extension.seed_four — Construct the four-dimensional rank-one family with reserve.
 - Graviterra.Extension.fourteen_offsets — Realize fourteen contacts for all prescribed offsets starting at cost 30.

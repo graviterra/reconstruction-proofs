@@ -1,4 +1,7 @@
 module
+public import Mathlib.Algebra.Order.Archimedean.Real.Basic
+public import Mathlib.Algebra.BigOperators.Ring.Finset
+public import Mathlib.Data.Fintype.EquivFin
 public import Mathlib.Data.Nat.Choose.Bounds
 public import Mathlib.Data.Nat.Sqrt
 public import Mathlib.Order.Lattice.Nat
@@ -8,10 +11,10 @@ public import Mathlib.Tactic.Ring
 @[expose] public section
 
 /-!
-# Graviterra · Cyclic counts and their inverse thresholds
+# Graviterra · Stability and sharp cyclic bounds for determining panels
 Michael J Reale, Ph.D. and ChatGPT Astra (AI) · Graviterra
 
-This numerical layer does not assume any polyhedral comparison.
+The numerical layer is followed by the determining-panel statements.
 The additive binomial formula gives F(d,d)=2, so the endpoint d can
 be included in the minimization and handles k=1 automatically.
 -/
@@ -154,6 +157,78 @@ theorem spare_order (hd : 2 ≤ d) (hk : 1 ≤ k) :
   sorry
 
 theorem spare_small (k : ℕ) : F 2 (k+2) - 1 = k+1 ∧ F 3 (k+3) - 1 = 2*k+1 := by
+  sorry
+
+end Graviterra.Cyclic
+
+noncomputable section
+namespace Graviterra.Capacity
+open Finset
+variable {I D : Type*} [Fintype I] [Fintype D]
+def eval (x : D → ℝ) (p : D → ℕ) := ∑ j, (p j : ℝ) * x j
+def covers (H : (D → ℕ) → ℝ) (E : Set (D → ℕ)) (B : Finset (D → ℝ)) :=
+  (∀ x ∈ B, ∀ w ∈ E, eval x w ≤ H w) ∧ (∀ w ∈ E, ∃ x ∈ B, eval x w = H w)
+
+def strictAt (A : Finset (D → ℝ)) (a : D → ℝ) (w : D → ℕ) :=
+  ∀ x ∈ A, x ≠ a → eval x w < eval a w
+
+end Graviterra.Capacity
+namespace Graviterra.Facets
+open Finset Graviterra.Capacity
+open scoped Classical
+variable {D : Type} [Fintype D]
+variable {A : Finset (D → ℝ)} {E : Finset (D → ℕ)} {H : (D → ℕ) → ℝ}
+set_option maxHeartbeats 900000
+
+def Determines (H : (D → ℕ) → ℝ) (m : ℕ) (E : Finset (D → ℕ)) :=
+  ∀ B : Finset (D → ℝ), B.card ≤ m → covers H E B → covers H Set.univ B
+
+end Graviterra.Facets
+
+namespace Graviterra.Cyclic
+open Finset Graviterra.Capacity Graviterra.Facets
+open scoped Classical
+variable {D : Type} [Fintype D] [Nontrivial D]
+    {A : Finset (D → ℝ)} {H : (D → ℕ) → ℝ} {E : Finset (D → ℕ)} {m n : ℕ}
+
+theorem defect_bound (spare : A.card < m) (data : covers H Set.univ A)
+    (exposed : ∀ a ∈ A, ∃ w, strictAt A a w ∧ ∀ j, 0 < w j)
+    (ok : Determines H m E)
+    (best : IsLeast {t | ∃ Q : Finset (D → ℕ), Determines H m Q ∧ Q.card = t} n)
+    (U : Finset (D → ℝ)) (inside : U ⊆ A)
+    (miss : ∀ a ∈ U, ∀ w ∈ E, strictAt A a w → ∃ j, w j = 0) :
+    n + (m+1-A.card) * U.card ≤ E.card := by
+  sorry
+
+theorem capacity_gap (spare : A.card < m) (data : covers H Set.univ A)
+    (exposed : ∀ a ∈ A, ∃ w, strictAt A a w ∧ ∀ j, 0 < w j)
+    (ok : Determines H m E)
+    (best : IsLeast {t | ∃ Q : Finset (D → ℕ), Determines H m Q ∧ Q.card = t} n)
+    (near : E.card < n + (m+1-A.card)) : ∀ r, Determines H r E := by
+  sorry
+
+theorem gap_attained (hm : 2 ≤ m) (dim : Fintype.card D = m+1) :
+    ∃ E : Finset (D → ℕ),
+      IsLeast {t | ∃ Q : Finset (D → ℕ), Determines 0 m Q ∧ Q.card = t} (m+2) ∧
+      E.card = (m+2)+m ∧ Determines 0 m E ∧ ¬ Determines 0 (m+1) E := by
+  sorry
+
+def UniformModel (D : Type) [Fintype D] (k n : ℕ) : Prop :=
+  ∃ (A : Finset (D → ℝ)) (H : (D → ℕ) → ℝ) (E : Finset (D → ℕ)),
+    A.card = k ∧ covers H Set.univ A ∧
+    (∀ a ∈ A, ∃ w, strictAt A a w ∧ ∀ j, 0 < w j) ∧
+    (∀ a ∈ A, ∀ j, ∃ z : ℕ, a j = z) ∧
+    E.card = n ∧ (∀ r, Determines H r E) ∧
+    ∀ m, k < m → ∀ Q : Finset (D → ℕ), Determines H m Q → n ≤ Q.card
+
+theorem uniform_extrema (D : Type) [Fintype D] [Nontrivial D] {k : ℕ} (pos : 0 < k) :
+    IsLeast {n | UniformModel D k n} (k + threshold (Fintype.card D) k) ∧
+    IsGreatest {n | UniformModel D k n} (k + F (Fintype.card D) (k + Fintype.card D) - 1) := by
+  sorry
+
+theorem budget_frontier (D : Type) [Fintype D] [Nontrivial D] {k b : ℕ} (pos : 0 < k) :
+    (∃ n ≤ b, UniformModel D k n) ↔
+      k + Fintype.card D ≤ b ∧ k+1 ≤ F (Fintype.card D) (b-k) := by
   sorry
 
 end Graviterra.Cyclic

@@ -1,18 +1,20 @@
-Running as unit: run-p1401565-i1446123.scope; invocation ID: df89e48f65b643ae9b12987cf6337c51
-9663676416
+Running as unit: run-p3564665-i3569397.scope; invocation ID: 780c6da218154e039976b8a76af9b015
+8589934592
 0
-Wed Dec 23 15:38:47 UTC 2026
+Thu Dec 24 18:53:48 UTC 2026
 bounded Lean build: exact topological plan contains 2 modules
 bounded Lean build: dependency selection contains 2 modules
 bounded Lean build: [1/2] TetraStereo/Pairing.lean
+✔ [3913/3914] Built TetraStereo.Pairing (1.1s)
 Build completed successfully (3914 jobs).
 bounded Lean build: [2/2] TetraStereo/Lift.lean
+✔ [4907/4908] Built TetraStereo.Lift (1.9s)
 Build completed successfully (4908 jobs).
 bounded Lean build: completed [2/2] modules
 
-real	0m3.658s
-user	0m2.660s
-sys	0m1.188s
+real	0m6.898s
+user	0m6.910s
+sys	0m2.828s
 Lake version 5.0.0-src+6be762c (Lean version 4.37.1)
 2242a9c340f63af2aab8b8475030e2fcffaa3f24a46ce6851747a797e9e6b429  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/lake
 d42bdbe506509e88ecadfef183c0df6f55ddb4dd0c7a9933cb224000c0688490  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/lean
@@ -20,12 +22,12 @@ d42bdbe506509e88ecadfef183c0df6f55ddb4dd0c7a9933cb224000c0688490  /mnt/nvme0n1/s
 4f5226680a15811444273975284fcb78cf7f8e6af7afa6312ab41a5b945b8542  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/leanexport
 ef7244959fe53aa85dfab5ce08ae0d53c3830f24258871620c8c10957287d5de  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/con-ron
 5c34d6124b19dfd23c7d0377b520893cf8adec5c23fa0c809dde9e38eb201ffe  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/nanoda_bin
-Wed Dec 23 15:38:51 UTC 2026
+Thu Dec 24 18:53:55 UTC 2026
 
-real	0m32.138s
-user	0m4.878s
-sys	0m0.427s
-89793c9291e1d6d9b45669f8ca64352a98e5a8615a140929d57753d84a08a0e3  /mnt/nvme0n1/stereochemistry_prover/graviterra-completion-23/jobs/04-certificate/report.json
+real	0m34.828s
+user	0m4.721s
+sys	0m0.457s
+f40d9fe9c53383674f05950c28c13f7f3230f3ecc38bf37c4b821757d644f83f  /mnt/nvme0n1/stereochemistry_prover/graviterra-release-23/nine-fixes-24/jobs/04-certificate/report.json
   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
    {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
      {"stdout": "con-ron: accepted 26847 declarations (--verified)\n",
@@ -39,6 +41,6 @@ sys	0m0.427s
    "judgement": "success"}},
  "judgement": "accepted"}
 PASS
-900915200
+1901854720
 0
-Wed Dec 23 15:39:23 UTC 2026
+Thu Dec 24 18:54:30 UTC 2026

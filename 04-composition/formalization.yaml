@@ -1,9 +1,13 @@
 version: v0.4
 project:
   name: Independent composition, decoding panels and first wins
-  description: For finite score tables, the closure under repeated independent tests recovers least
-    generators. This package also treats finite determination by specified integral measurements and
-    the rank obstruction for minimal temporary rules.
+  description: >-
+    Independent tests characterize finite convex geometries and recover their least generators. A
+    pairing argument decodes exposed rows from maxima at doubled cost. The factor of two is sharp.
+    For every integer n ≥ 12, two four-coordinate lists each have strict wins and full spanning sets
+    of tight directions by n, yet their maxima agree at every cost below 2n and first differ at 2n.
+    The results also include the rank obstruction for minimal temporary rules and a construction
+    with fourteen rivals.
   authors:
   - Michael J Reale
   responsible_maintainers:

@@ -1,10 +1,13 @@
 version: v0.4
 project:
-  name: Classification for real additive tests and the opening examples
-  description: Arbitrary additive real scores give exactly the finite convex geometries when distinct
-    labels are separated and a test is available. The observations determine the closure, its least
-    generator and the strict winners. The five-label table has successive least generators ABC, ABCD
-    and the full catalogue. The three measurements 3, 5 and 8 force the point (3,5).
+  name: Sharp jumps of least generators under budgeted additive tests
+  description: For a finite catalogue of real score vectors, observe maxima against nonnegative integer
+    counts of positive sum at most the budget. When inclusion-least generating subsets exist at two
+    budgets, they are nested and the number of new labels is at most the number of newly affordable
+    primitive count directions. A single bounded nonnegative integer table attains equality at every
+    budget up to a chosen horizon. For two fixed budgets, restricting its catalogue realizes every
+    jump size from zero to this bound. For two probes the one-step maximum at cost n ≥ 2 is Euler’s
+    totient of n. The package also treats unrestricted additive tests and the five-label example.
   authors:
   - Michael J Reale
   responsible_maintainers:
@@ -17,6 +20,13 @@ classification:
   - 06A15
   - 52A01
 sources:
+- title: Sharp jumps of least generators under budgeted additive tests
+  type: original-proof
+  location: TetraStereo/Layers.lean, namespace Graviterra.Layers
+  relationship: formalizes
+  note: Graviterra formal supplement. The budget jump theorems and the construction using quadratic
+    scores are presented here separately from the article. This designation describes provenance
+    and makes no claim of priority.
 - title: One more copy. How independent tests reveal hidden generators
   authors:
   - Michael J Reale
@@ -37,8 +47,10 @@ related_formalizations:
     and least-generator equivalence have classical antecedents, including Richter and Rogers, and Kempner
     and Levit, as discussed in the manuscript. No priority claim is made here.
 status:
-  scope: Opening and Sections 1–2. Classification for arbitrary additive tests, recovery, the five-label
-    example and the two-coordinate certificate.
+  scope: The sharp budget jump theorem, simultaneous integer realization, prescribed subsets of
+    new directions, primitive directions, two-probe totient formula and equivalence with the
+    five-label example. Also the opening and Sections 1–2 of the cited article, including the
+    unrestricted classification, recovery and two-coordinate certificate.
   sorry_count: 0
   sorry_in_definitions: 0
   axioms: &id001
@@ -46,6 +58,72 @@ status:
   - Classical.choice
   - Quot.sound
   main_results:
+  - declaration: Graviterra.Layers.least_iff
+    file: TetraStereo/Layers.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: []
+  - declaration: Graviterra.Layers.layer_bound
+    file: TetraStereo/Layers.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: []
+  - declaration: Graviterra.Layers.quadratic_gap
+    file: TetraStereo/Layers.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: []
+  - declaration: Graviterra.Layers.all_layers_sharp
+    file: TetraStereo/Layers.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: []
+  - declaration: Graviterra.Layers.select_jump
+    file: TetraStereo/Layers.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: []
+  - declaration: Graviterra.Layers.jump_iff
+    file: TetraStereo/Layers.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: []
+  - declaration: Graviterra.Layers.primitive_divides
+    file: TetraStereo/Layers.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: []
+  - declaration: Graviterra.Layers.first_iff
+    file: TetraStereo/Layers.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: []
+  - declaration: Graviterra.Layers.two_probe_count
+    file: TetraStereo/Layers.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: []
+  - declaration: Graviterra.Layers.two_probe_jump
+    file: TetraStereo/Layers.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: []
+  - declaration: Graviterra.Layers.opening_iff
+    file: TetraStereo/Layers.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: []
   - declaration: Replication.additive_exp
     file: TetraStereo/Additive.lean
     comparator_config: comparator.json
@@ -130,14 +208,16 @@ automation:
     models:
     - GPT-6
     framework: Codex
-    tool_setup: Lean port, independent statement, internal review and verification.
+    tool_setup: Lean port, budget jump proofs, independent statements and internal verification.
     prompting_notes: Prepare the independent statement and checked proof for Palomar.
   notes: The manuscript credits Michael J Reale, Ph.D. and ChatGPT Astra (AI). Human direction came
     from Michael J Reale. AI agents developed the arguments, code and text.
 fidelity:
-  divergences: The observed maximum is recorded by its lower interval, empty for the empty family. The
-    forward direction uses the real exponential. The converse uses additive integer weights. The examples
-    are direct verifications. The three-probe optimum is in the separate extremal comparison.
+  divergences: The budget theorems extend the opening example. Their upper bound assumes least
+    generating subsets at both endpoints and allows ties. Prescribing a jump controls the earlier
+    budgets and the final endpoint, with no intermediate existence assertion. The article’s
+    unrestricted observations are encoded by lower intervals. The three-probe optimum belongs
+    to a separate comparison.
 review:
   status: self-assessed
   notes: Local comparison on the supplied targets. The manuscript has additional arguments. No external

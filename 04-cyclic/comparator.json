@@ -2,6 +2,11 @@
   "challenge_module": "Challenge",
   "solution_module": "Solution",
   "theorem_names": [
+    "Graviterra.Cyclic.defect_bound",
+    "Graviterra.Cyclic.capacity_gap",
+    "Graviterra.Cyclic.gap_attained",
+    "Graviterra.Cyclic.uniform_extrema",
+    "Graviterra.Cyclic.budget_frontier",
     "Graviterra.Cyclic.even",
     "Graviterra.Cyclic.odd",
     "Graviterra.Cyclic.scaled_even",

@@ -37,10 +37,10 @@ The [proof index](proof-index.csv) gives individual declarations, source files a
 | Project | Result | Role | Targets |
 |---|---|---|---:|
 | [04-adapter](04-adapter/README.md) | [Simple top edges in the original lattice](04-adapter/Challenge.lean) | supporting | [2](04-adapter/verification/report.json) |
-| [04-additive](04-additive/README.md) | [Classification for real additive tests and the opening examples](04-additive/Challenge.lean) | candidate | [12](04-additive/verification/report.json) |
+| [04-additive](04-additive/README.md) | [Sharp jumps of least generators under budgeted additive tests](04-additive/Challenge.lean) | candidate | [23](04-additive/verification/report.json) |
 | [04-biased](04-biased/README.md) | [Independent biased blocks in a band of affordable supports](04-biased/Challenge.lean) | candidate | [17](04-biased/verification/report.json) |
 | [04-bounds](04-bounds/README.md) | [Sharp maximum and two-sided panel bounds with spare capacity](04-bounds/Challenge.lean) | candidate | [16](04-bounds/verification/report.json) |
-| [04-budgets](04-budgets/README.md) | [The least determining budget and decoding from any full clique](04-budgets/Challenge.lean) | candidate | [13](04-budgets/verification/report.json) |
+| [04-budgets](04-budgets/README.md) | [The least determining budget and decoding from any full clique](04-budgets/Challenge.lean) | candidate | [14](04-budgets/verification/report.json) |
 | [04-ceiling](04-ceiling/README.md) | [The sharp first-win tradeoff and the parity ceiling](04-ceiling/Challenge.lean) | candidate | [16](04-ceiling/verification/report.json) |
 | [04-cell](04-cell/README.md) | [Anchor mixtures and costs imply the cell tests](04-cell/Challenge.lean) | supporting | [5](04-cell/verification/report.json) |
 | [04-census](04-census/README.md) | [Counting the enumeration and price rejections at edge indices two through six](04-census/Challenge.lean) | supporting | [2](04-census/verification/report.json) |
@@ -48,7 +48,7 @@ The [proof index](proof-index.csv) gives individual declarations, source files a
 | [04-composition](04-composition/README.md) | [Independent composition, decoding panels and first wins](04-composition/Challenge.lean) | candidate | [17](04-composition/verification/report.json) |
 | [04-conclusion](04-conclusion/README.md) | [The three smooth tables and the determinant gap for fourteen contacts](04-conclusion/Challenge.lean) | candidate | [3](04-conclusion/verification/report.json) |
 | [04-counts](04-counts/README.md) | [Counting the ordered smooth tops and the parity certificates](04-counts/Challenge.lean) | supporting | [2](04-counts/verification/report.json) |
-| [04-cyclic](04-cyclic/README.md) | [Cyclic counts and their inverse thresholds](04-cyclic/Challenge.lean) | candidate | [34](04-cyclic/verification/report.json) |
+| [04-cyclic](04-cyclic/README.md) | [Stability and sharp cyclic bounds for determining panels](04-cyclic/Challenge.lean) | candidate | [39](04-cyclic/verification/report.json) |
 | [04-decoder](04-decoder/README.md) | [A finite decoder for numerical profiles](04-decoder/Challenge.lean) | candidate | [20](04-decoder/verification/report.json) |
 | [04-drop](04-drop/README.md) | [The first drop and recovery with four probes](04-drop/Challenge.lean) | candidate | [5](04-drop/verification/report.json) |
 | [04-early](04-early/README.md) | [Simultaneous next wins, normalized frequencies and affine rank](04-early/Challenge.lean) | candidate | [13](04-early/verification/report.json) |

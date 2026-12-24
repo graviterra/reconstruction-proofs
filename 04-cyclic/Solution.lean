@@ -1,2 +1,2 @@
 module
-public import TetraStereo.Cyclic
+public import TetraStereo.Universal

@@ -198,10 +198,11 @@ def cheapest (P : (D → ℕ) → Prop) : ℕ := sInf {n | ∃ p, P p ∧ cost p
 def needs (A : Finset (D → ℝ)) (a : D → ℝ) (T : Finset D) (p : D → ℕ) :=
   strictAt A a p ∧ ∀ j ∈ T, 0 < p j
 
+/-- Exclude empty requirements before reading the natural-number infimum. -/
 def prices (A : Finset (D → ℝ)) (H : (D → ℕ) → ℝ) (m : ℕ) : Set ℕ :=
-  {n | (∃ S, Facet H S ∧ n = cheapest (fun p => S = Cut H p)) ∨
+  {n | (∃ S, Facet H S ∧ (∃ p, S = Cut H p) ∧ n = cheapest (fun p => S = Cut H p)) ∨
     (∃ a ∈ A, ∃ T : Finset D, T.card = min (Fintype.card D) (m+1-A.card) ∧
-      n = cheapest (needs A a T))}
+      (∃ p, needs A a T p) ∧ n = cheapest (needs A a T))}
 
 
 theorem primitive_minimum (data : covers H Set.univ A)
@@ -210,7 +211,18 @@ theorem primitive_minimum (data : covers H Set.univ A)
     0 < cost p ∧ ∀ (k : ℕ) (q : D → ℕ), p = k • q → k = 1 := by
   sorry
 
+/-- A price is exactly the attained minimum of a feasible requirement.
+This characterization needs no global assumption on the profiles or facets. -/
+theorem prices_attained (n : ℕ) :
+    n ∈ prices A H m ↔
+      (∃ S, Facet H S ∧ ∃ p, S = Cut H p ∧ cost p = n ∧
+        ∀ q, S = Cut H q → n ≤ cost q) ∨
+      (∃ a ∈ A, ∃ T : Finset D, T.card = min (Fintype.card D) (m+1-A.card) ∧
+        ∃ p, needs A a T p ∧ cost p = n ∧ ∀ q, needs A a T q → n ≤ cost q) := by
+  sorry
+
 theorem prices_finite (data : covers H Set.univ A)
+    (wins : ∀ a ∈ A, ∃ w, strictAt A a w ∧ ∀ j, 0 < w j)
     (normals : ∀ S, Facet H S → ∃ p, S = Cut H p) (m : ℕ) :
     (prices A H m).Finite ∧ (prices A H m).Nonempty := by
   sorry

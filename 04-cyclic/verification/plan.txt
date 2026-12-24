@@ -1,3 +1,53 @@
-bounded Lean build: exact topological plan contains 1 modules
-bounded Lean build: dependency selection contains 1 modules
+bounded Lean build: exact topological plan contains 51 modules
+bounded Lean build: dependency selection contains 51 modules
+  TetraStereo.Capacity
+  TetraStereo.Panels
+  TetraStereo.TieRank
+  TetraStereo.Active
+  TetraStereo.Anti
   TetraStereo.Cyclic
+  TetraStereo.Proof
+  TetraStereo.Faces
+  TetraStereo.Facets
+  TetraStereo.Parity
+  TetraStereo.Uniform
+  TetraStereo.Natural
+  TetraStereo.Hull
+  TetraStereo.Radial
+  TetraStereo.Minimum
+  TetraStereo.Polar
+  TetraStereo.Attainment
+  TetraStereo.Row
+  TetraStereo.SweepDefs
+  TetraStereo.TransformDefs
+  TetraStereo.Slice
+  TetraStereo.CountSlice
+  TetraStereo.Enclose
+  TetraStereo.Transfer
+  TetraStereo.IntegralAttainment
+  TetraStereo.Generic
+  TetraStereo.Signs
+  TetraStereo.TriangleRank
+  TetraStereo.Partition
+  TetraStereo.RealRows
+  TetraStereo.Polytope
+  TetraStereo.Roots
+  TetraStereo.Sign
+  TetraStereo.Words
+  TetraStereo.Spectrum
+  TetraStereo.SweepRows
+  TetraStereo.SweepPack
+  TetraStereo.SweepTransfer
+  TetraStereo.SweepTimes
+  TetraStereo.Sweep
+  TetraStereo.Slope
+  TetraStereo.Height
+  TetraStereo.Transform
+  TetraStereo.Trim
+  TetraStereo.Gap
+  TetraStereo.Needed
+  TetraStereo.Inclusion
+  TetraStereo.SpareMoment
+  TetraStereo.Whole
+  TetraStereo.Maximum
+  TetraStereo.Universal

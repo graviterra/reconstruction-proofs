@@ -1,10 +1,13 @@
 version: v0.4
 project:
-  name: Cyclic counts and their inverse thresholds
-  description: This Graviterra development proves arithmetic identities for the additive cyclic binomial
-    formula and its inverse threshold, including unit growth of the inverse, explicit dimension-dependent
-    estimates and numerical examples. The polyhedral comparison and realization theorems lie outside this
-    scope.
+  name: Stability and sharp cyclic bounds for determining panels
+  description: For k real profiles in d ≥ 2 dimensions, assume each wins strictly at a positive integral
+    word. A panel determines the score at capacity m > k if agreement on that panel by any family of at
+    most m real profiles implies agreement at every natural word. For a score admitting a finite optimum
+    n, each profile without a positive strict witness in the panel adds at least m+1−k measurements above
+    n. Below that excess the same panel determines the score at every finite capacity. The gap is attained
+    for every m ≥ 2 when k=1 and d=m+1. The cyclic minimum and maximum each have a fixed nonnegative integer
+    realization and a fixed panel simultaneously optimal at all spare capacities.
   authors:
   - Michael J Reale
   responsible_maintainers:
@@ -25,16 +28,16 @@ sources:
     role: AI collaborator credited on the Graviterra research edition
   type: paper
   id: https://github.com/graviterra/mathematics/blob/340eb06d84a75202bb7d98f8c9bbce17e10fc7d3/preprints/reconstruction/2026-12-22/composition/article.pdf
-  location: Paper 4, Sections 7 and 8. The comparison has 34 numerical targets. It covers cyclic counts,
-    their inverse thresholds, explicit polynomial growth bounds and numerical corollaries. It excludes
-    the geometric interpretation and constructions.
+  location: Paper 4, Sections 7 and 8, on determining panels and cyclic counts. The stability results
+    extend these sections.
   relationship: formalizes
-  note: Graviterra research edition of 22 December 2026. The formalization and manuscript are part of
-    the same project.
+  note: Graviterra research edition of 22 December 2026. The defect estimate, sharp gap examples, simultaneous
+    extrema and budget test are subsequent deductions in Universal.lean.
 status:
-  scope: Paper 4, Sections 7 and 8. The comparison has 34 numerical targets. It covers cyclic counts,
-    their inverse thresholds, explicit polynomial growth bounds and numerical corollaries. It excludes
-    the geometric interpretation and constructions.
+  scope: Five results connect stability with sharp polyhedral bounds. The extremal statements concern
+    panel sizes that are optimal at every m > k for the same k ≥ 1 nonnegative integer profiles and the
+    same panel. Competitors can have real coordinates. The budget test is existential over score families.
+    The comparison also includes 34 results about the cyclic expression and its inverse.
   sorry_count: 0
   sorry_in_definitions: 0
   axioms:
@@ -42,6 +45,51 @@ status:
   - Classical.choice
   - Quot.sound
   main_results:
+  - declaration: Graviterra.Cyclic.defect_bound
+    file: TetraStereo/Universal.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.Cyclic.capacity_gap
+    file: TetraStereo/Universal.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.Cyclic.gap_attained
+    file: TetraStereo/Universal.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.Cyclic.uniform_extrema
+    file: TetraStereo/Universal.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.Cyclic.budget_frontier
+    file: TetraStereo/Universal.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
   - declaration: Graviterra.Cyclic.even
     file: TetraStereo/Cyclic.lean
     comparator_config: comparator.json
@@ -365,11 +413,11 @@ automation:
   notes: The manuscript credits Michael J Reale, Ph.D. and ChatGPT Astra (AI). Human direction came from
     Michael J Reale. AI agents developed the arguments, code and text.
 fidelity:
-  divergences: F is the additive binomial expression. Its value at p=d is 2, incorporating the special
-    threshold for one profile into the same inverse formula. The relation to the printed fraction is proved
-    after clearing its denominator. The upper bound theorem for polytopes and rational polyhedral constructions
-    are external to this arithmetic comparison. The proofs establish the numerical inputs and do not assert
-    attainment by actual score families.
+  divergences: The additive binomial convention gives F(d,d)=2 for the single-profile endpoint. For m
+    > k we prove the comparison and integral realizations through local Lean dependencies, including the
+    polyhedral upper bound. We derive a stability theorem and strengthen attainment by requiring one panel
+    for all spare capacities. This does not assert simultaneous minimality at m ≤ k, attainment of every
+    intermediate size or sharpness of the defect bound for each fixed k and d.
 review:
   status: self-assessed
   notes: Local Comparator checked the exported statements and axiom dependencies. Lean, NanoDa and con-ron

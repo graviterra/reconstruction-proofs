@@ -1,9 +1,12 @@
 version: v0.4
 project:
   name: Uniform asymptotics of minimal finite premises
-  description: This Graviterra development proves that both finite premise extrema approach the affordable
-    parity count uniformly over all positive integer budgets. It includes the finite geometric characterization,
-    the immediate exit theorem, a translated cube and an explicit fair-block selection bound.
+  description: >-
+    The largest minimal premise size H and the immediate-exit supremum J both approach the number of
+    affordable nonempty parity classes uniformly over positive budgets. J is zero when no system
+    qualifies. Lower bounds use a translated cube and a retained band of supports. The fixed-budget
+    law is dᴺ/N!, the subcritical law gives a binomial-layer multiple, and the central regime has a
+    Gaussian transition at half the dimension.
   authors:
   - Michael J Reale
   responsible_maintainers:

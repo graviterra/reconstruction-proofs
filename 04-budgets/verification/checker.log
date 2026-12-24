@@ -1,34 +1,34 @@
-Running as unit: run-p1758312-i1708016.scope; invocation ID: 71d4fe48e131423d92c8133ab1b4f120
-8589934592
+Running as unit: run-p3558541-i3605465.scope; invocation ID: 561a8c2793c449ea82555a19226ff116
+5368709120
 0
-Wed Dec 23 15:48:14 UTC 2026
-replaying TetraStereo.Faces
-replaying TetraStereo.Proof
-REPLAYED TetraStereo.Faces
-REPLAYED TetraStereo.Proof
+Thu Dec 24 18:53:01 UTC 2026
 replaying TetraStereo.Capacity
 REPLAYED TetraStereo.Capacity
+replaying TetraStereo.Proof
+REPLAYED TetraStereo.Proof
+replaying TetraStereo.Faces
+REPLAYED TetraStereo.Faces
 replaying TetraStereo.Facets
 REPLAYED TetraStereo.Facets
 replaying TetraStereo.Parity
 REPLAYED TetraStereo.Parity
 replaying TetraStereo.Uniform
 REPLAYED TetraStereo.Uniform
-replaying TetraStereo.Hull
-REPLAYED TetraStereo.Hull
 replaying TetraStereo.Natural
 REPLAYED TetraStereo.Natural
+replaying TetraStereo.Hull
+REPLAYED TetraStereo.Hull
 replaying TetraStereo.Radial
 REPLAYED TetraStereo.Radial
-replaying TetraStereo.Clique
-REPLAYED TetraStereo.Clique
 replaying TetraStereo.BudgetRank
 REPLAYED TetraStereo.BudgetRank
+replaying TetraStereo.Clique
+REPLAYED TetraStereo.Clique
 replaying TetraStereo.Spare
 REPLAYED TetraStereo.Spare
 replaying Solution
 REPLAYED Solution
 PASS
-608534528
+169218048
 0
-Wed Dec 23 15:48:26 UTC 2026
+Thu Dec 24 18:53:31 UTC 2026

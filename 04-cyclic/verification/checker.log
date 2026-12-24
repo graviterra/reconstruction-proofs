@@ -1,12 +1,112 @@
-Running as unit: run-p1417640-i1402908.scope; invocation ID: 4a6a87ad768c440d925d4fd3095001a1
-8589934592
+Running as unit: run-p3652834-i3692563.scope; invocation ID: 7625cd7891da41c285ef1225007cbb17
+5368709120
 0
-Wed Dec 23 15:39:39 UTC 2026
+Thu Dec 24 18:58:05 UTC 2026
+replaying TetraStereo.Capacity
+REPLAYED TetraStereo.Capacity
+replaying TetraStereo.Panels
+REPLAYED TetraStereo.Panels
+replaying TetraStereo.TieRank
+REPLAYED TetraStereo.TieRank
+replaying TetraStereo.Active
+REPLAYED TetraStereo.Active
+replaying TetraStereo.Anti
+REPLAYED TetraStereo.Anti
 replaying TetraStereo.Cyclic
 REPLAYED TetraStereo.Cyclic
+replaying TetraStereo.Proof
+REPLAYED TetraStereo.Proof
+replaying TetraStereo.Faces
+REPLAYED TetraStereo.Faces
+replaying TetraStereo.Facets
+REPLAYED TetraStereo.Facets
+replaying TetraStereo.Parity
+REPLAYED TetraStereo.Parity
+replaying TetraStereo.Uniform
+REPLAYED TetraStereo.Uniform
+replaying TetraStereo.Natural
+REPLAYED TetraStereo.Natural
+replaying TetraStereo.Hull
+REPLAYED TetraStereo.Hull
+replaying TetraStereo.Radial
+REPLAYED TetraStereo.Radial
+replaying TetraStereo.Minimum
+REPLAYED TetraStereo.Minimum
+replaying TetraStereo.Polar
+REPLAYED TetraStereo.Polar
+replaying TetraStereo.Attainment
+REPLAYED TetraStereo.Attainment
+replaying TetraStereo.Row
+REPLAYED TetraStereo.Row
+replaying TetraStereo.SweepDefs
+REPLAYED TetraStereo.SweepDefs
+replaying TetraStereo.TransformDefs
+REPLAYED TetraStereo.TransformDefs
+replaying TetraStereo.Slice
+REPLAYED TetraStereo.Slice
+replaying TetraStereo.CountSlice
+REPLAYED TetraStereo.CountSlice
+replaying TetraStereo.Enclose
+REPLAYED TetraStereo.Enclose
+replaying TetraStereo.Transfer
+REPLAYED TetraStereo.Transfer
+replaying TetraStereo.IntegralAttainment
+REPLAYED TetraStereo.IntegralAttainment
+replaying TetraStereo.Generic
+REPLAYED TetraStereo.Generic
+replaying TetraStereo.Signs
+REPLAYED TetraStereo.Signs
+replaying TetraStereo.TriangleRank
+REPLAYED TetraStereo.TriangleRank
+replaying TetraStereo.Partition
+REPLAYED TetraStereo.Partition
+replaying TetraStereo.RealRows
+REPLAYED TetraStereo.RealRows
+replaying TetraStereo.Polytope
+REPLAYED TetraStereo.Polytope
+replaying TetraStereo.Roots
+REPLAYED TetraStereo.Roots
+replaying TetraStereo.Sign
+REPLAYED TetraStereo.Sign
+replaying TetraStereo.Words
+REPLAYED TetraStereo.Words
+replaying TetraStereo.Spectrum
+REPLAYED TetraStereo.Spectrum
+replaying TetraStereo.SweepRows
+REPLAYED TetraStereo.SweepRows
+replaying TetraStereo.SweepPack
+REPLAYED TetraStereo.SweepPack
+replaying TetraStereo.SweepTransfer
+REPLAYED TetraStereo.SweepTransfer
+replaying TetraStereo.SweepTimes
+REPLAYED TetraStereo.SweepTimes
+replaying TetraStereo.Sweep
+REPLAYED TetraStereo.Sweep
+replaying TetraStereo.Slope
+REPLAYED TetraStereo.Slope
+replaying TetraStereo.Height
+REPLAYED TetraStereo.Height
+replaying TetraStereo.Transform
+REPLAYED TetraStereo.Transform
+replaying TetraStereo.Trim
+REPLAYED TetraStereo.Trim
+replaying TetraStereo.Gap
+REPLAYED TetraStereo.Gap
+replaying TetraStereo.Needed
+REPLAYED TetraStereo.Needed
+replaying TetraStereo.Inclusion
+REPLAYED TetraStereo.Inclusion
+replaying TetraStereo.SpareMoment
+REPLAYED TetraStereo.SpareMoment
+replaying TetraStereo.Whole
+REPLAYED TetraStereo.Whole
+replaying TetraStereo.Maximum
+REPLAYED TetraStereo.Maximum
+replaying TetraStereo.Universal
+REPLAYED TetraStereo.Universal
 replaying Solution
 REPLAYED Solution
 PASS
-114524160
+244436992
 0
-Wed Dec 23 15:39:43 UTC 2026
+Thu Dec 24 18:59:59 UTC 2026

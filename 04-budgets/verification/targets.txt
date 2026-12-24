@@ -8,6 +8,7 @@ Graviterra.Budgets.decode_any
 Graviterra.Budgets.doubled_suffices
 Graviterra.Budgets.least_budgets
 Graviterra.Budgets.primitive_minimum
+Graviterra.Budgets.prices_attained
 Graviterra.Budgets.prices_finite
 Graviterra.Budgets.spare_at
 Graviterra.Budgets.spare_budget

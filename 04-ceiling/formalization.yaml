@@ -1,10 +1,14 @@
 version: v0.4
 project:
   name: The sharp first-win tradeoff and the parity ceiling
-  description: At cost N+1 the sharp number of essential rivals is 2ᵈ−1−r when the first winning counts
-    have rank at least r. The upper bound uses real gains. The matching construction gives nonnegative
-    integer profiles, exactly r independent first winners, a unique nontrivial rule at N and the identity
-    closure thereafter. The proof treats d ≥ 4 and N ≥ 9d+20.
+  description: >-
+    With d probes a positive-cost count vector wins if its gain against every rival is strictly
+    positive. No vector wins through cost N, but deleting any one rival permits a win within that
+    budget. For d ≥ 4, N ≥ 9d+20 and 1 ≤ r ≤ d, the sharp maximum number of these essential rivals
+    is 2ᵈ−1−r when the first wins at N+1 span at least r dimensions. Integer profiles attain the
+    real upper bound. At N the only possible addition to a set is the distinguished candidate, added
+    exactly when missing and all rivals are present. Scores are distinct through N+1. Anti-exchange
+    holds at every positive budget.
   authors:
   - Michael J Reale
   responsible_maintainers:
