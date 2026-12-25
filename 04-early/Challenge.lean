@@ -80,7 +80,9 @@ def Premise (N : ℕ) (g : I → D → ℝ) : Prop :=
   (∀ x : Word D N, ∃ i, total (g i) x.val ≤ 0) ∧
   (∀ i, ∃ x : Word D N, ∀ j, j ≠ i → 0 < total (g j) x.val)
 
-/-- Each rival has a private strict win. The root wins on a word of cost exactly N+1. -/
+/-- Every word of cost 1 through N is blocked. For each rival there is one such
+word on which it beats the root strictly and the root beats every other rival strictly.
+On some word of cost exactly N+1 the root beats every rival strictly. -/
 def Exits (N : ℕ) (g : I → D → ℝ) : Prop :=
   (∀ x : Word D N, ∃ i, total (g i) x.val ≤ 0) ∧
   (∀ i, ∃ x : Word D N, total (g i) x.val < 0 ∧

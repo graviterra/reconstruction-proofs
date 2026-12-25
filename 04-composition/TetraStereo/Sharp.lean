@@ -13,7 +13,7 @@ Use coordinates x,y,z,t for the count vector (x+z,y+z,z,t).
 Its cost is x+y+3z+t. The common four signed rows have envelope C.
 The remaining pair has envelope |x+y| or |x-y|. For a signed common
 row to win strictly, the two projections must have its prescribed signs,
-and C must beat the extra pair. For an extra row to win, its value must
+and C must beat the extra pair. For an extra row to win strictly, its value must
 be positive and beat C. The span test is triviality of the annihilator.
 -/
 namespace Graviterra.Double
@@ -28,7 +28,8 @@ def full (P : ℤ → ℤ → ℤ → ℤ → Prop) : Prop :=
     a*x + b*y + c*z + d*t = 0) → a = 0 ∧ b = 0 ∧ c = 0 ∧ d = 0
 
 /-- Before cost 2n both lists have the same maxima. A separating
-word has x=y=1, z=0 and t=2n-2. No extra row wins before cost n. -/
+word has x=y=1, z=0 and t=2n-2. No extra row wins strictly before cost n.
+The extra rows tie when x=y=0, including at the fourth unit word. -/
 theorem cutoff (n : ℤ) (hn : 12 ≤ n) :
     (∀ x y b : ℤ, b < 2*n →
       max (C n b x y) |x+y| = max (C n b x y) |x-y|) ∧

@@ -2,12 +2,33 @@ version: v0.4
 project:
   name: Independent composition, decoding panels and first wins
   description: >-
-    Independent tests characterize finite convex geometries and recover their least generators. A
-    pairing argument decodes exposed rows from maxima at doubled cost. The factor of two is sharp.
-    For every integer n ≥ 12, two four-coordinate lists each have strict wins and full spanning sets
-    of tight directions by n, yet their maxima agree at every cost below 2n and first differ at 2n.
-    The results also include the rank obstruction for minimal temporary rules and a construction
-    with fourteen rivals.
+    For closure operators on finite subsets, anti-exchange is equivalent to the existence
+    of a least generator for every closed set. On finite ground
+    sets with the empty set closed it also characterizes realization by independent tests on a
+    fixed label. We characterize forced points by observed faces and give positive weighted
+    certificates.
+
+    A real profile scores a word by its dot product with the nonnegative integer counts. For k
+    profiles each winning strictly somewhere in dimension d ≥ 2, a panel of k times d words with
+    positive coordinates recovers the list up to permutation among lists of size at most k.
+    Determining panels with unique winners need at least that many entries. On any determining
+    panel each row must win strictly somewhere and its tight words, including ties, must span. If both conditions
+    hold through cost n (total count), pairing words gives recovery through 2n. For every integer
+    n ≥ 12 two six-row lists in four dimensions satisfy both conditions by n, agree in all maxima
+    below cost 2n and first differ at 2n.
+
+    Now take a nonempty set of k profiles. Suppose each wins strictly on some word positive
+    in every coordinate. With
+    a competitor limit m > k, a finite panel determines all word maxima exactly when its upper
+    bounds imply all word bounds for every real profile and, for each original profile and each
+    subset of at most m+1−k coordinates, one measured strict win for that profile uses the entire
+    subset. For (1,0) and (0,√2), no finite panel suffices against three profiles.
+
+    If r rivals block every strict root win through budget N on d probes and deleting any one
+    restores a win, parity bounds r plus the linear rank of the root wins at N+1 by 2^d−1.
+    Fourteen rivals on four probes realize a unique first win at T = 30+11a+7b+3c for all
+    nonnegative integers a,b,c. The uniqueness and absence of ties hold even on signed integer
+    vectors of coordinate sum in (0,T].
   authors:
   - Michael J Reale
   responsible_maintainers:
@@ -25,25 +46,34 @@ sources:
   - Michael J Reale
   contributors:
   - name: ChatGPT Astra (AI)
-    role: AI collaborator credited on the Graviterra research edition
+    role: AI collaborator credited for mathematics, formalization and writing in the Graviterra research edition
   type: paper
-  id: https://github.com/graviterra/mathematics/blob/340eb06d84a75202bb7d98f8c9bbce17e10fc7d3/preprints/reconstruction/2026-12-22/composition/article.pdf
-  location: Classification, panel certificates, the measurement theorem in dimension at least two, spare-slot
-    criterion for word inequalities, irrational example, doubling and its sharpness, rank bound and
-    fourteen-rival construction
+  id: https://github.com/graviterra/mathematics/blob/745a5884f87fa2700db12fd504e9700f496f7d20/preprints/reconstruction/2026-12-22/composition/article.pdf
+  location: >-
+    Sections 1, 2, 4, 5, 8 and 9 on generators, forced points, panel size, spare capacity and
+    doubling. Sections 10, 12, 16, 22, 23 and 26 on minimal premises, parity, rank and four probes.
   relationship: formalizes
-  note: Graviterra research edition of 22 December 2026. The formalization and manuscript are part of
-    the same project.
+  note: >-
+    Graviterra research edition of 23 December 2026. The paper and these proofs belong to the
+    same project. Section 1 credits Richter and Rogers for the order representation and Kempner
+    and Levit for the relation between unique generation and anti-exchange.
 related_formalizations:
 - id: https://github.com/graviterra/stereolib/blob/416ef296bbcfe1cd9a39bcbd6043dd874c7225f2/TetraStereo/Replication/Realize.lean
   relationship: adapts
-  note: Adapts the Graviterra Basis, Ranking, Amplify and Realize proof development. The representation
-    and least-generator equivalence have classical antecedents, including Richter and Rogers, and Kempner
-    and Levit, as discussed in the manuscript. No priority claim is made here.
+  note: >-
+    TetraStereo/Classification.lean adapts the earlier Graviterra modules Basis, Ranking,
+    Amplify and Realize.
+- id: https://github.com/graviterra/stereolib/blob/416ef296bbcfe1cd9a39bcbd6043dd874c7225f2/TetraStereo/Replication/Contact.lean
+  relationship: adapts
+  note: >-
+    TetraStereo/Replication/Geometry.lean combines the earlier Graviterra modules Contact,
+    Parity, Wins, WinRank, Missing, Descent and Fourteen. The rank and four-probe results in
+    TetraStereo/Proof.lean use this development.
 status:
-  scope: Classification, panel certificates, the measurement theorem in dimension at least two, spare-slot
-    criterion for word inequalities, irrational example, doubling and its sharpness, rank bound and
-    fourteen-rival construction
+  scope: >-
+    Seventeen selected results on anti-exchange, independent composition, point certificates,
+    reconstruction with bounded list size, prediction with spare capacity, sharpness of doubling,
+    bounds for minimal premises and the four-probe construction.
   sorry_count: 0
   sorry_in_definitions: 0
   axioms:
@@ -168,18 +198,27 @@ automation:
     models:
     - GPT-6
     framework: Codex
-    tool_setup: Lean port, independent statement, internal review and verification.
-    prompting_notes: Prepare the independent statement and checked proof for Palomar.
-  notes: The manuscript credits Michael J Reale, Ph.D. and ChatGPT Astra (AI). Human direction came
-    from Michael J Reale. AI agents developed the arguments, code and text.
+    tool_setup: Lean port, independent statements, verification and mathematical editing.
+    prompting_notes: Prepare and check the statements and proofs, then align the exposition with the selected results.
+  notes: >-
+    Michael J Reale directed the research and is responsible for the formalization. The Graviterra
+    edition credits ChatGPT Astra (AI) alongside Michael J Reale, Ph.D. AI agents contributed to
+    the mathematics, Lean proofs, checking and exposition.
 fidelity:
-  divergences: The constructive panel proof uses integral perturbations and ordered slopes. The comparisons
-    cover the listed results. The formulas for tied winners, the geometric translation into facet normals,
-    several asymptotic and extremal arguments need additional verification. The sharp error formula
-    and certificate example have a companion comparison.
+  divergences: >-
+    The realization uses powers of two to express additive comparisons multiplicatively.
+    The least-generator equivalence allows an infinite ground type. The point criterion also
+    covers inconsistent data. The panel construction uses integral perturbations and ordered
+    slopes. Spare capacity is treated via word inequalities. Doubling and sharpness are given
+    by separate recovery, necessity and example lemmas. The four-probe guarantee extends to
+    signed vectors with restricted total. The comparison excludes the paper's sharp counts
+    for individual certificates, savings from ties, facet formulation, asymptotics, higher
+    dimensional constructions and error estimates.
 review:
   status: self-assessed
-  notes: Local comparison on the supplied targets. The manuscript has additional arguments. No external
-    review or registration is claimed.
+  notes: >-
+    The local Comparator report records successful statement and axiom checks and acceptance by
+    Lean, NanoDa and con-ron. The separate leanchecker replay retained dependency caches.
+    No independent human peer review or mathematical priority is claimed.
 repository:
   role: substantive-development

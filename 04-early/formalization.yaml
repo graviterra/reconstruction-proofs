@@ -2,12 +2,30 @@ version: v0.4
 project:
   name: Simultaneous next wins, normalized frequencies and affine rank
   description: >-
-    For 1 ≤ N < d, a single extremal integer score table gives the root every uniform win on N+1
-    distinct probes, while each rival has a private strict win through N. The maximum minimal
-    premise size equals the largest barycentrically empty family of normalized frequencies. Whenever
-    a convex combination produces any frequency available through budget N, exactly one index must
-    have positive weight. A nonempty first winning layer has linear rank one more than its affine
-    dimension, giving the corresponding bound on rivals. The one-probe case is treated separately.
+    On d probes, a word has nonnegative integer counts and cost equal to their sum. Scores add
+    over repetitions. A minimal premise blocks every strict root win at costs 1 through N, but
+    deleting any rival restores such a win. The maximum number H(d,N) of rivals is attained.
+    J(d,N) is the supremum when each rival must also beat the root on a private word through N
+    where the root beats all other rivals, and the root must beat every rival at cost N+1.
+    All these wins are strict.
+
+    Any finite minimal premise can be replaced by one with at least as many rivals on the same probes
+    such that the root wins on every word using N+1 distinct probes once each. These words
+    exist exactly when N < d. In that range,
+    J(d,N) = H(d,N). One table of nonnegative integer scores with H(d,N) rivals realizes all
+    these wins simultaneously, gives each rival a private strict win and places some rival
+    strictly above the root on every word of cost 1 through N. With one probe and N > 0,
+    blockage through N implies that a single rival blocks the root at every repetition count.
+    H(1,N) = 1 and J(1,N) = 0, with no qualifying system for J.
+
+    Divide each word of cost 1 through N by its cost to obtain the available frequencies.
+    H(d,N) equals the largest size of a barycentrically empty family selected from them.
+    In such a family, every convex combination of the selected frequencies that yields any
+    available frequency must have exactly one positive weight. This implies that the hull
+    contains no additional available frequency and excludes selected points that are mixtures
+    of others. Under the minimal-premise conditions, if the root wins at cost N+1 and the set
+    of all such winning count vectors has affine dimension a, its linear rank is a+1 and
+    there are at most 2^d − a − 2 rivals.
   authors:
   - Michael J Reale
   responsible_maintainers:
@@ -25,17 +43,37 @@ sources:
   - Michael J Reale
   contributors:
   - name: ChatGPT Astra (AI)
-    role: AI collaborator credited on the Graviterra research edition
+    role: AI collaborator credited for mathematics, formalization and writing in the Graviterra research edition
   type: paper
-  id: https://github.com/graviterra/mathematics/blob/340eb06d84a75202bb7d98f8c9bbce17e10fc7d3/preprints/reconstruction/2026-12-22/composition/article.pdf
-  location: Sections 11, 12, 16 and 22. Normalized discrete Helly formulation, simultaneous strict wins,
-    affine rank penalty and the one-probe extremum.
+  id: https://github.com/graviterra/mathematics/blob/745a5884f87fa2700db12fd504e9700f496f7d20/preprints/reconstruction/2026-12-22/composition/article.pdf
+  location: >-
+    Sections 10–12 on the two extrema, normalized frequencies and simultaneous wins for N < d.
+    Section 16 on the first winning layer. Section 22 on a single probe.
   relationship: formalizes
-  note: Graviterra research edition of 22 December 2026. The formalization and manuscript are part of
-    the same project.
+  note: >-
+    Graviterra research edition of 23 December 2026. The paper and these proofs belong to the
+    same project. Section 11 relates the frequency maximum to the discrete Helly characterization
+    discussed in reference [3].
+related_formalizations:
+- id: https://github.com/graviterra/stereolib/blob/416ef296bbcfe1cd9a39bcbd6043dd874c7225f2/TetraStereo/Replication/Contact.lean
+  relationship: adapts
+  note: >-
+    TetraStereo/Parity.lean combines the earlier Graviterra modules Contact, Parity, Wins and
+    WinRank. The present project uses their bounds in the attainment and affine rank arguments.
+- id: https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-limits/TetraStereo/Uniform.lean
+  relationship: builds-on
+  note: >-
+    The companion project 04-limits shares the finite premise definitions, contact arguments
+    and unnormalized count criterion in TetraStereo/Uniform.lean.
+- id: https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-natural/TetraStereo/Natural.lean
+  relationship: builds-on
+  note: >-
+    The companion project 04-natural shares the conversion to nonnegative integer scores used
+    here for simultaneous wins.
 status:
-  scope: Sections 11, 12, 16 and 22. Normalized discrete Helly formulation, simultaneous strict wins,
-    affine rank penalty and the one-probe extremum.
+  scope: >-
+    Thirteen selected results on simultaneous wins, attainment of H, the one-probe extrema,
+    linear and affine rank, normalization, the hull test and the exact frequency maximum.
   sorry_count: 0
   sorry_in_definitions: 0
   axioms: &id001
@@ -133,18 +171,27 @@ automation:
     models:
     - GPT-6
     framework: Codex
-    tool_setup: Lean port, independent statement, internal review and verification.
-    prompting_notes: Prepare the independent statement and checked proof for Palomar.
-  notes: The manuscript credits Michael J Reale, Ph.D. and ChatGPT Astra (AI). Human direction came
-    from Michael J Reale. AI agents developed the arguments, code and text.
+    tool_setup: Lean port, independent statements, verification and mathematical editing.
+    prompting_notes: Prepare and check the statements and proofs, then align the exposition with the selected results.
+  notes: >-
+    Michael J Reale directed the research and is responsible for the formalization. The Graviterra
+    edition credits ChatGPT Astra (AI) alongside Michael J Reale, Ph.D. AI agents contributed to
+    the mathematics, Lean proofs, checking and exposition.
 fidelity:
-  divergences: Each old word is assigned a row boosted on missing probes, then redundant rows are removed.
-    The normalization uses barycentric emptiness and also proves the intersection criterion for the
-    real convex hull. The one-probe statement concerns positive budgets. This package supplements the
-    separate proofs of the general bounds.
+  divergences: >-
+    Lean uses a private word for each rival on which the root strictly beats all the other
+    rivals. This is stronger for a fixed table than requiring a separate outright victory
+    as in Section 10. A small downward shift of all gains preserves attainable sizes, as
+    explained in Section 12. The proof adjusts rows on omitted probes and removes redundant rows.
+    The frequency criterion treats indexed families and forbids repeated frequencies. The
+    equality J = H for N < d includes zero budget. The one-probe permanence and exact values
+    assume positive budget. This comparison excludes the general asymptotics and the eventual
+    maxima for multiple probes.
 review:
   status: self-assessed
-  notes: Local Comparator checked the exported statements and axiom dependencies. Lean, NanoDa and con-ron
-    accepted the solution. No independent human peer review or registry approval is asserted.
+  notes: >-
+    The local Comparator report records successful statement and axiom checks and acceptance by
+    Lean, NanoDa and con-ron. The separate leanchecker replay retained dependency caches.
+    No independent human peer review or mathematical priority is claimed.
 repository:
   role: substantive-development

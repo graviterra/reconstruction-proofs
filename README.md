@@ -20,6 +20,8 @@ The [exact integer delay under pairwise exclusions](https://hexagonmath.org/2612
 
 ## Palomar preflight and intake
 
+The [composition guide](04-composition/README.md) separates the number of measurements from their cost. It gives the positive exposure hypothesis for spare capacity and distinguishes a tied maximum from a strict win. The [first-win guide](04-early/README.md) explains when a private strict witness is required, how normalization treats mixtures and how affine dimension bounds the number of rivals. Both guides cover every compared statement in their projects. The statements and proofs are unchanged. The two projects have fresh local verification records for the clarified source comments.
+
 The Paper 4 supplements extend the published results. [Additive tests](04-additive/README.md) bound the number of newly indispensable labels by the new primitive count vectors. One integer table attains all these bounds up to any fixed horizon. [Determining panels](04-cyclic/README.md) quantify the cost of missing a strictly positive witness and give sharp bounds for panels that work for every finite competitor limit. The [budget theorem](04-budgets/README.md) now explicitly requires feasible prices and proves attainment. Six related guides state the hypotheses and scope of the comparisons in more detail.
 
 The [four-probe theorem](04-onset/README.md) gives a universal upper bound of fourteen and explicit witnesses for both maxima at the stated budgets. The [facet test](04-facets/README.md) concerns one specified response. The [sharp minimum](04-minimum/README.md) ranges over families with a fixed number of profiles. See also the quantitative supplements on [two-probe scores](04-natural/README.md) and [lattice winners](04-grids/README.md).
