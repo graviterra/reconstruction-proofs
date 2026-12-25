@@ -1,7 +1,7 @@
-Running as unit: run-p4169329-i4200228.scope; invocation ID: f48a674f3e4448308b15052eed8f2bfa
+Running in a systemd scope (local job identifier omitted)
 5368709120
 0
-Fri Dec 25 17:43:08 UTC 2026
+Fri Dec 25 20:06:47 UTC 2026
 replaying TetraStereo.Proof
 REPLAYED TetraStereo.Proof
 replaying TetraStereo.Resilience
@@ -9,6 +9,6 @@ REPLAYED TetraStereo.Resilience
 replaying Solution
 REPLAYED Solution
 PASS
-164007936
+153513984
 0
-Fri Dec 25 17:43:14 UTC 2026
+Fri Dec 25 20:06:53 UTC 2026

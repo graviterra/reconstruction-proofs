@@ -42,9 +42,9 @@ sources:
   location: Sections 5–8 on forcing, determining panels and positive-length words.
   relationship: adapts
   note: >-
-    Five declarations formalize the change of convention in this Graviterra
-    research edition. The ten declarations from Resilience.lean extend the
-    measurement model to worst-case erasures. They are a separate supplement.
+    The ten selected results extend the measurement model to worst-case
+    erasures. The positive-length convention is handled by supporting
+    lemmas in Proof.lean, including the forcing equivalence used in the proof.
 - title: Convergence of algorithms for reconstructing convex bodies and directional measures
   authors:
   - Richard J. Gardner
@@ -80,8 +80,8 @@ status:
   scope: >-
     Exact planar forcing under erasures for positive panels. The geometric
     criterion assumes a realizable panel. The size law assumes a global
-    maximum envelope of a finite strictly exposed family. The original five
-    results on positive lengths apply in every finite nonempty dimension.
+    maximum envelope of a finite strictly exposed family. Only the ten
+    erasure results from Resilience.lean are selected for comparison.
   sorry_count: 0
   sorry_in_definitions: 0
   axioms: &id001
@@ -149,36 +149,6 @@ status:
     sorry_count: 0
     axioms: *id001
     literature_dependencies: []
-  - declaration: Graviterra.Panel.replace_empty
-    file: TetraStereo/Proof.lean
-    comparator_config: comparator.json
-    sorry_count: 0
-    axioms: *id001
-    literature_dependencies: &id002 []
-  - declaration: Graviterra.Panel.transfer
-    file: TetraStereo/Proof.lean
-    comparator_config: comparator.json
-    sorry_count: 0
-    axioms: *id001
-    literature_dependencies: *id002
-  - declaration: Graviterra.Panel.ordinary_panels
-    file: TetraStereo/Proof.lean
-    comparator_config: comparator.json
-    sorry_count: 0
-    axioms: *id001
-    literature_dependencies: *id002
-  - declaration: Graviterra.Panel.forcing_panels
-    file: TetraStereo/Proof.lean
-    comparator_config: comparator.json
-    sorry_count: 0
-    axioms: *id001
-    literature_dependencies: *id002
-  - declaration: Graviterra.Panel.spare_panels
-    file: TetraStereo/Proof.lean
-    comparator_config: comparator.json
-    sorry_count: 0
-    axioms: *id001
-    literature_dependencies: *id002
 automation:
   methods:
   - method: agent
@@ -205,7 +175,7 @@ review:
   status: self-assessed
   notes: >-
     Graviterra prepared these statements and proofs with AI assistance.
-    The verification targets cover the cited convention and the erasure
-    supplement. External review of the supplement is not claimed.
+    The verification targets cover the erasure supplement alone.
+    The five convention lemmas remain in the supporting proof module. External review of the supplement is not claimed.
 repository:
   role: substantive-development

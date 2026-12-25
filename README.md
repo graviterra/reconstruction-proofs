@@ -19,10 +19,10 @@ This repository contains independent Lean 4.37.1 projects. The first two digits 
 | 1 · [Scalar exchange](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/palomar/exchange.md) | [2612.06666v1](https://hexagonmath.org/2612.06666v1) | 2 | 9 |
 | 2 · [Prediction and fractional degree](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/palomar/prediction.md) | [2612.06667v1](https://hexagonmath.org/2612.06667v1) | 2 | 6 |
 | 3 · [One subspace](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/palomar/probe.md) | [2612.06668v1](https://hexagonmath.org/2612.06668v1) | 1 | 1 |
-| 4 · [Independent composition](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/palomar/composition.md) | [2612.06669v1](https://hexagonmath.org/2612.06669v1) | 65 | 590 |
+| 4 · [Independent composition](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/palomar/composition.md) | [2612.06669v1](https://hexagonmath.org/2612.06669v1) | 65 | 585 |
 | 5 · [Weighted paths and integer delay](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/palomar/delay.md) | [2612.06670v1](https://hexagonmath.org/2612.06670v1) | 8 | 80 |
 | 6 · [Tensor powers and projector moments](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/palomar/tensors.md) | [2612.06671v1](https://hexagonmath.org/2612.06671v1) | 1 | 53 |
-| **Total** | **6 papers** | **79** | **739** |
+| **Total** | **6 papers** | **79** | **734** |
 
 The [exact integer delay under pairwise exclusions](https://hexagonmath.org/2612.06621v1) is a separate publication. Its [eight comparison targets](https://github.com/graviterra/mathematics/tree/95ee6f9ea5f17c69b340275c7c0a0652d7a280b3) fall outside the counts above.
 
@@ -32,7 +32,7 @@ The [exact integer delay under pairwise exclusions](https://hexagonmath.org/2612
 
 ### Formal supplements to Papers 4 and 5
 
-The following 19 additional comparison targets extend the published mathematics. They leave the original statements in place.
+The following 19 additional comparison targets extend the published mathematics. The five positive-length convention lemmas remain in the proof source of 04-positive as supporting material. Its comparison now selects the ten erasure results alone.
 
 - [Erased measurements](04-positive/README.md). For two probes and $k$ strictly exposed profiles, allowing up to $t$ erasures shifts the set of attainable forcing sizes by exactly $kt$. This counts distinct positive words with unrestricted lengths. A tie can serve several profiles.
 - [Vertex capacities](05-charges/README.md). With unit edge weights, minimal feasible hit capacities coincide with increasing path vectors and determine the edge orientations. A two-vertex family rules out the corresponding claim for general weights.

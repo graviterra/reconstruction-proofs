@@ -1,11 +1,11 @@
-Running as unit: run-p4165244-i4199787.scope; invocation ID: c2547452b46f4baa975bff628f3d42b4
-9663676416
+Running in a systemd scope (local job identifier omitted)
+8589934592
 0
-Fri Dec 25 17:42:46 UTC 2026
+Fri Dec 25 20:06:26 UTC 2026
 bounded Lean build: exact topological plan contains 2 modules
 bounded Lean build: dependency selection contains 2 modules
 bounded Lean build: [1/2] TetraStereo/Proof.lean
-ℹ [3799/3800] Built TetraStereo.Proof (784ms)
+ℹ [3799/3800] Built TetraStereo.Proof (978ms)
 info: TetraStereo/Proof.lean:142:0: 'Graviterra.Panel.ordinary_panels' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: TetraStereo/Proof.lean:143:0: 'Graviterra.Panel.forcing_panels' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: TetraStereo/Proof.lean:144:0: 'Graviterra.Panel.spare_panels' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -15,7 +15,7 @@ bounded Lean build: [2/2] TetraStereo/Resilience.lean
 info: TetraStereo/Proof.lean:142:0: 'Graviterra.Panel.ordinary_panels' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: TetraStereo/Proof.lean:143:0: 'Graviterra.Panel.forcing_panels' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: TetraStereo/Proof.lean:144:0: 'Graviterra.Panel.spare_panels' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [3801/3802] Built TetraStereo.Resilience (1.2s)
+ℹ [3801/3802] Built TetraStereo.Resilience (1.0s)
 info: TetraStereo/Resilience.lean:606:0: 'Graviterra.Panel.avoiding_family' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: TetraStereo/Resilience.lean:607:0: 'Graviterra.Panel.forces_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: TetraStereo/Resilience.lean:608:0: 'Graviterra.Panel.resilient_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -29,25 +29,25 @@ info: TetraStereo/Resilience.lean:615:0: 'Graviterra.Panel.exact_cost' depends o
 Build completed successfully (3802 jobs).
 bounded Lean build: completed [2/2] modules
 
-real	0m5.318s
-user	0m4.966s
-sys	0m3.260s
+real	0m5.741s
+user	0m4.822s
+sys	0m2.686s
 Lake version 5.0.0-src+6be762c (Lean version 4.37.1)
-2242a9c340f63af2aab8b8475030e2fcffaa3f24a46ce6851747a797e9e6b429  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/lake
-d42bdbe506509e88ecadfef183c0df6f55ddb4dd0c7a9933cb224000c0688490  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/lean
-437c52be453b0bd769f2c9f852f4a8f1668888a8e7c50b063722e534c5993dd0  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/leanchecker
-4f5226680a15811444273975284fcb78cf7f8e6af7afa6312ab41a5b945b8542  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/leanexport
-ef7244959fe53aa85dfab5ce08ae0d53c3830f24258871620c8c10957287d5de  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/con-ron
-5c34d6124b19dfd23c7d0377b520893cf8adec5c23fa0c809dde9e38eb201ffe  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/nanoda_bin
-Fri Dec 25 17:42:51 UTC 2026
+2242a9c340f63af2aab8b8475030e2fcffaa3f24a46ce6851747a797e9e6b429  @LEAN_BIN@/lake
+d42bdbe506509e88ecadfef183c0df6f55ddb4dd0c7a9933cb224000c0688490  @LEAN_BIN@/lean
+437c52be453b0bd769f2c9f852f4a8f1668888a8e7c50b063722e534c5993dd0  @LEAN_BIN@/leanchecker
+4f5226680a15811444273975284fcb78cf7f8e6af7afa6312ab41a5b945b8542  @LEAN_BIN@/leanexport
+ef7244959fe53aa85dfab5ce08ae0d53c3830f24258871620c8c10957287d5de  @LEAN_BIN@/con-ron
+5c34d6124b19dfd23c7d0377b520893cf8adec5c23fa0c809dde9e38eb201ffe  @LEAN_BIN@/nanoda_bin
+Fri Dec 25 20:06:32 UTC 2026
 
-real	0m16.157s
-user	0m1.784s
-sys	0m0.123s
-f1fa537aaa51894ea2515f507d06a415e84f330c5c5781a58c88741d1966bac2  /mnt/nvme0n1/stereochemistry_prover/graviterra-release-23/four-revisions-25/jobs/04-positive/report.json
+real	0m14.612s
+user	0m1.808s
+sys	0m0.118s
+42132407eb6caee3e7afbfc2e8c08ac8e1848f5bd48be24f0c7a6ed4fa5beb4b  @RUN@/report.json
   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
    {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
-     {"stdout": "con-ron: accepted 10203 declarations (--verified)\n",
+     {"stdout": "con-ron: accepted 10197 declarations (--verified)\n",
     "judgement": "success"},
    {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"}},
   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
@@ -58,6 +58,6 @@ f1fa537aaa51894ea2515f507d06a415e84f330c5c5781a58c88741d1966bac2  /mnt/nvme0n1/s
    "judgement": "success"}},
  "judgement": "accepted"}
 PASS
-623529984
+1098616832
 0
-Fri Dec 25 17:43:08 UTC 2026
+Fri Dec 25 20:06:47 UTC 2026
