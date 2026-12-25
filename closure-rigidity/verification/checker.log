@@ -1,0 +1,68 @@
+Running in a systemd scope (local job identifier omitted)
+5368709120
+0
+Fri Dec 25 19:57:02 UTC 2026
+replaying TetraStereo.Filtration
+REPLAYED TetraStereo.Filtration
+replaying TetraStereo.Parity
+REPLAYED TetraStereo.Parity
+replaying TetraStereo.Uniform
+REPLAYED TetraStereo.Uniform
+replaying TetraStereo.Natural
+REPLAYED TetraStereo.Natural
+replaying TetraStereo.Proof
+REPLAYED TetraStereo.Proof
+replaying TetraStereo.Ranking
+REPLAYED TetraStereo.Ranking
+replaying TetraStereo.Agreement
+REPLAYED TetraStereo.Agreement
+replaying TetraStereo.Saturation
+REPLAYED TetraStereo.Saturation
+replaying TetraStereo.Network
+REPLAYED TetraStereo.Network
+replaying TetraStereo.Incidence
+REPLAYED TetraStereo.Incidence
+replaying TetraStereo.Columns
+REPLAYED TetraStereo.Columns
+replaying TetraStereo.ConvexBase
+REPLAYED TetraStereo.ConvexBase
+replaying TetraStereo.Exact
+REPLAYED TetraStereo.Exact
+replaying TetraStereo.Decode
+REPLAYED TetraStereo.Decode
+replaying TetraStereo.DelayTools
+REPLAYED TetraStereo.DelayTools
+replaying TetraStereo.Spectrum
+REPLAYED TetraStereo.Spectrum
+replaying TetraStereo.Sections
+REPLAYED TetraStereo.Sections
+replaying TetraStereo.PairTest
+REPLAYED TetraStereo.PairTest
+replaying TetraStereo.WordBridge
+REPLAYED TetraStereo.WordBridge
+replaying TetraStereo.WordOrder
+REPLAYED TetraStereo.WordOrder
+replaying TetraStereo.Envelopes
+REPLAYED TetraStereo.Envelopes
+replaying TetraStereo.StrictOrders
+REPLAYED TetraStereo.StrictOrders
+replaying TetraStereo.ExactTimes
+REPLAYED TetraStereo.ExactTimes
+replaying TetraStereo.LateRelease
+REPLAYED TetraStereo.LateRelease
+replaying TetraStereo.StrictRays
+REPLAYED TetraStereo.StrictRays
+replaying TetraStereo.Leakage
+REPLAYED TetraStereo.Leakage
+replaying TetraStereo.LexWords
+REPLAYED TetraStereo.LexWords
+replaying TetraStereo.Universality
+REPLAYED TetraStereo.Universality
+replaying TetraStereo.Permanent
+REPLAYED TetraStereo.Permanent
+replaying Solution
+REPLAYED Solution
+PASS
+168448000
+0
+Fri Dec 25 19:58:08 UTC 2026

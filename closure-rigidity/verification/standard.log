@@ -1,0 +1,943 @@
+Running in a systemd scope (local job identifier omitted)
+8589934592
+0
+Fri Dec 25 19:55:45 UTC 2026
+bounded Lean build: exact topological plan contains 29 modules
+bounded Lean build: dependency selection contains 29 modules
+bounded Lean build: [1/29] TetraStereo/Filtration.lean
+ℹ [727/728] Built TetraStereo.Filtration (992ms)
+info: TetraStereo/Filtration.lean:223:0: 'Graviterra.Filtration.coloring_of_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Filtration.lean:224:0: 'Graviterra.Filtration.union_of_exchange_coloring' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Filtration.lean:225:0: 'Graviterra.Filtration.representable_iff_coloring' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (728 jobs).
+bounded Lean build: [2/29] TetraStereo/Parity.lean
+ℹ [3265/3266] Built TetraStereo.Parity (1.7s)
+info: TetraStereo/Parity.lean:106:0: 'Replication.FiniteBudget.contacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:320:0: 'Replication.FiniteBudget.budget_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:321:0: 'Replication.FiniteBudget.premise_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:322:0: 'Replication.FiniteBudget.parity_injection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:323:0: 'Replication.FiniteBudget.finite_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (3266 jobs).
+bounded Lean build: [3/29] TetraStereo/Uniform.lean
+ℹ [3264/3336] Replayed TetraStereo.Parity
+info: TetraStereo/Parity.lean:106:0: 'Replication.FiniteBudget.contacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:320:0: 'Replication.FiniteBudget.budget_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:321:0: 'Replication.FiniteBudget.premise_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:322:0: 'Replication.FiniteBudget.parity_injection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:323:0: 'Replication.FiniteBudget.finite_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [4905/4906] Built TetraStereo.Uniform (1.6s)
+Build completed successfully (4906 jobs).
+bounded Lean build: [4/29] TetraStereo/Natural.lean
+ℹ [3264/3480] Replayed TetraStereo.Parity
+info: TetraStereo/Parity.lean:106:0: 'Replication.FiniteBudget.contacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:320:0: 'Replication.FiniteBudget.budget_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:321:0: 'Replication.FiniteBudget.premise_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:322:0: 'Replication.FiniteBudget.parity_injection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:323:0: 'Replication.FiniteBudget.finite_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [4907/4908] Built TetraStereo.Natural (1.2s)
+Build completed successfully (4908 jobs).
+bounded Lean build: [5/29] TetraStereo/Proof.lean
+ℹ [3264/3518] Replayed TetraStereo.Parity
+info: TetraStereo/Parity.lean:106:0: 'Replication.FiniteBudget.contacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:320:0: 'Replication.FiniteBudget.budget_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:321:0: 'Replication.FiniteBudget.premise_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:322:0: 'Replication.FiniteBudget.parity_injection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:323:0: 'Replication.FiniteBudget.finite_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4909/4910] Built TetraStereo.Proof (623ms)
+info: TetraStereo/Proof.lean:122:0: 'Graviterra.Scores.all_prefixes' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (4910 jobs).
+bounded Lean build: [6/29] TetraStereo/Ranking.lean
+ℹ [3264/3706] Replayed TetraStereo.Parity
+info: TetraStereo/Parity.lean:106:0: 'Replication.FiniteBudget.contacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:320:0: 'Replication.FiniteBudget.budget_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:321:0: 'Replication.FiniteBudget.premise_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:322:0: 'Replication.FiniteBudget.parity_injection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:323:0: 'Replication.FiniteBudget.finite_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4909/4912] Replayed TetraStereo.Proof
+info: TetraStereo/Proof.lean:122:0: 'Graviterra.Scores.all_prefixes' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [4911/4912] Built TetraStereo.Ranking (599ms)
+Build completed successfully (4912 jobs).
+bounded Lean build: [7/29] TetraStereo/Agreement.lean
+ℹ [3264/3828] Replayed TetraStereo.Parity
+info: TetraStereo/Parity.lean:106:0: 'Replication.FiniteBudget.contacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:320:0: 'Replication.FiniteBudget.budget_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:321:0: 'Replication.FiniteBudget.premise_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:322:0: 'Replication.FiniteBudget.parity_injection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:323:0: 'Replication.FiniteBudget.finite_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4909/4916] Replayed TetraStereo.Proof
+info: TetraStereo/Proof.lean:122:0: 'Graviterra.Scores.all_prefixes' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4913/4916] Replayed TetraStereo.Filtration
+info: TetraStereo/Filtration.lean:223:0: 'Graviterra.Filtration.coloring_of_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Filtration.lean:224:0: 'Graviterra.Filtration.union_of_exchange_coloring' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Filtration.lean:225:0: 'Graviterra.Filtration.representable_iff_coloring' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [4915/4916] Built TetraStereo.Agreement (646ms)
+Build completed successfully (4916 jobs).
+bounded Lean build: [8/29] TetraStereo/Saturation.lean
+✔ [967/968] Built TetraStereo.Saturation (404ms)
+Build completed successfully (968 jobs).
+bounded Lean build: [9/29] TetraStereo/Network.lean
+ℹ [3264/3832] Replayed TetraStereo.Parity
+info: TetraStereo/Parity.lean:106:0: 'Replication.FiniteBudget.contacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:320:0: 'Replication.FiniteBudget.budget_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:321:0: 'Replication.FiniteBudget.premise_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:322:0: 'Replication.FiniteBudget.parity_injection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:323:0: 'Replication.FiniteBudget.finite_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4909/4920] Replayed TetraStereo.Proof
+info: TetraStereo/Proof.lean:122:0: 'Graviterra.Scores.all_prefixes' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4913/4920] Replayed TetraStereo.Filtration
+info: TetraStereo/Filtration.lean:223:0: 'Graviterra.Filtration.coloring_of_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Filtration.lean:224:0: 'Graviterra.Filtration.union_of_exchange_coloring' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Filtration.lean:225:0: 'Graviterra.Filtration.representable_iff_coloring' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [4919/4920] Built TetraStereo.Network (653ms)
+Build completed successfully (4920 jobs).
+bounded Lean build: [10/29] TetraStereo/Incidence.lean
+ℹ [3264/3920] Replayed TetraStereo.Parity
+info: TetraStereo/Parity.lean:106:0: 'Replication.FiniteBudget.contacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:320:0: 'Replication.FiniteBudget.budget_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:321:0: 'Replication.FiniteBudget.premise_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:322:0: 'Replication.FiniteBudget.parity_injection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:323:0: 'Replication.FiniteBudget.finite_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4909/4922] Replayed TetraStereo.Proof
+info: TetraStereo/Proof.lean:122:0: 'Graviterra.Scores.all_prefixes' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4913/4922] Replayed TetraStereo.Filtration
+info: TetraStereo/Filtration.lean:223:0: 'Graviterra.Filtration.coloring_of_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Filtration.lean:224:0: 'Graviterra.Filtration.union_of_exchange_coloring' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Filtration.lean:225:0: 'Graviterra.Filtration.representable_iff_coloring' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4921/4922] Built TetraStereo.Incidence (649ms)
+info: TetraStereo/Incidence.lean:190:0: 'Graviterra.Resolution.incidence_realizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Incidence.lean:191:0: 'Graviterra.Resolution.edge_probes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Incidence.lean:192:0: 'Graviterra.Resolution.probe_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Incidence.lean:193:0: 'Graviterra.Resolution.incidence_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Incidence.lean:194:0: 'Graviterra.Resolution.minimal_top_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (4922 jobs).
+bounded Lean build: [11/29] TetraStereo/Columns.lean
+ℹ [3264/3672] Replayed TetraStereo.Parity
+info: TetraStereo/Parity.lean:106:0: 'Replication.FiniteBudget.contacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:320:0: 'Replication.FiniteBudget.budget_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:321:0: 'Replication.FiniteBudget.premise_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:322:0: 'Replication.FiniteBudget.parity_injection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:323:0: 'Replication.FiniteBudget.finite_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4909/4924] Replayed TetraStereo.Proof
+info: TetraStereo/Proof.lean:122:0: 'Graviterra.Scores.all_prefixes' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4913/4924] Replayed TetraStereo.Filtration
+info: TetraStereo/Filtration.lean:223:0: 'Graviterra.Filtration.coloring_of_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Filtration.lean:224:0: 'Graviterra.Filtration.union_of_exchange_coloring' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Filtration.lean:225:0: 'Graviterra.Filtration.representable_iff_coloring' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4921/4924] Replayed TetraStereo.Incidence
+info: TetraStereo/Incidence.lean:190:0: 'Graviterra.Resolution.incidence_realizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Incidence.lean:191:0: 'Graviterra.Resolution.edge_probes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Incidence.lean:192:0: 'Graviterra.Resolution.probe_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Incidence.lean:193:0: 'Graviterra.Resolution.incidence_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Incidence.lean:194:0: 'Graviterra.Resolution.minimal_top_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4923/4924] Built TetraStereo.Columns (594ms)
+info: TetraStereo/Columns.lean:92:0: 'Graviterra.DelaySpectrum.table_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Columns.lean:93:0: 'Graviterra.DelaySpectrum.table_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Columns.lean:94:0: 'Graviterra.DelaySpectrum.unary_stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (4924 jobs).
+bounded Lean build: [12/29] TetraStereo/ConvexBase.lean
+ℹ [3264/3870] Replayed TetraStereo.Parity
+info: TetraStereo/Parity.lean:106:0: 'Replication.FiniteBudget.contacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:320:0: 'Replication.FiniteBudget.budget_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:321:0: 'Replication.FiniteBudget.premise_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:322:0: 'Replication.FiniteBudget.parity_injection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:323:0: 'Replication.FiniteBudget.finite_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4909/4924] Replayed TetraStereo.Proof
+info: TetraStereo/Proof.lean:122:0: 'Graviterra.Scores.all_prefixes' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4913/4924] Replayed TetraStereo.Filtration
+info: TetraStereo/Filtration.lean:223:0: 'Graviterra.Filtration.coloring_of_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Filtration.lean:224:0: 'Graviterra.Filtration.union_of_exchange_coloring' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Filtration.lean:225:0: 'Graviterra.Filtration.representable_iff_coloring' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4921/4924] Replayed TetraStereo.Incidence
+info: TetraStereo/Incidence.lean:190:0: 'Graviterra.Resolution.incidence_realizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Incidence.lean:191:0: 'Graviterra.Resolution.edge_probes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Incidence.lean:192:0: 'Graviterra.Resolution.probe_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Incidence.lean:193:0: 'Graviterra.Resolution.incidence_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Incidence.lean:194:0: 'Graviterra.Resolution.minimal_top_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4923/4924] Built TetraStereo.ConvexBase (559ms)
+info: TetraStereo/ConvexBase.lean:80:0: 'Graviterra.DelaySpectrum.nonunary_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/ConvexBase.lean:81:0: 'Graviterra.DelaySpectrum.outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/ConvexBase.lean:82:0: 'Graviterra.DelaySpectrum.outside_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (4924 jobs).
+bounded Lean build: [13/29] TetraStereo/Exact.lean
+ℹ [3264/3706] Replayed TetraStereo.Parity
+info: TetraStereo/Parity.lean:106:0: 'Replication.FiniteBudget.contacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:320:0: 'Replication.FiniteBudget.budget_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:321:0: 'Replication.FiniteBudget.premise_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:322:0: 'Replication.FiniteBudget.parity_injection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:323:0: 'Replication.FiniteBudget.finite_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4909/4922] Replayed TetraStereo.Proof
+info: TetraStereo/Proof.lean:122:0: 'Graviterra.Scores.all_prefixes' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4913/4922] Replayed TetraStereo.Filtration
+info: TetraStereo/Filtration.lean:223:0: 'Graviterra.Filtration.coloring_of_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Filtration.lean:224:0: 'Graviterra.Filtration.union_of_exchange_coloring' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Filtration.lean:225:0: 'Graviterra.Filtration.representable_iff_coloring' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4921/4922] Built TetraStereo.Exact (587ms)
+info: TetraStereo/Exact.lean:86:0: 'Graviterra.Resolution.additive_iff_abstract' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Exact.lean:87:0: 'Graviterra.Resolution.neighborhood_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Exact.lean:88:0: 'Graviterra.Resolution.neighborhood_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (4922 jobs).
+bounded Lean build: [14/29] TetraStereo/Decode.lean
+ℹ [3264/3772] Replayed TetraStereo.Parity
+info: TetraStereo/Parity.lean:106:0: 'Replication.FiniteBudget.contacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:320:0: 'Replication.FiniteBudget.budget_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:321:0: 'Replication.FiniteBudget.premise_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:322:0: 'Replication.FiniteBudget.parity_injection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:323:0: 'Replication.FiniteBudget.finite_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4909/4924] Replayed TetraStereo.Proof
+info: TetraStereo/Proof.lean:122:0: 'Graviterra.Scores.all_prefixes' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4913/4924] Replayed TetraStereo.Filtration
+info: TetraStereo/Filtration.lean:223:0: 'Graviterra.Filtration.coloring_of_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Filtration.lean:224:0: 'Graviterra.Filtration.union_of_exchange_coloring' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Filtration.lean:225:0: 'Graviterra.Filtration.representable_iff_coloring' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4921/4924] Replayed TetraStereo.Exact
+info: TetraStereo/Exact.lean:86:0: 'Graviterra.Resolution.additive_iff_abstract' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Exact.lean:87:0: 'Graviterra.Resolution.neighborhood_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Exact.lean:88:0: 'Graviterra.Resolution.neighborhood_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4923/4924] Built TetraStereo.Decode (562ms)
+info: TetraStereo/Decode.lean:95:0: 'Graviterra.Resolution.pair_reconstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Decode.lean:96:0: 'Graviterra.Resolution.price_from_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (4924 jobs).
+bounded Lean build: [15/29] TetraStereo/DelayTools.lean
+ℹ [3264/3706] Replayed TetraStereo.Parity
+info: TetraStereo/Parity.lean:106:0: 'Replication.FiniteBudget.contacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:320:0: 'Replication.FiniteBudget.budget_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:321:0: 'Replication.FiniteBudget.premise_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:322:0: 'Replication.FiniteBudget.parity_injection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:323:0: 'Replication.FiniteBudget.finite_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4909/4924] Replayed TetraStereo.Proof
+info: TetraStereo/Proof.lean:122:0: 'Graviterra.Scores.all_prefixes' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4913/4924] Replayed TetraStereo.Filtration
+info: TetraStereo/Filtration.lean:223:0: 'Graviterra.Filtration.coloring_of_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Filtration.lean:224:0: 'Graviterra.Filtration.union_of_exchange_coloring' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Filtration.lean:225:0: 'Graviterra.Filtration.representable_iff_coloring' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4921/4924] Replayed TetraStereo.Incidence
+info: TetraStereo/Incidence.lean:190:0: 'Graviterra.Resolution.incidence_realizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Incidence.lean:191:0: 'Graviterra.Resolution.edge_probes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Incidence.lean:192:0: 'Graviterra.Resolution.probe_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Incidence.lean:193:0: 'Graviterra.Resolution.incidence_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Incidence.lean:194:0: 'Graviterra.Resolution.minimal_top_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [4923/4924] Built TetraStereo.DelayTools (641ms)
+Build completed successfully (4924 jobs).
+bounded Lean build: [16/29] TetraStereo/Spectrum.lean
+ℹ [3264/3895] Replayed TetraStereo.Parity
+info: TetraStereo/Parity.lean:106:0: 'Replication.FiniteBudget.contacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:320:0: 'Replication.FiniteBudget.budget_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:321:0: 'Replication.FiniteBudget.premise_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:322:0: 'Replication.FiniteBudget.parity_injection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:323:0: 'Replication.FiniteBudget.finite_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4909/4930] Replayed TetraStereo.Proof
+info: TetraStereo/Proof.lean:122:0: 'Graviterra.Scores.all_prefixes' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4913/4930] Replayed TetraStereo.Filtration
+info: TetraStereo/Filtration.lean:223:0: 'Graviterra.Filtration.coloring_of_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Filtration.lean:224:0: 'Graviterra.Filtration.union_of_exchange_coloring' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Filtration.lean:225:0: 'Graviterra.Filtration.representable_iff_coloring' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4921/4930] Replayed TetraStereo.Incidence
+info: TetraStereo/Incidence.lean:190:0: 'Graviterra.Resolution.incidence_realizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Incidence.lean:191:0: 'Graviterra.Resolution.edge_probes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Incidence.lean:192:0: 'Graviterra.Resolution.probe_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Incidence.lean:193:0: 'Graviterra.Resolution.incidence_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Incidence.lean:194:0: 'Graviterra.Resolution.minimal_top_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4923/4930] Replayed TetraStereo.Columns
+info: TetraStereo/Columns.lean:92:0: 'Graviterra.DelaySpectrum.table_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Columns.lean:93:0: 'Graviterra.DelaySpectrum.table_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Columns.lean:94:0: 'Graviterra.DelaySpectrum.unary_stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4925/4930] Replayed TetraStereo.ConvexBase
+info: TetraStereo/ConvexBase.lean:80:0: 'Graviterra.DelaySpectrum.nonunary_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/ConvexBase.lean:81:0: 'Graviterra.DelaySpectrum.outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/ConvexBase.lean:82:0: 'Graviterra.DelaySpectrum.outside_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4929/4930] Built TetraStereo.Spectrum (680ms)
+info: TetraStereo/Spectrum.lean:127:0: 'Graviterra.DelaySpectrum.forever' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Spectrum.lean:128:0: 'Graviterra.DelaySpectrum.spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Spectrum.lean:129:0: 'Graviterra.DelaySpectrum.rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (4930 jobs).
+bounded Lean build: [17/29] TetraStereo/Sections.lean
+ℹ [3264/3788] Replayed TetraStereo.Parity
+info: TetraStereo/Parity.lean:106:0: 'Replication.FiniteBudget.contacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:320:0: 'Replication.FiniteBudget.budget_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:321:0: 'Replication.FiniteBudget.premise_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:322:0: 'Replication.FiniteBudget.parity_injection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:323:0: 'Replication.FiniteBudget.finite_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4909/4932] Replayed TetraStereo.Proof
+info: TetraStereo/Proof.lean:122:0: 'Graviterra.Scores.all_prefixes' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4913/4932] Replayed TetraStereo.Filtration
+info: TetraStereo/Filtration.lean:223:0: 'Graviterra.Filtration.coloring_of_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Filtration.lean:224:0: 'Graviterra.Filtration.union_of_exchange_coloring' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Filtration.lean:225:0: 'Graviterra.Filtration.representable_iff_coloring' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4921/4932] Replayed TetraStereo.Incidence
+info: TetraStereo/Incidence.lean:190:0: 'Graviterra.Resolution.incidence_realizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Incidence.lean:191:0: 'Graviterra.Resolution.edge_probes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Incidence.lean:192:0: 'Graviterra.Resolution.probe_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Incidence.lean:193:0: 'Graviterra.Resolution.incidence_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Incidence.lean:194:0: 'Graviterra.Resolution.minimal_top_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4923/4932] Replayed TetraStereo.Columns
+info: TetraStereo/Columns.lean:92:0: 'Graviterra.DelaySpectrum.table_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Columns.lean:93:0: 'Graviterra.DelaySpectrum.table_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Columns.lean:94:0: 'Graviterra.DelaySpectrum.unary_stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4925/4932] Replayed TetraStereo.ConvexBase
+info: TetraStereo/ConvexBase.lean:80:0: 'Graviterra.DelaySpectrum.nonunary_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/ConvexBase.lean:81:0: 'Graviterra.DelaySpectrum.outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/ConvexBase.lean:82:0: 'Graviterra.DelaySpectrum.outside_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4929/4932] Replayed TetraStereo.Spectrum
+info: TetraStereo/Spectrum.lean:127:0: 'Graviterra.DelaySpectrum.forever' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Spectrum.lean:128:0: 'Graviterra.DelaySpectrum.spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Spectrum.lean:129:0: 'Graviterra.DelaySpectrum.rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [4931/4932] Built TetraStereo.Sections (525ms)
+Build completed successfully (4932 jobs).
+bounded Lean build: [18/29] TetraStereo/PairTest.lean
+ℹ [3264/3706] Replayed TetraStereo.Parity
+info: TetraStereo/Parity.lean:106:0: 'Replication.FiniteBudget.contacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:320:0: 'Replication.FiniteBudget.budget_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:321:0: 'Replication.FiniteBudget.premise_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:322:0: 'Replication.FiniteBudget.parity_injection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:323:0: 'Replication.FiniteBudget.finite_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4909/4934] Replayed TetraStereo.Proof
+info: TetraStereo/Proof.lean:122:0: 'Graviterra.Scores.all_prefixes' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4913/4934] Replayed TetraStereo.Filtration
+info: TetraStereo/Filtration.lean:223:0: 'Graviterra.Filtration.coloring_of_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Filtration.lean:224:0: 'Graviterra.Filtration.union_of_exchange_coloring' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Filtration.lean:225:0: 'Graviterra.Filtration.representable_iff_coloring' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4921/4934] Replayed TetraStereo.Incidence
+info: TetraStereo/Incidence.lean:190:0: 'Graviterra.Resolution.incidence_realizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Incidence.lean:191:0: 'Graviterra.Resolution.edge_probes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Incidence.lean:192:0: 'Graviterra.Resolution.probe_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Incidence.lean:193:0: 'Graviterra.Resolution.incidence_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Incidence.lean:194:0: 'Graviterra.Resolution.minimal_top_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4923/4934] Replayed TetraStereo.Columns
+info: TetraStereo/Columns.lean:92:0: 'Graviterra.DelaySpectrum.table_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Columns.lean:93:0: 'Graviterra.DelaySpectrum.table_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Columns.lean:94:0: 'Graviterra.DelaySpectrum.unary_stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4925/4934] Replayed TetraStereo.ConvexBase
+info: TetraStereo/ConvexBase.lean:80:0: 'Graviterra.DelaySpectrum.nonunary_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/ConvexBase.lean:81:0: 'Graviterra.DelaySpectrum.outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/ConvexBase.lean:82:0: 'Graviterra.DelaySpectrum.outside_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4929/4934] Replayed TetraStereo.Spectrum
+info: TetraStereo/Spectrum.lean:127:0: 'Graviterra.DelaySpectrum.forever' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Spectrum.lean:128:0: 'Graviterra.DelaySpectrum.spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Spectrum.lean:129:0: 'Graviterra.DelaySpectrum.rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4933/4934] Built TetraStereo.PairTest (1.1s)
+info: TetraStereo/PairTest.lean:341:0: 'Graviterra.Rigidity.amplify' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/PairTest.lean:342:0: 'Graviterra.Rigidity.pair_iff_copoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/PairTest.lean:343:0: 'Graviterra.Rigidity.pair_iff_maximal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/PairTest.lean:344:0: 'Graviterra.Rigidity.maximal_two_iff_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/PairTest.lean:345:0: 'Graviterra.Rigidity.coatomistic_compatible' depends on axioms: [Classical.choice]
+info: TetraStereo/PairTest.lean:346:0: 'Graviterra.Rigidity.coatomistic_pair' depends on axioms: [Classical.choice]
+info: TetraStereo/PairTest.lean:347:0: 'Graviterra.Rigidity.pair_strictly_weaker' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/PairTest.lean:348:0: 'Graviterra.Rigidity.four_replacement' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (4934 jobs).
+bounded Lean build: [19/29] TetraStereo/WordBridge.lean
+ℹ [3264/3862] Replayed TetraStereo.Parity
+info: TetraStereo/Parity.lean:106:0: 'Replication.FiniteBudget.contacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:320:0: 'Replication.FiniteBudget.budget_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:321:0: 'Replication.FiniteBudget.premise_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:322:0: 'Replication.FiniteBudget.parity_injection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:323:0: 'Replication.FiniteBudget.finite_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4909/4934] Replayed TetraStereo.Proof
+info: TetraStereo/Proof.lean:122:0: 'Graviterra.Scores.all_prefixes' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4913/4934] Replayed TetraStereo.Filtration
+info: TetraStereo/Filtration.lean:223:0: 'Graviterra.Filtration.coloring_of_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Filtration.lean:224:0: 'Graviterra.Filtration.union_of_exchange_coloring' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Filtration.lean:225:0: 'Graviterra.Filtration.representable_iff_coloring' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4921/4934] Replayed TetraStereo.Incidence
+info: TetraStereo/Incidence.lean:190:0: 'Graviterra.Resolution.incidence_realizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Incidence.lean:191:0: 'Graviterra.Resolution.edge_probes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Incidence.lean:192:0: 'Graviterra.Resolution.probe_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Incidence.lean:193:0: 'Graviterra.Resolution.incidence_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Incidence.lean:194:0: 'Graviterra.Resolution.minimal_top_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4923/4934] Replayed TetraStereo.Columns
+info: TetraStereo/Columns.lean:92:0: 'Graviterra.DelaySpectrum.table_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Columns.lean:93:0: 'Graviterra.DelaySpectrum.table_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Columns.lean:94:0: 'Graviterra.DelaySpectrum.unary_stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4925/4934] Replayed TetraStereo.ConvexBase
+info: TetraStereo/ConvexBase.lean:80:0: 'Graviterra.DelaySpectrum.nonunary_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/ConvexBase.lean:81:0: 'Graviterra.DelaySpectrum.outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/ConvexBase.lean:82:0: 'Graviterra.DelaySpectrum.outside_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4929/4934] Replayed TetraStereo.Spectrum
+info: TetraStereo/Spectrum.lean:127:0: 'Graviterra.DelaySpectrum.forever' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Spectrum.lean:128:0: 'Graviterra.DelaySpectrum.spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Spectrum.lean:129:0: 'Graviterra.DelaySpectrum.rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4933/4934] Built TetraStereo.WordBridge (714ms)
+info: TetraStereo/WordBridge.lean:63:0: 'Graviterra.Rigidity.win_iff_list' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/WordBridge.lean:132:0: 'Graviterra.Rigidity.pad_cover' depends on axioms: [propext]
+info: TetraStereo/WordBridge.lean:133:0: 'Graviterra.Rigidity.pad_compatible' depends on axioms: [propext]
+info: TetraStereo/WordBridge.lean:134:0: 'Graviterra.Rigidity.covers_of_win' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/WordBridge.lean:135:0: 'Graviterra.Rigidity.win_of_compatible' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (4934 jobs).
+bounded Lean build: [20/29] TetraStereo/WordOrder.lean
+ℹ [3264/3634] Replayed TetraStereo.Parity
+info: TetraStereo/Parity.lean:106:0: 'Replication.FiniteBudget.contacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:320:0: 'Replication.FiniteBudget.budget_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:321:0: 'Replication.FiniteBudget.premise_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:322:0: 'Replication.FiniteBudget.parity_injection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:323:0: 'Replication.FiniteBudget.finite_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4909/4938] Replayed TetraStereo.Proof
+info: TetraStereo/Proof.lean:122:0: 'Graviterra.Scores.all_prefixes' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4913/4938] Replayed TetraStereo.Filtration
+info: TetraStereo/Filtration.lean:223:0: 'Graviterra.Filtration.coloring_of_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Filtration.lean:224:0: 'Graviterra.Filtration.union_of_exchange_coloring' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Filtration.lean:225:0: 'Graviterra.Filtration.representable_iff_coloring' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4921/4938] Replayed TetraStereo.Incidence
+info: TetraStereo/Incidence.lean:190:0: 'Graviterra.Resolution.incidence_realizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Incidence.lean:191:0: 'Graviterra.Resolution.edge_probes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Incidence.lean:192:0: 'Graviterra.Resolution.probe_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Incidence.lean:193:0: 'Graviterra.Resolution.incidence_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Incidence.lean:194:0: 'Graviterra.Resolution.minimal_top_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4923/4938] Replayed TetraStereo.Columns
+info: TetraStereo/Columns.lean:92:0: 'Graviterra.DelaySpectrum.table_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Columns.lean:93:0: 'Graviterra.DelaySpectrum.table_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Columns.lean:94:0: 'Graviterra.DelaySpectrum.unary_stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4925/4938] Replayed TetraStereo.ConvexBase
+info: TetraStereo/ConvexBase.lean:80:0: 'Graviterra.DelaySpectrum.nonunary_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/ConvexBase.lean:81:0: 'Graviterra.DelaySpectrum.outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/ConvexBase.lean:82:0: 'Graviterra.DelaySpectrum.outside_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4929/4938] Replayed TetraStereo.Spectrum
+info: TetraStereo/Spectrum.lean:127:0: 'Graviterra.DelaySpectrum.forever' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Spectrum.lean:128:0: 'Graviterra.DelaySpectrum.spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Spectrum.lean:129:0: 'Graviterra.DelaySpectrum.rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4933/4938] Replayed TetraStereo.WordBridge
+info: TetraStereo/WordBridge.lean:63:0: 'Graviterra.Rigidity.win_iff_list' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/WordBridge.lean:132:0: 'Graviterra.Rigidity.pad_cover' depends on axioms: [propext]
+info: TetraStereo/WordBridge.lean:133:0: 'Graviterra.Rigidity.pad_compatible' depends on axioms: [propext]
+info: TetraStereo/WordBridge.lean:134:0: 'Graviterra.Rigidity.covers_of_win' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/WordBridge.lean:135:0: 'Graviterra.Rigidity.win_of_compatible' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4935/4938] Replayed TetraStereo.PairTest
+info: TetraStereo/PairTest.lean:341:0: 'Graviterra.Rigidity.amplify' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/PairTest.lean:342:0: 'Graviterra.Rigidity.pair_iff_copoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/PairTest.lean:343:0: 'Graviterra.Rigidity.pair_iff_maximal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/PairTest.lean:344:0: 'Graviterra.Rigidity.maximal_two_iff_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/PairTest.lean:345:0: 'Graviterra.Rigidity.coatomistic_compatible' depends on axioms: [Classical.choice]
+info: TetraStereo/PairTest.lean:346:0: 'Graviterra.Rigidity.coatomistic_pair' depends on axioms: [Classical.choice]
+info: TetraStereo/PairTest.lean:347:0: 'Graviterra.Rigidity.pair_strictly_weaker' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/PairTest.lean:348:0: 'Graviterra.Rigidity.four_replacement' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4937/4938] Built TetraStereo.WordOrder (639ms)
+info: TetraStereo/WordOrder.lean:146:0: 'Graviterra.Rigidity.Pareto.closed' depends on axioms: [propext, Quot.sound]
+info: TetraStereo/WordOrder.lean:147:0: 'Graviterra.Rigidity.Pareto.covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/WordOrder.lean:148:0: 'Graviterra.Rigidity.Pareto.wins' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/WordOrder.lean:149:0: 'Graviterra.Rigidity.pareto_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/WordOrder.lean:150:0: 'Graviterra.Rigidity.sumRule_nat' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/WordOrder.lean:151:0: 'Graviterra.Rigidity.sumRule_cast' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/WordOrder.lean:185:0: 'Graviterra.Rigidity.Pareto.reconstruct' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/WordOrder.lean:186:0: 'Graviterra.Rigidity.Pareto.rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/WordOrder.lean:187:0: 'Graviterra.Rigidity.real_rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (4938 jobs).
+bounded Lean build: [21/29] TetraStereo/Envelopes.lean
+ℹ [3264/3648] Replayed TetraStereo.Parity
+info: TetraStereo/Parity.lean:106:0: 'Replication.FiniteBudget.contacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:320:0: 'Replication.FiniteBudget.budget_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:321:0: 'Replication.FiniteBudget.premise_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:322:0: 'Replication.FiniteBudget.parity_injection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:323:0: 'Replication.FiniteBudget.finite_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4909/4940] Replayed TetraStereo.Proof
+info: TetraStereo/Proof.lean:122:0: 'Graviterra.Scores.all_prefixes' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4913/4940] Replayed TetraStereo.Filtration
+info: TetraStereo/Filtration.lean:223:0: 'Graviterra.Filtration.coloring_of_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Filtration.lean:224:0: 'Graviterra.Filtration.union_of_exchange_coloring' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Filtration.lean:225:0: 'Graviterra.Filtration.representable_iff_coloring' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4921/4940] Replayed TetraStereo.Incidence
+info: TetraStereo/Incidence.lean:190:0: 'Graviterra.Resolution.incidence_realizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Incidence.lean:191:0: 'Graviterra.Resolution.edge_probes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Incidence.lean:192:0: 'Graviterra.Resolution.probe_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Incidence.lean:193:0: 'Graviterra.Resolution.incidence_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Incidence.lean:194:0: 'Graviterra.Resolution.minimal_top_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4923/4940] Replayed TetraStereo.Columns
+info: TetraStereo/Columns.lean:92:0: 'Graviterra.DelaySpectrum.table_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Columns.lean:93:0: 'Graviterra.DelaySpectrum.table_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Columns.lean:94:0: 'Graviterra.DelaySpectrum.unary_stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4925/4940] Replayed TetraStereo.ConvexBase
+info: TetraStereo/ConvexBase.lean:80:0: 'Graviterra.DelaySpectrum.nonunary_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/ConvexBase.lean:81:0: 'Graviterra.DelaySpectrum.outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/ConvexBase.lean:82:0: 'Graviterra.DelaySpectrum.outside_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4929/4940] Replayed TetraStereo.Spectrum
+info: TetraStereo/Spectrum.lean:127:0: 'Graviterra.DelaySpectrum.forever' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Spectrum.lean:128:0: 'Graviterra.DelaySpectrum.spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Spectrum.lean:129:0: 'Graviterra.DelaySpectrum.rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4933/4940] Replayed TetraStereo.WordBridge
+info: TetraStereo/WordBridge.lean:63:0: 'Graviterra.Rigidity.win_iff_list' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/WordBridge.lean:132:0: 'Graviterra.Rigidity.pad_cover' depends on axioms: [propext]
+info: TetraStereo/WordBridge.lean:133:0: 'Graviterra.Rigidity.pad_compatible' depends on axioms: [propext]
+info: TetraStereo/WordBridge.lean:134:0: 'Graviterra.Rigidity.covers_of_win' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/WordBridge.lean:135:0: 'Graviterra.Rigidity.win_of_compatible' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4935/4940] Replayed TetraStereo.PairTest
+info: TetraStereo/PairTest.lean:341:0: 'Graviterra.Rigidity.amplify' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/PairTest.lean:342:0: 'Graviterra.Rigidity.pair_iff_copoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/PairTest.lean:343:0: 'Graviterra.Rigidity.pair_iff_maximal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/PairTest.lean:344:0: 'Graviterra.Rigidity.maximal_two_iff_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/PairTest.lean:345:0: 'Graviterra.Rigidity.coatomistic_compatible' depends on axioms: [Classical.choice]
+info: TetraStereo/PairTest.lean:346:0: 'Graviterra.Rigidity.coatomistic_pair' depends on axioms: [Classical.choice]
+info: TetraStereo/PairTest.lean:347:0: 'Graviterra.Rigidity.pair_strictly_weaker' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/PairTest.lean:348:0: 'Graviterra.Rigidity.four_replacement' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4937/4940] Replayed TetraStereo.WordOrder
+info: TetraStereo/WordOrder.lean:146:0: 'Graviterra.Rigidity.Pareto.closed' depends on axioms: [propext, Quot.sound]
+info: TetraStereo/WordOrder.lean:147:0: 'Graviterra.Rigidity.Pareto.covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/WordOrder.lean:148:0: 'Graviterra.Rigidity.Pareto.wins' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/WordOrder.lean:149:0: 'Graviterra.Rigidity.pareto_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/WordOrder.lean:150:0: 'Graviterra.Rigidity.sumRule_nat' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/WordOrder.lean:151:0: 'Graviterra.Rigidity.sumRule_cast' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/WordOrder.lean:185:0: 'Graviterra.Rigidity.Pareto.reconstruct' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/WordOrder.lean:186:0: 'Graviterra.Rigidity.Pareto.rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/WordOrder.lean:187:0: 'Graviterra.Rigidity.real_rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [4939/4940] Built TetraStereo.Envelopes (671ms)
+Build completed successfully (4940 jobs).
+bounded Lean build: [22/29] TetraStereo/StrictOrders.lean
+ℹ [3264/3796] Replayed TetraStereo.Parity
+info: TetraStereo/Parity.lean:106:0: 'Replication.FiniteBudget.contacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:320:0: 'Replication.FiniteBudget.budget_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:321:0: 'Replication.FiniteBudget.premise_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:322:0: 'Replication.FiniteBudget.parity_injection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:323:0: 'Replication.FiniteBudget.finite_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4909/4932] Replayed TetraStereo.Proof
+info: TetraStereo/Proof.lean:122:0: 'Graviterra.Scores.all_prefixes' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4913/4932] Replayed TetraStereo.Filtration
+info: TetraStereo/Filtration.lean:223:0: 'Graviterra.Filtration.coloring_of_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Filtration.lean:224:0: 'Graviterra.Filtration.union_of_exchange_coloring' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Filtration.lean:225:0: 'Graviterra.Filtration.representable_iff_coloring' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4921/4932] Replayed TetraStereo.Incidence
+info: TetraStereo/Incidence.lean:190:0: 'Graviterra.Resolution.incidence_realizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Incidence.lean:191:0: 'Graviterra.Resolution.edge_probes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Incidence.lean:192:0: 'Graviterra.Resolution.probe_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Incidence.lean:193:0: 'Graviterra.Resolution.incidence_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Incidence.lean:194:0: 'Graviterra.Resolution.minimal_top_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4923/4932] Replayed TetraStereo.Columns
+info: TetraStereo/Columns.lean:92:0: 'Graviterra.DelaySpectrum.table_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Columns.lean:93:0: 'Graviterra.DelaySpectrum.table_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Columns.lean:94:0: 'Graviterra.DelaySpectrum.unary_stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4925/4932] Replayed TetraStereo.ConvexBase
+info: TetraStereo/ConvexBase.lean:80:0: 'Graviterra.DelaySpectrum.nonunary_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/ConvexBase.lean:81:0: 'Graviterra.DelaySpectrum.outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/ConvexBase.lean:82:0: 'Graviterra.DelaySpectrum.outside_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4929/4932] Replayed TetraStereo.Spectrum
+info: TetraStereo/Spectrum.lean:127:0: 'Graviterra.DelaySpectrum.forever' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Spectrum.lean:128:0: 'Graviterra.DelaySpectrum.spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Spectrum.lean:129:0: 'Graviterra.DelaySpectrum.rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4931/4932] Built TetraStereo.StrictOrders (714ms)
+info: TetraStereo/StrictOrders.lean:244:0: 'Graviterra.DelaySpectrum.strict_prescribed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/StrictOrders.lean:245:0: 'Graviterra.DelaySpectrum.strict_forever' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/StrictOrders.lean:246:0: 'Graviterra.DelaySpectrum.strict_spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (4932 jobs).
+bounded Lean build: [23/29] TetraStereo/ExactTimes.lean
+ℹ [3264/3872] Replayed TetraStereo.Parity
+info: TetraStereo/Parity.lean:106:0: 'Replication.FiniteBudget.contacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:320:0: 'Replication.FiniteBudget.budget_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:321:0: 'Replication.FiniteBudget.premise_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:322:0: 'Replication.FiniteBudget.parity_injection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:323:0: 'Replication.FiniteBudget.finite_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4909/4936] Replayed TetraStereo.Proof
+info: TetraStereo/Proof.lean:122:0: 'Graviterra.Scores.all_prefixes' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4913/4936] Replayed TetraStereo.Filtration
+info: TetraStereo/Filtration.lean:223:0: 'Graviterra.Filtration.coloring_of_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Filtration.lean:224:0: 'Graviterra.Filtration.union_of_exchange_coloring' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Filtration.lean:225:0: 'Graviterra.Filtration.representable_iff_coloring' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4921/4936] Replayed TetraStereo.Incidence
+info: TetraStereo/Incidence.lean:190:0: 'Graviterra.Resolution.incidence_realizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Incidence.lean:191:0: 'Graviterra.Resolution.edge_probes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Incidence.lean:192:0: 'Graviterra.Resolution.probe_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Incidence.lean:193:0: 'Graviterra.Resolution.incidence_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Incidence.lean:194:0: 'Graviterra.Resolution.minimal_top_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4923/4936] Replayed TetraStereo.Columns
+info: TetraStereo/Columns.lean:92:0: 'Graviterra.DelaySpectrum.table_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Columns.lean:93:0: 'Graviterra.DelaySpectrum.table_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Columns.lean:94:0: 'Graviterra.DelaySpectrum.unary_stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4925/4936] Replayed TetraStereo.ConvexBase
+info: TetraStereo/ConvexBase.lean:80:0: 'Graviterra.DelaySpectrum.nonunary_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/ConvexBase.lean:81:0: 'Graviterra.DelaySpectrum.outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/ConvexBase.lean:82:0: 'Graviterra.DelaySpectrum.outside_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4929/4936] Replayed TetraStereo.Spectrum
+info: TetraStereo/Spectrum.lean:127:0: 'Graviterra.DelaySpectrum.forever' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Spectrum.lean:128:0: 'Graviterra.DelaySpectrum.spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Spectrum.lean:129:0: 'Graviterra.DelaySpectrum.rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4933/4936] Replayed TetraStereo.StrictOrders
+info: TetraStereo/StrictOrders.lean:244:0: 'Graviterra.DelaySpectrum.strict_prescribed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/StrictOrders.lean:245:0: 'Graviterra.DelaySpectrum.strict_forever' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/StrictOrders.lean:246:0: 'Graviterra.DelaySpectrum.strict_spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4935/4936] Built TetraStereo.ExactTimes (885ms)
+info: TetraStereo/ExactTimes.lean:376:0: 'Graviterra.Rigidity.winning_ray' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/ExactTimes.lean:377:0: 'Graviterra.Rigidity.primitive_delay' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/ExactTimes.lean:378:0: 'Graviterra.Rigidity.private_delay' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/ExactTimes.lean:379:0: 'Graviterra.Rigidity.delay_of_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (4936 jobs).
+bounded Lean build: [24/29] TetraStereo/LateRelease.lean
+ℹ [3264/3658] Replayed TetraStereo.Parity
+info: TetraStereo/Parity.lean:106:0: 'Replication.FiniteBudget.contacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:320:0: 'Replication.FiniteBudget.budget_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:321:0: 'Replication.FiniteBudget.premise_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:322:0: 'Replication.FiniteBudget.parity_injection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:323:0: 'Replication.FiniteBudget.finite_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4909/4940] Replayed TetraStereo.Proof
+info: TetraStereo/Proof.lean:122:0: 'Graviterra.Scores.all_prefixes' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4913/4940] Replayed TetraStereo.Filtration
+info: TetraStereo/Filtration.lean:223:0: 'Graviterra.Filtration.coloring_of_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Filtration.lean:224:0: 'Graviterra.Filtration.union_of_exchange_coloring' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Filtration.lean:225:0: 'Graviterra.Filtration.representable_iff_coloring' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4921/4940] Replayed TetraStereo.Incidence
+info: TetraStereo/Incidence.lean:190:0: 'Graviterra.Resolution.incidence_realizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Incidence.lean:191:0: 'Graviterra.Resolution.edge_probes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Incidence.lean:192:0: 'Graviterra.Resolution.probe_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Incidence.lean:193:0: 'Graviterra.Resolution.incidence_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Incidence.lean:194:0: 'Graviterra.Resolution.minimal_top_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4923/4940] Replayed TetraStereo.Columns
+info: TetraStereo/Columns.lean:92:0: 'Graviterra.DelaySpectrum.table_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Columns.lean:93:0: 'Graviterra.DelaySpectrum.table_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Columns.lean:94:0: 'Graviterra.DelaySpectrum.unary_stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4925/4940] Replayed TetraStereo.ConvexBase
+info: TetraStereo/ConvexBase.lean:80:0: 'Graviterra.DelaySpectrum.nonunary_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/ConvexBase.lean:81:0: 'Graviterra.DelaySpectrum.outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/ConvexBase.lean:82:0: 'Graviterra.DelaySpectrum.outside_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4929/4940] Replayed TetraStereo.Spectrum
+info: TetraStereo/Spectrum.lean:127:0: 'Graviterra.DelaySpectrum.forever' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Spectrum.lean:128:0: 'Graviterra.DelaySpectrum.spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Spectrum.lean:129:0: 'Graviterra.DelaySpectrum.rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4933/4940] Replayed TetraStereo.WordBridge
+info: TetraStereo/WordBridge.lean:63:0: 'Graviterra.Rigidity.win_iff_list' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/WordBridge.lean:132:0: 'Graviterra.Rigidity.pad_cover' depends on axioms: [propext]
+info: TetraStereo/WordBridge.lean:133:0: 'Graviterra.Rigidity.pad_compatible' depends on axioms: [propext]
+info: TetraStereo/WordBridge.lean:134:0: 'Graviterra.Rigidity.covers_of_win' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/WordBridge.lean:135:0: 'Graviterra.Rigidity.win_of_compatible' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4935/4940] Replayed TetraStereo.PairTest
+info: TetraStereo/PairTest.lean:341:0: 'Graviterra.Rigidity.amplify' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/PairTest.lean:342:0: 'Graviterra.Rigidity.pair_iff_copoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/PairTest.lean:343:0: 'Graviterra.Rigidity.pair_iff_maximal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/PairTest.lean:344:0: 'Graviterra.Rigidity.maximal_two_iff_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/PairTest.lean:345:0: 'Graviterra.Rigidity.coatomistic_compatible' depends on axioms: [Classical.choice]
+info: TetraStereo/PairTest.lean:346:0: 'Graviterra.Rigidity.coatomistic_pair' depends on axioms: [Classical.choice]
+info: TetraStereo/PairTest.lean:347:0: 'Graviterra.Rigidity.pair_strictly_weaker' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/PairTest.lean:348:0: 'Graviterra.Rigidity.four_replacement' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4937/4940] Replayed TetraStereo.WordOrder
+info: TetraStereo/WordOrder.lean:146:0: 'Graviterra.Rigidity.Pareto.closed' depends on axioms: [propext, Quot.sound]
+info: TetraStereo/WordOrder.lean:147:0: 'Graviterra.Rigidity.Pareto.covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/WordOrder.lean:148:0: 'Graviterra.Rigidity.Pareto.wins' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/WordOrder.lean:149:0: 'Graviterra.Rigidity.pareto_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/WordOrder.lean:150:0: 'Graviterra.Rigidity.sumRule_nat' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/WordOrder.lean:151:0: 'Graviterra.Rigidity.sumRule_cast' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/WordOrder.lean:185:0: 'Graviterra.Rigidity.Pareto.reconstruct' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/WordOrder.lean:186:0: 'Graviterra.Rigidity.Pareto.rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/WordOrder.lean:187:0: 'Graviterra.Rigidity.real_rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4939/4940] Built TetraStereo.LateRelease (939ms)
+info: TetraStereo/LateRelease.lean:74:0: 'Graviterra.Rigidity.lateRelease' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/LateRelease.lean:75:0: 'Graviterra.Rigidity.late_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/LateRelease.lean:99:0: 'Graviterra.Rigidity.late_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (4940 jobs).
+bounded Lean build: [25/29] TetraStereo/StrictRays.lean
+ℹ [3264/3853] Replayed TetraStereo.Parity
+info: TetraStereo/Parity.lean:106:0: 'Replication.FiniteBudget.contacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:320:0: 'Replication.FiniteBudget.budget_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:321:0: 'Replication.FiniteBudget.premise_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:322:0: 'Replication.FiniteBudget.parity_injection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:323:0: 'Replication.FiniteBudget.finite_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4909/4938] Replayed TetraStereo.Proof
+info: TetraStereo/Proof.lean:122:0: 'Graviterra.Scores.all_prefixes' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4913/4938] Replayed TetraStereo.Filtration
+info: TetraStereo/Filtration.lean:223:0: 'Graviterra.Filtration.coloring_of_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Filtration.lean:224:0: 'Graviterra.Filtration.union_of_exchange_coloring' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Filtration.lean:225:0: 'Graviterra.Filtration.representable_iff_coloring' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4921/4938] Replayed TetraStereo.Incidence
+info: TetraStereo/Incidence.lean:190:0: 'Graviterra.Resolution.incidence_realizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Incidence.lean:191:0: 'Graviterra.Resolution.edge_probes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Incidence.lean:192:0: 'Graviterra.Resolution.probe_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Incidence.lean:193:0: 'Graviterra.Resolution.incidence_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Incidence.lean:194:0: 'Graviterra.Resolution.minimal_top_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4923/4938] Replayed TetraStereo.Columns
+info: TetraStereo/Columns.lean:92:0: 'Graviterra.DelaySpectrum.table_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Columns.lean:93:0: 'Graviterra.DelaySpectrum.table_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Columns.lean:94:0: 'Graviterra.DelaySpectrum.unary_stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4925/4938] Replayed TetraStereo.ConvexBase
+info: TetraStereo/ConvexBase.lean:80:0: 'Graviterra.DelaySpectrum.nonunary_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/ConvexBase.lean:81:0: 'Graviterra.DelaySpectrum.outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/ConvexBase.lean:82:0: 'Graviterra.DelaySpectrum.outside_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4929/4938] Replayed TetraStereo.Spectrum
+info: TetraStereo/Spectrum.lean:127:0: 'Graviterra.DelaySpectrum.forever' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Spectrum.lean:128:0: 'Graviterra.DelaySpectrum.spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Spectrum.lean:129:0: 'Graviterra.DelaySpectrum.rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4933/4938] Replayed TetraStereo.StrictOrders
+info: TetraStereo/StrictOrders.lean:244:0: 'Graviterra.DelaySpectrum.strict_prescribed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/StrictOrders.lean:245:0: 'Graviterra.DelaySpectrum.strict_forever' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/StrictOrders.lean:246:0: 'Graviterra.DelaySpectrum.strict_spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4935/4938] Replayed TetraStereo.ExactTimes
+info: TetraStereo/ExactTimes.lean:376:0: 'Graviterra.Rigidity.winning_ray' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/ExactTimes.lean:377:0: 'Graviterra.Rigidity.primitive_delay' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/ExactTimes.lean:378:0: 'Graviterra.Rigidity.private_delay' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/ExactTimes.lean:379:0: 'Graviterra.Rigidity.delay_of_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4937/4938] Built TetraStereo.StrictRays (590ms)
+info: TetraStereo/StrictRays.lean:120:0: 'Graviterra.Rigidity.target_refinement' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/StrictRays.lean:121:0: 'Graviterra.Rigidity.strict_winning_ray' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/StrictRays.lean:122:0: 'Graviterra.Rigidity.strict_primitive_delay' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (4938 jobs).
+bounded Lean build: [26/29] TetraStereo/Leakage.lean
+ℹ [3264/3828] Replayed TetraStereo.Parity
+info: TetraStereo/Parity.lean:106:0: 'Replication.FiniteBudget.contacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:320:0: 'Replication.FiniteBudget.budget_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:321:0: 'Replication.FiniteBudget.premise_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:322:0: 'Replication.FiniteBudget.parity_injection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:323:0: 'Replication.FiniteBudget.finite_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4909/4940] Replayed TetraStereo.Proof
+info: TetraStereo/Proof.lean:122:0: 'Graviterra.Scores.all_prefixes' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4913/4940] Replayed TetraStereo.Filtration
+info: TetraStereo/Filtration.lean:223:0: 'Graviterra.Filtration.coloring_of_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Filtration.lean:224:0: 'Graviterra.Filtration.union_of_exchange_coloring' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Filtration.lean:225:0: 'Graviterra.Filtration.representable_iff_coloring' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4921/4940] Replayed TetraStereo.Incidence
+info: TetraStereo/Incidence.lean:190:0: 'Graviterra.Resolution.incidence_realizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Incidence.lean:191:0: 'Graviterra.Resolution.edge_probes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Incidence.lean:192:0: 'Graviterra.Resolution.probe_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Incidence.lean:193:0: 'Graviterra.Resolution.incidence_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Incidence.lean:194:0: 'Graviterra.Resolution.minimal_top_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4923/4940] Replayed TetraStereo.Columns
+info: TetraStereo/Columns.lean:92:0: 'Graviterra.DelaySpectrum.table_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Columns.lean:93:0: 'Graviterra.DelaySpectrum.table_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Columns.lean:94:0: 'Graviterra.DelaySpectrum.unary_stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4925/4940] Replayed TetraStereo.ConvexBase
+info: TetraStereo/ConvexBase.lean:80:0: 'Graviterra.DelaySpectrum.nonunary_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/ConvexBase.lean:81:0: 'Graviterra.DelaySpectrum.outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/ConvexBase.lean:82:0: 'Graviterra.DelaySpectrum.outside_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4929/4940] Replayed TetraStereo.Spectrum
+info: TetraStereo/Spectrum.lean:127:0: 'Graviterra.DelaySpectrum.forever' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Spectrum.lean:128:0: 'Graviterra.DelaySpectrum.spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Spectrum.lean:129:0: 'Graviterra.DelaySpectrum.rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4933/4940] Replayed TetraStereo.StrictOrders
+info: TetraStereo/StrictOrders.lean:244:0: 'Graviterra.DelaySpectrum.strict_prescribed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/StrictOrders.lean:245:0: 'Graviterra.DelaySpectrum.strict_forever' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/StrictOrders.lean:246:0: 'Graviterra.DelaySpectrum.strict_spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4935/4940] Replayed TetraStereo.ExactTimes
+info: TetraStereo/ExactTimes.lean:376:0: 'Graviterra.Rigidity.winning_ray' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/ExactTimes.lean:377:0: 'Graviterra.Rigidity.primitive_delay' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/ExactTimes.lean:378:0: 'Graviterra.Rigidity.private_delay' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/ExactTimes.lean:379:0: 'Graviterra.Rigidity.delay_of_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4937/4940] Replayed TetraStereo.StrictRays
+info: TetraStereo/StrictRays.lean:120:0: 'Graviterra.Rigidity.target_refinement' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/StrictRays.lean:121:0: 'Graviterra.Rigidity.strict_winning_ray' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/StrictRays.lean:122:0: 'Graviterra.Rigidity.strict_primitive_delay' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4939/4940] Built TetraStereo.Leakage (717ms)
+info: TetraStereo/Leakage.lean:164:0: 'Graviterra.Rigidity.deletion_escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Leakage.lean:165:0: 'Graviterra.Rigidity.addition_escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Leakage.lean:166:0: 'Graviterra.Rigidity.isolation_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Leakage.lean:167:0: 'Graviterra.Rigidity.no_global_ray' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (4940 jobs).
+bounded Lean build: [27/29] TetraStereo/LexWords.lean
+ℹ [3264/3640] Replayed TetraStereo.Parity
+info: TetraStereo/Parity.lean:106:0: 'Replication.FiniteBudget.contacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:320:0: 'Replication.FiniteBudget.budget_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:321:0: 'Replication.FiniteBudget.premise_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:322:0: 'Replication.FiniteBudget.parity_injection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:323:0: 'Replication.FiniteBudget.finite_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4909/4942] Replayed TetraStereo.Proof
+info: TetraStereo/Proof.lean:122:0: 'Graviterra.Scores.all_prefixes' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4913/4942] Replayed TetraStereo.Filtration
+info: TetraStereo/Filtration.lean:223:0: 'Graviterra.Filtration.coloring_of_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Filtration.lean:224:0: 'Graviterra.Filtration.union_of_exchange_coloring' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Filtration.lean:225:0: 'Graviterra.Filtration.representable_iff_coloring' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4921/4942] Replayed TetraStereo.Incidence
+info: TetraStereo/Incidence.lean:190:0: 'Graviterra.Resolution.incidence_realizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Incidence.lean:191:0: 'Graviterra.Resolution.edge_probes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Incidence.lean:192:0: 'Graviterra.Resolution.probe_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Incidence.lean:193:0: 'Graviterra.Resolution.incidence_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Incidence.lean:194:0: 'Graviterra.Resolution.minimal_top_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4923/4942] Replayed TetraStereo.Columns
+info: TetraStereo/Columns.lean:92:0: 'Graviterra.DelaySpectrum.table_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Columns.lean:93:0: 'Graviterra.DelaySpectrum.table_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Columns.lean:94:0: 'Graviterra.DelaySpectrum.unary_stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4925/4942] Replayed TetraStereo.ConvexBase
+info: TetraStereo/ConvexBase.lean:80:0: 'Graviterra.DelaySpectrum.nonunary_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/ConvexBase.lean:81:0: 'Graviterra.DelaySpectrum.outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/ConvexBase.lean:82:0: 'Graviterra.DelaySpectrum.outside_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4929/4942] Replayed TetraStereo.Spectrum
+info: TetraStereo/Spectrum.lean:127:0: 'Graviterra.DelaySpectrum.forever' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Spectrum.lean:128:0: 'Graviterra.DelaySpectrum.spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Spectrum.lean:129:0: 'Graviterra.DelaySpectrum.rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4933/4942] Replayed TetraStereo.WordBridge
+info: TetraStereo/WordBridge.lean:63:0: 'Graviterra.Rigidity.win_iff_list' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/WordBridge.lean:132:0: 'Graviterra.Rigidity.pad_cover' depends on axioms: [propext]
+info: TetraStereo/WordBridge.lean:133:0: 'Graviterra.Rigidity.pad_compatible' depends on axioms: [propext]
+info: TetraStereo/WordBridge.lean:134:0: 'Graviterra.Rigidity.covers_of_win' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/WordBridge.lean:135:0: 'Graviterra.Rigidity.win_of_compatible' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4935/4942] Replayed TetraStereo.PairTest
+info: TetraStereo/PairTest.lean:341:0: 'Graviterra.Rigidity.amplify' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/PairTest.lean:342:0: 'Graviterra.Rigidity.pair_iff_copoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/PairTest.lean:343:0: 'Graviterra.Rigidity.pair_iff_maximal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/PairTest.lean:344:0: 'Graviterra.Rigidity.maximal_two_iff_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/PairTest.lean:345:0: 'Graviterra.Rigidity.coatomistic_compatible' depends on axioms: [Classical.choice]
+info: TetraStereo/PairTest.lean:346:0: 'Graviterra.Rigidity.coatomistic_pair' depends on axioms: [Classical.choice]
+info: TetraStereo/PairTest.lean:347:0: 'Graviterra.Rigidity.pair_strictly_weaker' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/PairTest.lean:348:0: 'Graviterra.Rigidity.four_replacement' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4937/4942] Replayed TetraStereo.WordOrder
+info: TetraStereo/WordOrder.lean:146:0: 'Graviterra.Rigidity.Pareto.closed' depends on axioms: [propext, Quot.sound]
+info: TetraStereo/WordOrder.lean:147:0: 'Graviterra.Rigidity.Pareto.covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/WordOrder.lean:148:0: 'Graviterra.Rigidity.Pareto.wins' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/WordOrder.lean:149:0: 'Graviterra.Rigidity.pareto_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/WordOrder.lean:150:0: 'Graviterra.Rigidity.sumRule_nat' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/WordOrder.lean:151:0: 'Graviterra.Rigidity.sumRule_cast' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/WordOrder.lean:185:0: 'Graviterra.Rigidity.Pareto.reconstruct' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/WordOrder.lean:186:0: 'Graviterra.Rigidity.Pareto.rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/WordOrder.lean:187:0: 'Graviterra.Rigidity.real_rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4941/4942] Built TetraStereo.LexWords (811ms)
+info: TetraStereo/LexWords.lean:91:0: 'Graviterra.Rigidity.lex_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/LexWords.lean:92:0: 'Graviterra.Rigidity.lex_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/LexWords.lean:150:0: 'Graviterra.Rigidity.lex_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/LexWords.lean:183:0: 'Graviterra.Rigidity.pair_iff_lex' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/LexWords.lean:184:0: 'Graviterra.Rigidity.pair_iff_pareto' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (4942 jobs).
+bounded Lean build: [28/29] TetraStereo/Universality.lean
+ℹ [3264/3698] Replayed TetraStereo.Parity
+info: TetraStereo/Parity.lean:106:0: 'Replication.FiniteBudget.contacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:320:0: 'Replication.FiniteBudget.budget_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:321:0: 'Replication.FiniteBudget.premise_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:322:0: 'Replication.FiniteBudget.parity_injection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:323:0: 'Replication.FiniteBudget.finite_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4909/4946] Replayed TetraStereo.Proof
+info: TetraStereo/Proof.lean:122:0: 'Graviterra.Scores.all_prefixes' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4913/4946] Replayed TetraStereo.Filtration
+info: TetraStereo/Filtration.lean:223:0: 'Graviterra.Filtration.coloring_of_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Filtration.lean:224:0: 'Graviterra.Filtration.union_of_exchange_coloring' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Filtration.lean:225:0: 'Graviterra.Filtration.representable_iff_coloring' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4921/4946] Replayed TetraStereo.Incidence
+info: TetraStereo/Incidence.lean:190:0: 'Graviterra.Resolution.incidence_realizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Incidence.lean:191:0: 'Graviterra.Resolution.edge_probes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Incidence.lean:192:0: 'Graviterra.Resolution.probe_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Incidence.lean:193:0: 'Graviterra.Resolution.incidence_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Incidence.lean:194:0: 'Graviterra.Resolution.minimal_top_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4923/4946] Replayed TetraStereo.Columns
+info: TetraStereo/Columns.lean:92:0: 'Graviterra.DelaySpectrum.table_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Columns.lean:93:0: 'Graviterra.DelaySpectrum.table_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Columns.lean:94:0: 'Graviterra.DelaySpectrum.unary_stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4925/4946] Replayed TetraStereo.ConvexBase
+info: TetraStereo/ConvexBase.lean:80:0: 'Graviterra.DelaySpectrum.nonunary_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/ConvexBase.lean:81:0: 'Graviterra.DelaySpectrum.outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/ConvexBase.lean:82:0: 'Graviterra.DelaySpectrum.outside_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4929/4946] Replayed TetraStereo.Spectrum
+info: TetraStereo/Spectrum.lean:127:0: 'Graviterra.DelaySpectrum.forever' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Spectrum.lean:128:0: 'Graviterra.DelaySpectrum.spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Spectrum.lean:129:0: 'Graviterra.DelaySpectrum.rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4933/4946] Replayed TetraStereo.WordBridge
+info: TetraStereo/WordBridge.lean:63:0: 'Graviterra.Rigidity.win_iff_list' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/WordBridge.lean:132:0: 'Graviterra.Rigidity.pad_cover' depends on axioms: [propext]
+info: TetraStereo/WordBridge.lean:133:0: 'Graviterra.Rigidity.pad_compatible' depends on axioms: [propext]
+info: TetraStereo/WordBridge.lean:134:0: 'Graviterra.Rigidity.covers_of_win' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/WordBridge.lean:135:0: 'Graviterra.Rigidity.win_of_compatible' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4935/4946] Replayed TetraStereo.PairTest
+info: TetraStereo/PairTest.lean:341:0: 'Graviterra.Rigidity.amplify' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/PairTest.lean:342:0: 'Graviterra.Rigidity.pair_iff_copoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/PairTest.lean:343:0: 'Graviterra.Rigidity.pair_iff_maximal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/PairTest.lean:344:0: 'Graviterra.Rigidity.maximal_two_iff_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/PairTest.lean:345:0: 'Graviterra.Rigidity.coatomistic_compatible' depends on axioms: [Classical.choice]
+info: TetraStereo/PairTest.lean:346:0: 'Graviterra.Rigidity.coatomistic_pair' depends on axioms: [Classical.choice]
+info: TetraStereo/PairTest.lean:347:0: 'Graviterra.Rigidity.pair_strictly_weaker' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/PairTest.lean:348:0: 'Graviterra.Rigidity.four_replacement' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4937/4946] Replayed TetraStereo.WordOrder
+info: TetraStereo/WordOrder.lean:146:0: 'Graviterra.Rigidity.Pareto.closed' depends on axioms: [propext, Quot.sound]
+info: TetraStereo/WordOrder.lean:147:0: 'Graviterra.Rigidity.Pareto.covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/WordOrder.lean:148:0: 'Graviterra.Rigidity.Pareto.wins' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/WordOrder.lean:149:0: 'Graviterra.Rigidity.pareto_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/WordOrder.lean:150:0: 'Graviterra.Rigidity.sumRule_nat' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/WordOrder.lean:151:0: 'Graviterra.Rigidity.sumRule_cast' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/WordOrder.lean:185:0: 'Graviterra.Rigidity.Pareto.reconstruct' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/WordOrder.lean:186:0: 'Graviterra.Rigidity.Pareto.rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/WordOrder.lean:187:0: 'Graviterra.Rigidity.real_rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4941/4946] Replayed TetraStereo.StrictOrders
+info: TetraStereo/StrictOrders.lean:244:0: 'Graviterra.DelaySpectrum.strict_prescribed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/StrictOrders.lean:245:0: 'Graviterra.DelaySpectrum.strict_forever' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/StrictOrders.lean:246:0: 'Graviterra.DelaySpectrum.strict_spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4943/4946] Replayed TetraStereo.ExactTimes
+info: TetraStereo/ExactTimes.lean:376:0: 'Graviterra.Rigidity.winning_ray' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/ExactTimes.lean:377:0: 'Graviterra.Rigidity.primitive_delay' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/ExactTimes.lean:378:0: 'Graviterra.Rigidity.private_delay' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/ExactTimes.lean:379:0: 'Graviterra.Rigidity.delay_of_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [4945/4946] Built TetraStereo.Universality (608ms)
+Build completed successfully (4946 jobs).
+bounded Lean build: [29/29] TetraStereo/Permanent.lean
+ℹ [3264/3764] Replayed TetraStereo.Parity
+info: TetraStereo/Parity.lean:106:0: 'Replication.FiniteBudget.contacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:320:0: 'Replication.FiniteBudget.budget_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:321:0: 'Replication.FiniteBudget.premise_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:322:0: 'Replication.FiniteBudget.parity_injection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Parity.lean:323:0: 'Replication.FiniteBudget.finite_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4909/4948] Replayed TetraStereo.Proof
+info: TetraStereo/Proof.lean:122:0: 'Graviterra.Scores.all_prefixes' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4913/4948] Replayed TetraStereo.Filtration
+info: TetraStereo/Filtration.lean:223:0: 'Graviterra.Filtration.coloring_of_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Filtration.lean:224:0: 'Graviterra.Filtration.union_of_exchange_coloring' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Filtration.lean:225:0: 'Graviterra.Filtration.representable_iff_coloring' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4921/4948] Replayed TetraStereo.Incidence
+info: TetraStereo/Incidence.lean:190:0: 'Graviterra.Resolution.incidence_realizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Incidence.lean:191:0: 'Graviterra.Resolution.edge_probes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Incidence.lean:192:0: 'Graviterra.Resolution.probe_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Incidence.lean:193:0: 'Graviterra.Resolution.incidence_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Incidence.lean:194:0: 'Graviterra.Resolution.minimal_top_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4923/4948] Replayed TetraStereo.Columns
+info: TetraStereo/Columns.lean:92:0: 'Graviterra.DelaySpectrum.table_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Columns.lean:93:0: 'Graviterra.DelaySpectrum.table_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Columns.lean:94:0: 'Graviterra.DelaySpectrum.unary_stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4925/4948] Replayed TetraStereo.ConvexBase
+info: TetraStereo/ConvexBase.lean:80:0: 'Graviterra.DelaySpectrum.nonunary_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/ConvexBase.lean:81:0: 'Graviterra.DelaySpectrum.outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/ConvexBase.lean:82:0: 'Graviterra.DelaySpectrum.outside_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4929/4948] Replayed TetraStereo.Spectrum
+info: TetraStereo/Spectrum.lean:127:0: 'Graviterra.DelaySpectrum.forever' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Spectrum.lean:128:0: 'Graviterra.DelaySpectrum.spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Spectrum.lean:129:0: 'Graviterra.DelaySpectrum.rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4933/4948] Replayed TetraStereo.WordBridge
+info: TetraStereo/WordBridge.lean:63:0: 'Graviterra.Rigidity.win_iff_list' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/WordBridge.lean:132:0: 'Graviterra.Rigidity.pad_cover' depends on axioms: [propext]
+info: TetraStereo/WordBridge.lean:133:0: 'Graviterra.Rigidity.pad_compatible' depends on axioms: [propext]
+info: TetraStereo/WordBridge.lean:134:0: 'Graviterra.Rigidity.covers_of_win' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/WordBridge.lean:135:0: 'Graviterra.Rigidity.win_of_compatible' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4935/4948] Replayed TetraStereo.PairTest
+info: TetraStereo/PairTest.lean:341:0: 'Graviterra.Rigidity.amplify' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/PairTest.lean:342:0: 'Graviterra.Rigidity.pair_iff_copoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/PairTest.lean:343:0: 'Graviterra.Rigidity.pair_iff_maximal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/PairTest.lean:344:0: 'Graviterra.Rigidity.maximal_two_iff_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/PairTest.lean:345:0: 'Graviterra.Rigidity.coatomistic_compatible' depends on axioms: [Classical.choice]
+info: TetraStereo/PairTest.lean:346:0: 'Graviterra.Rigidity.coatomistic_pair' depends on axioms: [Classical.choice]
+info: TetraStereo/PairTest.lean:347:0: 'Graviterra.Rigidity.pair_strictly_weaker' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/PairTest.lean:348:0: 'Graviterra.Rigidity.four_replacement' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4937/4948] Replayed TetraStereo.WordOrder
+info: TetraStereo/WordOrder.lean:146:0: 'Graviterra.Rigidity.Pareto.closed' depends on axioms: [propext, Quot.sound]
+info: TetraStereo/WordOrder.lean:147:0: 'Graviterra.Rigidity.Pareto.covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/WordOrder.lean:148:0: 'Graviterra.Rigidity.Pareto.wins' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/WordOrder.lean:149:0: 'Graviterra.Rigidity.pareto_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/WordOrder.lean:150:0: 'Graviterra.Rigidity.sumRule_nat' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/WordOrder.lean:151:0: 'Graviterra.Rigidity.sumRule_cast' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/WordOrder.lean:185:0: 'Graviterra.Rigidity.Pareto.reconstruct' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/WordOrder.lean:186:0: 'Graviterra.Rigidity.Pareto.rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/WordOrder.lean:187:0: 'Graviterra.Rigidity.real_rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4941/4948] Replayed TetraStereo.StrictOrders
+info: TetraStereo/StrictOrders.lean:244:0: 'Graviterra.DelaySpectrum.strict_prescribed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/StrictOrders.lean:245:0: 'Graviterra.DelaySpectrum.strict_forever' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/StrictOrders.lean:246:0: 'Graviterra.DelaySpectrum.strict_spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4943/4948] Replayed TetraStereo.ExactTimes
+info: TetraStereo/ExactTimes.lean:376:0: 'Graviterra.Rigidity.winning_ray' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/ExactTimes.lean:377:0: 'Graviterra.Rigidity.primitive_delay' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/ExactTimes.lean:378:0: 'Graviterra.Rigidity.private_delay' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/ExactTimes.lean:379:0: 'Graviterra.Rigidity.delay_of_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [4947/4948] Built TetraStereo.Permanent (649ms)
+Build completed successfully (4948 jobs).
+bounded Lean build: completed [29/29] modules
+
+real	0m57.238s
+user	0m40.844s
+sys	0m23.905s
+Lake version 5.0.0-src+6be762c (Lean version 4.37.1)
+2242a9c340f63af2aab8b8475030e2fcffaa3f24a46ce6851747a797e9e6b429  @LEAN_BIN@/lake
+d42bdbe506509e88ecadfef183c0df6f55ddb4dd0c7a9933cb224000c0688490  @LEAN_BIN@/lean
+437c52be453b0bd769f2c9f852f4a8f1668888a8e7c50b063722e534c5993dd0  @LEAN_BIN@/leanchecker
+4f5226680a15811444273975284fcb78cf7f8e6af7afa6312ab41a5b945b8542  @LEAN_BIN@/leanexport
+ef7244959fe53aa85dfab5ce08ae0d53c3830f24258871620c8c10957287d5de  @LEAN_BIN@/con-ron
+5c34d6124b19dfd23c7d0377b520893cf8adec5c23fa0c809dde9e38eb201ffe  @LEAN_BIN@/nanoda_bin
+Fri Dec 25 19:56:43 UTC 2026
+
+real	0m19.730s
+user	0m2.164s
+sys	0m0.130s
+9af0aa64d57890a6269230b0c08538b7c2296b7754227cac74baa7bb3bbf4133  @RUN@/report.json
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+     {"stdout": "con-ron: accepted 11209 declarations (--verified)\n",
+    "judgement": "success"},
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"}},
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  {"output": {"str": {"string": ""}}, "judgement": "success"},
+  "check_axioms": {"output": {"str": {"string": ""}}, "judgement": "success"},
+   "judgement": "success"},
+   "judgement": "success"}},
+ "judgement": "accepted"}
+PASS
+3970465792
+0
+Fri Dec 25 19:57:02 UTC 2026

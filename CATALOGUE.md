@@ -2,6 +2,8 @@
 
 Michael J Reale, Ph.D. and ChatGPT Astra (AI) · Graviterra · 23 December 2026
 
+The separate [closure rigidity project](closure-rigidity/README.md) has its own [index of 93 checked statements](closure-rigidity/THEOREMS.md). The inventories below cover the original six papers.
+
 The [proof index](proof-index.csv) gives individual declarations, source files and hashes. The last column below links to the saved local Comparator report. The 57 candidates and 22 supporting projects are editorial categories. The supporting projects include the repeated-letter translation in 05-words. The initial preflight inventory preserves its original labels. See the [published series](https://github.com/graviterra/mathematics/tree/main/preprints/reconstruction/2026-12-22) and [Palomar preflight and intake](README.md#palomar-preflight-and-intake) for the distinction between a publication and a proof registration.
 
 ## 01 · Scalar exchange in the seven-reading Gaussian geometry

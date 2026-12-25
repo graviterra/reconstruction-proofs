@@ -1,6 +1,14 @@
-# Graviterra · Formalizations for six papers
+# Graviterra · Reconstruction proofs
 
 **Michael J Reale, Ph.D. and ChatGPT Astra (AI)** · Graviterra · 23 December 2026
+
+## Follow-up research
+
+[When does one observation determine every future experiment?](closure-rigidity/README.md) · 25 December 2026 · [93 locally checked declarations](closure-rigidity/THEOREMS.md) · [Verification evidence](closure-rigidity/verification/README.md)
+
+The follow-up has its own index and checks. The counts, publication links and hosted checks below refer to the original six papers.
+
+## Six-paper series
 
 Hexagon published these [six papers](https://github.com/graviterra/mathematics/tree/main/preprints/reconstruction/2026-12-22) on 23 December 2026. The [source guide](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/SUBMISSIONS.md) pairs the submitted files with the Graviterra research editions.
 
