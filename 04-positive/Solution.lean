@@ -1,3 +1,3 @@
 module
-public import TetraStereo.Proof
-/-! Graviterra · Positive length convention for finite panels. -/
+public import TetraStereo.Resilience
+/-! Graviterra · Erasures for two probes and positive lengths for finite panels. -/

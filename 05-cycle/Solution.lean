@@ -1,3 +1,3 @@
 module
 public import TetraStereo.Proof
-/-! Graviterra · Five-cycle example from Section 5. -/
+/-! Graviterra · Odd-cycle rearrangement and the five-cycle example from Section 5. -/

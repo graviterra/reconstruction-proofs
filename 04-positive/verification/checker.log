@@ -1,12 +1,14 @@
-Running as unit: run-p1811687-i1762034.scope; invocation ID: 5932fdda80b24644a29457d838e39190
-8589934592
+Running as unit: run-p4169329-i4200228.scope; invocation ID: f48a674f3e4448308b15052eed8f2bfa
+5368709120
 0
-Wed Dec 23 15:50:35 UTC 2026
+Fri Dec 25 17:43:08 UTC 2026
 replaying TetraStereo.Proof
 REPLAYED TetraStereo.Proof
+replaying TetraStereo.Resilience
+REPLAYED TetraStereo.Resilience
 replaying Solution
 REPLAYED Solution
 PASS
-138358784
+164007936
 0
-Wed Dec 23 15:50:39 UTC 2026
+Fri Dec 25 17:43:14 UTC 2026

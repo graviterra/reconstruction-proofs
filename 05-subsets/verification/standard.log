@@ -1,11 +1,11 @@
-Running as unit: run-p2112977-i2155464.scope; invocation ID: 96b7cf8e95fe463985a8b8eb8f881232
+Running as unit: run-p4120575-i4085460.scope; invocation ID: 30fe1e70f233458b8af550638d55f0bf
 9663676416
 0
-Wed Dec 23 16:08:07 UTC 2026
+Fri Dec 25 17:37:18 UTC 2026
 bounded Lean build: exact topological plan contains 13 modules
 bounded Lean build: dependency selection contains 13 modules
 bounded Lean build: [1/13] TetraStereo/Threshold.lean
-ℹ [2083/2084] Replayed TetraStereo.Threshold
+ℹ [2083/2084] Built TetraStereo.Threshold (873ms)
 info: TetraStereo/Threshold.lean:367:0: 'Graviterra.Delay.threshold_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: TetraStereo/Threshold.lean:428:0: 'Graviterra.Delay.cut_clip' depends on axioms: [propext, Classical.choice, Quot.sound]
 Build completed successfully (2084 jobs).
@@ -13,7 +13,7 @@ bounded Lean build: [2/13] TetraStereo/Star.lean
 ℹ [5505/5508] Replayed TetraStereo.Threshold
 info: TetraStereo/Threshold.lean:367:0: 'Graviterra.Delay.threshold_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: TetraStereo/Threshold.lean:428:0: 'Graviterra.Delay.cut_clip' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5507/5508] Replayed TetraStereo.Star
+ℹ [5507/5508] Built TetraStereo.Star (1.4s)
 info: TetraStereo/Star.lean:242:0: 'Graviterra.Delay.leaf_increment' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: TetraStereo/Star.lean:243:0: 'Graviterra.Delay.star_win' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: TetraStereo/Star.lean:559:0: 'Graviterra.Delay.star_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -28,14 +28,14 @@ info: TetraStereo/Star.lean:242:0: 'Graviterra.Delay.leaf_increment' depends on 
 info: TetraStereo/Star.lean:243:0: 'Graviterra.Delay.star_win' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: TetraStereo/Star.lean:559:0: 'Graviterra.Delay.star_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: TetraStereo/Star.lean:612:0: 'Graviterra.Delay.residual_star' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5509/5510] Replayed TetraStereo.Cuts
+ℹ [5509/5510] Built TetraStereo.Cuts (1.3s)
 info: TetraStereo/Cuts.lean:152:0: 'Graviterra.Delay.two_stars' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: TetraStereo/Cuts.lean:252:0: 'Graviterra.Delay.cut_order' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: TetraStereo/Cuts.lean:463:0: 'Graviterra.Delay.cut_separator' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: TetraStereo/Cuts.lean:545:0: 'Graviterra.Delay.least_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
 Build completed successfully (5510 jobs).
 bounded Lean build: [4/13] TetraStereo/Replication/Graph.lean
-ℹ [4811/4812] Replayed TetraStereo.Replication.Graph
+ℹ [4811/4812] Built TetraStereo.Replication.Graph (7.8s)
 info: TetraStereo/Replication/Graph.lean:129:0: 'Replication.Shape.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: TetraStereo/Replication/Graph.lean:130:0: 'Replication.Shape.Cell.excludes' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: TetraStereo/Replication/Graph.lean:312:0: 'Replication.GraphMargin.Cell.inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -225,7 +225,7 @@ info: TetraStereo/Replication/Graph.lean:4092:0: 'Replication.GraphMargin.OddCyc
 info: TetraStereo/Replication/Graph.lean:4161:0: 'Replication.GraphMargin.Pentagon.entries' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: TetraStereo/Replication/Graph.lean:4162:0: 'Replication.GraphMargin.Pentagon.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: TetraStereo/Replication/Graph.lean:4163:0: 'Replication.GraphMargin.Pentagon.example_value' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [4813/4814] Replayed TetraStereo.Replication.Bounds
+ℹ [4813/4814] Built TetraStereo.Replication.Bounds (2.5s)
 info: TetraStereo/Replication/Bounds.lean:46:0: 'Replication.GraphMargin.apex_old' does not depend on any axioms
 info: TetraStereo/Replication/Bounds.lean:103:0: 'Replication.GraphMargin.reverse_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: TetraStereo/Replication/Bounds.lean:280:0: 'Replication.GraphMargin.loaded_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -395,7 +395,7 @@ info: TetraStereo/Replication/Bounds.lean:1422:0: 'Replication.GraphMargin.Delay
 info: TetraStereo/Replication/Bounds.lean:1458:0: 'Replication.GraphMargin.DelayCover.integer_solution' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: TetraStereo/Replication/Bounds.lean:1535:0: 'Replication.GraphMargin.DelayCover.trade_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: TetraStereo/Replication/Bounds.lean:1536:0: 'Replication.GraphMargin.DelayCover.unrestricted_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [4815/4816] Replayed TetraStereo.Limited
+ℹ [4815/4816] Built TetraStereo.Limited (679ms)
 info: TetraStereo/Limited.lean:90:0: 'Replication.GraphMargin.once_block' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: TetraStereo/Limited.lean:91:0: 'Replication.GraphMargin.Once.of_subsets' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: TetraStereo/Limited.lean:92:0: 'Replication.GraphMargin.limited_positions' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -536,7 +536,7 @@ info: TetraStereo/Replication/Bounds.lean:1536:0: 'Replication.GraphMargin.Delay
 info: TetraStereo/Limited.lean:90:0: 'Replication.GraphMargin.once_block' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: TetraStereo/Limited.lean:91:0: 'Replication.GraphMargin.Once.of_subsets' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: TetraStereo/Limited.lean:92:0: 'Replication.GraphMargin.limited_positions' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [4817/4818] Replayed TetraStereo.OnceRoom
+ℹ [4817/4818] Built TetraStereo.OnceRoom (4.8s)
 info: TetraStereo/OnceRoom.lean:139:0: 'Replication.GraphMargin.OnceRoom.Minimal.half' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: TetraStereo/OnceRoom.lean:140:0: 'Replication.GraphMargin.OnceRoom.Minimal.return_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: TetraStereo/OnceRoom.lean:141:0: 'Replication.GraphMargin.OnceRoom.Minimal.reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -747,14 +747,14 @@ info: TetraStereo/OnceRoom.lean:1931:0: 'Replication.GraphMargin.OnceRoom.Minima
 info: TetraStereo/OnceRoom.lean:1932:0: 'Replication.GraphMargin.OnceRoom.Minimal.room_price' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: TetraStereo/OnceRoom.lean:1982:0: 'Replication.GraphMargin.OnceRoom.Price.order' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: TetraStereo/OnceRoom.lean:2012:0: 'Replication.GraphMargin.limited_order_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [4819/4820] Replayed TetraStereo.OncePrice
+ℹ [4819/4820] Built TetraStereo.OncePrice (782ms)
 info: TetraStereo/OncePrice.lean:227:0: 'Replication.GraphMargin.limited_sink_table' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: TetraStereo/OncePrice.lean:228:0: 'Replication.GraphMargin.limited_source_table' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: TetraStereo/OncePrice.lean:229:0: 'Replication.GraphMargin.limited_demand_amplification' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: TetraStereo/OncePrice.lean:230:0: 'Replication.GraphMargin.limited_priced_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
 Build completed successfully (4820 jobs).
 bounded Lean build: [9/13] TetraStereo/Prefix.lean
-ℹ [4810/5300] Replayed TetraStereo.Replication.Graph
+ℹ [4810/5200] Replayed TetraStereo.Replication.Graph
 info: TetraStereo/Replication/Graph.lean:129:0: 'Replication.Shape.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: TetraStereo/Replication/Graph.lean:130:0: 'Replication.Shape.Cell.excludes' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: TetraStereo/Replication/Graph.lean:312:0: 'Replication.GraphMargin.Cell.inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -848,7 +848,7 @@ info: TetraStereo/Replication/Graph.lean:4092:0: 'Replication.GraphMargin.OddCyc
 info: TetraStereo/Replication/Graph.lean:4161:0: 'Replication.GraphMargin.Pentagon.entries' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: TetraStereo/Replication/Graph.lean:4162:0: 'Replication.GraphMargin.Pentagon.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: TetraStereo/Replication/Graph.lean:4163:0: 'Replication.GraphMargin.Pentagon.example_value' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [4812/5300] Replayed TetraStereo.Replication.Bounds
+ℹ [4812/5200] Replayed TetraStereo.Replication.Bounds
 info: TetraStereo/Replication/Bounds.lean:46:0: 'Replication.GraphMargin.apex_old' does not depend on any axioms
 info: TetraStereo/Replication/Bounds.lean:103:0: 'Replication.GraphMargin.reverse_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: TetraStereo/Replication/Bounds.lean:280:0: 'Replication.GraphMargin.loaded_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -898,12 +898,12 @@ info: TetraStereo/Cuts.lean:152:0: 'Graviterra.Delay.two_stars' depends on axiom
 info: TetraStereo/Cuts.lean:252:0: 'Graviterra.Delay.cut_order' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: TetraStereo/Cuts.lean:463:0: 'Graviterra.Delay.cut_separator' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: TetraStereo/Cuts.lean:545:0: 'Graviterra.Delay.least_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5515/5516] Replayed TetraStereo.Prefix
+ℹ [5515/5516] Built TetraStereo.Prefix (882ms)
 info: TetraStereo/Prefix.lean:270:0: 'Graviterra.Delay.Prefix.assertion_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: TetraStereo/Prefix.lean:271:0: 'Graviterra.Delay.Prefix.universal_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
 Build completed successfully (5516 jobs).
 bounded Lean build: [10/13] TetraStereo/OncePrefix.lean
-ℹ [4810/5498] Replayed TetraStereo.Replication.Graph
+ℹ [4810/5094] Replayed TetraStereo.Replication.Graph
 info: TetraStereo/Replication/Graph.lean:129:0: 'Replication.Shape.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: TetraStereo/Replication/Graph.lean:130:0: 'Replication.Shape.Cell.excludes' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: TetraStereo/Replication/Graph.lean:312:0: 'Replication.GraphMargin.Cell.inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -997,7 +997,7 @@ info: TetraStereo/Replication/Graph.lean:4092:0: 'Replication.GraphMargin.OddCyc
 info: TetraStereo/Replication/Graph.lean:4161:0: 'Replication.GraphMargin.Pentagon.entries' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: TetraStereo/Replication/Graph.lean:4162:0: 'Replication.GraphMargin.Pentagon.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: TetraStereo/Replication/Graph.lean:4163:0: 'Replication.GraphMargin.Pentagon.example_value' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [4812/5498] Replayed TetraStereo.Replication.Bounds
+ℹ [4812/5094] Replayed TetraStereo.Replication.Bounds
 info: TetraStereo/Replication/Bounds.lean:46:0: 'Replication.GraphMargin.apex_old' does not depend on any axioms
 info: TetraStereo/Replication/Bounds.lean:103:0: 'Replication.GraphMargin.reverse_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: TetraStereo/Replication/Bounds.lean:280:0: 'Replication.GraphMargin.loaded_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -1054,9 +1054,10 @@ info: TetraStereo/Prefix.lean:271:0: 'Graviterra.Delay.Prefix.universal_iff' dep
 info: TetraStereo/Limited.lean:90:0: 'Replication.GraphMargin.once_block' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: TetraStereo/Limited.lean:91:0: 'Replication.GraphMargin.Once.of_subsets' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: TetraStereo/Limited.lean:92:0: 'Replication.GraphMargin.limited_positions' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [5519/5520] Built TetraStereo.OncePrefix (673ms)
 Build completed successfully (5520 jobs).
 bounded Lean build: [11/13] TetraStereo/OncePrune.lean
-ℹ [4810/5354] Replayed TetraStereo.Replication.Graph
+ℹ [4810/5262] Replayed TetraStereo.Replication.Graph
 info: TetraStereo/Replication/Graph.lean:129:0: 'Replication.Shape.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: TetraStereo/Replication/Graph.lean:130:0: 'Replication.Shape.Cell.excludes' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: TetraStereo/Replication/Graph.lean:312:0: 'Replication.GraphMargin.Cell.inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -1150,7 +1151,7 @@ info: TetraStereo/Replication/Graph.lean:4092:0: 'Replication.GraphMargin.OddCyc
 info: TetraStereo/Replication/Graph.lean:4161:0: 'Replication.GraphMargin.Pentagon.entries' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: TetraStereo/Replication/Graph.lean:4162:0: 'Replication.GraphMargin.Pentagon.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: TetraStereo/Replication/Graph.lean:4163:0: 'Replication.GraphMargin.Pentagon.example_value' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [4812/5354] Replayed TetraStereo.Replication.Bounds
+ℹ [4812/5262] Replayed TetraStereo.Replication.Bounds
 info: TetraStereo/Replication/Bounds.lean:46:0: 'Replication.GraphMargin.apex_old' does not depend on any axioms
 info: TetraStereo/Replication/Bounds.lean:103:0: 'Replication.GraphMargin.reverse_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: TetraStereo/Replication/Bounds.lean:280:0: 'Replication.GraphMargin.loaded_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -1207,14 +1208,14 @@ info: TetraStereo/Prefix.lean:271:0: 'Graviterra.Delay.Prefix.universal_iff' dep
 info: TetraStereo/Limited.lean:90:0: 'Replication.GraphMargin.once_block' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: TetraStereo/Limited.lean:91:0: 'Replication.GraphMargin.Once.of_subsets' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: TetraStereo/Limited.lean:92:0: 'Replication.GraphMargin.limited_positions' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5521/5522] Replayed TetraStereo.OncePrune
+ℹ [5521/5522] Built TetraStereo.OncePrune (725ms)
 info: TetraStereo/OncePrune.lean:232:0: 'Graviterra.Delay.Prefix.once_simultaneous' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: TetraStereo/OncePrune.lean:233:0: 'Graviterra.Delay.Prefix.once_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: TetraStereo/OncePrune.lean:234:0: 'Graviterra.Delay.Prefix.once_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: TetraStereo/OncePrune.lean:235:0: 'Graviterra.Delay.Prefix.once_limited_word' depends on axioms: [propext, Classical.choice, Quot.sound]
 Build completed successfully (5522 jobs).
 bounded Lean build: [12/13] TetraStereo/OrderSample.lean
-ℹ [4810/5238] Replayed TetraStereo.Replication.Graph
+ℹ [4810/4874] Replayed TetraStereo.Replication.Graph
 info: TetraStereo/Replication/Graph.lean:129:0: 'Replication.Shape.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: TetraStereo/Replication/Graph.lean:130:0: 'Replication.Shape.Cell.excludes' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: TetraStereo/Replication/Graph.lean:312:0: 'Replication.GraphMargin.Cell.inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -1308,7 +1309,7 @@ info: TetraStereo/Replication/Graph.lean:4092:0: 'Replication.GraphMargin.OddCyc
 info: TetraStereo/Replication/Graph.lean:4161:0: 'Replication.GraphMargin.Pentagon.entries' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: TetraStereo/Replication/Graph.lean:4162:0: 'Replication.GraphMargin.Pentagon.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: TetraStereo/Replication/Graph.lean:4163:0: 'Replication.GraphMargin.Pentagon.example_value' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [4812/5238] Replayed TetraStereo.Replication.Bounds
+ℹ [4812/4874] Replayed TetraStereo.Replication.Bounds
 info: TetraStereo/Replication/Bounds.lean:46:0: 'Replication.GraphMargin.apex_old' does not depend on any axioms
 info: TetraStereo/Replication/Bounds.lean:103:0: 'Replication.GraphMargin.reverse_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: TetraStereo/Replication/Bounds.lean:280:0: 'Replication.GraphMargin.loaded_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -1361,9 +1362,10 @@ info: TetraStereo/Cuts.lean:545:0: 'Graviterra.Delay.least_prefix' depends on ax
 ℹ [5515/5518] Replayed TetraStereo.Prefix
 info: TetraStereo/Prefix.lean:270:0: 'Graviterra.Delay.Prefix.assertion_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: TetraStereo/Prefix.lean:271:0: 'Graviterra.Delay.Prefix.universal_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [5517/5518] Built TetraStereo.OrderSample (691ms)
 Build completed successfully (5518 jobs).
 bounded Lean build: [13/13] TetraStereo/General.lean
-ℹ [4810/5480] Replayed TetraStereo.Replication.Graph
+ℹ [4810/5096] Replayed TetraStereo.Replication.Graph
 info: TetraStereo/Replication/Graph.lean:129:0: 'Replication.Shape.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: TetraStereo/Replication/Graph.lean:130:0: 'Replication.Shape.Cell.excludes' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: TetraStereo/Replication/Graph.lean:312:0: 'Replication.GraphMargin.Cell.inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -1457,7 +1459,7 @@ info: TetraStereo/Replication/Graph.lean:4092:0: 'Replication.GraphMargin.OddCyc
 info: TetraStereo/Replication/Graph.lean:4161:0: 'Replication.GraphMargin.Pentagon.entries' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: TetraStereo/Replication/Graph.lean:4162:0: 'Replication.GraphMargin.Pentagon.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: TetraStereo/Replication/Graph.lean:4163:0: 'Replication.GraphMargin.Pentagon.example_value' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [4812/5480] Replayed TetraStereo.Replication.Bounds
+ℹ [4812/5096] Replayed TetraStereo.Replication.Bounds
 info: TetraStereo/Replication/Bounds.lean:46:0: 'Replication.GraphMargin.apex_old' does not depend on any axioms
 info: TetraStereo/Replication/Bounds.lean:103:0: 'Replication.GraphMargin.reverse_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: TetraStereo/Replication/Bounds.lean:280:0: 'Replication.GraphMargin.loaded_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -1561,12 +1563,13 @@ info: TetraStereo/OncePrune.lean:232:0: 'Graviterra.Delay.Prefix.once_simultaneo
 info: TetraStereo/OncePrune.lean:233:0: 'Graviterra.Delay.Prefix.once_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: TetraStereo/OncePrune.lean:234:0: 'Graviterra.Delay.Prefix.once_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: TetraStereo/OncePrune.lean:235:0: 'Graviterra.Delay.Prefix.once_limited_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [5529/5530] Built TetraStereo.General (589ms)
 Build completed successfully (5530 jobs).
 bounded Lean build: completed [13/13] modules
 
-real	0m15.492s
-user	0m10.475s
-sys	0m6.181s
+real	0m39.686s
+user	0m48.490s
+sys	0m10.052s
 Lake version 5.0.0-src+6be762c (Lean version 4.37.1)
 2242a9c340f63af2aab8b8475030e2fcffaa3f24a46ce6851747a797e9e6b429  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/lake
 d42bdbe506509e88ecadfef183c0df6f55ddb4dd0c7a9933cb224000c0688490  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/lean
@@ -1574,12 +1577,12 @@ d42bdbe506509e88ecadfef183c0df6f55ddb4dd0c7a9933cb224000c0688490  /mnt/nvme0n1/s
 4f5226680a15811444273975284fcb78cf7f8e6af7afa6312ab41a5b945b8542  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/leanexport
 ef7244959fe53aa85dfab5ce08ae0d53c3830f24258871620c8c10957287d5de  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/con-ron
 5c34d6124b19dfd23c7d0377b520893cf8adec5c23fa0c809dde9e38eb201ffe  /mnt/nvme0n1/stereochemistry_prover/palomar-proof.NAio7rSY/lean-4.37.1-linux/bin/nanoda_bin
-Wed Dec 23 16:08:22 UTC 2026
+Fri Dec 25 17:37:58 UTC 2026
 
-real	0m29.643s
-user	0m3.920s
-sys	0m0.218s
-a19f708c91c8fda98ef8a4e3c2493293d767391648769400bbb000bc546d2143  /mnt/nvme0n1/stereochemistry_prover/graviterra-completion-23/jobs/05-subsets/report.json
+real	0m31.859s
+user	0m4.006s
+sys	0m0.222s
+ec383025548894452ac6451d35d300f09be660784d310d5f638a4d224c0894c3  /mnt/nvme0n1/stereochemistry_prover/graviterra-release-23/four-revisions-25/jobs/05-subsets/report.json
   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
    {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
      {"stdout": "con-ron: accepted 24673 declarations (--verified)\n",
@@ -1593,6 +1596,6 @@ a19f708c91c8fda98ef8a4e3c2493293d767391648769400bbb000bc546d2143  /mnt/nvme0n1/s
    "judgement": "success"}},
  "judgement": "accepted"}
 PASS
-838782976
+1333891072
 0
-Wed Dec 23 16:08:52 UTC 2026
+Fri Dec 25 17:38:29 UTC 2026

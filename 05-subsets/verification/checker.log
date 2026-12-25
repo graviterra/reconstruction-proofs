@@ -1,25 +1,25 @@
-Running as unit: run-p2124392-i2155915.scope; invocation ID: fc7d89a89e024f9db97cde2371d22ef6
-8589934592
+Running as unit: run-p4136734-i4085559.scope; invocation ID: f0b28d7696be4c0e9fb7b8fb8c743f4d
+5368709120
 0
-Wed Dec 23 16:08:52 UTC 2026
+Fri Dec 25 17:38:29 UTC 2026
 replaying TetraStereo.Threshold
 REPLAYED TetraStereo.Threshold
-replaying TetraStereo.Cuts
-REPLAYED TetraStereo.Cuts
 replaying TetraStereo.Star
 REPLAYED TetraStereo.Star
-replaying TetraStereo.Limited
-REPLAYED TetraStereo.Limited
-replaying TetraStereo.Replication.Bounds
-REPLAYED TetraStereo.Replication.Bounds
+replaying TetraStereo.Cuts
+REPLAYED TetraStereo.Cuts
 replaying TetraStereo.Replication.Graph
 REPLAYED TetraStereo.Replication.Graph
+replaying TetraStereo.Replication.Bounds
+REPLAYED TetraStereo.Replication.Bounds
+replaying TetraStereo.Limited
+REPLAYED TetraStereo.Limited
+replaying TetraStereo.OnceRoom
+REPLAYED TetraStereo.OnceRoom
 replaying TetraStereo.OncePrice
 REPLAYED TetraStereo.OncePrice
 replaying TetraStereo.Prefix
 REPLAYED TetraStereo.Prefix
-replaying TetraStereo.OnceRoom
-REPLAYED TetraStereo.OnceRoom
 replaying TetraStereo.OncePrefix
 REPLAYED TetraStereo.OncePrefix
 replaying TetraStereo.OncePrune
@@ -31,6 +31,6 @@ REPLAYED TetraStereo.General
 replaying Solution
 REPLAYED Solution
 PASS
-486060032
+186875904
 0
-Wed Dec 23 16:09:05 UTC 2026
+Fri Dec 25 17:39:03 UTC 2026

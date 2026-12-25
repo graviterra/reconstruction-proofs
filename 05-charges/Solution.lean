@@ -1,3 +1,3 @@
 module
-public import TetraStereo.NoCharge
-/-! Graviterra · Nonedge charges and the singleton case. -/
+public import TetraStereo.HitOrder
+/-! Graviterra · Deterministic path orders for simultaneous hit capacities. -/

@@ -1,9 +1,23 @@
 version: v0.4
 project:
-  name: Positive lengths for finite determining panels
-  description: Sections 5–8 use two conventions for count words. For any genuine envelope on a finite
-    nonempty probe set, the two conventions give exactly the same attainable cardinalities for all three
-    panel problems.
+  name: The exact cost of erasures in two-probe reconstruction
+  description: >-
+    For k real profiles on two probes, each positive-length count word reports
+    the maximum dot product with a profile. A finite panel forces the profiles
+    if every finite rival list giving the same readings contains all of them.
+    Rival size is unrestricted. The panel still forces the profiles after at most
+    t erasures exactly when, for each profile and every pair of directions,
+    more than t words outside those directions attain the maximum at that
+    profile. Ties count for every maximizing profile.
+
+    Suppose each profile wins strictly at some nonzero nonnegative integer
+    word. With no bound on word length, let m be the smallest forcing size
+    before erasures. It exists and is at most 3k. The exact minimum after
+    allowing t erasures is m + kt. In fact the entire set of attainable
+    panel sizes shifts by kt. From any such resilient panel one can remove
+    kt words while retaining ordinary forcing. Conversely any positive
+    forcing panel extends to a resilient one by adding kt words. For a
+    single profile the minimum is t + 3.
   authors:
   - Michael J Reale
   responsible_maintainers:
@@ -12,9 +26,10 @@ project:
 classification:
   arxiv:
   - math.CO
+  - math.MG
   msc2020:
-  - 06A15
-  - 52A01
+  - 52A20
+  - 52A10
 sources:
 - title: One more copy. How independent tests reveal hidden generators
   authors:
@@ -24,27 +39,121 @@ sources:
     role: AI collaborator credited on the Graviterra research edition
   type: paper
   id: https://github.com/graviterra/mathematics/blob/340eb06d84a75202bb7d98f8c9bbce17e10fc7d3/preprints/reconstruction/2026-12-22/composition/article.pdf
-  location: Sections 5–8. Replacement of the empty measurement for unbudgeted panels.
-  relationship: formalizes
-  note: Graviterra research edition of 22 December 2026. The formalization and manuscript are part of
-    the same project.
+  location: Sections 5–8 on forcing, determining panels and positive-length words.
+  relationship: adapts
+  note: >-
+    Five declarations formalize the change of convention in this Graviterra
+    research edition. The ten declarations from Resilience.lean extend the
+    measurement model to worst-case erasures. They are a separate supplement.
+- title: Convergence of algorithms for reconstructing convex bodies and directional measures
+  authors:
+  - Richard J. Gardner
+  - Markus Kiderlen
+  - Peyman Milanfar
+  type: paper
+  id: https://arxiv.org/abs/math/0608011
+  relationship: background
+  note: >-
+    Context for reconstruction from support function measurements. Here the
+    surviving measurements are exact, and the task is to force specified
+    points in finite rivals.
+- title: Using orthogonally structured positive bases for constructing positive k-spanning sets with cosine measure guarantees
+  authors:
+  - Warren Hare
+  - Gabriel Jarry-Bolduc
+  - Sébastien Kerleau
+  - Clément W. Royer
+  type: paper
+  id: https://arxiv.org/abs/2306.06383
+  relationship: background
+  note: >-
+    Related deletion tolerance in positive spanning. The present proof uses
+    the order of tight directions for each affine score.
+related_formalizations:
+- id: https://github.com/graviterra/reconstruction-proofs/blob/0a31b897e42214b401f16b8c2016bc6dfe491e4f/04-ties/Challenge.lean
+  relationship: adapts
+  note: >-
+    Shares the forcing model of the zero-erasure panel problem. This package
+    proves the two-probe erasure law independently and does not import the
+    comparison on savings from ties.
 status:
-  scope: Sections 5–8. Replacement of the empty measurement for unbudgeted panels.
+  scope: >-
+    Exact planar forcing under erasures for positive panels. The geometric
+    criterion assumes a realizable panel. The size law assumes a global
+    maximum envelope of a finite strictly exposed family. The original five
+    results on positive lengths apply in every finite nonempty dimension.
   sorry_count: 0
   sorry_in_definitions: 0
-  axioms:
+  axioms: &id001
   - propext
   - Classical.choice
   - Quot.sound
   main_results:
+  - declaration: Graviterra.Panel.exact_cost
+    file: TetraStereo/Resilience.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: []
+  - declaration: Graviterra.Panel.spectrum
+    file: TetraStereo/Resilience.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: []
+  - declaration: Graviterra.Panel.resilient_iff
+    file: TetraStereo/Resilience.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: []
+  - declaration: Graviterra.Panel.trim
+    file: TetraStereo/Resilience.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: []
+  - declaration: Graviterra.Panel.extend_once
+    file: TetraStereo/Resilience.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: []
+  - declaration: Graviterra.Panel.avoiding_family
+    file: TetraStereo/Resilience.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: []
+  - declaration: Graviterra.Panel.forces_iff
+    file: TetraStereo/Resilience.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: []
+  - declaration: Graviterra.Panel.minimum
+    file: TetraStereo/Resilience.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: []
+  - declaration: Graviterra.Panel.attainable
+    file: TetraStereo/Resilience.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: []
+  - declaration: Graviterra.Panel.singleton_minimum
+    file: TetraStereo/Resilience.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *id001
+    literature_dependencies: []
   - declaration: Graviterra.Panel.replace_empty
     file: TetraStereo/Proof.lean
     comparator_config: comparator.json
     sorry_count: 0
-    axioms: &id001
-    - propext
-    - Classical.choice
-    - Quot.sound
+    axioms: *id001
     literature_dependencies: &id002 []
   - declaration: Graviterra.Panel.transfer
     file: TetraStereo/Proof.lean
@@ -87,11 +196,16 @@ automation:
   notes: The manuscript credits Michael J Reale, Ph.D. and ChatGPT Astra (AI). Human direction came
     from Michael J Reale. AI agents developed the arguments, code and text.
 fidelity:
-  divergences: The new word may exceed a previously chosen length. This result applies to the unrestricted
-    length problems only.
+  divergences: >-
+    This supplement extends the unbudgeted two-probe setting of the paper
+    to loss of any t observations. An erasure removes an entire count word.
+    No cap on word length or bound on rival size is imposed for forcing.
+    The added observations can be longer than every original word.
 review:
   status: self-assessed
-  notes: Local comparison on the supplied targets. The manuscript has additional arguments. No external
-    review or registration is claimed.
+  notes: >-
+    Graviterra prepared these statements and proofs with AI assistance.
+    The verification targets cover the cited convention and the erasure
+    supplement. External review of the supplement is not claimed.
 repository:
   role: substantive-development

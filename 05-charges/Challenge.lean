@@ -10,7 +10,7 @@ public import Mathlib.Data.Finset.Powerset
 
 noncomputable section
 /-!
-# Graviterra · Supported activation charges and singleton cliques
+# Graviterra · Deterministic path orders for simultaneous hit capacities
 Michael J Reale, Ph.D. and ChatGPT Astra (AI) · Graviterra
 
 In the activation lemma we index distinct positions by copies of the
@@ -86,6 +86,68 @@ theorem singleton_delay {I : Type u} [Fintype I] (G : Graph I)
       (∀ i, ∑ j, gains (ordered G f) i j * (paths G f j : ℝ) = 1) ∧
       ∀ {J : Type v} [Fintype J] (g : I → J → ℝ), Legal G g → ∀ w : J → ℕ,
         (∀ i, 0 < ∑ j, g i j * (w j : ℝ)) → (∑ i, paths G f i) ≤ ∑ j, w j := by
+  sorry
+
+/- The new supplement concerns deterministic orders. The path recursion
+on the simple support includes all increasing paths, starting anywhere,
+and counts one singleton at each row. -/
+variable {I : Type u} [Fintype I]
+
+def unitSupport (G : Graph I) : Graph I where
+  q i j := min 1 (G.q i j)
+  symm i j := by rw [G.symm]
+  diag i := by simp [G.diag]
+
+def HitFeasible (G : Graph I) (N : I → ℕ) : Prop :=
+  ∃ (J : Type u) (_inst : Fintype J) (g : I → J → ℝ) (w : J → ℕ),
+    Legal G g ∧ (∀ i, 0 < ∑ j, g i j * (w j : ℝ)) ∧ hits g w ≤ N
+
+theorem activation_order {J : Type v} [Fintype J]
+    (G : Graph I) (g : I → J → ℝ) (hg : Legal G g)
+    (w : J → ℕ) (hw : ∀ i, 0 < ∑ j, g i j * (w j : ℝ)) :
+    ∃ (f : I → ℕ) (e : I → I → ℕ), Function.Injective f ∧
+      (∀ i j, G.q i j = 0 → e i j = 0) ∧
+      (∀ i, paths (unitSupport G) f i + ∑ j, e i j ≤ hits g w i) ∧
+      ∀ i j, f i < f j →
+        e i j + e j i = (G.q i j - 1) * paths (unitSupport G) f i := by
+  sorry
+
+theorem support_all_prices {J : Type v} [Fintype J]
+    (G : Graph I) (g : I → J → ℝ) (hg : Legal G g)
+    (w : J → ℕ) (hw : ∀ i, 0 < ∑ j, g i j * (w j : ℝ)) :
+    ∃ f : I → ℕ, Function.Injective f ∧
+      ∀ c : I → ℕ, let a := paths (unitSupport G) f
+        (∑ i, c i * a i) +
+          (∑ i, ∑ j, if f i < f j then min (c i) (c j) * ((G.q i j - 1) * a i) else 0)
+          ≤ ∑ i, c i * hits g w i := by
+  sorry
+
+theorem unit_hit_iff (G : Graph I) (unit : ∀ i j, G.q i j ≤ 1) (N : I → ℕ) :
+    HitFeasible G N ↔ ∃ f : I → ℕ, Function.Injective f ∧ paths G f ≤ N := by
+  sorry
+
+theorem paths_antichain (G : Graph I) (f t : I → ℕ)
+    (hf : Function.Injective f) (ht : Function.Injective t)
+    (le : paths G f ≤ paths G t) :
+    paths G f = paths G t ∧ ∀ i j, 0 < G.q i j → (f i < f j ↔ t i < t j) := by
+  sorry
+
+theorem paths_orientation_iff (G : Graph I) (f t : I → ℕ)
+    (hf : Function.Injective f) (ht : Function.Injective t) :
+    paths G f = paths G t ↔ ∀ i j, 0 < G.q i j → (f i < f j ↔ t i < t j) := by
+  sorry
+
+theorem unit_minimal_hits (G : Graph I) (unit : ∀ i j, G.q i j ≤ 1) (N : I → ℕ) :
+    (HitFeasible G N ∧ ∀ M, HitFeasible G M → M ≤ N → N = M) ↔
+      ∃ f : I → ℕ, Function.Injective f ∧ N = paths G f := by
+  sorry
+
+theorem weighted_hit_gap (t : ℕ) (ht : 2 ≤ t) :
+    ∃ G : Graph (Fin 2), G.q 0 1 = 2*t-1 ∧
+      HitFeasible G ![t,t+1] ∧
+      (∀ N, HitFeasible G N → 2*t+1 ≤ N 0 + N 1) ∧
+      ∀ f : Fin 2 → ℕ, Function.Injective f →
+        ∃ i, 2*t ≤ paths G f i ∧ ![t,t+1] i < paths G f i := by
   sorry
 
 end Replication.GraphMargin

@@ -1,8 +1,30 @@
 version: v0.4
 project:
-  name: Supported activation charges and singleton cliques
-  description: These two statements cover the normalization on all nonedges in the activation lemma
-    and the singleton case of the clique formula.
+  name: Deterministic path orders for simultaneous hit capacities
+  description: |-
+    On a finite graph with symmetric nonnegative integer weights q and zero diagonal,
+    which row capacities permit a strict win? A real gain table has finitely many
+    probes, entries at most one and at most one positive row per probe. For distinct
+    i,j no multiset of at most q(i,j)+1 probes may give both rows positive totals.
+    A winning word gives every row positive total gain. Its hits H(i) count copies
+    with positive gain at i. A capacity vector is feasible if it bounds these counts
+    simultaneously for some legal table and winning word.
+
+    For unit edge weights the minimal feasible vectors are exactly the increasing
+    path counts of vertex orders, including one singleton at each vertex. Feasibility
+    is their coordinatewise upper closure. Even for arbitrary weights, comparable
+    vectors of weighted path counts must coincide, and equality determines the
+    orientation of every positive edge.
+
+    For arbitrary weights, supported activation charges give a single order with
+    simple-support path counts a(i) and nonnegative integer charges e(i,j), zero on
+    nonedges. Each row satisfies a(i) + sum_j e(i,j) <= H(i). On each forward edge
+    i to j the two charges sum to (q(i,j)-1)a(i). Pricing this extra amount at the
+    cheaper endpoint gives a bound for every nonnegative integer row price vector
+    with the same order. Full weighted counts need not fit. For each integer t >= 2
+    an edge of weight 2t-1 has feasible capacities (t,t+1) of minimum total, yet
+    every weighted order needs 2t at one endpoint. The comparison also includes
+    the activation lemma and the one-vertex delay formula.
   authors:
   - Michael J Reale
   responsible_maintainers:
@@ -15,7 +37,7 @@ classification:
   msc2020:
   - 05C20
   - 05C38
-  - 90C05
+  - 90C27
 sources:
 - title: Weighted paths, joint margins and integer delay
   authors:
@@ -24,35 +46,88 @@ sources:
   - name: ChatGPT Astra (AI)
     role: AI collaborator credited on the Graviterra research edition
   type: paper
-  id: https://github.com/graviterra/mathematics/blob/340eb06d84a75202bb7d98f8c9bbce17e10fc7d3/preprints/reconstruction/2026-12-22/delay/article.pdf
-  location: Lemma 6 and Theorem 11. Original multiplicities and the one-vertex case.
-  relationship: formalizes
-  note: Graviterra research edition of 22 December 2026. The formalization and manuscript are part of
-    the same project.
+  id: https://github.com/graviterra/mathematics/blob/f21b168edc67e61e394ec6c05659f0fcc61c183b/preprints/reconstruction/2026-12-22/delay/article.pdf
+  location: Equation (1), Section 2.1, Lemma 6 and Theorem 11. Theorem 18 provides context for the distinction between deterministic and expected counts.
+  relationship: adapts
+  note: The two results in NoCharge formalize Lemma 6 and the singleton case of Theorem 11.
+    The seven results in HitOrder extend the activation argument to classify minimal
+    capacities for unit weights and establish the weighted conclusions in this supplement.
+    Novelty relative to the wider literature is unknown.
+related_formalizations:
+- id: https://github.com/graviterra/stereolib/tree/416ef296bbcfe1cd9a39bcbd6043dd874c7225f2/TetraStereo/Replication
+  relationship: adapts
+  note: Graph and Bounds port earlier Graviterra proofs including GraphOrder, SplitFlow and the
+    DelayTriangle modules to the present project.
+- id: https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/05-charges
+  relationship: builds-on
+  note: The two existing NoCharge statements and proofs are retained. HitOrder applies
+    activation_supported to a deterministic capacity problem.
 status:
-  scope: Lemma 6 and Theorem 11. Original multiplicities and the one-vertex case.
+  scope: Strict positive totals, arbitrary multiplicities and full short-multiset pair tests.
+    The exact capacity characterization requires every weight to be zero or one.
+    For arbitrary weights the comparison includes a necessary integral allocation,
+    a simultaneous price bound, path orientation rigidity and a family of obstructions.
   sorry_count: 0
   sorry_in_definitions: 0
-  axioms:
+  axioms: &axioms
   - propext
   - Classical.choice
   - Quot.sound
   main_results:
+  - declaration: Replication.GraphMargin.activation_order
+    file: TetraStereo/HitOrder.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *axioms
+    literature_dependencies: []
+  - declaration: Replication.GraphMargin.support_all_prices
+    file: TetraStereo/HitOrder.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *axioms
+    literature_dependencies: []
+  - declaration: Replication.GraphMargin.unit_hit_iff
+    file: TetraStereo/HitOrder.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *axioms
+    literature_dependencies: []
+  - declaration: Replication.GraphMargin.paths_antichain
+    file: TetraStereo/HitOrder.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *axioms
+    literature_dependencies: []
+  - declaration: Replication.GraphMargin.paths_orientation_iff
+    file: TetraStereo/HitOrder.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *axioms
+    literature_dependencies: []
+  - declaration: Replication.GraphMargin.unit_minimal_hits
+    file: TetraStereo/HitOrder.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *axioms
+    literature_dependencies: []
+  - declaration: Replication.GraphMargin.weighted_hit_gap
+    file: TetraStereo/HitOrder.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms: *axioms
+    literature_dependencies: []
   - declaration: Replication.GraphMargin.activation_supported
     file: TetraStereo/NoCharge.lean
     comparator_config: comparator.json
     sorry_count: 0
-    axioms: &id001
-    - propext
-    - Classical.choice
-    - Quot.sound
-    literature_dependencies: &id002 []
+    axioms: *axioms
+    literature_dependencies: []
   - declaration: Replication.GraphMargin.singleton_delay
     file: TetraStereo/NoCharge.lean
     comparator_config: comparator.json
     sorry_count: 0
-    axioms: *id001
-    literature_dependencies: *id002
+    axioms: *axioms
+    literature_dependencies: []
 automation:
   methods:
   - method: agent
@@ -65,16 +140,18 @@ automation:
     models:
     - GPT-6
     framework: Codex
-    tool_setup: Lean port, independent statement, internal review and verification.
-    prompting_notes: Prepare the independent statement and checked proof for Palomar.
-  notes: The manuscript credits Michael J Reale, Ph.D. and ChatGPT Astra (AI). Human direction came
-    from Michael J Reale. AI agents developed the arguments, code and text.
+    tool_setup: Mathematical extension, Lean port, independent statements, proof development and checks.
+    prompting_notes: Develop and formalize a substantive consequence of the activation lemma.
+  notes: Michael J Reale directed the research. AI assistance covered mathematics,
+    Lean proofs, verification and writing.
 fidelity:
-  divergences: The charges are indexed by ordered vertex pairs. Only the rank comparisons on positive
-    edges are required. This does not prove the unrestricted delay conjecture.
+  divergences: The deterministic capacity results in HitOrder are a supplement.
+    Only the support counts and shared charges are bounded simultaneously by one order
+    for arbitrary weights. Unlike Theorem 18, these results impose short-multiset
+    exclusions without capacity limits on the test words and use zero thresholds.
 review:
   status: self-assessed
-  notes: Local comparison on the supplied targets. The manuscript has additional arguments. No external
-    review or registration is claimed.
+  notes: No independent human review of this supplement is claimed. The challenge
+    contains statement placeholders. The solution imports the completed proof modules.
 repository:
   role: substantive-development

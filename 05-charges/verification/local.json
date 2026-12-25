@@ -2,6 +2,13 @@
   "challenge_module": "Challenge",
   "solution_module": "Solution",
   "theorem_names": [
+    "Replication.GraphMargin.activation_order",
+    "Replication.GraphMargin.support_all_prices",
+    "Replication.GraphMargin.unit_hit_iff",
+    "Replication.GraphMargin.paths_antichain",
+    "Replication.GraphMargin.paths_orientation_iff",
+    "Replication.GraphMargin.unit_minimal_hits",
+    "Replication.GraphMargin.weighted_hit_gap",
     "Replication.GraphMargin.activation_supported",
     "Replication.GraphMargin.singleton_delay"
   ],

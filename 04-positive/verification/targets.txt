@@ -1,3 +1,13 @@
+Graviterra.Panel.exact_cost
+Graviterra.Panel.spectrum
+Graviterra.Panel.resilient_iff
+Graviterra.Panel.trim
+Graviterra.Panel.extend_once
+Graviterra.Panel.avoiding_family
+Graviterra.Panel.forces_iff
+Graviterra.Panel.minimum
+Graviterra.Panel.attainable
+Graviterra.Panel.singleton_minimum
 Graviterra.Panel.replace_empty
 Graviterra.Panel.transfer
 Graviterra.Panel.ordinary_panels

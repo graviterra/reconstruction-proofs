@@ -2,7 +2,7 @@
 
 Michael J Reale, Ph.D. and ChatGPT Astra (AI) · Graviterra · 23 December 2026
 
-The [proof index](proof-index.csv) gives individual declarations, source files and hashes. The last column below links to the saved local Comparator report. Candidate and supporting are local editorial labels. See the [published series](https://github.com/graviterra/mathematics/tree/main/preprints/reconstruction/2026-12-22) and [Palomar preflight and intake](README.md#palomar-preflight-and-intake) for the distinction between a publication and a proof registration.
+The [proof index](proof-index.csv) gives individual declarations, source files and hashes. The last column below links to the saved local Comparator report. The 57 candidates and 22 supporting projects are editorial categories. The supporting projects include the repeated-letter translation in 05-words. The initial preflight inventory preserves its original labels. See the [published series](https://github.com/graviterra/mathematics/tree/main/preprints/reconstruction/2026-12-22) and [Palomar preflight and intake](README.md#palomar-preflight-and-intake) for the distinction between a publication and a proof registration.
 
 ## 01 · Scalar exchange in the seven-reading Gaussian geometry
 
@@ -69,7 +69,7 @@ The [proof index](proof-index.csv) gives individual declarations, source files a
 | [04-optimal](04-optimal/README.md) | [Sharp minimum measurement counts in every dimension](04-optimal/Challenge.lean) | candidate | [14](04-optimal/verification/report.json) |
 | [04-parity](04-parity/README.md) | [The geometric criterion for parity extremizers](04-parity/Challenge.lean) | candidate | [18](04-parity/verification/report.json) |
 | [04-planar](04-planar/README.md) | [Planar forcing and determination extrema](04-planar/Challenge.lean) | candidate | [3](04-planar/verification/report.json) |
-| [04-positive](04-positive/README.md) | [Positive lengths for finite determining panels](04-positive/Challenge.lean) | candidate | [5](04-positive/verification/report.json) |
+| [04-positive](04-positive/README.md) | [The exact cost of erasures in two-probe reconstruction](04-positive/Challenge.lean) | candidate | [15](04-positive/verification/report.json) |
 | [04-quotient](04-quotient/README.md) | [Quotient lattice contacts and the strict determinant obstruction](04-quotient/Challenge.lean) | candidate | [17](04-quotient/verification/report.json) |
 | [04-rankprice](04-rankprice/README.md) | [The exact extremum with an affine first-layer constraint](04-rankprice/Challenge.lean) | candidate | [4](04-rankprice/verification/report.json) |
 | [04-realization](04-realization/README.md) | [Constructing efficient measurement panels in dimensions at least two](04-realization/Challenge.lean) | candidate | [11](04-realization/verification/report.json) |
@@ -108,14 +108,14 @@ The [proof index](proof-index.csv) gives individual declarations, source files a
 
 | Project | Result | Role | Targets |
 |---|---|---|---:|
-| [05-charges](05-charges/README.md) | [Supported activation charges and singleton cliques](05-charges/Challenge.lean) | candidate | [2](05-charges/verification/report.json) |
-| [05-cycle](05-cycle/README.md) | [Five consecutive weights and a sharp delay of thirty-one](05-cycle/Challenge.lean) | candidate | [1](05-cycle/verification/report.json) |
+| [05-charges](05-charges/README.md) | [Deterministic path orders for simultaneous hit capacities](05-charges/Challenge.lean) | candidate | [9](05-charges/verification/report.json) |
+| [05-cycle](05-cycle/README.md) | [Extremal weight placements and unbounded delay ratios on odd cycles](05-cycle/Challenge.lean) | candidate | [3](05-cycle/verification/report.json) |
 | [05-delay](05-delay/README.md) | [Weighted paths, optimal joint margins and integer delays](05-delay/Challenge.lean) | candidate | [8](05-delay/verification/report.json) |
 | [05-forest](05-forest/README.md) | [Weighted paths, sharp halfspace bounds and simultaneous order costs on forests](05-forest/Challenge.lean) | candidate | [47](05-forest/verification/report.json) |
 | [05-simultaneous](05-simultaneous/README.md) | [Simultaneous neighbor-prefix bounds on arbitrary finite graphs](05-simultaneous/Challenge.lean) | candidate | [5](05-simultaneous/verification/report.json) |
 | [05-split](05-split/README.md) | [Rounding a simultaneous integer split to a priced path order](05-split/Challenge.lean) | candidate | [3](05-split/verification/report.json) |
 | [05-subsets](05-subsets/README.md) | [Order bounds under finite multiplicities and the simultaneous prefix law from subset tests](05-subsets/Challenge.lean) | candidate | [4](05-subsets/verification/report.json) |
-| [05-words](05-words/README.md) | [The forest theorem for words with multiplicity](05-words/Challenge.lean) | candidate | [1](05-words/verification/report.json) |
+| [05-words](05-words/README.md) | [The forest theorem for words with multiplicity](05-words/Challenge.lean) | supporting | [1](05-words/verification/report.json) |
 
 ## 06 · Sharp reconstruction from tensor powers and projector moments
 

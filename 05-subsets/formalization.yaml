@@ -1,10 +1,17 @@
 version: v0.4
 project:
   name: Order bounds under finite multiplicities and the simultaneous prefix law from subset tests
-  description: Only subwords of the given word have to pass the pair tests. This yields the order lower
-    bound and its independently priced version with arbitrary row thresholds. For expanded positions
-    and every finite graph, a single law of orders meets all exact neighbor-prefix budgets. Each nonnegative
-    integer price vector has a positive-mass witness within this sharper bill.
+  description: |-
+    On any finite graph with symmetric nonnegative integer weights and zero diagonal,
+    take real gains at most one with at most one positive row per letter. For each
+    distinct pair, every available subword of length at most the pair weight plus
+    one must give at least one row a nonpositive total. Strictly positive row totals
+    give an order whose total weighted path count is at most the word length.
+    If row totals strictly exceed nonnegative integer thresholds, then for each
+    nonnegative integer price vector some order has priced loaded count at most
+    the priced number of positive copies. One finite law on orders simultaneously
+    bounds every expected loaded count by the row's minimum positive subset size
+    needed to overcome its threshold and losses on neighboring rows' positive hits.
   authors:
   - Michael J Reale
   responsible_maintainers:
@@ -27,18 +34,27 @@ sources:
     role: AI collaborator credited on the Graviterra research edition
   type: paper
   id: https://github.com/graviterra/mathematics/blob/340eb06d84a75202bb7d98f8c9bbce17e10fc7d3/preprints/reconstruction/2026-12-22/delay/article.pdf
-  location: Section 10, Theorem 17 and the question on cycles
-  relationship: formalizes
+  location: Section 10, Theorem 17 on forests
+  relationship: adapts
   note: The theorem generalizes the expanded-position forest conclusion to all finite graphs, retaining
     its subset-only test.
+- title: Weighted paths, joint margins and integer delay
+  authors: *id001
+  contributors: *id002
+  type: paper
+  id: https://hexagonmath.org/2612.06670v1
+  location: Section 11, Theorem 18 and Steps 1 and 2 of its proof
+  relationship: formalizes
+  note: The published version states the simultaneous prefix bound for every finite graph.
+    The proof uses only the available positions for both deterministic order bounds.
 - title: A cut test for integer delay with unequal gains
   authors: *id001
   contributors: *id002
   type: paper
   id: https://github.com/graviterra/mathematics/blob/4b218a02a14317b460354ce7febdc3dc3324ba85/preprints/reconstruction/2026-12-22/CUTS.md
   location: Prefix equivalence, integer price separation and pruning losses on nonneighbors.
-  relationship: formalizes
-  note: Companion written supplement to Paper 5.
+  relationship: adapts
+  note: The argument adapts the separation and pruning steps to tests limited by available copies.
 - title: The exact integer delay under pairwise exclusions
   type: paper
   authors:
@@ -46,9 +62,9 @@ sources:
   contributors:
   - name: ChatGPT Astra (AI)
     role: AI collaborator credited on the research edition
-  id: Graviterra preprint, 23 December 2026, TeX SHA-256 780900cbe2535f4161c71e969032e98f572cab786e92db67cd7c2d7ca1581c79
+  id: https://hexagonmath.org/2612.06621v1
   location: Theorem 1 and its ordered lower bound
-  relationship: formalizes
+  relationship: adapts
   note: Adapts the demand induction to subwords and proves pricing by preserving capacities through
     two vertex extensions.
 related_formalizations:
@@ -63,8 +79,7 @@ related_formalizations:
   relationship: adapts
   note: Ports the weighted path recurrence, legal table and integer price arguments in Graph and Bounds.
 status:
-  scope: Paper 5, Theorem 17. Removal of the forest hypothesis for the subset-only formulation, and
-    order and pricing bounds under finite capacities.
+  scope: Paper 5, Theorem 18 on arbitrary finite graphs under subset tests, including order and pricing bounds under finite capacities. Theorem 17 is its forest precursor.
   sorry_count: 0
   sorry_in_definitions: 0
   axioms:

@@ -1,1 +1,3 @@
+Graviterra.Delay.odd_cycle_rearrangement
+Graviterra.Delay.unbounded_pentagon_ratio
 Graviterra.Delay.consecutive_cycle

@@ -9,9 +9,8 @@
    "con-ron":
    {"output":
     {"proc":
-     {"stdout": "con-ron: accepted 7233 declarations (--verified)\n",
-      "stderr":
-      "con-ron: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul\n"}},
+     {"stdout": "con-ron: accepted 10203 declarations (--verified)\n",
+      "stderr": ""}},
     "judgement": "success"},
    "Lean default":
    {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"}},
@@ -21,7 +20,17 @@
   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
   "config":
   {"theorem_names":
-   ["Graviterra.Panel.replace_empty",
+   ["Graviterra.Panel.exact_cost",
+    "Graviterra.Panel.spectrum",
+    "Graviterra.Panel.resilient_iff",
+    "Graviterra.Panel.trim",
+    "Graviterra.Panel.extend_once",
+    "Graviterra.Panel.avoiding_family",
+    "Graviterra.Panel.forces_iff",
+    "Graviterra.Panel.minimum",
+    "Graviterra.Panel.attainable",
+    "Graviterra.Panel.singleton_minimum",
+    "Graviterra.Panel.replace_empty",
     "Graviterra.Panel.transfer",
     "Graviterra.Panel.ordinary_panels",
     "Graviterra.Panel.forcing_panels",
@@ -42,14 +51,14 @@
   {"output":
    {"proc":
     {"stdout":
-     "ℹ [3800/3804] Replayed TetraStereo.Proof\ninfo: TetraStereo/Proof.lean:142:0: 'Graviterra.Panel.ordinary_panels' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Proof.lean:143:0: 'Graviterra.Panel.forcing_panels' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Proof.lean:144:0: 'Graviterra.Panel.spare_panels' depends on axioms: [propext, Classical.choice, Quot.sound]\nBuild completed successfully (3804 jobs).\n",
+     "ℹ [3800/3806] Replayed TetraStereo.Proof\ninfo: TetraStereo/Proof.lean:142:0: 'Graviterra.Panel.ordinary_panels' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Proof.lean:143:0: 'Graviterra.Panel.forcing_panels' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Proof.lean:144:0: 'Graviterra.Panel.spare_panels' depends on axioms: [propext, Classical.choice, Quot.sound]\nℹ [3802/3806] Replayed TetraStereo.Resilience\ninfo: TetraStereo/Resilience.lean:606:0: 'Graviterra.Panel.avoiding_family' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Resilience.lean:607:0: 'Graviterra.Panel.forces_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Resilience.lean:608:0: 'Graviterra.Panel.resilient_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Resilience.lean:609:0: 'Graviterra.Panel.trim' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Resilience.lean:610:0: 'Graviterra.Panel.extend_once' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Resilience.lean:611:0: 'Graviterra.Panel.spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Resilience.lean:612:0: 'Graviterra.Panel.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Resilience.lean:613:0: 'Graviterra.Panel.singleton_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Resilience.lean:614:0: 'Graviterra.Panel.attainable' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TetraStereo/Resilience.lean:615:0: 'Graviterra.Panel.exact_cost' depends on axioms: [propext, Classical.choice, Quot.sound]\n✔ [3804/3806] Built Solution (824ms)\nBuild completed successfully (3806 jobs).\n",
      "stderr": ""}},
    "judgement": "success"},
   "build_challenge":
   {"output":
    {"proc":
     {"stdout":
-     "⚠ [3799/3801] Replayed Challenge\nwarning: Challenge.lean:62:8: declaration uses `sorry`\nwarning: Challenge.lean:67:8: declaration uses `sorry`\nwarning: Challenge.lean:75:8: declaration uses `sorry`\nwarning: Challenge.lean:80:8: declaration uses `sorry`\nwarning: Challenge.lean:85:8: declaration uses `sorry`\nBuild completed successfully (3801 jobs).\n",
+     "⚠ [3799/3801] Built Challenge (906ms)\nwarning: Challenge.lean:62:8: declaration uses `sorry`\nwarning: Challenge.lean:67:8: declaration uses `sorry`\nwarning: Challenge.lean:75:8: declaration uses `sorry`\nwarning: Challenge.lean:80:8: declaration uses `sorry`\nwarning: Challenge.lean:85:8: declaration uses `sorry`\nwarning: Challenge.lean:122:8: declaration uses `sorry`\nwarning: Challenge.lean:128:8: declaration uses `sorry`\nwarning: Challenge.lean:132:8: declaration uses `sorry`\nwarning: Challenge.lean:136:8: declaration uses `sorry`\nwarning: Challenge.lean:143:8: declaration uses `sorry`\nwarning: Challenge.lean:148:8: declaration uses `sorry`\nwarning: Challenge.lean:153:8: declaration uses `sorry`\nwarning: Challenge.lean:158:8: declaration uses `sorry`\nwarning: Challenge.lean:164:8: declaration uses `sorry`\nwarning: Challenge.lean:168:8: declaration uses `sorry`\nBuild completed successfully (3801 jobs).\n",
      "stderr": ""}},
    "judgement": "success"}},
  "judgement": "accepted"}

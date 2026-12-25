@@ -1,8 +1,28 @@
 version: v0.4
 project:
-  name: Five consecutive weights and a sharp delay of thirty-one
-  description: The five-cycle with consecutive weights 2, 3, 4, 5, 6 has strict integer delay 31. The
-    proof gives both a minimizer and a lower bound for every legal real gain table.
+  name: Extremal weight placements and unbounded delay ratios on odd cycles
+  description: >-
+    Fix N = 2n+3 vertices in cyclic order and sorted positive integer edge
+    weights a₀ ≤ … ≤ a_{N−1}, allowing ties. For each permutation p put a_{p(i)}
+    on edge i to i+1 modulo N and zero on all nonedges. A legal real gain
+    table has one row per vertex and finitely many probe columns. Every entry
+    is at most one and each column has at most one positive entry. For any
+    distinct vertices with pair weight q, no multiset of at most q+1 probes
+    gives both rows positive totals. Strict delay is the least multiset size
+    giving all rows positive totals, minimized also over legal tables.
+
+    Put L = N + sum of the weights. For each placement, the delay equals L
+    plus the smallest adjacent product. A table on N probes attains this
+    length with all scores one. The minimum over placements is L + a₀ a₁,
+    attained in sorted order. The maximum is L + min_{0 ≤ r ≤ n} a_r a_{N−2−r},
+    attained by taking the largest remaining weight, then the smallest
+    remaining weight, and repeating.
+
+    Already for a pentagon, for every natural R there is a positive integer m
+    such that (m,m,m²,m²,m²) has delay 5+2m+4m² and (m²,m,m²,m,m²) has
+    delay 5+2m+3m²+m³, strictly greater than R times the first delay.
+    The separate consecutive example (2,3,4,5,6) has delay 31 and a
+    unit-score witness with multiplicities (1,3,14,1,12).
   authors:
   - Michael J Reale
   responsible_maintainers:
@@ -13,9 +33,9 @@ classification:
   - math.CO
   - math.OC
   msc2020:
-  - 05C20
   - 05C38
-  - 90C05
+  - 05C45
+  - 05C85
 sources:
 - title: Weighted paths, joint margins and integer delay
   authors:
@@ -25,12 +45,36 @@ sources:
     role: AI collaborator credited on the Graviterra research edition
   type: paper
   id: https://github.com/graviterra/mathematics/blob/340eb06d84a75202bb7d98f8c9bbce17e10fc7d3/preprints/reconstruction/2026-12-22/delay/article.pdf
-  location: Section 5, numerical illustration after Corollary 9.
-  relationship: formalizes
-  note: Graviterra research edition of 22 December 2026. The formalization and manuscript are part of
-    the same project.
+  location: Section 5, Corollary 9 on weighted odd cycles and the subsequent five-cycle example.
+  relationship: adapts
+  note: >-
+    The fixed-cycle formula and delay 31 are from the Graviterra paper.
+    The extremal rearrangement theorem and the unbounded ratio are further
+    results proved in this supplement.
+- title: Hamiltonian threshold graphs
+  authors:
+  - Frank Harary
+  - Uri Peled
+  type: paper
+  id: https://doi.org/10.1016/0166-218X(87)90050-3
+  location: Discrete Applied Mathematics 16 (1987), 11–15.
+  relationship: background
+  note: >-
+    Requiring every adjacent product to meet a positive threshold is a
+    Hamiltonian cycle question on a threshold graph. The Lean argument
+    proves the needed permutation bounds directly.
+related_formalizations:
+- id: https://github.com/graviterra/reconstruction-proofs/blob/0a31b897e42214b401f16b8c2016bc6dfe491e4f/05-delay/TetraStereo/Replication/Bounds.lean
+  relationship: builds-on
+  note: >-
+    The checked dependency Replication.GraphMargin.odd_cycle_delay is shared
+    with the Graviterra 05-delay project. It gives the optimum for a single
+    fixed weighted cycle. The placement extrema are proved in TetraStereo/Proof.lean.
 status:
-  scope: Section 5, numerical illustration after Corollary 9.
+  scope: >-
+    Strict integer delay on positively weighted odd cycles, its exact extrema
+    over a prescribed multiset of weights, an unbounded multiplicative
+    separation on pentagons and the consecutive-weight example.
   sorry_count: 0
   sorry_in_definitions: 0
   axioms:
@@ -38,6 +82,24 @@ status:
   - Classical.choice
   - Quot.sound
   main_results:
+  - declaration: Graviterra.Delay.odd_cycle_rearrangement
+    file: TetraStereo/Proof.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.Delay.unbounded_pentagon_ratio
+    file: TetraStereo/Proof.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
   - declaration: Graviterra.Delay.consecutive_cycle
     file: TetraStereo/Proof.lean
     comparator_config: comparator.json
@@ -59,16 +121,18 @@ automation:
     models:
     - GPT-6
     framework: Codex
-    tool_setup: Lean port, independent statement, internal review and verification.
-    prompting_notes: Prepare the independent statement and checked proof for Palomar.
+    tool_setup: Lean proof of the rearrangement and ratio theorems, statement preparation and verification.
+    prompting_notes: Extend the five-cycle calculation to a structural question about weighted cycles.
   notes: The manuscript credits Michael J Reale, Ph.D. and ChatGPT Astra (AI). Human direction came
     from Michael J Reale. AI agents developed the arguments, code and text.
 fidelity:
-  divergences: The order is an explicit witness. The 28-letter example in Section 11 uses a different
-    graph and is covered in 05-delay.
+  divergences: >-
+    The two placement results extend Section 5. The 28-letter example in
+    the section on formal statements uses different weights and is checked in 05-delay.
 review:
   status: self-assessed
-  notes: Local comparison on the supplied targets. The manuscript has additional arguments. No external
-    review or registration is claimed.
+  notes: >-
+    The comparison covers the three stated results. No priority claim is made
+    for the combinatorial arrangement rule.
 repository:
   role: substantive-development

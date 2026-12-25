@@ -89,3 +89,88 @@ theorem spare_panels (A : Finset (D → ℝ)) (data : covers H Set.univ A) (m n 
 
 end Graviterra.Panel
 end
+
+/-!
+# Graviterra · Supplement on erasures for two probes
+
+The first and second coordinates are indexed by false and true.
+A panel is a set of nonnegative integer count vectors. Repeated rays are allowed.
+-/
+noncomputable section
+namespace Graviterra.Panel
+open Finset Capacity
+open scoped Classical
+variable {I : Type} {A : I → Bool → ℝ} {H : (Bool → ℕ) → ℝ}
+  {E : Finset (Bool → ℕ)}
+
+def ray (w : Bool → ℕ) : ℝ := (w true : ℝ) / ((w false : ℝ) + w true)
+
+def outside (x : Bool → ℝ) (H : (Bool → ℕ) → ℝ)
+    (E : Finset (Bool → ℕ)) (r s : ℝ) : Finset (Bool → ℕ) :=
+  E.filter fun w => eval x w = H w ∧ ray w ≠ r ∧ ray w ≠ s
+
+def Resilient (A : I → Bool → ℝ) (H : (Bool → ℕ) → ℝ)
+    (E : Finset (Bool → ℕ)) (t : ℕ) : Prop :=
+  ∀ F ⊆ E, E.card ≤ F.card + t → Ties.Forces A H F
+
+def Strict (A : I → Bool → ℝ) (i : I) (w : Bool → ℕ) : Prop :=
+  ∀ j, j ≠ i → eval (A j) w < eval (A i) w
+
+def Exposed (A : I → Bool → ℝ) : Prop :=
+  ∀ i, ∃ w ≠ (0 : Bool → ℕ), Strict A i w
+
+theorem avoiding_family (data : ∀ w ∈ E, Ties.same A H w) (pos : 0 ∉ E)
+    (i : I) (r s : ℝ)
+    (two : ∀ w ∈ E, eval (A i) w = H w → ray w = r ∨ ray w = s) :
+    ∃ B : ↥E → Bool → ℝ, (∀ w ∈ E, Ties.same B H w) ∧ ∀ j, B j ≠ A i := by
+  sorry
+
+theorem forces_iff (data : ∀ w ∈ E, Ties.same A H w) (pos : 0 ∉ E) :
+    Ties.Forces A H E ↔ ∀ i : I, ∀ r s : ℝ, (outside (A i) H E r s).Nonempty := by
+  sorry
+
+theorem resilient_iff (data : ∀ w ∈ E, Ties.same A H w) (pos : 0 ∉ E) (t : ℕ) :
+    Resilient A H E t ↔ ∀ i : I, ∀ r s : ℝ, t < (outside (A i) H E r s).card := by
+  sorry
+
+theorem singleton_minimum (x : Bool → ℝ) (t : ℕ) :
+    IsLeast {n : ℕ | ∃ E, 0 ∉ E ∧ Resilient (fun _ : Unit => x) (eval x) E t ∧ E.card = n}
+      (t + 3) := by
+  sorry
+
+variable [Fintype I]
+
+theorem trim (data : ∀ w ∈ E, Ties.same A H w) (pos : 0 ∉ E)
+    (ex : Exposed A) (t : ℕ) (h : Resilient A H E t) :
+    ∃ F ⊆ E, Ties.Forces A H F ∧ F.card + Fintype.card I * t = E.card := by
+  sorry
+
+theorem extend_once (data : ∀ w, Ties.same A H w) (pos : 0 ∉ E) (ex : Exposed A)
+    (t : ℕ) (h : Resilient A H E t) :
+    ∃ F, E ⊆ F ∧ 0 ∉ F ∧ Resilient A H F (t + 1) ∧ F.card = E.card + Fintype.card I := by
+  sorry
+
+theorem spectrum (data : ∀ w, Ties.same A H w) (ex : Exposed A) (n t : ℕ) :
+    (∃ E, 0 ∉ E ∧ Resilient A H E t ∧ E.card = n) ↔
+    (∃ F, Ties.Forces A H F ∧ F.card + Fintype.card I * t = n) := by
+  sorry
+
+theorem minimum (data : ∀ w, Ties.same A H w) (ex : Exposed A) (m t : ℕ)
+    (base : IsLeast {n : ℕ | ∃ E, Ties.Forces A H E ∧ E.card = n} m) :
+    IsLeast {n : ℕ | ∃ E, 0 ∉ E ∧ Resilient A H E t ∧ E.card = n}
+      (m + Fintype.card I * t) := by
+  sorry
+
+theorem attainable (data : ∀ w, Ties.same A H w) (ex : Exposed A) (t : ℕ) :
+    ∃ E, 0 ∉ E ∧ Resilient A H E t ∧ E.card = Fintype.card I * (t + 3) := by
+  sorry
+
+theorem exact_cost (data : ∀ w, Ties.same A H w) (ex : Exposed A) :
+    ∃ m ≤ Fintype.card I * 3,
+      IsLeast {n : ℕ | ∃ E, Ties.Forces A H E ∧ E.card = n} m ∧
+      ∀ t : ℕ, IsLeast {n : ℕ | ∃ E, 0 ∉ E ∧ Resilient A H E t ∧ E.card = n}
+        (m + Fintype.card I * t) := by
+  sorry
+
+end Graviterra.Panel
+end

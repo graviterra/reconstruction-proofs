@@ -2,6 +2,8 @@
   "challenge_module": "Challenge",
   "solution_module": "Solution",
   "theorem_names": [
+    "Graviterra.Delay.odd_cycle_rearrangement",
+    "Graviterra.Delay.unbounded_pentagon_ratio",
     "Graviterra.Delay.consecutive_cycle"
   ],
   "definition_names": [],
