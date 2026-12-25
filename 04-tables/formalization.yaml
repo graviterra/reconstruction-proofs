@@ -1,10 +1,19 @@
 version: v0.4
 project:
   name: Integer certificates for first-winning words
-  description: Nineteen score tables are certified using integer arithmetic. The proofs establish
-    each private deletion witness, all first-winning words, their root and best-rival scores, the
-    maximum table entry and strict blockers at every other nonempty word through the first-winning
-    budget.
+  description: >-
+    Nineteen explicit tables of nonnegative integer scores cover four probes at budgets 1 through
+    11 and 29, and seven six-probe examples at budgets 4, 6, 10, 65 and 74. A permitted word has
+    nonnegative integer counts with positive sum and satisfies the table mask. Four-probe tables
+    require the last two counts to vanish. The cost is the sum of counts and the score is a dot
+    product.
+
+    For each table of budget N the proof checks the budget, rival count, number of marked words and
+    largest score entry. Each rival has a specified permitted word of cost at most N where it
+    strictly beats the root and the root strictly beats all other rivals. The marked words have
+    cost N+1 and are exactly the strict root wins among permitted words through that cost. Their
+    recorded root and best rival scores are exact. On every other permitted word through N+1 some
+    rival strictly beats the root.
   authors:
   - Michael J Reale
   responsible_maintainers:
@@ -24,11 +33,11 @@ sources:
   - name: ChatGPT Astra (AI)
     role: AI collaborator credited on the Graviterra research edition
   type: paper
-  id: https://github.com/graviterra/mathematics/blob/340eb06d84a75202bb7d98f8c9bbce17e10fc7d3/preprints/reconstruction/2026-12-22/composition/article.pdf
+  id: https://github.com/graviterra/mathematics/blob/745a5884f87fa2700db12fd504e9700f496f7d20/preprints/reconstruction/2026-12-22/composition/article.pdf
   location: Sections 19, 20 and 26, concrete score tables and every constructive lower bound in the
     four-probe budget table
   relationship: formalizes
-  note: Graviterra research edition of 22 December 2026. The formalization and manuscript are part
+  note: Graviterra research edition of 23 December 2026. The formalization and manuscript are part
     of the same project.
 - title: Graviterra integer examples and generating scripts
   authors: *id001
@@ -184,10 +193,12 @@ automation:
   notes: The manuscript credits Michael J Reale, Ph.D. and ChatGPT Astra (AI). Human direction came
     from Michael J Reale. AI agents developed the arguments, code and text.
 fidelity:
-  divergences: The kernel checks integer certificates that rule out whole regions of the count grid.
-    The auxiliary generators and optimizers are outside the trusted proof. The statements concern
-    the supplied tables. Upper bounds over all tables, rank calculations and asymptotic claims belong
-    to separate arguments.
+  divergences: >-
+    The kernel checks integer certificates that rule out whole regions of the count grid. The
+    auxiliary generators and optimizers are outside the trusted proof. The statements concern the
+    supplied tables. Upper bounds over all tables, rank calculations and asymptotic claims belong
+    to separate arguments. The private words here meet both the deletion and outright win
+    requirements of Section 10 on the same word.
 review:
   status: unchecked
   notes: Local Comparator compared statements and checked axioms. Lean, NanoDa and con-ron accepted

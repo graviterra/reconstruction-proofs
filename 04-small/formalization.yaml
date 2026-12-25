@@ -1,10 +1,18 @@
 version: v0.4
 project:
   name: Spare capacity for lists no larger than the dimension
-  description: Projecting to the measured coordinates is injective because every coordinate is bounded
-    above. At equality of dimensions the map is also surjective. All active equations can then be solved
-    at once, forcing all extreme points to coincide. Coordinate bounds and one sum bound on the selected
-    coordinates give sharp examples.
+  description: >-
+    Let d ≥ 2, 1 ≤ k ≤ d and m > k be integers. A panel records the maximum dot product of k real
+    profiles with each selected nonnegative integer word in dimension d. Each profile must win
+    strictly on some word positive in every coordinate. A panel determines all maxima if every set
+    of at most m real profiles matching its observations gives the same maxima on every word. Over
+    all such bases of size k and determining panels, the least size is k + threshold(d,k). Here the
+    threshold is d for k = 1 and d + 1 for 2 ≤ k ≤ d.
+
+    A complete panel requires the upper bounds on its words to imply every word bound for an
+    arbitrary real profile. With the same strict exposure condition, completeness alone requires at
+    least d inequalities for one profile and at least d + 1 for two or more. Negative coordinate
+    vectors on any nonempty subset of the coordinates attain these bounds.
   authors:
   - Michael J Reale
   responsible_maintainers:
@@ -24,10 +32,10 @@ sources:
   - name: ChatGPT Astra (AI)
     role: AI collaborator credited on the Graviterra research edition
   type: paper
-  id: https://github.com/graviterra/mathematics/blob/340eb06d84a75202bb7d98f8c9bbce17e10fc7d3/preprints/reconstruction/2026-12-22/composition/article.pdf
+  id: https://github.com/graviterra/mathematics/blob/745a5884f87fa2700db12fd504e9700f496f7d20/preprints/reconstruction/2026-12-22/composition/article.pdf
   location: Section 8. The least possible size of a determining panel with spare capacity when k ≤ d.
   relationship: formalizes
-  note: Graviterra research edition of 22 December 2026. The formalization and manuscript are part of
+  note: Graviterra research edition of 23 December 2026. The formalization and manuscript are part of
     the same project.
 status:
   scope: Section 8. The least possible size of a determining panel with spare capacity when k ≤ d.
@@ -76,10 +84,10 @@ automation:
   notes: The manuscript credits Michael J Reale, Ph.D. and ChatGPT Astra (AI). Human direction came
     from Michael J Reale. AI agents developed the arguments, code and text.
 fidelity:
-  divergences: The least size is taken over finite irredundant bases with positive integral strict wins.
-    The parameter m may be any integer greater than k. This gives the minimum in this range without
-    a cyclic-polytope hypothesis. It makes no claim about the maximal possible cost or the larger-list
-    minimum.
+  divergences: >-
+    The determining-panel minimum ranges over sets of k real profiles, each strictly exposed by a
+    word positive in every coordinate. It assumes d ≥ 2, 1 ≤ k ≤ d and m > k. Only the least
+    attainable size in this range is claimed. No cyclic-polytope hypothesis is needed.
 review:
   status: self-assessed
   notes: Local comparison on the supplied targets. The manuscript has additional arguments. No external

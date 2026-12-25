@@ -2,35 +2,57 @@
 
 Michael J Reale, Ph.D. and ChatGPT Astra (AI) · Graviterra
 
-[Paper 4 on Hexagon](https://hexagonmath.org/2612.06669v1) · [Research edition](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/composition/article.pdf) · [Proof index](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/palomar/composition.md) · [Preflight source](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/04-parity) · [Registration scope](../README.md#palomar-preflight-and-intake)
+[Paper 4 on Hexagon](https://hexagonmath.org/2612.06669v1) · [Research edition of 23 December 2026](https://github.com/graviterra/mathematics/blob/745a5884f87fa2700db12fd504e9700f496f7d20/preprints/reconstruction/2026-12-22/composition/article.pdf) · [Proof index](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/palomar/composition.md) · [Independent statements](Challenge.lean)
 
-When the number of essential rivals is two below the number of parities, a minimal system exists exactly when there is an empty count polytope with the required contacts, ray separation and parity coverage. The equivalence also holds with a deadline on the first strict win.
+**When can a family of rivals reach the bound $2^d-2$?** The answer is geometric. One needs a count vector for each rival, the zero vector and one later word. Together they must represent every parity class, leave no additional lattice point in their convex hull and separate the rival directions. The cost of the later word also controls the deadline for a strict win.
 
-## Compared targets
+## Two extrema for the same budget
 
-- Graviterra.Criterion.noEarlier — Exclude every strictly earlier positive-cost win for a candidate configuration.
-- Graviterra.Criterion.reverse — Recover a minimal system of gains and its winning count from the configuration.
-- Graviterra.Criterion.hull_iff — Identify the supporting-inequality definition of the hull with the real convex hull.
-- Graviterra.Criterion.primal_iff — Prove that the exposed-ray and supporting-form criteria are equivalent.
-- Graviterra.Criterion.forward — Choose least-cost contacts, cover all parities and bound the first winning cost by twice the old budget.
-- Graviterra.Criterion.characterization — Characterize attainment of the parity bound without a prescribed deadline.
-- Graviterra.Criterion.deadline — Characterize attainment together with a strict win by any prescribed deadline.
-- Graviterra.Criterion.next_cost — Specialize the geometric characterization to a win at the next budget.
-- Graviterra.Frontier.premise_iff — Identify the word and gain formulations of minimality.
-- Graviterra.Frontier.strict_exit — Strengthen weak ties at private witnesses without losing the next win.
-- Graviterra.Frontier.upper_limit — Prove J ≤ H ≤ 2ᵈ−2 for every d ≥ 2.
-- Graviterra.Frontier.H_iff — Characterize equality for H as an equality of actual suprema.
-- Graviterra.Frontier.J_iff — Characterize equality for J including the private strict win requirement.
-- Graviterra.Frontier.every_rank_one — Compute J and H for d ≥ 4 and N ≥ 9d+20.
-- Graviterra.Frontier.all_offsets — Prove both equalities on all specified offsets starting in dimension five.
-- Graviterra.Frontier.all_four — Prove both equalities in dimension four at all specified offsets.
-- Graviterra.Frontier.three_lower — Derive the three-probe lower bound five for all budgets at least three.
-- Graviterra.Frontier.two — Compute the exact two-probe answer at every positive budget.
+On $d$ probes a word is a vector $x$ of nonnegative integer counts. Its cost $|x|$ is the coordinate sum. At budget $N$, affordable words have costs from $1$ to $N$. Each label has a real score row. The root beats rival $i$ strictly when $g_i\cdot x>0$, where $g_i$ is the root's row minus that rival's row.
 
-## Scope
+A **minimal premise** blocks every strict root win on affordable words, yet deleting any one rival permits such a win. Thus each rival has an affordable witness on which it ties or beats the root and the root strictly beats every other rival. **Graviterra.Frontier.premise_iff** identifies the word and count formulations.
 
-Counts are natural vectors. The convex hull is in a real coordinate space. Extremality of a nonzero ray is tested after normalization by total count. All parities must occur and the cardinality condition makes the coverage exact. Minimality is stated for real gains and the old budget. The geometric criterion uses at least two rivals. The three-probe upper bound and the general transport argument are outside this comparison. The direct proof yields stabilization and the stated value in dimensions two and at least four.
+- $H(d,N)$ is the supremum of the numbers of rivals in finite minimal premises.
+- $J(d,N)$ additionally requires each rival to beat the root strictly on its own witness and the root to beat everyone strictly on some word of cost exactly $N+1$.
 
-## Verification
+Section 10 permits a rival's outright win and its deletion witness to occur on different words. The Lean condition for $J$ is stronger for a fixed table. [Graviterra.Frontier.strict_exit](TetraStereo/Extremal.lean) turns a minimal premise with a win at $N+1$ into a system of the same size with strict private witnesses. As in Section 12, a small downward shift of the gains preserves the necessary positive comparisons and makes private ties strict. The table may change.
 
-The standalone Challenge.lean specifies the statements using intentional placeholders. Solution.lean imports the completed proofs and does not import the challenge. The local Comparator accepted the named targets with Lean, NanoDa and con-ron. See verification/report.json and verification/README.md. Verify this directory with sha256sum -c SHA256SUMS.
+## The criterion and its deadline
+
+For $d\ge2$, **Graviterra.Frontier.upper_limit** gives $J(d,N)\le H(d,N)\le 2^d-2$. Set $m=2^d-2$, so $m\ge2$. Choose $m$ contacts $w_i$ with $1\le|w_i|\le N$ and another count $q$ with $T=|q|>N$. Put $D=\{0,q\}\cup\{w_i\}$. The criterion asks for three properties.
+
+1. Every coordinatewise parity pattern occurs in $D$. With $m+2=2^d$, each occurs exactly once.
+2. The real convex hull of $D$ contains no other lattice points.
+3. Each normalized contact $w_i/|w_i|$ lies outside the convex hull of $q/T$ and the other normalized contacts.
+
+[Graviterra.Criterion.hull_iff](TetraStereo/Reverse.lean) identifies the supporting inequalities with real convex hull membership for any finite count set. [Graviterra.Criterion.primal_iff](TetraStereo/Primal.lean) replaces the third condition by a linear form for each contact, zero there and strictly positive on every other contact and on $q$.
+
+| Existence of a minimal premise of size $m$ | Required configuration | Compared statements |
+| --- | --- | --- |
+| No deadline | Any $T>N$ | `characterization`, `Frontier.H_iff` for $H=m$ |
+| A strict root win by $R$ | $N<T\le R$ | `deadline` |
+| A strict root win at $N+1$ | $T=N+1$ | `next_cost`, `Frontier.J_iff` for $J=m$ |
+
+[Graviterra.Criterion.forward](TetraStereo/Proof.lean) starts from a minimal premise of size $m$. Relaxing the gains produces contacts and a configuration with $T\le2N$. Every deadline met by the original gains is at least $T$. This bounds the cost in the new configuration. For example, at $d=2$ and $N=1$, the two opposite gains $(1,-1)$ and $(-1,1)$ form a minimal premise but the root never beats both. Conversely, for the supporting forms of a configuration, [Graviterra.Criterion.noEarlier](TetraStereo/Reverse.lean) excludes every positive-cost win before $T$, and **reverse** gives a minimal premise with a win by $T$.
+
+## Which budgets attain the bound?
+
+[Graviterra.Frontier](TetraStereo/Numbers.lean) gives the following values. In the two offset families, $a,b,c$ are arbitrary nonnegative integers.
+
+| Probes | Budget | Result | Statement |
+| --- | --- | --- | --- |
+| $d=2$ | $N>0$ | $J=H=2$ | `two` |
+| $d=3$ | $N\ge3$ | $J,H\ge5$ | `three_lower` |
+| $d=4$ | $N=29+11a+7b+3c$ | $J=H=14$ | `all_four` |
+| $d\ge5$ | $N=9d+11+11a+7b+3c$ | $J=H=2^d-2$ | `all_offsets` |
+| $d\ge4$ | $N\ge9d+20$ | $J=H=2^d-2$ | `every_rank_one` |
+
+These are sufficient budgets. The comparison excludes the general transport proof in Section 21 and the matching three-probe upper bound of five in Section 22. It extends the geometric equivalence in Section 23 to $d\ge2$ and to arbitrary deadlines. The constructions in Sections 24–26 supply the higher-dimensional examples. The paper numbers the winning cost $T=N+1$ and orders the three offsets as $3,7,11$.
+
+## Sources and verification
+
+[Geometry.lean](TetraStereo/Replication/Geometry.lean) incorporates the Graviterra contact, parity, win and descent proofs, with the source modules named inline. [04-limits](../04-limits/README.md) shares the [finite premise definitions](TetraStereo/Uniform.lean).
+
+Michael J Reale directed the Graviterra research. ChatGPT Astra contributed to the mathematics, formalization and writing. Codex assisted with the Lean port, checking and exposition. The [metadata](formalization.yaml) records the contributors and related work.
+
+[Solution.lean](Solution.lean) imports the proofs separately from the statement placeholders in [Challenge.lean](Challenge.lean). The [saved Comparator report](verification/report.json) records acceptance by Lean, NanoDa and con-ron. The [separate replay](verification/README.md) retained dependency caches.

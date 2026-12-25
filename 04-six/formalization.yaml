@@ -1,8 +1,16 @@
 version: v0.4
 project:
   name: The exact four-probe maximum at six copies
-  description: At six copies, the largest minimal premise for four probes has exactly 12 rivals. This
-    value is still attained if a win must occur at the very next copy.
+  description: >-
+    With four probes and budget six, the largest minimal premise has twelve rivals. Both extrema
+    satisfy J(4,6) = H(4,6) = 12.
+
+    A word records nonnegative integer counts of the probes. Its cost is their sum. Each label
+    scores the dot product of its real row with the counts. For H, some rival must tie or beat the
+    root on every word of cost one through six, and deleting any one rival must give the root a
+    strict win on such a word. For J, each rival must strictly beat the root on a word in this
+    range where the root strictly beats every other rival. The root must also strictly beat all
+    rivals on some word of cost seven. The same maximum holds with these extra requirements.
   authors:
   - Michael J Reale
   responsible_maintainers:
@@ -22,10 +30,10 @@ sources:
   - name: ChatGPT Astra (AI)
     role: AI collaborator credited on the Graviterra research edition
   type: paper
-  id: https://github.com/graviterra/mathematics/blob/340eb06d84a75202bb7d98f8c9bbce17e10fc7d3/preprints/reconstruction/2026-12-22/composition/article.pdf
+  id: https://github.com/graviterra/mathematics/blob/745a5884f87fa2700db12fd504e9700f496f7d20/preprints/reconstruction/2026-12-22/composition/article.pdf
   location: Section 20, four probes and six copies
   relationship: formalizes
-  note: Graviterra research edition of 22 December 2026. The formalization and manuscript are part
+  note: Graviterra research edition of 23 December 2026. The formalization and manuscript are part
     of the same project.
 - title: Graviterra integer examples and generating scripts
   authors: *id001
@@ -73,8 +81,12 @@ automation:
   notes: The manuscript credits Michael J Reale, Ph.D. and ChatGPT Astra (AI). Human direction came
     from Michael J Reale. AI agents developed the arguments, code and text.
 fidelity:
-  divergences: This comparison covers the stated budget. The individual decision trees replace the
-    original external search by a direct kernel proof. It makes no assertion about larger budgets.
+  divergences: >-
+    This comparison covers the stated budget. The individual decision trees replace the original
+    external search by a direct kernel proof. It makes no assertion about larger budgets. The Lean
+    definition of J requires a private strict win on the deletion witness itself. Section 10 allows
+    a separate outright win. The small gain shift in Section 12 preserves attainable sizes while
+    making each deletion witness strict.
 review:
   status: unchecked
   notes: Local Comparator compared statements and checked axioms. Lean, NanoDa and con-ron accepted

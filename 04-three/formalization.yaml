@@ -1,10 +1,23 @@
 version: v0.4
 project:
   name: A direct lattice proof for three probes
-  description: The proof uses only the origin and the six exposed contacts in the crucial arithmetic
-    step. Integral fractional-part sums for small affine relations force coprimality and a fixed squared
-    deviation. A finite covariance identity gives restrictions on the coefficients. Relative to a triple
-    of maximum absolute determinant, every arrangement of the other three contacts then gives a contradiction.
+  description: >-
+    For every positive budget N, J(3,N) = H(3,N) = min(N+2,5). The maximum over positive budgets is
+    five and the upper bound H(3,N) ≤ 5 also holds at zero. The proof requires no lattice-width
+    assumption.
+
+    A word gives nonnegative integer counts on three probes. Its cost is their sum and each real
+    score row acts by dot product. H is the largest number of rivals that together block every
+    strict root win at costs 1 through N while deletion of any rival restores such a win. For J,
+    each rival must strictly beat the root on a word in that range where the root strictly beats
+    every other rival. The root must also beat all rivals strictly at cost N+1.
+
+    In the parity configuration, no nontrivial convex combination of distinct contacts and zero is
+    a lattice point. For n nonzero pairwise coprime signed integers cᵢ summing to zero, suppose
+    four times the squared deviation of the sum of fractional parts of cᵢx from n/2 is constant C
+    whenever no cᵢx is integral. The covariance identity gives 3C = n + (∑ 1/cᵢ)² − ∑ 1/cᵢ².
+    Restrictions on four-contact relations and separating linear forms force six contacts in three
+    dimensions into a set of sectors, then rule out every such placement.
   authors:
   - Michael J Reale
   responsible_maintainers:
@@ -24,11 +37,11 @@ sources:
   - name: ChatGPT Astra (AI)
     role: AI collaborator credited on the Graviterra research edition
   type: paper
-  id: https://github.com/graviterra/mathematics/blob/340eb06d84a75202bb7d98f8c9bbce17e10fc7d3/preprints/reconstruction/2026-12-22/composition/article.pdf
+  id: https://github.com/graviterra/mathematics/blob/745a5884f87fa2700db12fd504e9700f496f7d20/preprints/reconstruction/2026-12-22/composition/article.pdf
   location: Sections 21 and 22. The exact three-probe sequence for all positive budgets and its maximum,
     with no external geometric assumption.
   relationship: formalizes
-  note: Graviterra research edition of 22 December 2026. The formalization and manuscript are part of
+  note: Graviterra research edition of 23 December 2026. The formalization and manuscript are part of
     the same project.
 related_formalizations:
 - id: https://github.com/graviterra/stereolib/blob/416ef296bbcfe1cd9a39bcbd6043dd874c7225f2/TetraStereo/Replication/Contact.lean
@@ -124,9 +137,13 @@ automation:
   notes: The manuscript credits Michael J Reale, Ph.D. and ChatGPT Astra (AI). Human direction came
     from Michael J Reale. AI agents developed the arguments, code and text.
 fidelity:
-  divergences: This is an alternative proof of the three-probe result. It bypasses the lattice-width
-    theorem used in the manuscript. It does not prove that theorem in its generality. The older conditional
-    route in 04-width remains independently available. No historical priority claim is made.
+  divergences: >-
+    This is an alternative proof of the three-probe result. It bypasses the lattice-width theorem
+    used in the manuscript. It does not prove that theorem in its generality. The older conditional
+    route in 04-width remains independently available. No historical priority claim is made. The
+    Lean definition of J requires a private strict win on the deletion witness itself. Section 10
+    allows a separate outright win. The small gain shift in Section 12 preserves attainable sizes
+    while making each deletion witness strict.
 review:
   status: self-assessed
   notes: Local comparison on the supplied targets. The manuscript has additional arguments. No external

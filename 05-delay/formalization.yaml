@@ -1,9 +1,20 @@
 version: v0.4
 project:
   name: Weighted paths, optimal joint margins and integer delays
-  description: Weighted increasing paths in a vertex order give the optimal simultaneous margin under
-    pairwise exclusions. This project also treats delay formulas for two graph classes, the integer
-    target, equivalent global bounds and the exact trade test.
+  description: On a nonempty finite graph with symmetric nonnegative integer weights q and
+    zero diagonal, a legal real table on finitely many probes has gains at most one and at
+    most one positive row per probe. For distinct rows i and j, no multiset of at most
+    q(i,j)+1 probes gives both rows positive total gain. Let P be the least total
+    weighted path count over vertex orders. An ordered table attains common margin 1/P with
+    its normalized unit-score word. For each legal table one distribution on rows bounds every
+    probe's expected gain by 1/P. Strict wins require at least P letters when positive gains
+    are constant within each row. On any legal table, reaching a common nonnegative integer
+    target t requires at least tP letters. We give sharp unrestricted delays for weighted odd
+    cycles and cliques with one edge of increased weight, including the 28-letter pentagon
+    calculation. The universal order bound is equivalent to its priced version and to bounded
+    additive gaps at fixed sizes. Failure gives arbitrarily large gaps at fixed sizes. For a
+    graph of minimum order cost at least two, a trade condition on finite covers characterizes
+    the unrestricted lower bound.
   authors:
   - Michael J Reale
   responsible_maintainers:
@@ -37,8 +48,10 @@ related_formalizations:
   note: Reorganizes the GraphMargin dependency chain and the GraphExtrema target bound in one module.
     It expresses probability vectors by nonnegativity and a sum of one.
 status:
-  scope: Weighted path optimum, integer target, odd cycles, one heavier edge, gap equivalences, the
-    unrestricted trade test and five-cycle calculation
+  scope: Weighted path optimum and dual certificate, strict wins with rowwise constant positive
+    gains, integer targets for all legal tables, weighted odd cycles, cliques with one exceptional
+    edge, the priced and bounded-gap equivalences, the gap dichotomy, the trade criterion and
+    the 28-letter pentagon.
   sorry_count: 0
   sorry_in_definitions: 0
   axioms:

@@ -2,13 +2,15 @@
 
 **Michael J Reale, Ph.D. and ChatGPT Astra (AI)** · Graviterra
 
-[Paper 4 on Hexagon](https://hexagonmath.org/2612.06669v1) · [Research edition](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/composition/article.pdf) · [Proof index](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/palomar/composition.md) · [Preflight source](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/04-tables) · [Registration scope](../README.md#palomar-preflight-and-intake)
+[Paper 4 on Hexagon](https://hexagonmath.org/2612.06669v1) · [Research edition of 23 December 2026](https://github.com/graviterra/mathematics/blob/745a5884f87fa2700db12fd504e9700f496f7d20/preprints/reconstruction/2026-12-22/composition/article.pdf) · [Proof index](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/palomar/composition.md)
 
 [Comparison statements](Challenge.lean) · [Metadata](formalization.yaml) · [Verification](verification/README.md)
 
-Sections 19, 20 and 26, concrete score tables and every constructive lower bound in the four-probe budget table
+Nineteen explicit tables of nonnegative integer scores cover four probes at budgets 1 through 11 and 29, and seven six-probe examples at budgets 4, 6, 10, 65 and 74. A permitted word has nonnegative integer counts with positive sum and satisfies the table mask. Four-probe tables require the last two counts to vanish. The cost is the sum of counts and the score is a dot product.
 
-Nineteen score tables are certified using integer arithmetic. The proofs establish each private deletion witness, all first-winning words, their root and best-rival scores, the maximum table entry and strict blockers at every other nonempty word through the first-winning budget.
+For each table of budget N the proof checks the budget, rival count, number of marked words and largest score entry. Each rival has a specified permitted word of cost at most N where it strictly beats the root and the root strictly beats all other rivals. The marked words have cost N+1 and are exactly the strict root wins among permitted words through that cost. Their recorded root and best rival scores are exact. On every other permitted word through N+1 some rival strictly beats the root.
+
+## How the certificates work
 
 The [table definitions and integer certificates](TetraStereo/Examples.lean) supply all the data. Four-probe rows have two trailing zeros and the word mask forces those last coordinates to vanish. Every pair consists of one rival and its own deletion witness. Each mark gives the winning word, the root total and the best rival total.
 

@@ -1,9 +1,14 @@
 version: v0.4
 project:
   name: The forest theorem for words with multiplicity
-  description: The proof expands each column into its occurrences, proves that selecting occurrences
-    is equivalent to selecting a subword and transfers the whole forest result back to the original
-    counts. The adapted MIT-licensed fixed point proof and attribution appear in TetraStereo/Kakutani.lean.
+  description: On a finite weighted forest, assume a real gain table with gains at most one, at most
+    one positive row per probe and pair exclusions on all short multisets. Fix nonnegative integer
+    row thresholds and a word beating them, allowing repeated probes. For each row we find a shortest
+    subword of its positive hits
+    whose gain exceeds the threshold plus the losses on neighbors' hits. A single finite distribution
+    on orders bounds every expected loaded count by that minimum length, which is at most the row's
+    hit count. For each nonnegative integer price vector, some order of positive probability costs
+    at most the priced sum of the hit counts.
   authors:
   - Michael J Reale
   responsible_maintainers:
@@ -14,9 +19,9 @@ classification:
   - math.CO
   - math.OC
   msc2020:
+  - 05C05
   - 05C20
   - 05C38
-  - 90C05
 sources:
 - title: Weighted paths, joint margins and integer delay
   authors:
@@ -30,8 +35,13 @@ sources:
   relationship: formalizes
   note: Graviterra research edition of 22 December 2026. The formalization and manuscript are part of
     the same project.
+related_formalizations:
+- id: https://github.com/harfe/fixed-point-theorems-lean4/tree/93a3eed3364281a9dbf9652bb52356a8db65057c
+  relationship: adapts
+  note: The adapted fixed point proof in TetraStereo/Kakutani.lean retains its MIT license and attribution.
 status:
-  scope: Theorem 17, with multiplicities in the original alphabet.
+  scope: Theorem 17 for a forest with multiplicities in the original alphabet, including the exact
+    neighbor budgets, simultaneous expected counts and priced hit bound.
   sorry_count: 0
   sorry_in_definitions: 0
   axioms:
@@ -67,7 +77,8 @@ automation:
 fidelity:
   divergences: The positive-weight graph is a forest in the sense that every edge has a separating cut
     with no other crossing edge. Orders have injective natural ranks. The recurrence is asserted on
-    positive-mass samples. This theorem concerns the forest case.
+    positive-mass samples. The pair tests allow all short multisets, including those exceeding
+    the available multiplicities. The subwords defining the minima use only available positive hits.
 review:
   status: self-assessed
   notes: Local comparison on the supplied targets. The manuscript has additional arguments. No external

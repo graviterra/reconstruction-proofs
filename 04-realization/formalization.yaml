@@ -1,12 +1,25 @@
 version: v0.4
 project:
-  name: Constructing efficient measurement panels in every dimension
-  description: An explicit moment construction realizes the Section 7 panel sizes. Choose distinct sets
-    of roots on integer nodes with constant gap parity. Each signed polynomial f is nonnegative there.
-    Its normalization is twice the sum of its values at the first d nodes minus its leading coefficient.
-    This is positive once the initial root set is excluded. The proof constructs integral rows in common
-    coordinates. Each normalized polynomial determines one extreme point, and tightening to observed
-    maxima preserves the selected vertices.
+  name: Constructing efficient measurement panels in dimensions at least two
+  description: >-
+    For d ≥ 2 probes and k ≥ 1 real profiles, a measurement reports the maximum dot product
+    on a nonnegative integer count vector. Let j = floor(d/2). With C denoting binomial
+    coefficients, F(d,p) is C(p−j,j) + C(p−j−1,j−1) for even d and 2 C(p−j−1,j) for odd d.
+    Let t be the least p ≥ d with F(d,p) ≥ k+1.
+
+    An explicit construction makes k distinct points vertices of a common system of at most t
+    measured halfspaces. For p > d, counting sets of d roots on p integer nodes by gap parity
+    gives at least F(d,p) choices. Excluding the initial d nodes as a root set leaves enough
+    patterns when F(d,p) ≥ k+1. Each product can be signed to vanish at its roots and be at
+    least one at the remaining nodes. The normalized polynomials give the vertices. A separate
+    one-vertex construction covers k = 1.
+
+    One family in which every profile wins strictly somewhere has two possibly different panels.
+    At most k+t measurements force every profile to appear in any matching finite list. At most
+    min(kd,k+t) determine the list up to reindexing among matching lists of size at most k.
+    These constructions are unconditional. The two sizes are proved to be exact minima over
+    all such families under the following hypothesis. For any p measured halfspaces with real
+    bounds and any finite set of v ≥ 2 vertices of their intersection, v+1 ≤ F(d,p).
   authors:
   - Michael J Reale
   responsible_maintainers:
@@ -26,15 +39,32 @@ sources:
   - name: ChatGPT Astra (AI)
     role: AI collaborator credited on the Graviterra research edition
   type: paper
-  id: https://github.com/graviterra/mathematics/blob/340eb06d84a75202bb7d98f8c9bbce17e10fc7d3/preprints/reconstruction/2026-12-22/composition/article.pdf
-  location: Section 7. Unconditional construction for all d ≥ 2 and k ≥ 1, followed by the reduction
-    to the opposing vertex bound.
+  id: https://github.com/graviterra/mathematics/blob/745a5884f87fa2700db12fd504e9700f496f7d20/preprints/reconstruction/2026-12-22/composition/article.pdf
+  location: >-
+    Section 7, “How much sharing is possible?” The vertex construction and the two
+    measurement bounds for d ≥ 2 and k ≥ 1. Exact minima assume the vertex inequality.
   relationship: formalizes
-  note: Graviterra research edition of 22 December 2026. The formalization and manuscript are part of
-    the same project.
+  note: >-
+    Graviterra research edition of 23 December 2026. The paper and proofs belong to the same
+    project. The proof uses signed polynomials on integer nodes to construct the vertices.
+    Section 7 uses McMullen’s upper bound theorem in the converse direction. This comparison
+    takes the resulting inequality for measured vertices as a hypothesis of cyclic_minima.
+related_formalizations:
+- id: https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-vertices/TetraStereo/Vertices.lean
+  relationship: builds-on
+  note: >-
+    The companion Graviterra project 04-vertices supplies the shared vertex reduction,
+    including tightening and cyclic_reduction. TetraStereo/Actual.lean supplies the
+    realization input by constructing the vertices.
+- id: https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-cyclic/TetraStereo/Cyclic.lean
+  relationship: builds-on
+  note: >-
+    TetraStereo/Cyclic.lean shares the binomial formula and inverse threshold arithmetic
+    with the companion Graviterra project 04-cyclic.
 status:
-  scope: Section 7. Unconditional construction for all d ≥ 2 and k ≥ 1, followed by the reduction to
-    the opposing vertex bound.
+  scope: >-
+    Section 7, “How much sharing is possible?” The vertex construction and the two
+    measurement bounds for d ≥ 2 and k ≥ 1. Exact minima assume the vertex inequality.
   sorry_count: 0
   sorry_in_definitions: 0
   axioms:
@@ -128,10 +158,12 @@ automation:
   notes: The manuscript credits Michael J Reale, Ph.D. and ChatGPT Astra (AI). Human direction came
     from Michael J Reale. AI agents developed the arguments, code and text.
 fidelity:
-  divergences: Both sizes are upper bounds for the least achievable counts. The two panels may differ,
-    although the basis is common. The final theorem in this package assumes the geometric upper bound
-    for the vertex count explicitly. The construction uses no polyhedral extremal theorem. It makes
-    no priority claim.
+  divergences: >-
+    The construction uses signed polynomials in common coordinates in place of the paper's
+    rational change of coordinates. The two panels share one irredundant family but can differ.
+    The count vectors may include zero. The vertex and panel constructions use no extremal
+    polytope bound. Only cyclic_minima assumes the opposing vertex inequality, for arbitrary
+    real heights and every finite selection of at least two vertices.
 review:
   status: self-assessed
   notes: Local comparison on the supplied targets. The manuscript has additional arguments. No external

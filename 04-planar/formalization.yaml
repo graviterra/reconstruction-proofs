@@ -1,9 +1,18 @@
 version: v0.4
 project:
   name: Planar forcing and determination extrema
-  description: The Graviterra formalization proves two sharp planar minima for arbitrary positive k. Forcing
-    k numerical profiles against unrestricted finite competitors takes at least 2k+1 measurements. Determination
-    at capacity k takes at least 2k. Both minima are attained.
+  description: >-
+    On two probes, measure the maximum dot product of a real profile with a nonnegative integer
+    count pair. Consider families of k ≥ 1 profiles in which each profile wins strictly on some
+    pair. Among all such families and finite measurement sets, the least number of measurements
+    forcing every profile to occur in every matching finite list is 2k+1. The least number
+    determining the list up to reindexing against all matching lists of size at most k is 2k.
+    Both minima are attained.
+
+    The geometric step holds for arbitrary real bounds on finitely many measured halfspaces.
+    Any nonempty set of k distinct vertices of their intersection requires at least k+1 rows.
+    Conversely k+1 rows suffice to realize k such vertices. The construction uses rows (j,1)
+    at heights j² for j from 0 to k.
   authors:
   - Michael J Reale
   responsible_maintainers:
@@ -23,15 +32,26 @@ sources:
   - name: ChatGPT Astra (AI)
     role: AI collaborator credited on the Graviterra research edition
   type: paper
-  id: https://github.com/graviterra/mathematics/blob/340eb06d84a75202bb7d98f8c9bbce17e10fc7d3/preprints/reconstruction/2026-12-22/composition/article.pdf
-  location: Paper 4, Section 7. The three comparison targets prove the planar lower bound for arbitrary
-    measured vertex sets, the matching construction and the two exact planar minima.
+  id: https://github.com/graviterra/mathematics/blob/745a5884f87fa2700db12fd504e9700f496f7d20/preprints/reconstruction/2026-12-22/composition/article.pdf
+  location: >-
+    Section 7, “How much sharing is possible?” The two minima for d = 2 and the sharp
+    planar cost of realizing measured vertices.
   relationship: formalizes
-  note: Graviterra research edition of 22 December 2026. The formalization and manuscript are part of
-    the same project.
+  note: >-
+    Graviterra research edition of 23 December 2026. The paper and proofs belong to the
+    same project. The planar argument orders the measured directions and constructs consecutive
+    intersections directly, independently of the general polytope bound in Section 7.
+related_formalizations:
+- id: https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-vertices/TetraStereo/Vertices.lean
+  relationship: builds-on
+  note: >-
+    The companion Graviterra project 04-vertices shares the reduction from measurements
+    to vertices. The local TetraStereo/Vertices.lean includes the reduction used in
+    TetraStereo/Planar.lean.
 status:
-  scope: Paper 4, Section 7. The three comparison targets prove the planar lower bound for arbitrary measured
-    vertex sets, the matching construction and the two exact planar minima.
+  scope: >-
+    Section 7, “How much sharing is possible?” The two minima for d = 2 and the sharp
+    planar cost of realizing measured vertices.
   sorry_count: 0
   sorry_in_definitions: 0
   axioms:
@@ -83,11 +103,12 @@ automation:
   notes: The manuscript credits Michael J Reale, Ph.D. and ChatGPT Astra (AI). Human direction came from
     Michael J Reale. AI agents developed the arguments, code and text.
 fidelity:
-  divergences: In the plane the vertex bound follows directly from an injection into measured normalized
-    directions omitting a minimum. Consecutive rows (j,1) with quadratic heights realize equality. This
-    proof is independent of any higher dimensional upper bound theorem. The final statement optimizes
-    over all irredundant bases on the given finite index type. Measurements are finite sets of nonnegative
-    integral words and may include zero.
+  divergences: >-
+    The formal minima range over all irredundant families of the given size on any two-element
+    probe type. They do not prescribe a panel size for every fixed family. Panels are finite
+    sets of count pairs and may contain zero. The geometric lower bound permits arbitrary real
+    heights, including heights that are not observed maxima. No higher-dimensional upper bound
+    on vertex counts is assumed.
 review:
   status: self-assessed
   notes: Local Comparator checked the exported statements and axiom dependencies. Lean, NanoDa and con-ron

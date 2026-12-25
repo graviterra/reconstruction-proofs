@@ -1,9 +1,23 @@
 version: v0.4
 project:
   name: Three independent wins and strict integer priorities at every prefix
-  description: The proof of the general construction combines the integer approximation in 04-natural
-    with a priority for each label. A direct linear-independence calculation supplements the first-win
-    checks in 04-tables.
+  description: >-
+    Scores add over nonnegative integer counts on finitely many probes. Word cost is the sum of the
+    counts. For finitely many labels, nonnegative integer scores can be refined to separate all
+    labels on every nonempty word through a prescribed finite budget while preserving strict
+    comparisons there. A label lies in the closure of a set when, on each such word, some member
+    scores at least as much as that label. Separation implies anti-exchange for this closure.
+
+    Suppose a finite family of real score rows blocks every strict root win at costs 1 through N,
+    deleting any rival restores a strict win in that range, and the root wins strictly at cost N+1.
+    New nonnegative integer scores separate labels on nonempty words through N+1. Some rival strictly beats the root
+    on each nonempty word through N. For each rival there is such a word where it strictly beats
+    the root and the root strictly beats all other rivals. Every original strict root win at N+1
+    persists. Closure satisfies anti-exchange at every budget and equals the identity from N+1
+    onward.
+
+    Separately, the three marked count vectors in the six-probe table with 59 rivals and budget ten
+    are linearly independent over the reals.
   authors:
   - Michael J Reale
   responsible_maintainers:
@@ -23,10 +37,10 @@ sources:
   - name: ChatGPT Astra (AI)
     role: AI collaborator credited on the Graviterra research edition
   type: paper
-  id: https://github.com/graviterra/mathematics/blob/340eb06d84a75202bb7d98f8c9bbce17e10fc7d3/preprints/reconstruction/2026-12-22/composition/article.pdf
+  id: https://github.com/graviterra/mathematics/blob/745a5884f87fa2700db12fd504e9700f496f7d20/preprints/reconstruction/2026-12-22/composition/article.pdf
   location: Sections 19 and 29. Marked words and generic anti-exchange construction.
   relationship: formalizes
-  note: Graviterra research edition of 22 December 2026. The formalization and manuscript are part of
+  note: Graviterra research edition of 23 December 2026. The formalization and manuscript are part of
     the same project.
 status:
   scope: Sections 19 and 29. Marked words and generic anti-exchange construction.
@@ -81,9 +95,12 @@ automation:
   notes: The manuscript credits Michael J Reale, Ph.D. and ChatGPT Astra (AI). Human direction came
     from Michael J Reale. AI agents developed the arguments, code and text.
 fidelity:
-  divergences: The gain hypothesis is Premise with a winning word of cost N+1. The new scores preserve
-    all such root wins. All label scores are distinct on positive words up to this cost. At later lengths
-    the conclusion concerns the closure. The table appears with exactly the data from 04-tables.
+  divergences: >-
+    The real premise must have a strict root win at cost N+1. The new table preserves every such
+    win and supplies at least one strict blocker per affordable word. It need not preserve the
+    identity of every earlier blocker. Score separation holds through N+1. At larger budgets the
+    conclusion concerns closure. The independence calculation uses the budget-ten table from
+    04-tables.
 review:
   status: self-assessed
   notes: Local comparison on the supplied targets. The manuscript has additional arguments. No external

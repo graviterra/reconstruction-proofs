@@ -1,36 +1,40 @@
 # Planar forcing and determination extrema
 
-**Michael J Reale, Ph.D. and ChatGPT Astra (AI)** · Graviterra · 22 December 2026
+**Michael J Reale, Ph.D. and ChatGPT Astra (AI)** · Graviterra
 
-[Paper 4 on Hexagon](https://hexagonmath.org/2612.06669v1) · [Research edition](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/composition/article.pdf) · [Proof index](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/palomar/composition.md) · [Preflight source](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/04-planar) · [Registration scope](../README.md#palomar-preflight-and-intake)
+[Paper 4 on Hexagon](https://hexagonmath.org/2612.06669v1) · [Research edition of 23 December 2026](https://github.com/graviterra/mathematics/blob/745a5884f87fa2700db12fd504e9700f496f7d20/preprints/reconstruction/2026-12-22/composition/article.pdf) · [Proof index](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/palomar/composition.md) · [Independent statements](Challenge.lean)
 
-[Statements](Challenge.lean) · [Planar proofs](TetraStereo/Planar.lean) · [Verification](verification/README.md)
+**How many measurements does it take to recover a list on two probes?** A real profile $(x,y)$ scores $rx+sy$ on the count pair $(r,s)$. A measurement reports the largest score in the list. Consider $k\ge 1$ profiles, each of which wins strictly somewhere. A panel is a finite set of nonnegative integer count pairs, possibly including zero.
 
-There are k ≥ 1 indispensable real profiles on two probes. A measurement is a pair of nonnegative counts. Its value is the largest scalar product with a profile. The theorem **Graviterra.Ties.planar_minima** proves the two sharp minima in Section 7 over all such families.
+[Graviterra.Ties.planar_minima](TetraStereo/Planar.lean) gives both minima in Section 7 over all such families and panels. A list matches when it gives the same maximum on every measured pair.
 
 | Recovery requirement | Least number of measurements |
 | --- | --- |
-| Every matching finite list must contain all k numerical profiles | 2k + 1 |
-| Every matching list of at most k profiles must equal the original up to reindexing | 2k |
+| Every matching finite list contains all $k$ numerical profiles | $2k+1$ |
+| Every matching list of at most $k$ profiles equals the original up to reindexing | $2k$ |
 
-The [vertex reduction](TetraStereo/Vertices.lean) handles both problems once a sharp price is known for making k points vertices of measured halfspaces. The planar proof of that price uses only ordered directions and a family of explicit examples. It requires no higher-dimensional polytope bound.
+Both counts are attained. The first requirement allows a competitor to include additional profiles. The second uses the limit on list size to recover the entire list.
 
 ## Why k vertices cost at least k+1 measurements
 
-Normalize a nonzero row (r,s) by the parameter t = r/(r+s). A profile (x,y) then has normalized score y + t(x−y). Assign to every vertex its largest active t. The active rows at a vertex have rank two, so each vertex has at least two different active directions. No assigned t can be the smallest measured direction.
+Take an arbitrary real height $G(w)$ for each measured pair $w$ in a finite set $Q$. Suppose $k\ge 1$ distinct points are vertices of the intersection of the halfspaces $w\cdot x\le G(w)$. **Graviterra.Ties.planar_bound** gives $|Q|\ge k+1$. The proof first tightens the heights to the measured maxima of the selected points. Each chosen vertex remains a vertex.
 
-Suppose two vertices receive the same maximizing row. Their normalized scores coincide there. To the left, the profile with larger slope has smaller or equal score. At every row active for this profile the other profile must therefore attain equality as well. Rank two forces the vertices to coincide. Thus each distinct vertex receives a distinct row, and at least one measured row is left over. The formal proof also handles a zero row by giving it parameter zero.
+Normalize a nonzero row $(r,s)$ by $t=r/(r+s)$. Its normalized score at $(x,y)$ is $y+t(x-y)$. Assign each vertex a row with largest active $t$. At a vertex, the rows on which equality holds have rank two. This gives at least two distinct active directions, so the smallest measured direction is never assigned. Lean gives a zero row parameter zero.
+
+If two vertices receive the same row, their normalized scores coincide there. At every smaller parameter the profile with larger slope has score at most that of the other profile. Every row active for the larger-slope profile must therefore be active for both. Rank two forces the two vertices to coincide. Thus distinct vertices receive distinct rows and at least one row remains unused.
 
 ## Attaining the count
 
-Measure (j,1) for j from 0 to k, at height j². Consecutive lines i and i+1 meet at
-
+**Graviterra.Ties.planar_examples** uses rows $(j,1)$ at heights $j^2$ for $0\le j\le k$. Consecutive lines $i$ and $i+1$ meet at
 $$
 (2i+1,-i(i+1)).
 $$
+The slack in row $j$ is $(j-i)(j-i-1)$, nonnegative for integral $j$. Each intersection lies on two independent active lines, giving $k$ distinct feasible vertices. The construction also allows an empty index type. The minima require a nonempty family.
 
-The slack in row j is (j−i)(j−i−1), which is nonnegative for integral j. These k distinct intersections are feasible vertices. The proof verifies this by showing that both active equalities must hold at each endpoint of any feasible open segment containing the intersection.
+## Sources and verification
 
-The [three comparison targets](verification/targets.txt) cover the vertex lower bound, its construction and the two minima together. The three statements include both arbitrary finite index types and arbitrary two-element probe types as appropriate.
+The [vertex reduction](TetraStereo/Vertices.lean) shared with [04-vertices](../04-vertices/README.md) converts the sharp geometric count to the two minima. This direct proof of the planar case uses no higher-dimensional upper bound theorem. The separate [04-positive](../04-positive/README.md) project explains how to omit zero when lengths are unrestricted.
 
-The authors used AI assistance in developing and checking the proofs. Verification records local kernel checks.
+Michael J Reale directed the Graviterra research. ChatGPT Astra contributed to the mathematics, formalization and writing. Codex assisted with the Lean port, checking and exposition. The [metadata](formalization.yaml) records the contributors and related work.
+
+[Solution.lean](Solution.lean) imports the proofs separately from the statement placeholders in [Challenge.lean](Challenge.lean). The [saved Comparator report](verification/report.json) records acceptance by Lean, NanoDa and con-ron. The [separate replay](verification/README.md) retained dependency caches.

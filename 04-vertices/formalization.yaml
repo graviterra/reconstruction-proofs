@@ -1,10 +1,25 @@
 version: v0.4
 project:
   name: The vertex formulation for optimal measurements
-  description: The proof passes from measured words to actual extreme points of halfspace intersections
-    and recovers both exact optimization formulas. It constructs small attaining examples and proves
-    both minima in the range 1 ≤ k ≤ d. The general reduction checks all the optimization steps including
-    tightening the right sides, selecting strict words and comparing successive costs.
+  description: >-
+    Take k ≥ 1 real profiles in dimension d ≥ 2, each winning strictly on some nonnegative integer
+    word. A panel records the maximum dot product at each selected word. Let v(S) be the least
+    panel size making the profiles in S vertices of the intersection of the measured upper
+    halfspaces. A panel makes those profiles vertices exactly when the active words at each selected profile span the full
+    space.
+
+    Forcing every profile to occur in any finite matching list costs k + v(all). Determining the
+    list up to permutation among lists of size at most k costs the minimum of v(S) + |S| + (k −
+    |S|)d over all subsets S. If b(t) bounds the cost of t vertices from below and b(t+1) ≤ b(t)+1
+    for t ≥ 1, the corresponding lower bounds are k + b(k) and min(kd, k + b(k)). A matching
+    construction gives sharp minima over profiles by tightening the bounds to the observed maxima.
+
+    For 1 ≤ k ≤ d, the respective minima are k + p and min(kd, k + p), where p = d for k = 1 and p
+    = d + 1 otherwise. Coordinate examples attain the geometric bound. For k > d the same formulas
+    with p = threshold(d,k) are conditional on a cyclic vertex bound and a matching realization by
+    halfspaces with nonnegative integer normals. The bound requires t + 1 ≤ F(d,p) for every
+    selection of t ≥ 2 vertices in an intersection of p such halfspaces. Here threshold(d,k) is the
+    least p ≥ d for which the cyclic facet count F(d,p) is at least k + 1.
   authors:
   - Michael J Reale
   responsible_maintainers:
@@ -24,11 +39,11 @@ sources:
   - name: ChatGPT Astra (AI)
     role: AI collaborator credited on the Graviterra research edition
   type: paper
-  id: https://github.com/graviterra/mathematics/blob/340eb06d84a75202bb7d98f8c9bbce17e10fc7d3/preprints/reconstruction/2026-12-22/composition/article.pdf
+  id: https://github.com/graviterra/mathematics/blob/745a5884f87fa2700db12fd504e9700f496f7d20/preprints/reconstruction/2026-12-22/composition/article.pdf
   location: Section 7 and the equivalent geometry in the simultaneous-measurement companion. Both count
     formulas, the small-list extrema, and the general reduction with the stated geometric hypotheses.
   relationship: formalizes
-  note: Graviterra research edition of 22 December 2026. The formalization and manuscript are part of
+  note: Graviterra research edition of 23 December 2026. The formalization and manuscript are part of
     the same project.
 status:
   scope: Section 7 and the equivalent geometry in the simultaneous-measurement companion. Both count

@@ -1,9 +1,17 @@
 version: v0.4
 project:
   name: Two six-profile lists attain the factor of two
-  description: For each integer n at least twelve, both explicit six-profile lists have least full-span
-    budget n and least determining budget 2n. They agree at every smaller cost and give values two and
-    zero on a word of cost exactly 2n.
+  description: >-
+    For every integer n ≥ 12, each of two explicit lists of six real profiles on four probes
+    has least readiness budget n and least determining budget 2n. A budget includes every
+    nonnegative integer count vector whose coordinate sum is at most that budget. Readiness
+    requires each profile to win strictly somewhere and its maximizing count vectors, including
+    ties, to span all four real coordinates. Determination means that every list of at most six
+    real profiles matching every measured maximum equals the original list up to reindexing.
+
+    For counts p with cost b, put x = p₁ − p₃ and y = p₂ − p₃. For every natural n the two
+    maxima are the larger of 2n(|x|+|y|) − 2b and, respectively, |x+y| or |x−y|. For n ≥ 12
+    they agree for every b < 2n. At (1,1,0,2n−2) the first list gives two and the second zero.
   authors:
   - Michael J Reale
   responsible_maintainers:
@@ -23,15 +31,31 @@ sources:
   - name: ChatGPT Astra (AI)
     role: AI collaborator credited on the Graviterra research edition
   type: paper
-  id: https://github.com/graviterra/mathematics/blob/340eb06d84a75202bb7d98f8c9bbce17e10fc7d3/preprints/reconstruction/2026-12-22/composition/article.pdf
-  location: Section 9. The sharp family of the doubling theorem as an exact least-budget result for
-    actual four-coordinate lists.
+  id: https://github.com/graviterra/mathematics/blob/745a5884f87fa2700db12fd504e9700f496f7d20/preprints/reconstruction/2026-12-22/composition/article.pdf
+  location: >-
+    Section 9, the doubling theorem and “Two lists that disagree only at the doubled budget”.
+    Exact least budgets for the four-coordinate examples.
   relationship: formalizes
-  note: Graviterra research edition of 22 December 2026. The formalization and manuscript are part of
-    the same project.
+  note: >-
+    Graviterra research edition of 23 December 2026. The paper and proofs belong to the same
+    project. TetraStereo/Six.lean realizes the projected scores as dot products with four real
+    coordinates. TetraStereo/Ratio.lean proves both least-budget statements for each list.
+related_formalizations:
+- id: https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-budgets/TetraStereo/Clique.lean
+  relationship: builds-on
+  note: >-
+    The companion Graviterra project 04-budgets shares the proof of doubled_suffices in
+    TetraStereo/Clique.lean. This implication gives the upper bound on the determining
+    budget and the lower bound on the readiness budget.
+- id: https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-composition/TetraStereo/Sharp.lean
+  relationship: builds-on
+  note: >-
+    The projected integer inequalities and spanning arguments of the common Graviterra
+    construction also appear in 04-composition. Here they are applied to the actual lists.
 status:
-  scope: Section 9. The sharp family of the doubling theorem as an exact least-budget result for actual
-    four-coordinate lists.
+  scope: >-
+    Section 9, the doubling theorem and “Two lists that disagree only at the doubled budget”.
+    Exact least budgets for the four-coordinate examples.
   sorry_count: 0
   sorry_in_definitions: 0
   axioms: &id001
@@ -86,10 +110,11 @@ automation:
   notes: The manuscript credits Michael J Reale, Ph.D. and ChatGPT Astra (AI). Human direction came
     from Michael J Reale. AI agents developed the arguments, code and text.
 fidelity:
-  divergences: The projected integer calculations are transferred to real linear profiles on the physical
-    count grid. The lower bound for the first full-span budget follows from the determining-budget lower
-    bound by the general doubling theorem. At capacity six, determination means equality of the list
-    up to a permutation.
+  divergences: >-
+    The maximum formulas apply for every natural n. The sharp budget conclusions assume n ≥ 12.
+    Readiness includes strict exposure as well as full span, and tied counts contribute to the
+    span. The comparison concerns exact recovery up to a permutation at capacity six. It uses
+    the general doubling implication to obtain both least budgets for the specified examples.
 review:
   status: self-assessed
   notes: Local comparison on the supplied targets. The manuscript has additional arguments. No external

@@ -2,13 +2,21 @@
 
 **Michael J Reale, Ph.D. and ChatGPT Astra (AI)** · Graviterra
 
-[Paper 5 on Hexagon](https://hexagonmath.org/2612.06670v1) · [Research edition](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/delay/article.pdf) · [Proof index](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/palomar/delay.md) · [Preflight source](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/05-forest) · [Registration scope](../README.md#palomar-preflight-and-intake)
+[Paper 5 on Hexagon](https://hexagonmath.org/2612.06670v1) · [Research edition](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/delay/article.pdf) · [Proof index](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/palomar/delay.md)
 
 [Scope](COVERAGE.md) · [Comparison statements](Challenge.lean) · [Metadata](formalization.yaml) · [Verification](verification/README.md)
 
-Example 2, Lemma 5, Corollary 8, Theorem 11 geometric interpretation, the 3-sun in Section 7 and Sections 8 through 10, Proposition 14, Theorem 15, Lemma 16, Theorem 17 and results from the cut supplement
+**On a finite weighted forest, one distribution on orders bounds every expected loaded count by the exact neighbor prefix.** Theorem 17 uses a word expanded into positions, with repeated copies indexed separately. The [multiplicity version](../05-words/README.md) states a companion result on the original alphabet.
 
-We prove that every winning word on a finite weighted forest admits a distribution on orders with all expected costs bounded by the exact neighbor prefixes. The same distribution gives a witness order for each nonnegative integer price vector. The proof uses simultaneous local credits from a fixed point, a finite coupling that preserves vertex marginals and an estimate for the largest ratio of expected cost to available credit. We also prove the characterization of equality in the base bound by bipartiteness, the exact star integral criterion, the obstruction to simultaneous integer splits, the prefix inequality for nonnegative integer thresholds, sharp halfspace bounds for face barycenters, the 3-sun obstruction to relying on activation charges alone and a cut bound for two induced forests.
+The weights $q_{ik}$ are symmetric nonnegative integers with zero diagonal. Every positive edge is the only edge crossing some cut. Each real gain is at most one, and each position has at most one positive row. For distinct rows $i,k$, every subset of at most $q_{ik}+1$ positions gives at least one of them a nonpositive total. Each row's total on the whole word strictly exceeds its nonnegative integer threshold $r_i$.
+
+Let $N_i$ count the positions with positive gain on row $i$. The neighbor prefix $M_i$ is the fewest of these positions whose gains together exceed $r_i$ plus the losses on all positive positions of neighboring rows. An order has distinct natural ranks $f(i)$. For every sample of positive probability the counts satisfy
+
+$$
+x_i=1+r_i+\sum_{k:f(k)<f(i)}q_{ki}x_k.
+$$
+
+The finite distribution satisfies $\mathbb E[x_i]\le M_i\le N_i$ for all rows. For each nonnegative integer price vector $c$, the theorem also supplies a positive-probability order with $\sum_i c_i x_i\le\sum_i c_i N_i$. The order may depend on the prices.
 
 ## From a winning word to a simultaneous order law
 
@@ -17,13 +25,25 @@ We prove that every winning word on a finite weighted forest admits a distributi
 3. A finite grid realizes all the needed incoming probabilities. On a forest a product of calibrated edge kernels preserves each local law. Swapping two samples across the unique bridge proves the mixed moment identity.
 4. A maximal-ratio argument bounds conditional and unconditional costs together. The order count on a positive-mass sample follows by finite unfolding along its rank function.
 
-The complete statement is [forest_win](TetraStereo/TreeBound.lean). The preceding forest_budget gives the corresponding combinatorial theorem, and [forest_cut](TetraStereo/ForestCut.lean) applies it twice with a fixed first block. The presence of a common threshold on bipartite graphs does not supply the conditional moment identity used for forests.
+The complete statement is [forest_win](TetraStereo/TreeBound.lean). The preceding `forest_budget` starts from positive base demands and monotone prefix bounds satisfying the floor inequalities. Under an additional bound on the cost crossing the cut, [forest_cut](TetraStereo/ForestCut.lean) applies it to two induced forests in a fixed block order, with a scale factor for the second block.
+
+## Related results in Paper 5
+
+- Example 2 verifies a triangle with a unit-score word of length 13 and cost 13 for every order. Under pair exclusions on all short multisets, Corollary 8 bounds the length of any legal strict win below by the vertex count plus the sum of edge weights. Equality is attainable exactly when the positive edges form a bipartite graph.
+- Take a nonempty finite family of points whose barycenter lies in each of $d$ open halfspaces. For an integer $h\ge2$, if the family has fewer than $\sum_{k=0}^{d-1} h^k$ points, some nonempty subset of size at most $h$ has its barycenter in two of the halfspaces. The geometric form of Theorem 11 includes a sharp example on a standard simplex.
+- The 3-sun has a feasible array of activation charges with total row budget 42 and exact strict delay 44. Proposition 14 exhibits a separate obstruction to simultaneous integer splits even though a mixture of two orders meets the hit budgets.
+- For a star, each choice of leaves before the center determines the counts. Theorem 15 equates feasibility of a mixture, feasibility for every nonnegative integer price vector and an integral test. The prefix inequality of Lemma 16 also yields bounds on residual stars and on two stars subject to a cut condition.
+- On bipartite graphs the local growth condition permits a common threshold realizing the prescribed edge probabilities. A three-edge example has joint probability $1/2$, larger than $(3/4)^3$. The forest proof uses an additional conditional moment identity.
 
 ## Independent rounding and the cut supplement
 
-The product law in [RandomOrders](TetraStereo/RandomOrders.lean) covers the real and integer reductions of Lemma 5. For every compatible set of comparisons on positive edges, their joint probability equals the product of the prescribed one-edge probabilities. Every vertex has mean path count within budget.
+The product law in [RandomOrders](TetraStereo/RandomOrders.lean) covers the real and integer reductions of Lemma 5. For a loss matrix $L$ satisfying `Form`, the hypotheses are either a nonnegative real vector with $1+Lx\le x$ or a nonnegative integer vector with $Ln<n$ coordinatewise. The resulting order law bounds the mean path counts by the corresponding vector. For each set of oriented positive edges containing no opposite pair, the joint comparison probability equals the product of the prescribed one-edge probabilities.
 
-The supplementary proofs begin with [prefix budgets](TetraStereo/Prefix.lean). [CutComplete](TetraStereo/CutComplete.lean) derives a single price vector and strict inequalities on every cut from a hypothetical minimal counterexample. [Rounded](TetraStereo/Rounded.lean) and [PrefixSearch](TetraStereo/PrefixSearch.lean) prove the stronger certificate and verify its search over nested optimal hit sets. A failed search rules out only this prefix certificate.
+The [cut supplement](https://github.com/graviterra/mathematics/blob/main/preprints/reconstruction/2026-12-22/CUTS.md) uses legality on all short multisets for the full [prefix assertion](TetraStereo/Prefix.lean). Trimming hits gives the equivalent hit-count formulation. Pruning removes losses on nonneighbors' hits and unassigned positions while preserving legality. The universal prefix assertion is equivalent to the unrestricted order lower bound. The [integer-delay paper](https://hexagonmath.org/2612.06621v1) establishes that bound separately. See [Theorem 18](../05-subsets/README.md) for the simultaneous result on arbitrary graphs under subset tests.
+
+The cut arguments use clipping, concatenation and averaging. [CutComplete](TetraStereo/CutComplete.lean) derives a single integer price vector and strict inequalities on every nontrivial cut from a hypothetical minimal counterexample. [Rounded](TetraStereo/Rounded.lean) and [PrefixSearch](TetraStereo/PrefixSearch.lean) prove a stronger sufficient condition and verify the search over nested optimal hit sets. The search yields a least feasible prefix vector or rules out this particular certificate.
+
+The three examples verify legality over the reals. The mixed edge uses units of **1/10**, the rounded path **1/20** and the cyclic example **1/352**.
 
 ## Comparison targets
 
@@ -75,7 +95,7 @@ The supplementary proofs begin with [prefix budgets](TetraStereo/Prefix.lean). [
 - [Graviterra.Delay.Prefix.prefix_search](TetraStereo/PrefixSearch.lean#L18)
 - [Graviterra.Delay.Prefix.full_prefix_passes](TetraStereo/PrefixSearch.lean#L71)
 
-The word is expanded into positions. Testing short subsets suffices for the prefix theorem. In the star theorem a subset specifies the leaves before the center. In the forest theorem each positive edge is a bridge witnessed by a cut, an order is an injective rank function, and the count recurrence holds on every sample of positive mass. The joint law is obtained by multiplying calibrated edge kernels and proving independence across a deleted edge. Halfspace sharpness uses the standard simplex. The cut results cover clipping, concatenation, two induced forests, a simultaneous integer price separator and least-prefix iteration. The three examples use integer units of 1/10, 1/352 and 1/20, respectively, and prove legality over the reals. The universal equality is treated here through its equivalence to the universal prefix assertion. The [integer-delay paper](https://hexagonmath.org/2612.06621v1) settles that equality separately. Paper 5 extends the simultaneous bound to arbitrary graphs in [Theorem 18](../05-subsets/README.md).
+## Source credits
 
 The [Kakutani proof](TetraStereo/Kakutani.lean) is a port from Lean 4.35.0 of [harfe’s fixed-point development](https://github.com/harfe/fixed-point-theorems-lean4/tree/93a3eed3364281a9dbf9652bb52356a8db65057c). The port consolidates six source modules, updates imports and adapts proofs for Lean 4.37.1. Its MIT license and attribution are retained in the source.
 

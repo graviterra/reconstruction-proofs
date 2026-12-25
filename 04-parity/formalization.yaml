@@ -1,9 +1,30 @@
 version: v0.4
 project:
   name: The geometric criterion for parity extremizers
-  description: When the number of essential rivals is two below the number of parities, a minimal system
-    exists exactly when there is an empty count polytope with the required contacts, ray separation
-    and parity coverage. The equivalence also holds with a deadline on the first strict win.
+  description: >-
+    On d ≥ 2 probes, words are nonnegative integer count vectors with cost equal to their sum.
+    A minimal premise blocks every strict root win at costs 1 through N, but deleting any rival
+    permits one. Scores are real and additive. Let H(d,N) be the supremum of the number of
+    rivals in a finite minimal premise. For J(d,N) each rival must strictly beat the root on
+    an affordable word where the root strictly beats all others, and the root must strictly
+    beat everyone at cost N+1.
+
+    J ≤ H ≤ 2^d−2. Equality for H is equivalent to the existence of 2^d−2 contacts of costs
+    1 through N and a count q of cost T > N. Together with zero they represent every parity
+    class exactly once, and their real convex hull contains no further lattice points. Each
+    contact divided by its cost lies outside the convex hull of the other normalized contacts
+    and normalized q. Equivalently each contact admits a linear form vanishing there and
+    strictly positive on every other contact and on q.
+
+    Requiring T ≤ R characterizes the existence of a premise of this size with a strict root
+    win by deadline R. Requiring T = N+1 characterizes equality for J. The supporting forms
+    exclude every earlier positive-cost win. From a premise at the bound one can construct
+    a configuration with T ≤ 2N and T no larger than any winning cost of the original gains.
+    The gains may change, including when private ties are made strict.
+
+    Both suprema equal 2^d−2 for d = 2 and N > 0, and for d ≥ 4 and N ≥ 9d+20. They also
+    attain the bound at N = 29+11a+7b+3c for d = 4 and N = 9d+11+11a+7b+3c for d ≥ 5,
+    for any nonnegative integers a,b,c. Both are at least five for d = 3 and N ≥ 3.
   authors:
   - Michael J Reale
   responsible_maintainers:
@@ -23,20 +44,33 @@ sources:
   - name: ChatGPT Astra (AI)
     role: AI collaborator credited on the Graviterra research edition
   type: paper
-  id: https://github.com/graviterra/mathematics/blob/340eb06d84a75202bb7d98f8c9bbce17e10fc7d3/preprints/reconstruction/2026-12-22/composition/article.pdf
-  location: Sections 21–23 and 26. Unrestricted and next-budget equivalences, any deadline, exact offset
-    families and late extrema.
+  id: https://github.com/graviterra/mathematics/blob/745a5884f87fa2700db12fd504e9700f496f7d20/preprints/reconstruction/2026-12-22/composition/article.pdf
+  location: >-
+    Sections 10 and 12 on minimal premises and strict witnesses. Sections 21–23 on
+    stabilization, attainable budgets and the parity criterion. Sections 24–26 on the
+    constructions for d ≥ 4.
   relationship: formalizes
-  note: Graviterra research edition of 22 December 2026. The formalization and manuscript are part of
-    the same project.
+  note: >-
+    Graviterra research edition of 23 December 2026. The paper and proofs belong to the
+    same project. The geometric equivalence in Section 23 is extended to arbitrary deadlines
+    and d ≥ 2. The direct constructions prove the stated budgets from Sections 22 and 26.
 related_formalizations:
 - id: https://github.com/graviterra/stereolib/blob/416ef296bbcfe1cd9a39bcbd6043dd874c7225f2/TetraStereo/Replication/Contact.lean
   relationship: adapts
-  note: Includes the earlier Graviterra contact and parity development. The component sources are identified
-    in TetraStereo/Replication/Geometry.lean.
+  note: >-
+    TetraStereo/Replication/Geometry.lean combines the earlier Graviterra developments
+    Contact, Parity, Wins, WinRank, Missing, Descent and Fourteen. The forward implication
+    uses their relaxed contacts.
+- id: https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-limits/TetraStereo/Uniform.lean
+  relationship: builds-on
+  note: >-
+    TetraStereo/Uniform.lean shares the finite premise predicates and definitions of H
+    and J with the companion Graviterra project 04-limits.
 status:
-  scope: Sections 21–23 and 26. Unrestricted and next-budget equivalences, any deadline, exact offset
-    families and late extrema.
+  scope: >-
+    Sections 10 and 12 on minimal premises and strict witnesses. Sections 21–23 on
+    stabilization, attainable budgets and the parity criterion. Sections 24–26 on the
+    constructions for d ≥ 4.
   sorry_count: 0
   sorry_in_definitions: 0
   axioms:
@@ -172,12 +206,14 @@ automation:
   notes: The manuscript credits Michael J Reale, Ph.D. and ChatGPT Astra (AI). Human direction came
     from Michael J Reale. AI agents developed the arguments, code and text.
 fidelity:
-  divergences: Counts are natural vectors. The convex hull is in a real coordinate space. Extremality
-    of a nonzero ray is tested after normalization by total count. All parities must occur and the cardinality
-    condition makes the coverage exact. Minimality is stated for real gains and the old budget. The
-    geometric criterion uses at least two rivals. The three-probe upper bound and the general transport
-    argument are outside this comparison. The direct proof yields stabilization and the stated value
-    in dimensions two and at least four.
+  divergences: >-
+    The geometric equivalences at size 2^d−2 require at least two rivals. The forms and
+    gains are real. Normalization by cost changes the contact ray test to convex separation.
+    Section 10 permits a rival's outright win on a different word from its deletion witness.
+    Lean requires both on the same word for J. The strict_exit theorem allows a change of
+    gains to obtain this stronger property while retaining a win at N+1. The comparison gives
+    a lower bound of five in dimension three for N ≥ 3. It omits the matching upper bound of
+    five and the general transport proof of Section 21.
 review:
   status: self-assessed
   notes: Local comparison on the supplied targets. The manuscript has additional arguments. No external

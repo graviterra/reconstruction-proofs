@@ -72,7 +72,7 @@ The [proof index](proof-index.csv) gives individual declarations, source files a
 | [04-positive](04-positive/README.md) | [Positive lengths for finite determining panels](04-positive/Challenge.lean) | candidate | [5](04-positive/verification/report.json) |
 | [04-quotient](04-quotient/README.md) | [Quotient lattice contacts and the strict determinant obstruction](04-quotient/Challenge.lean) | candidate | [17](04-quotient/verification/report.json) |
 | [04-rankprice](04-rankprice/README.md) | [The exact extremum with an affine first-layer constraint](04-rankprice/Challenge.lean) | candidate | [4](04-rankprice/verification/report.json) |
-| [04-realization](04-realization/README.md) | [Constructing efficient measurement panels in every dimension](04-realization/Challenge.lean) | candidate | [11](04-realization/verification/report.json) |
+| [04-realization](04-realization/README.md) | [Constructing efficient measurement panels in dimensions at least two](04-realization/Challenge.lean) | candidate | [11](04-realization/verification/report.json) |
 | [04-residual](04-residual/README.md) | [Two-parity obstructions at simple four-dimensional tops](04-residual/Challenge.lean) | supporting | [2](04-residual/verification/report.json) |
 | [04-residues](04-residues/README.md) | [Small cyclic lattice representatives and budget layers](04-residues/Challenge.lean) | supporting | [4](04-residues/verification/report.json) |
 | [04-rigidity](04-rigidity/README.md) | [Rigidity of the first wins at even budgets](04-rigidity/Challenge.lean) | candidate | [7](04-rigidity/verification/report.json) |
