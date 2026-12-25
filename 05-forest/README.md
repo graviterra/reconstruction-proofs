@@ -25,6 +25,14 @@ The finite distribution satisfies $\mathbb E[x_i]\le M_i\le N_i$ for all rows. F
 3. A finite grid realizes all the needed incoming probabilities. On a forest a product of calibrated edge kernels preserves each local law. Swapping two samples across the unique bridge proves the mixed moment identity.
 4. A maximal-ratio argument bounds conditional and unconditional costs together. The order count on a positive-mass sample follows by finite unfolding along its rank function.
 
+**Zero prefix budgets.** The standalone [response_box](TetraStereo/Credit.lean#L101) theorem bounds $q_{ij}p_{ij}$ by the natural-number quotient
+
+$$
+\frac{F_j(S_{ji}\cup\{i\})-F_j(S_{ji})}{F_i(S_{ij})}.
+$$
+
+Lean defines natural-number division by zero to return zero. If the sending row has $F_i(S_{ij})=0$ on a positive edge $q_{ij}>0$, the bound forces $p_{ij}=0$ and hence $p_{ji}=1$. This holds even when row $j$ has a positive increment and row $i$ sends no load. In [forest_budget](TetraStereo/TreeBound.lean#L198), positive base demands and monotonicity give $F_i(U)\ge b_i>0$. In [forest_win](TetraStereo/TreeBound.lean#L253), the [prefix bound](TetraStereo/Threshold.lean#L248) gives $F_i(U)\ge 1+r_i>0$. Thus all denominators in these two applications are positive.
+
 The complete statement is [forest_win](TetraStereo/TreeBound.lean). The preceding `forest_budget` starts from positive base demands and monotone prefix bounds satisfying the floor inequalities. Under an additional bound on the cost crossing the cut, [forest_cut](TetraStereo/ForestCut.lean) applies it to two induced forests in a fixed block order, with a scale factor for the second block.
 
 ## Related results in Paper 5
@@ -43,7 +51,13 @@ The [cut supplement](https://github.com/graviterra/mathematics/blob/main/preprin
 
 The cut arguments use clipping, concatenation and averaging. [CutComplete](TetraStereo/CutComplete.lean) derives a single integer price vector and strict inequalities on every nontrivial cut from a hypothetical minimal counterexample. [Rounded](TetraStereo/Rounded.lean) and [PrefixSearch](TetraStereo/PrefixSearch.lean) prove a stronger sufficient condition and verify the search over nested optimal hit sets. The search yields a least feasible prefix vector or rules out this particular certificate.
 
-The three examples verify legality over the reals. The mixed edge uses units of **1/10**, the rounded path **1/20** and the cyclic example **1/352**.
+### What the three cut examples establish
+
+All three examples verify legality over the reals using exact integer gain units.
+
+- **[Mixed edge](TetraStereo/CutExamples.lean#L68), unit 1/10.** Both singleton-first cut tests fail, since the charge 4 exceeds the respective budgets 3 and 2. Neither order's counts, $(1,4)$ or $(4,1)$, fit the hit budgets $(2,3)$. Giving the orders weights $2/3$ and $1/3$ respectively meets both budgets exactly in expectation.
+- **[Rounded path](TetraStereo/CutExamples.lean#L128), unit 1/20.** The middle row's block charge 2 exceeds its ordinary prefix demand 1. The rounded inequalities still hold. Visiting rows in order $0,2,1$ gives counts $(1,3,1)$ within the full budgets $(2,4,1)$.
+- **[Cyclic example](TetraStereo/Cyclic.lean#L18), unit 1/352.** The cut charge at row 3 equals its budget of 11. Mixing the count vectors $(1,5,2,9)$ and $(6,1,1,9)$ with weights $3/4$ and $1/4$ gives $(9/4,4,7/4,9)$, within $(4,4,2,11)$. No simultaneous integer split fits those same budgets.
 
 ## Comparison targets
 
