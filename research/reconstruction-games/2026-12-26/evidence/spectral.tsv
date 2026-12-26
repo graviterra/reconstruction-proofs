@@ -1,0 +1,4 @@
+size	orbits	irreducible	winner	unit_diag	irreducible_diag	winner_diag
+3	10	5	path	3	1	path
+4	140	56	path+loop	24	6	path
+5	6379	2393	path	572	158	path

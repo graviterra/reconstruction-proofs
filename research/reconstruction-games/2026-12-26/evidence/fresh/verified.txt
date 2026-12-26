@@ -1,0 +1,1 @@
+Plan, source, object components and LeanChecker trace agree. Hashes stable.

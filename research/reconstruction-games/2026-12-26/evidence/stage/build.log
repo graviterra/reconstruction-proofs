@@ -1,0 +1,394 @@
+bounded Lean build: exact topological plan contains 96 modules
+bounded Lean build: dependency selection contains 96 modules
+  TetraStereo.ClosurePencil
+Running as unit: run-p601685-i4501407.scope; invocation ID: 0535ac44f78f4d32a6327ac11f3a26ec
+enforced 6442450944 bytes, swap 0
+bounded Lean build: exact topological plan contains 96 modules
+bounded Lean build: dependency selection contains 96 modules
+bounded Lean build: [1/96] TetraStereo/ClosurePencil.lean
+✔ [2087/2088] Built TetraStereo.ClosurePencil (626ms)
+Build completed successfully (2088 jobs).
+bounded Lean build: [2/96] TetraStereo/ClosureMenu.lean
+✔ [2099/2100] Built TetraStereo.ClosureMenu (583ms)
+Build completed successfully (2100 jobs).
+bounded Lean build: [3/96] TetraStereo/ClosureDoubling.lean
+✔ [2125/2126] Built TetraStereo.ClosureDoubling (573ms)
+Build completed successfully (2126 jobs).
+bounded Lean build: [4/96] TetraStereo/ClosureThreshold.lean
+✔ [2191/2192] Built TetraStereo.ClosureThreshold (680ms)
+Build completed successfully (2192 jobs).
+bounded Lean build: [5/96] TetraStereo/Construction.lean
+✔ [4353/4354] Built TetraStereo.Construction (1.0s)
+Build completed successfully (4354 jobs).
+bounded Lean build: [6/96] TetraStereo/ConstructionSpectrum.lean
+✔ [4623/4624] Built TetraStereo.ConstructionSpectrum (761ms)
+Build completed successfully (4624 jobs).
+bounded Lean build: [7/96] TetraStereo/ConstructionReal.lean
+✔ [4625/4626] Built TetraStereo.ConstructionReal (922ms)
+Build completed successfully (4626 jobs).
+bounded Lean build: [8/96] TetraStereo/ConstructionScalar.lean
+✔ [4627/4628] Built TetraStereo.ConstructionScalar (1.1s)
+Build completed successfully (4628 jobs).
+bounded Lean build: [9/96] TetraStereo/ConstructionAssignment.lean
+✔ [4629/4630] Built TetraStereo.ConstructionAssignment (798ms)
+Build completed successfully (4630 jobs).
+bounded Lean build: [10/96] TetraStereo/ConstructionRoots.lean
+✔ [6209/6210] Built TetraStereo.ConstructionRoots (938ms)
+Build completed successfully (6210 jobs).
+bounded Lean build: [11/96] TetraStereo/ConstructionFinal.lean
+✔ [6211/6212] Built TetraStereo.ConstructionFinal (697ms)
+Build completed successfully (6212 jobs).
+bounded Lean build: [12/96] TetraStereo/ConstructionDegree.lean
+✔ [6213/6214] Built TetraStereo.ConstructionDegree (755ms)
+Build completed successfully (6214 jobs).
+bounded Lean build: [13/96] TetraStereo/GameField.lean
+✔ [4829/4830] Built TetraStereo.GameField (1.4s)
+Build completed successfully (4830 jobs).
+bounded Lean build: [14/96] TetraStereo/GameBalance.lean
+✔ [4831/4832] Built TetraStereo.GameBalance (752ms)
+Build completed successfully (4832 jobs).
+bounded Lean build: [15/96] TetraStereo/GamePlay.lean
+✔ [4833/4834] Built TetraStereo.GamePlay (707ms)
+Build completed successfully (4834 jobs).
+bounded Lean build: [16/96] TetraStereo/GameControl.lean
+✔ [4835/4836] Built TetraStereo.GameControl (610ms)
+Build completed successfully (4836 jobs).
+bounded Lean build: [17/96] TetraStereo/GameDeterministic.lean
+✔ [4837/4838] Built TetraStereo.GameDeterministic (725ms)
+Build completed successfully (4838 jobs).
+bounded Lean build: [18/96] TetraStereo/GameDegree.lean
+✔ [4841/4842] Built TetraStereo.GameDegree (850ms)
+Build completed successfully (4842 jobs).
+bounded Lean build: [19/96] TetraStereo/GameNecessity.lean
+✔ [4843/4844] Built TetraStereo.GameNecessity (1.5s)
+Build completed successfully (4844 jobs).
+bounded Lean build: [20/96] TetraStereo/GameValues.lean
+✔ [4845/4846] Built TetraStereo.GameValues (651ms)
+Build completed successfully (4846 jobs).
+bounded Lean build: [21/96] TetraStereo/GameOptimal.lean
+✔ [6273/6274] Built TetraStereo.GameOptimal (780ms)
+Build completed successfully (6274 jobs).
+bounded Lean build: [22/96] TetraStereo/GameLower.lean
+✔ [6275/6276] Built TetraStereo.GameLower (918ms)
+Build completed successfully (6276 jobs).
+bounded Lean build: [23/96] TetraStereo/GameLimit.lean
+✔ [6277/6278] Built TetraStereo.GameLimit (951ms)
+Build completed successfully (6278 jobs).
+bounded Lean build: [24/96] TetraStereo/GameExtract.lean
+✔ [6279/6280] Built TetraStereo.GameExtract (833ms)
+Build completed successfully (6280 jobs).
+bounded Lean build: [25/96] TetraStereo/GameQuadratic.lean
+✔ [6277/6278] Built TetraStereo.GameQuadratic (2.5s)
+Build completed successfully (6278 jobs).
+bounded Lean build: [26/96] TetraStereo/GameClassification.lean
+✔ [6283/6284] Built TetraStereo.GameClassification (1.5s)
+Build completed successfully (6284 jobs).
+bounded Lean build: [27/96] TetraStereo/GameAlternative.lean
+✔ [6285/6286] Built TetraStereo.GameAlternative (965ms)
+Build completed successfully (6286 jobs).
+bounded Lean build: [28/96] TetraStereo/GameSaddle.lean
+✔ [6287/6288] Built TetraStereo.GameSaddle (1.0s)
+Build completed successfully (6288 jobs).
+bounded Lean build: [29/96] TetraStereo/GameCharacterization.lean
+✔ [6289/6290] Built TetraStereo.GameCharacterization (1.0s)
+Build completed successfully (6290 jobs).
+bounded Lean build: [30/96] TetraStereo/GameUniform.lean
+✔ [6291/6292] Built TetraStereo.GameUniform (800ms)
+Build completed successfully (6292 jobs).
+bounded Lean build: [31/96] TetraStereo/GamePositive.lean
+✔ [6293/6294] Built TetraStereo.GamePositive (1.1s)
+Build completed successfully (6294 jobs).
+bounded Lean build: [32/96] TetraStereo/GameWords.lean
+✔ [6295/6296] Built TetraStereo.GameWords (744ms)
+Build completed successfully (6296 jobs).
+bounded Lean build: [33/96] TetraStereo/GameBinaryValues.lean
+✔ [6297/6298] Built TetraStereo.GameBinaryValues (790ms)
+Build completed successfully (6298 jobs).
+bounded Lean build: [34/96] TetraStereo/ClosureAlgebraic.lean
+✔ [6307/6308] Built TetraStereo.ClosureAlgebraic (915ms)
+Build completed successfully (6308 jobs).
+bounded Lean build: [35/96] TetraStereo/ClosureHistory.lean
+✔ [2103/2104] Built TetraStereo.ClosureHistory (620ms)
+Build completed successfully (2104 jobs).
+bounded Lean build: [36/96] TetraStereo/ClosureAmbient.lean
+✔ [2107/2108] Built TetraStereo.ClosureAmbient (717ms)
+Build completed successfully (2108 jobs).
+bounded Lean build: [37/96] TetraStereo/ClosurePermanence.lean
+✔ [2317/2318] Built TetraStereo.ClosurePermanence (628ms)
+Build completed successfully (2318 jobs).
+bounded Lean build: [38/96] TetraStereo/ClosureMixed.lean
+✔ [2325/2326] Built TetraStereo.ClosureMixed (557ms)
+Build completed successfully (2326 jobs).
+bounded Lean build: [39/96] TetraStereo/ClosureAntichain.lean
+✔ [2327/2328] Built TetraStereo.ClosureAntichain (576ms)
+Build completed successfully (2328 jobs).
+bounded Lean build: [40/96] TetraStereo/ClosureCycles.lean
+✔ [2679/2680] Built TetraStereo.ClosureCycles (551ms)
+Build completed successfully (2680 jobs).
+bounded Lean build: [41/96] TetraStereo/ClosureExponential.lean
+✔ [2265/2266] Built TetraStereo.ClosureExponential (608ms)
+Build completed successfully (2266 jobs).
+bounded Lean build: [42/96] TetraStereo/ClosureIntrinsic.lean
+✔ [2319/2320] Built TetraStereo.ClosureIntrinsic (504ms)
+Build completed successfully (2320 jobs).
+bounded Lean build: [43/96] TetraStereo/ClosureSpectrum.lean
+✔ [2681/2682] Built TetraStereo.ClosureSpectrum (5.3s)
+Build completed successfully (2682 jobs).
+bounded Lean build: [44/96] TetraStereo/ClosureSchedule.lean
+✔ [2683/2684] Built TetraStereo.ClosureSchedule (776ms)
+Build completed successfully (2684 jobs).
+bounded Lean build: [45/96] TetraStereo/ClosureJoint.lean
+✔ [2685/2686] Built TetraStereo.ClosureJoint (643ms)
+Build completed successfully (2686 jobs).
+bounded Lean build: [46/96] TetraStereo/ClosureLex.lean
+✔ [2321/2322] Built TetraStereo.ClosureLex (571ms)
+Build completed successfully (2322 jobs).
+bounded Lean build: [47/96] TetraStereo/ClosurePrice.lean
+✔ [2687/2688] Built TetraStereo.ClosurePrice (549ms)
+Build completed successfully (2688 jobs).
+bounded Lean build: [48/96] TetraStereo/ClosureRate.lean
+✔ [6309/6310] Built TetraStereo.ClosureRate (1.0s)
+Build completed successfully (6310 jobs).
+bounded Lean build: [49/96] TetraStereo/ClosureReading.lean
+✔ [2689/2690] Built TetraStereo.ClosureReading (567ms)
+Build completed successfully (2690 jobs).
+bounded Lean build: [50/96] TetraStereo/ConstructionAffine.lean
+✔ [6215/6216] Built TetraStereo.ConstructionAffine (878ms)
+Build completed successfully (6216 jobs).
+bounded Lean build: [51/96] TetraStereo/ConstructionOpen.lean
+✔ [6215/6216] Built TetraStereo.ConstructionOpen (906ms)
+Build completed successfully (6216 jobs).
+bounded Lean build: [52/96] TetraStereo/ConstructionTrace.lean
+✔ [6217/6218] Built TetraStereo.ConstructionTrace (754ms)
+Build completed successfully (6218 jobs).
+bounded Lean build: [53/96] TetraStereo/ConstructionRate.lean
+✔ [6217/6218] Built TetraStereo.ConstructionRate (977ms)
+Build completed successfully (6218 jobs).
+bounded Lean build: [54/96] TetraStereo/ConstructionUpper.lean
+✔ [6219/6220] Built TetraStereo.ConstructionUpper (992ms)
+Build completed successfully (6220 jobs).
+bounded Lean build: [55/96] TetraStereo/ConstructionLower.lean
+✔ [6223/6224] Built TetraStereo.ConstructionLower (861ms)
+Build completed successfully (6224 jobs).
+bounded Lean build: [56/96] TetraStereo/ConstructionMask.lean
+✔ [6283/6284] Built TetraStereo.ConstructionMask (741ms)
+Build completed successfully (6284 jobs).
+bounded Lean build: [57/96] TetraStereo/ConstructionCubic.lean
+✔ [6285/6286] Built TetraStereo.ConstructionCubic (959ms)
+Build completed successfully (6286 jobs).
+bounded Lean build: [58/96] TetraStereo/ConstructionFeedback.lean
+✔ [6217/6218] Built TetraStereo.ConstructionFeedback (889ms)
+Build completed successfully (6218 jobs).
+bounded Lean build: [59/96] TetraStereo/ConstructionStair.lean
+✔ [6221/6222] Built TetraStereo.ConstructionStair (882ms)
+Build completed successfully (6222 jobs).
+bounded Lean build: [60/96] TetraStereo/ConstructionExtra.lean
+✔ [6223/6224] Built TetraStereo.ConstructionExtra (988ms)
+Build completed successfully (6224 jobs).
+bounded Lean build: [61/96] TetraStereo/ConstructionQuadratic.lean
+✔ [6225/6226] Built TetraStereo.ConstructionQuadratic (2.1s)
+Build completed successfully (6226 jobs).
+bounded Lean build: [62/96] TetraStereo/ConstructionVisibility.lean
+✔ [6225/6226] Built TetraStereo.ConstructionVisibility (914ms)
+Build completed successfully (6226 jobs).
+bounded Lean build: [63/96] TetraStereo/GameEndpoint.lean
+✔ [6299/6300] Built TetraStereo.GameEndpoint (851ms)
+Build completed successfully (6300 jobs).
+bounded Lean build: [64/96] TetraStereo/GameCost.lean
+✔ [6301/6302] Built TetraStereo.GameCost (907ms)
+Build completed successfully (6302 jobs).
+bounded Lean build: [65/96] TetraStereo/LawCore.lean
+✔ [6305/6306] Built TetraStereo.LawCore (844ms)
+Build completed successfully (6306 jobs).
+bounded Lean build: [66/96] TetraStereo/LawSchur.lean
+✔ [6307/6308] Built TetraStereo.LawSchur (815ms)
+Build completed successfully (6308 jobs).
+bounded Lean build: [67/96] TetraStereo/LawField.lean
+✔ [6309/6310] Built TetraStereo.LawField (891ms)
+Build completed successfully (6310 jobs).
+bounded Lean build: [68/96] TetraStereo/LawExact.lean
+✔ [6311/6312] Built TetraStereo.LawExact (791ms)
+Build completed successfully (6312 jobs).
+bounded Lean build: [69/96] TetraStereo/SpectralDisk.lean
+✔ [6201/6202] Built TetraStereo.SpectralDisk (1.2s)
+Build completed successfully (6202 jobs).
+bounded Lean build: [70/96] TetraStereo/SpectralIrreducible.lean
+✔ [6203/6204] Built TetraStereo.SpectralIrreducible (1.0s)
+Build completed successfully (6204 jobs).
+bounded Lean build: [71/96] TetraStereo/SpectralEndpoints.lean
+✔ [6205/6206] Built TetraStereo.SpectralEndpoints (1.3s)
+Build completed successfully (6206 jobs).
+bounded Lean build: [72/96] TetraStereo/SpectralGraph.lean
+✔ [6209/6210] Built TetraStereo.SpectralGraph (931ms)
+Build completed successfully (6210 jobs).
+bounded Lean build: [73/96] TetraStereo/SpectralDensity.lean
+✔ [6211/6212] Built TetraStereo.SpectralDensity (1.5s)
+Build completed successfully (6212 jobs).
+bounded Lean build: [74/96] TetraStereo/SpectralPath.lean
+✔ [6213/6214] Built TetraStereo.SpectralPath (1.1s)
+Build completed successfully (6214 jobs).
+bounded Lean build: [75/96] TetraStereo/SpectralPisot.lean
+✔ [6215/6216] Built TetraStereo.SpectralPisot (1.0s)
+Build completed successfully (6216 jobs).
+bounded Lean build: [76/96] TetraStereo/SpectralRealization.lean
+✔ [6217/6218] Built TetraStereo.SpectralRealization (950ms)
+Build completed successfully (6218 jobs).
+bounded Lean build: [77/96] TetraStereo/SpectralMatrix.lean
+✔ [6241/6242] Built TetraStereo.SpectralMatrix (815ms)
+Build completed successfully (6242 jobs).
+bounded Lean build: [78/96] TetraStereo/SpectralExtremal.lean
+✔ [6243/6244] Built TetraStereo.SpectralExtremal (755ms)
+Build completed successfully (6244 jobs).
+bounded Lean build: [79/96] TetraStereo/SpectralBinary.lean
+✔ [6283/6284] Built TetraStereo.SpectralBinary (981ms)
+Build completed successfully (6284 jobs).
+bounded Lean build: [80/96] TetraStereo/SpectralGame.lean
+✔ [6285/6286] Built TetraStereo.SpectralGame (808ms)
+Build completed successfully (6286 jobs).
+bounded Lean build: [81/96] TetraStereo/SpectralAttainment.lean
+✔ [6287/6288] Built TetraStereo.SpectralAttainment (751ms)
+Build completed successfully (6288 jobs).
+bounded Lean build: [82/96] TetraStereo/SpectralUnique.lean
+✔ [6289/6290] Built TetraStereo.SpectralUnique (734ms)
+Build completed successfully (6290 jobs).
+bounded Lean build: [83/96] TetraStereo/SpectralHistory.lean
+✔ [6291/6292] Built TetraStereo.SpectralHistory (807ms)
+Build completed successfully (6292 jobs).
+bounded Lean build: [84/96] TetraStereo/SpectralPlay.lean
+✔ [6293/6294] Built TetraStereo.SpectralPlay (741ms)
+Build completed successfully (6294 jobs).
+bounded Lean build: [85/96] TetraStereo/SpectralLimit.lean
+✔ [6325/6326] Built TetraStereo.SpectralLimit (657ms)
+Build completed successfully (6326 jobs).
+bounded Lean build: [86/96] TetraStereo/SpectralTwoPacking.lean
+✔ [2129/2130] Built TetraStereo.SpectralTwoPacking (700ms)
+Build completed successfully (2130 jobs).
+bounded Lean build: [87/96] TetraStereo/SpectralTwoRadix.lean
+✔ [2173/2174] Built TetraStereo.SpectralTwoRadix (635ms)
+Build completed successfully (2174 jobs).
+bounded Lean build: [88/96] TetraStereo/SpectralTwoPrice.lean
+✔ [2175/2176] Built TetraStereo.SpectralTwoPrice (596ms)
+Build completed successfully (2176 jobs).
+bounded Lean build: [89/96] TetraStereo/SpectralTwoCarry.lean
+✔ [2253/2254] Built TetraStereo.SpectralTwoCarry (529ms)
+Build completed successfully (2254 jobs).
+bounded Lean build: [90/96] TetraStereo/SpectralTwoFrame.lean
+✔ [2255/2256] Built TetraStereo.SpectralTwoFrame (665ms)
+Build completed successfully (2256 jobs).
+bounded Lean build: [91/96] TetraStereo/SpectralTwoUpper.lean
+✔ [2257/2258] Built TetraStereo.SpectralTwoUpper (763ms)
+Build completed successfully (2258 jobs).
+bounded Lean build: [92/96] TetraStereo/SpectralTwoExamples.lean
+✔ [2259/2260] Built TetraStereo.SpectralTwoExamples (723ms)
+Build completed successfully (2260 jobs).
+bounded Lean build: [93/96] TetraStereo/SpectralTwoSpectrum.lean
+✔ [2261/2262] Built TetraStereo.SpectralTwoSpectrum (637ms)
+Build completed successfully (2262 jobs).
+bounded Lean build: [94/96] TetraStereo/SpectralTwoCover.lean
+✔ [2281/2282] Built TetraStereo.SpectralTwoCover (952ms)
+Build completed successfully (2282 jobs).
+bounded Lean build: [95/96] TetraStereo/SpectralUniform.lean
+✔ [6337/6338] Built TetraStereo.SpectralUniform (911ms)
+Build completed successfully (6338 jobs).
+bounded Lean build: [96/96] TetraStereo/StageAudit.lean
+ℹ [6443/6444] Built TetraStereo.StageAudit (958ms)
+info: TetraStereo/StageAudit.lean:101:0: Checked TetraStereo.ClosurePencil 42 declarations, 21 theorem constants
+info: TetraStereo/StageAudit.lean:101:0: Checked TetraStereo.ClosureMenu 27 declarations, 17 theorem constants
+info: TetraStereo/StageAudit.lean:101:0: Checked TetraStereo.ClosureDoubling 22 declarations, 16 theorem constants
+info: TetraStereo/StageAudit.lean:101:0: Checked TetraStereo.ClosureThreshold 12 declarations, 10 theorem constants
+info: TetraStereo/StageAudit.lean:101:0: Checked TetraStereo.GameField 7 declarations, 6 theorem constants
+info: TetraStereo/StageAudit.lean:101:0: Checked TetraStereo.GameBalance 12 declarations, 10 theorem constants
+info: TetraStereo/StageAudit.lean:101:0: Checked TetraStereo.GamePlay 85 declarations, 33 theorem constants
+info: TetraStereo/StageAudit.lean:101:0: Checked TetraStereo.GameControl 14 declarations, 12 theorem constants
+info: TetraStereo/StageAudit.lean:101:0: Checked TetraStereo.GameDeterministic 8 declarations, 7 theorem constants
+info: TetraStereo/StageAudit.lean:101:0: Checked TetraStereo.GameDegree 4 declarations, 4 theorem constants
+info: TetraStereo/StageAudit.lean:101:0: Checked TetraStereo.GameNecessity 13 declarations, 10 theorem constants
+info: TetraStereo/StageAudit.lean:101:0: Checked TetraStereo.GameValues 18 declarations, 14 theorem constants
+info: TetraStereo/StageAudit.lean:101:0: Checked TetraStereo.Construction 62 declarations, 48 theorem constants
+info: TetraStereo/StageAudit.lean:101:0: Checked TetraStereo.ConstructionSpectrum 10 declarations, 8 theorem constants
+info: TetraStereo/StageAudit.lean:101:0: Checked TetraStereo.ConstructionReal 31 declarations, 23 theorem constants
+info: TetraStereo/StageAudit.lean:101:0: Checked TetraStereo.ConstructionScalar 18 declarations, 16 theorem constants
+info: TetraStereo/StageAudit.lean:101:0: Checked TetraStereo.ConstructionAssignment 18 declarations, 15 theorem constants
+info: TetraStereo/StageAudit.lean:101:0: Checked TetraStereo.ConstructionRoots 9 declarations, 8 theorem constants
+info: TetraStereo/StageAudit.lean:101:0: Checked TetraStereo.ConstructionFinal 1 declarations, 1 theorem constants
+info: TetraStereo/StageAudit.lean:101:0: Checked TetraStereo.ConstructionDegree 4 declarations, 4 theorem constants
+info: TetraStereo/StageAudit.lean:101:0: Checked TetraStereo.GameOptimal 8 declarations, 6 theorem constants
+info: TetraStereo/StageAudit.lean:101:0: Checked TetraStereo.GameLower 16 declarations, 10 theorem constants
+info: TetraStereo/StageAudit.lean:101:0: Checked TetraStereo.GameLimit 17 declarations, 10 theorem constants
+info: TetraStereo/StageAudit.lean:101:0: Checked TetraStereo.GameExtract 9 declarations, 6 theorem constants
+info: TetraStereo/StageAudit.lean:101:0: Checked TetraStereo.GameQuadratic 7 declarations, 6 theorem constants
+info: TetraStereo/StageAudit.lean:101:0: Checked TetraStereo.GameClassification 12 declarations, 9 theorem constants
+info: TetraStereo/StageAudit.lean:101:0: Checked TetraStereo.GameAlternative 14 declarations, 11 theorem constants
+info: TetraStereo/StageAudit.lean:101:0: Checked TetraStereo.GameSaddle 13 declarations, 11 theorem constants
+info: TetraStereo/StageAudit.lean:101:0: Checked TetraStereo.GameCharacterization 9 declarations, 9 theorem constants
+info: TetraStereo/StageAudit.lean:101:0: Checked TetraStereo.GameUniform 6 declarations, 4 theorem constants
+info: TetraStereo/StageAudit.lean:101:0: Checked TetraStereo.GamePositive 7 declarations, 5 theorem constants
+info: TetraStereo/StageAudit.lean:101:0: Checked TetraStereo.GameWords 18 declarations, 16 theorem constants
+info: TetraStereo/StageAudit.lean:101:0: Checked TetraStereo.GameBinaryValues 5 declarations, 4 theorem constants
+info: TetraStereo/StageAudit.lean:101:0: Checked TetraStereo.ClosureAlgebraic 35 declarations, 17 theorem constants
+info: TetraStereo/StageAudit.lean:101:0: Checked TetraStereo.ClosureHistory 75 declarations, 43 theorem constants
+info: TetraStereo/StageAudit.lean:101:0: Checked TetraStereo.ClosureAmbient 39 declarations, 24 theorem constants
+info: TetraStereo/StageAudit.lean:101:0: Checked TetraStereo.ClosurePermanence 34 declarations, 21 theorem constants
+info: TetraStereo/StageAudit.lean:101:0: Checked TetraStereo.ClosureMixed 20 declarations, 14 theorem constants
+info: TetraStereo/StageAudit.lean:101:0: Checked TetraStereo.ClosureAntichain 31 declarations, 17 theorem constants
+info: TetraStereo/StageAudit.lean:101:0: Checked TetraStereo.ClosureCycles 43 declarations, 21 theorem constants
+info: TetraStereo/StageAudit.lean:101:0: Checked TetraStereo.ClosureExponential 38 declarations, 32 theorem constants
+info: TetraStereo/StageAudit.lean:101:0: Checked TetraStereo.ClosureIntrinsic 10 declarations, 8 theorem constants
+info: TetraStereo/StageAudit.lean:101:0: Checked TetraStereo.ClosureSpectrum 48 declarations, 32 theorem constants
+info: TetraStereo/StageAudit.lean:101:0: Checked TetraStereo.ClosureSchedule 52 declarations, 39 theorem constants
+info: TetraStereo/StageAudit.lean:101:0: Checked TetraStereo.ClosureJoint 29 declarations, 26 theorem constants
+info: TetraStereo/StageAudit.lean:101:0: Checked TetraStereo.ClosureLex 9 declarations, 4 theorem constants
+info: TetraStereo/StageAudit.lean:101:0: Checked TetraStereo.ClosurePrice 10 declarations, 8 theorem constants
+info: TetraStereo/StageAudit.lean:101:0: Checked TetraStereo.ClosureRate 24 declarations, 21 theorem constants
+info: TetraStereo/StageAudit.lean:101:0: Checked TetraStereo.ClosureReading 19 declarations, 13 theorem constants
+info: TetraStereo/StageAudit.lean:101:0: Checked TetraStereo.ConstructionAffine 2 declarations, 2 theorem constants
+info: TetraStereo/StageAudit.lean:101:0: Checked TetraStereo.ConstructionOpen 11 declarations, 9 theorem constants
+info: TetraStereo/StageAudit.lean:101:0: Checked TetraStereo.ConstructionTrace 9 declarations, 8 theorem constants
+info: TetraStereo/StageAudit.lean:101:0: Checked TetraStereo.ConstructionRate 24 declarations, 20 theorem constants
+info: TetraStereo/StageAudit.lean:101:0: Checked TetraStereo.ConstructionUpper 15 declarations, 14 theorem constants
+info: TetraStereo/StageAudit.lean:101:0: Checked TetraStereo.ConstructionLower 12 declarations, 10 theorem constants
+info: TetraStereo/StageAudit.lean:101:0: Checked TetraStereo.ConstructionMask 6 declarations, 6 theorem constants
+info: TetraStereo/StageAudit.lean:101:0: Checked TetraStereo.ConstructionCubic 13 declarations, 10 theorem constants
+info: TetraStereo/StageAudit.lean:101:0: Checked TetraStereo.ConstructionFeedback 11 declarations, 9 theorem constants
+info: TetraStereo/StageAudit.lean:101:0: Checked TetraStereo.ConstructionStair 19 declarations, 16 theorem constants
+info: TetraStereo/StageAudit.lean:101:0: Checked TetraStereo.ConstructionExtra 41 declarations, 33 theorem constants
+info: TetraStereo/StageAudit.lean:101:0: Checked TetraStereo.ConstructionQuadratic 16 declarations, 13 theorem constants
+info: TetraStereo/StageAudit.lean:101:0: Checked TetraStereo.ConstructionVisibility 14 declarations, 13 theorem constants
+info: TetraStereo/StageAudit.lean:101:0: Checked TetraStereo.GameEndpoint 5 declarations, 5 theorem constants
+info: TetraStereo/StageAudit.lean:101:0: Checked TetraStereo.GameCost 21 declarations, 18 theorem constants
+info: TetraStereo/StageAudit.lean:101:0: Checked TetraStereo.LawCore 37 declarations, 24 theorem constants
+info: TetraStereo/StageAudit.lean:101:0: Checked TetraStereo.LawSchur 24 declarations, 19 theorem constants
+info: TetraStereo/StageAudit.lean:101:0: Checked TetraStereo.LawField 9 declarations, 8 theorem constants
+info: TetraStereo/StageAudit.lean:101:0: Checked TetraStereo.LawExact 11 declarations, 8 theorem constants
+info: TetraStereo/StageAudit.lean:101:0: Checked TetraStereo.SpectralDisk 33 declarations, 22 theorem constants
+info: TetraStereo/StageAudit.lean:101:0: Checked TetraStereo.SpectralIrreducible 41 declarations, 37 theorem constants
+info: TetraStereo/StageAudit.lean:101:0: Checked TetraStereo.SpectralEndpoints 41 declarations, 32 theorem constants
+info: TetraStereo/StageAudit.lean:101:0: Checked TetraStereo.SpectralGraph 28 declarations, 17 theorem constants
+info: TetraStereo/StageAudit.lean:101:0: Checked TetraStereo.SpectralDensity 27 declarations, 20 theorem constants
+info: TetraStereo/StageAudit.lean:101:0: Checked TetraStereo.SpectralPath 47 declarations, 39 theorem constants
+info: TetraStereo/StageAudit.lean:101:0: Checked TetraStereo.SpectralPisot 5 declarations, 4 theorem constants
+info: TetraStereo/StageAudit.lean:101:0: Checked TetraStereo.SpectralRealization 30 declarations, 22 theorem constants
+info: TetraStereo/StageAudit.lean:101:0: Checked TetraStereo.SpectralMatrix 8 declarations, 7 theorem constants
+info: TetraStereo/StageAudit.lean:101:0: Checked TetraStereo.SpectralExtremal 9 declarations, 8 theorem constants
+info: TetraStereo/StageAudit.lean:101:0: Checked TetraStereo.SpectralBinary 16 declarations, 11 theorem constants
+info: TetraStereo/StageAudit.lean:101:0: Checked TetraStereo.SpectralGame 11 declarations, 11 theorem constants
+info: TetraStereo/StageAudit.lean:101:0: Checked TetraStereo.SpectralAttainment 12 declarations, 11 theorem constants
+info: TetraStereo/StageAudit.lean:101:0: Checked TetraStereo.SpectralUnique 4 declarations, 4 theorem constants
+info: TetraStereo/StageAudit.lean:101:0: Checked TetraStereo.SpectralHistory 19 declarations, 15 theorem constants
+info: TetraStereo/StageAudit.lean:101:0: Checked TetraStereo.SpectralPlay 8 declarations, 4 theorem constants
+info: TetraStereo/StageAudit.lean:101:0: Checked TetraStereo.SpectralLimit 5 declarations, 5 theorem constants
+info: TetraStereo/StageAudit.lean:101:0: Checked TetraStereo.SpectralTwoPacking 59 declarations, 39 theorem constants
+info: TetraStereo/StageAudit.lean:101:0: Checked TetraStereo.SpectralTwoRadix 30 declarations, 26 theorem constants
+info: TetraStereo/StageAudit.lean:101:0: Checked TetraStereo.SpectralTwoPrice 45 declarations, 38 theorem constants
+info: TetraStereo/StageAudit.lean:101:0: Checked TetraStereo.SpectralTwoCarry 20 declarations, 17 theorem constants
+info: TetraStereo/StageAudit.lean:101:0: Checked TetraStereo.SpectralTwoFrame 37 declarations, 26 theorem constants
+info: TetraStereo/StageAudit.lean:101:0: Checked TetraStereo.SpectralTwoUpper 57 declarations, 49 theorem constants
+info: TetraStereo/StageAudit.lean:101:0: Checked TetraStereo.SpectralTwoExamples 45 declarations, 38 theorem constants
+info: TetraStereo/StageAudit.lean:101:0: Checked TetraStereo.SpectralTwoSpectrum 16 declarations, 16 theorem constants
+info: TetraStereo/StageAudit.lean:101:0: Checked TetraStereo.SpectralTwoCover 40 declarations, 27 theorem constants
+info: TetraStereo/StageAudit.lean:101:0: Checked TetraStereo.SpectralUniform 8 declarations, 6 theorem constants
+info: TetraStereo/StageAudit.lean:101:0: Graviterra audit complete. 2075 declarations, 1526 theorem constants including generated ones. Allowed [propext,
+ Classical.choice,
+ Quot.sound].
+Build completed successfully (6444 jobs).
+bounded Lean build: completed [96/96] modules

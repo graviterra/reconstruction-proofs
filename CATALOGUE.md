@@ -2,6 +2,10 @@
 
 Michael J Reale, Ph.D. and ChatGPT Astra (AI) · Graviterra · 23 December 2026
 
+## Deterministic games and reconstruction costs · 26 December 2026
+
+The [twelve-note archive](research/reconstruction-games/2026-12-26/README.md) pairs the original research notes with a standalone Lean project. See the [coverage map](research/reconstruction-games/2026-12-26/COVERAGE.md), [theorem guide](research/reconstruction-games/2026-12-26/THEOREMS.md), [two kernel replays](research/reconstruction-games/2026-12-26/evidence/comparison.txt) and [verification instructions](research/reconstruction-games/2026-12-26/VERIFY.md). The [publication plan and seven reading drafts](https://github.com/graviterra/mathematics/tree/main/preprints/reconstruction-games/2026-12-26) organize these results for review. This archive has its own checksums. It adds no Palomar submissions to the inventories below.
+
 The separate [closure rigidity project](closure-rigidity/README.md) has its own [index of 93 checked statements](closure-rigidity/THEOREMS.md). The inventories below cover the original six papers.
 
 The [proof index](proof-index.csv) gives individual declarations, source files and hashes. The last column below links to the saved local Comparator report. The 56 registration candidates cover 692 comparison targets. The 23 supporting projects cover 42 more, including the four [Paper 4 proofs](04-strict/README.md) and the [repeated-letter translation](05-words/README.md). The initial preflight inventory preserves its original labels. See the [published series](https://github.com/graviterra/mathematics/tree/main/preprints/reconstruction/2026-12-22) and [Palomar preflight and intake](README.md#palomar-preflight-and-intake) for the distinction between a publication and a proof registration.

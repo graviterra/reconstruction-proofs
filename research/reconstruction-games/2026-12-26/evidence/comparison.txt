@@ -1,0 +1,15 @@
+Sat Dec 26 02:11:39 UTC 2026
+PASS release — 460 replayed names and 1380 object components
+enforced 6442450944 bytes, swap 0
+Sat Dec 26 02:07:04 UTC 2026
+Sat Dec 26 02:11:35 UTC 2026
+PASS fresh — 460 replayed names and 1380 object components
+enforced 6442450944 bytes, swap 0
+Sat Dec 26 02:06:30 UTC 2026
+Sat Dec 26 02:11:03 UTC 2026
+PASS both final plans, verified input lists, module names and object hash lists are byte-identical
+PASS the three fresh build phases compiled every requested module exactly once
+PASS 459 audit imports equal all replayed mathematical modules
+PASS the declaration and theorem counts match independently for every module
+PASS frozen sources retain all phase-one and phase-two hashes
+PASS original notes verified against original manifest

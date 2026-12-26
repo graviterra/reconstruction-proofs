@@ -1,0 +1,992 @@
+Sat Dec 26 02:06:01 UTC 2026
+bounded Lean build: exact topological plan contains 460 modules
+bounded Lean build: dependency selection contains 460 modules
+  TetraStereo.Construction
+Running as unit: run-p2545933-i6784332.scope; invocation ID: 42f54714158b49149f7586429b077dce
+enforced 6442450944 bytes, swap 0
+bounded Lean build: exact topological plan contains 460 modules
+bounded Lean build: dependency selection contains 460 modules
+bounded Lean build: [1/460] cached TetraStereo/Construction.lean
+bounded Lean build: [2/460] cached TetraStereo/ConstructionSpectrum.lean
+bounded Lean build: [3/460] cached TetraStereo/ConstructionReal.lean
+bounded Lean build: [4/460] cached TetraStereo/ConstructionScalar.lean
+bounded Lean build: [5/460] cached TetraStereo/ConstructionAssignment.lean
+bounded Lean build: [6/460] cached TetraStereo/ConstructionRoots.lean
+bounded Lean build: [7/460] cached TetraStereo/ConstructionFinal.lean
+bounded Lean build: [8/460] cached TetraStereo/ConstructionDegree.lean
+bounded Lean build: [9/460] cached TetraStereo/GameField.lean
+bounded Lean build: [10/460] cached TetraStereo/GameBalance.lean
+bounded Lean build: [11/460] cached TetraStereo/GamePlay.lean
+bounded Lean build: [12/460] cached TetraStereo/GameControl.lean
+bounded Lean build: [13/460] cached TetraStereo/GameDeterministic.lean
+bounded Lean build: [14/460] cached TetraStereo/GameDegree.lean
+bounded Lean build: [15/460] cached TetraStereo/GameNecessity.lean
+bounded Lean build: [16/460] cached TetraStereo/GameValues.lean
+bounded Lean build: [17/460] cached TetraStereo/GameOptimal.lean
+bounded Lean build: [18/460] cached TetraStereo/GameLower.lean
+bounded Lean build: [19/460] cached TetraStereo/GameLimit.lean
+bounded Lean build: [20/460] cached TetraStereo/GameExtract.lean
+bounded Lean build: [21/460] cached TetraStereo/AbsorbingRank.lean
+bounded Lean build: [22/460] cached TetraStereo/AbsorbingCount.lean
+bounded Lean build: [23/460] cached TetraStereo/AbsorbingCycle.lean
+bounded Lean build: [24/460] cached TetraStereo/AbsorbingEven.lean
+bounded Lean build: [25/460] cached TetraStereo/AbsorbingWeighted.lean
+bounded Lean build: [26/460] cached TetraStereo/AbsorbingSupport.lean
+bounded Lean build: [27/460] cached TetraStereo/DiscountDegree.lean
+bounded Lean build: [28/460] cached TetraStereo/DiscountGerm.lean
+bounded Lean build: [29/460] cached TetraStereo/DiscountOrders.lean
+bounded Lean build: [30/460] cached TetraStereo/DiscountSaddle.lean
+bounded Lean build: [31/460] cached TetraStereo/AbsorbingRecursive.lean
+bounded Lean build: [32/460] cached TetraStereo/AsymptoticStep.lean
+bounded Lean build: [33/460] cached TetraStereo/AsymptoticPoly.lean
+bounded Lean build: [34/460] cached TetraStereo/AsymptoticDual.lean
+bounded Lean build: [35/460] cached TetraStereo/LimitProjection.lean
+bounded Lean build: [36/460] cached TetraStereo/LimitTransference.lean
+bounded Lean build: [37/460] cached TetraStereo/LimitLattice.lean
+bounded Lean build: [38/460] cached TetraStereo/LimitKronecker.lean
+bounded Lean build: [39/460] cached TetraStereo/LimitDeterminant.lean
+bounded Lean build: [40/460] cached TetraStereo/LimitArithmetic.lean
+bounded Lean build: [41/460] cached TetraStereo/LimitImages.lean
+bounded Lean build: [42/460] cached TetraStereo/LimitCoordinates.lean
+bounded Lean build: [43/460] cached TetraStereo/LimitLifting.lean
+bounded Lean build: [44/460] cached TetraStereo/LimitUniform.lean
+bounded Lean build: [45/460] cached TetraStereo/LimitRelations.lean
+bounded Lean build: [46/460] cached TetraStereo/AsymptoticCorrection.lean
+bounded Lean build: [47/460] cached TetraStereo/AsymptoticPositive.lean
+bounded Lean build: [48/460] cached TetraStereo/AsymptoticFormula.lean
+bounded Lean build: [49/460] cached TetraStereo/AsymptoticProject.lean
+bounded Lean build: [50/460] cached TetraStereo/AsymptoticEnumeration.lean
+bounded Lean build: [51/460] cached TetraStereo/AsymptoticSplit.lean
+bounded Lean build: [52/460] cached TetraStereo/AsymptoticBound.lean
+bounded Lean build: [53/460] cached TetraStereo/AsymptoticFit.lean
+bounded Lean build: [54/460] cached TetraStereo/ClosurePencil.lean
+bounded Lean build: [55/460] cached TetraStereo/ClosureMenu.lean
+bounded Lean build: [56/460] cached TetraStereo/ClosureDoubling.lean
+bounded Lean build: [57/460] cached TetraStereo/ClosureThreshold.lean
+bounded Lean build: [58/460] cached TetraStereo/GameQuadratic.lean
+bounded Lean build: [59/460] cached TetraStereo/GameClassification.lean
+bounded Lean build: [60/460] cached TetraStereo/GameAlternative.lean
+bounded Lean build: [61/460] cached TetraStereo/GameSaddle.lean
+bounded Lean build: [62/460] cached TetraStereo/GameCharacterization.lean
+bounded Lean build: [63/460] cached TetraStereo/GameUniform.lean
+bounded Lean build: [64/460] cached TetraStereo/GamePositive.lean
+bounded Lean build: [65/460] cached TetraStereo/GameWords.lean
+bounded Lean build: [66/460] cached TetraStereo/GameBinaryValues.lean
+bounded Lean build: [67/460] cached TetraStereo/ClosureAlgebraic.lean
+bounded Lean build: [68/460] cached TetraStereo/ClosureDegree.lean
+bounded Lean build: [69/460] cached TetraStereo/ClosureRate.lean
+bounded Lean build: [70/460] cached TetraStereo/ClosureFrontier.lean
+bounded Lean build: [71/460] cached TetraStereo/ClosurePeel.lean
+bounded Lean build: [72/460] cached TetraStereo/ClosureRounds.lean
+bounded Lean build: [73/460] cached TetraStereo/AsymptoticContraction.lean
+bounded Lean build: [74/460] cached TetraStereo/AsymptoticWitness.lean
+bounded Lean build: [75/460] cached TetraStereo/AsymptoticLayer.lean
+bounded Lean build: [76/460] cached TetraStereo/AsymptoticOrder.lean
+bounded Lean build: [77/460] cached TetraStereo/AsymptoticBlock.lean
+bounded Lean build: [78/460] cached TetraStereo/AsymptoticProfile.lean
+bounded Lean build: [79/460] cached TetraStereo/AsymptoticRestrict.lean
+bounded Lean build: [80/460] cached TetraStereo/AsymptoticApprox.lean
+bounded Lean build: [81/460] TetraStereo/AsymptoticBezout.lean
+✔ [5449/5450] Built TetraStereo.AsymptoticBezout (636ms)
+Build completed successfully (5450 jobs).
+bounded Lean build: [82/460] cached TetraStereo/AsymptoticLine.lean
+bounded Lean build: [83/460] cached TetraStereo/AsymptoticOptimum.lean
+bounded Lean build: [84/460] cached TetraStereo/AsymptoticLifting.lean
+bounded Lean build: [85/460] cached TetraStereo/AsymptoticRounding.lean
+bounded Lean build: [86/460] cached TetraStereo/AsymptoticInterior.lean
+bounded Lean build: [87/460] cached TetraStereo/AsymptoticLocal.lean
+bounded Lean build: [88/460] cached TetraStereo/AsymptoticMargins.lean
+bounded Lean build: [89/460] cached TetraStereo/AsymptoticRecover.lean
+bounded Lean build: [90/460] cached TetraStereo/AsymptoticPrice.lean
+bounded Lean build: [91/460] cached TetraStereo/AsymptoticLeading.lean
+bounded Lean build: [92/460] cached TetraStereo/AsymptoticCap.lean
+bounded Lean build: [93/460] cached TetraStereo/AsymptoticCutoff.lean
+bounded Lean build: [94/460] cached TetraStereo/AsymptoticCertified.lean
+bounded Lean build: [95/460] cached TetraStereo/AsymptoticSearch.lean
+bounded Lean build: [96/460] cached TetraStereo/AsymptoticDown.lean
+bounded Lean build: [97/460] cached TetraStereo/AsymptoticFreeRows.lean
+bounded Lean build: [98/460] cached TetraStereo/AsymptoticRepair.lean
+bounded Lean build: [99/460] cached TetraStereo/AsymptoticVariational.lean
+bounded Lean build: [100/460] cached TetraStereo/AsymptoticOptima.lean
+bounded Lean build: [101/460] cached TetraStereo/AsymptoticTrial.lean
+bounded Lean build: [102/460] TetraStereo/AsymptoticCandidates.lean
+✔ [6419/6420] Built TetraStereo.AsymptoticCandidates (655ms)
+Build completed successfully (6420 jobs).
+bounded Lean build: [103/460] TetraStereo/AsymptoticGenerator.lean
+✔ [5451/5452] Built TetraStereo.AsymptoticGenerator (666ms)
+Build completed successfully (5452 jobs).
+bounded Lean build: [104/460] TetraStereo/AsymptoticDenominator.lean
+✔ [5453/5454] Built TetraStereo.AsymptoticDenominator (623ms)
+Build completed successfully (5454 jobs).
+bounded Lean build: [105/460] TetraStereo/AsymptoticExpression.lean
+✔ [5455/5456] Built TetraStereo.AsymptoticExpression (920ms)
+Build completed successfully (5456 jobs).
+bounded Lean build: [106/460] TetraStereo/AsymptoticResonance.lean
+✔ [5457/5458] Built TetraStereo.AsymptoticResonance (767ms)
+Build completed successfully (5458 jobs).
+bounded Lean build: [107/460] TetraStereo/AsymptoticElimination.lean
+✔ [5459/5460] Built TetraStereo.AsymptoticElimination (661ms)
+Build completed successfully (5460 jobs).
+bounded Lean build: [108/460] TetraStereo/AsymptoticTable.lean
+✔ [5461/5462] Built TetraStereo.AsymptoticTable (596ms)
+Build completed successfully (5462 jobs).
+bounded Lean build: [109/460] TetraStereo/AsymptoticCompiled.lean
+✔ [5463/5464] Built TetraStereo.AsymptoticCompiled (886ms)
+Build completed successfully (5464 jobs).
+bounded Lean build: [110/460] TetraStereo/AsymptoticCaption.lean
+✔ [5479/5480] Built TetraStereo.AsymptoticCaption (848ms)
+Build completed successfully (5480 jobs).
+bounded Lean build: [111/460] cached TetraStereo/PencilSpec.lean
+bounded Lean build: [112/460] cached TetraStereo/CostLine.lean
+bounded Lean build: [113/460] cached TetraStereo/CostPerturb.lean
+bounded Lean build: [114/460] cached TetraStereo/CostRound.lean
+bounded Lean build: [115/460] cached TetraStereo/CostDual.lean
+bounded Lean build: [116/460] cached TetraStereo/CostPrimal.lean
+bounded Lean build: [117/460] cached TetraStereo/PencilFrame.lean
+bounded Lean build: [118/460] cached TetraStereo/PencilAffine.lean
+bounded Lean build: [119/460] cached TetraStereo/PencilNear.lean
+bounded Lean build: [120/460] cached TetraStereo/PencilNeighborhood.lean
+bounded Lean build: [121/460] cached TetraStereo/PencilField.lean
+bounded Lean build: [122/460] cached TetraStereo/PencilNormalize.lean
+bounded Lean build: [123/460] cached TetraStereo/PencilFinal.lean
+bounded Lean build: [124/460] cached TetraStereo/CostPencil.lean
+bounded Lean build: [125/460] cached TetraStereo/CostCompose.lean
+bounded Lean build: [126/460] cached TetraStereo/CountSeed.lean
+bounded Lean build: [127/460] cached TetraStereo/CountWords.lean
+bounded Lean build: [128/460] cached TetraStereo/CountPlan.lean
+bounded Lean build: [129/460] cached TetraStereo/CostCopy.lean
+bounded Lean build: [130/460] cached TetraStereo/CostClone.lean
+bounded Lean build: [131/460] cached TetraStereo/CostLimit.lean
+bounded Lean build: [132/460] cached TetraStereo/GameEndpoint.lean
+bounded Lean build: [133/460] cached TetraStereo/GameCost.lean
+bounded Lean build: [134/460] cached TetraStereo/EndpointNecessity.lean
+bounded Lean build: [135/460] cached TetraStereo/EndpointTable.lean
+bounded Lean build: [136/460] cached TetraStereo/EndpointExact.lean
+bounded Lean build: [137/460] cached TetraStereo/EndpointOscillation.lean
+bounded Lean build: [138/460] cached TetraStereo/EndpointClassification.lean
+bounded Lean build: [139/460] cached TetraStereo/CostRealization.lean
+bounded Lean build: [140/460] cached TetraStereo/AsymptoticExterior.lean
+bounded Lean build: [141/460] cached TetraStereo/AsymptoticPairing.lean
+bounded Lean build: [142/460] cached TetraStereo/AsymptoticSpacing.lean
+bounded Lean build: [143/460] cached TetraStereo/AsymptoticControl.lean
+bounded Lean build: [144/460] cached TetraStereo/AsymptoticDefect.lean
+bounded Lean build: [145/460] cached TetraStereo/AsymptoticStability.lean
+bounded Lean build: [146/460] cached TetraStereo/AsymptoticOffset.lean
+bounded Lean build: [147/460] cached TetraStereo/AsymptoticTwoPoint.lean
+bounded Lean build: [148/460] cached TetraStereo/AsymptoticSpike.lean
+bounded Lean build: [149/460] cached TetraStereo/AsymptoticSingle.lean
+bounded Lean build: [150/460] cached TetraStereo/AsymptoticPropagation.lean
+bounded Lean build: [151/460] cached TetraStereo/AsymptoticPlan.lean
+bounded Lean build: [152/460] cached TetraStereo/AsymptoticPlans.lean
+bounded Lean build: [153/460] cached TetraStereo/AsymptoticCloning.lean
+bounded Lean build: [154/460] TetraStereo/AsymptoticLinearWindow.lean
+✔ [5489/5490] Built TetraStereo.AsymptoticLinearWindow (645ms)
+Build completed successfully (5490 jobs).
+bounded Lean build: [155/460] TetraStereo/AsymptoticWindowFit.lean
+✔ [5491/5492] Built TetraStereo.AsymptoticWindowFit (625ms)
+Build completed successfully (5492 jobs).
+bounded Lean build: [156/460] TetraStereo/AsymptoticStage.lean
+✔ [6443/6444] Built TetraStereo.AsymptoticStage (714ms)
+Build completed successfully (6444 jobs).
+bounded Lean build: [157/460] TetraStereo/AsymptoticEffective.lean
+✔ [6445/6446] Built TetraStereo.AsymptoticEffective (733ms)
+Build completed successfully (6446 jobs).
+bounded Lean build: [158/460] cached TetraStereo/AsymptoticSharp.lean
+bounded Lean build: [159/460] cached TetraStereo/SynthesisBudget.lean
+bounded Lean build: [160/460] cached TetraStereo/SynthesisCost.lean
+bounded Lean build: [161/460] cached TetraStereo/AsymptoticRobust.lean
+bounded Lean build: [162/460] cached TetraStereo/AsymptoticSpectrum.lean
+bounded Lean build: [163/460] cached TetraStereo/AsymptoticThreshold.lean
+bounded Lean build: [164/460] cached TetraStereo/SpectralTwoPacking.lean
+bounded Lean build: [165/460] cached TetraStereo/SpectralTwoRadix.lean
+bounded Lean build: [166/460] cached TetraStereo/SpectralTwoPrice.lean
+bounded Lean build: [167/460] cached TetraStereo/SpectralTwoCarry.lean
+bounded Lean build: [168/460] cached TetraStereo/SpectralTwoFrame.lean
+bounded Lean build: [169/460] cached TetraStereo/SpectralTwoUpper.lean
+bounded Lean build: [170/460] cached TetraStereo/SpectralTwoExamples.lean
+bounded Lean build: [171/460] cached TetraStereo/SpectralTwoSpectrum.lean
+bounded Lean build: [172/460] cached TetraStereo/SpectralTwoCover.lean
+bounded Lean build: [173/460] cached TetraStereo/SpectralTwoOutside.lean
+bounded Lean build: [174/460] cached TetraStereo/SpectralTwoSharp.lean
+bounded Lean build: [175/460] cached TetraStereo/SpectralTwoWeak.lean
+bounded Lean build: [176/460] cached TetraStereo/IsolationSeparation.lean
+bounded Lean build: [177/460] cached TetraStereo/IsolationDual.lean
+bounded Lean build: [178/460] cached TetraStereo/IsolationBalance.lean
+bounded Lean build: [179/460] cached TetraStereo/IsolationResidual.lean
+bounded Lean build: [180/460] cached TetraStereo/IsolationPacking.lean
+bounded Lean build: [181/460] cached TetraStereo/LinearRecur.lean
+bounded Lean build: [182/460] cached TetraStereo/LinearStable.lean
+bounded Lean build: [183/460] cached TetraStereo/LinearInteger.lean
+bounded Lean build: [184/460] cached TetraStereo/LinearSequence.lean
+bounded Lean build: [185/460] cached TetraStereo/LinearLimit.lean
+bounded Lean build: [186/460] cached TetraStereo/LinearSimplex.lean
+bounded Lean build: [187/460] cached TetraStereo/AxisBox.lean
+bounded Lean build: [188/460] cached TetraStereo/AxisRotate.lean
+bounded Lean build: [189/460] cached TetraStereo/AxisGram.lean
+bounded Lean build: [190/460] cached TetraStereo/AxisBounds.lean
+bounded Lean build: [191/460] cached TetraStereo/AxisDeletion.lean
+bounded Lean build: [192/460] cached TetraStereo/AxisMargins.lean
+bounded Lean build: [193/460] cached TetraStereo/BellmanSeries.lean
+bounded Lean build: [194/460] cached TetraStereo/BellmanSecurity.lean
+bounded Lean build: [195/460] cached TetraStereo/SpectralDisk.lean
+bounded Lean build: [196/460] cached TetraStereo/SpectralIrreducible.lean
+bounded Lean build: [197/460] cached TetraStereo/SpectralEndpoints.lean
+bounded Lean build: [198/460] cached TetraStereo/SpectralGraph.lean
+bounded Lean build: [199/460] cached TetraStereo/SpectralDensity.lean
+bounded Lean build: [200/460] cached TetraStereo/SpectralPath.lean
+bounded Lean build: [201/460] cached TetraStereo/SpectralPisot.lean
+bounded Lean build: [202/460] cached TetraStereo/SpectralRealization.lean
+bounded Lean build: [203/460] cached TetraStereo/SpectralMatrix.lean
+bounded Lean build: [204/460] cached TetraStereo/SpectralExtremal.lean
+bounded Lean build: [205/460] cached TetraStereo/SpectralBinary.lean
+bounded Lean build: [206/460] cached TetraStereo/BinaryPattern.lean
+bounded Lean build: [207/460] cached TetraStereo/BinaryBlocks.lean
+bounded Lean build: [208/460] cached TetraStereo/ConstructionOpen.lean
+bounded Lean build: [209/460] cached TetraStereo/ConstructionTrace.lean
+bounded Lean build: [210/460] cached TetraStereo/ConstructionRate.lean
+bounded Lean build: [211/460] cached TetraStereo/ConstructionUpper.lean
+bounded Lean build: [212/460] cached TetraStereo/ConstructionLower.lean
+bounded Lean build: [213/460] cached TetraStereo/ConstructionMask.lean
+bounded Lean build: [214/460] cached TetraStereo/ConstructionCubic.lean
+bounded Lean build: [215/460] cached TetraStereo/ConstructionAffine.lean
+bounded Lean build: [216/460] cached TetraStereo/ConstructionFeedback.lean
+bounded Lean build: [217/460] cached TetraStereo/ConstructionStair.lean
+bounded Lean build: [218/460] cached TetraStereo/ConstructionExtra.lean
+bounded Lean build: [219/460] cached TetraStereo/ConstructionVisibility.lean
+bounded Lean build: [220/460] cached TetraStereo/ConstructionModel.lean
+bounded Lean build: [221/460] cached TetraStereo/ConstructionThreshold.lean
+bounded Lean build: [222/460] cached TetraStereo/ConstructionLaw.lean
+bounded Lean build: [223/460] cached TetraStereo/ConstructionApprox.lean
+bounded Lean build: [224/460] cached TetraStereo/ConstructionDense.lean
+bounded Lean build: [225/460] cached TetraStereo/LawCore.lean
+bounded Lean build: [226/460] cached TetraStereo/LawSchur.lean
+bounded Lean build: [227/460] cached TetraStereo/LawField.lean
+bounded Lean build: [228/460] cached TetraStereo/LawExact.lean
+bounded Lean build: [229/460] cached TetraStereo/LawPhysical.lean
+bounded Lean build: [230/460] cached TetraStereo/LawRecognition.lean
+bounded Lean build: [231/460] cached TetraStereo/ConstructionPhysical.lean
+bounded Lean build: [232/460] cached TetraStereo/ConstructionPrescribed.lean
+bounded Lean build: [233/460] cached TetraStereo/ConstructionGame.lean
+bounded Lean build: [234/460] cached TetraStereo/SpectralGame.lean
+bounded Lean build: [235/460] cached TetraStereo/SpectralAttainment.lean
+bounded Lean build: [236/460] cached TetraStereo/SpectralUnique.lean
+bounded Lean build: [237/460] cached TetraStereo/SpectralHistory.lean
+bounded Lean build: [238/460] cached TetraStereo/SpectralPlay.lean
+bounded Lean build: [239/460] cached TetraStereo/LawHistory.lean
+bounded Lean build: [240/460] cached TetraStereo/BinarySecure.lean
+bounded Lean build: [241/460] cached TetraStereo/BinaryLaws.lean
+bounded Lean build: [242/460] cached TetraStereo/BinaryPrimes.lean
+bounded Lean build: [243/460] cached TetraStereo/RankCharacter.lean
+bounded Lean build: [244/460] cached TetraStereo/RankFourier.lean
+bounded Lean build: [245/460] cached TetraStereo/RankShift.lean
+bounded Lean build: [246/460] cached TetraStereo/RankFinal.lean
+bounded Lean build: [247/460] cached TetraStereo/BinaryTheorem.lean
+bounded Lean build: [248/460] cached TetraStereo/BinaryClosure.lean
+bounded Lean build: [249/460] cached TetraStereo/ClosureHistory.lean
+bounded Lean build: [250/460] cached TetraStereo/ClosureAmbient.lean
+bounded Lean build: [251/460] cached TetraStereo/ClosurePermanence.lean
+bounded Lean build: [252/460] cached TetraStereo/ClosureMixed.lean
+bounded Lean build: [253/460] cached TetraStereo/ClosureAntichain.lean
+bounded Lean build: [254/460] cached TetraStereo/ClosureBlocks.lean
+bounded Lean build: [255/460] cached TetraStereo/ClosureCell.lean
+bounded Lean build: [256/460] cached TetraStereo/ClosureCycles.lean
+bounded Lean build: [257/460] cached TetraStereo/ClosureSpectrum.lean
+bounded Lean build: [258/460] cached TetraStereo/ClosureSchedule.lean
+bounded Lean build: [259/460] cached TetraStereo/ClosureJoint.lean
+bounded Lean build: [260/460] cached TetraStereo/ClosurePrice.lean
+bounded Lean build: [261/460] cached TetraStereo/ClosureColors.lean
+bounded Lean build: [262/460] cached TetraStereo/ClosureCover.lean
+bounded Lean build: [263/460] cached TetraStereo/ClosureCompression.lean
+bounded Lean build: [264/460] cached TetraStereo/ClosureProduct.lean
+bounded Lean build: [265/460] cached TetraStereo/ClosureMark.lean
+bounded Lean build: [266/460] cached TetraStereo/ClosureRigidity.lean
+bounded Lean build: [267/460] cached TetraStereo/ClosureFinite.lean
+bounded Lean build: [268/460] cached TetraStereo/ClosureSample.lean
+bounded Lean build: [269/460] cached TetraStereo/ClosureShadow.lean
+bounded Lean build: [270/460] cached TetraStereo/ClosureCountable.lean
+bounded Lean build: [271/460] cached TetraStereo/ClosureExponential.lean
+bounded Lean build: [272/460] cached TetraStereo/ClosureFixed.lean
+bounded Lean build: [273/460] cached TetraStereo/ClosureIntrinsic.lean
+bounded Lean build: [274/460] cached TetraStereo/ClosureLex.lean
+bounded Lean build: [275/460] cached TetraStereo/ClosureReading.lean
+bounded Lean build: [276/460] cached TetraStereo/ClosureTables.lean
+bounded Lean build: [277/460] cached TetraStereo/ConstructionExact.lean
+bounded Lean build: [278/460] cached TetraStereo/ConstructionQuadratic.lean
+bounded Lean build: [279/460] cached TetraStereo/LawUnique.lean
+bounded Lean build: [280/460] cached TetraStereo/LawGap.lean
+bounded Lean build: [281/460] cached TetraStereo/ContrastBlock.lean
+bounded Lean build: [282/460] cached TetraStereo/ContrastEstimate.lean
+bounded Lean build: [283/460] cached TetraStereo/ContrastPoly.lean
+bounded Lean build: [284/460] cached TetraStereo/ContrastGrowth.lean
+bounded Lean build: [285/460] TetraStereo/ContrastAll.lean
+✔ [6413/6414] Built TetraStereo.ContrastAll (759ms)
+Build completed successfully (6414 jobs).
+bounded Lean build: [286/460] cached TetraStereo/DepthProfile.lean
+bounded Lean build: [287/460] cached TetraStereo/DepthBounds.lean
+bounded Lean build: [288/460] cached TetraStereo/DepthClosure.lean
+bounded Lean build: [289/460] cached TetraStereo/DigitsSemi.lean
+bounded Lean build: [290/460] cached TetraStereo/DigitsCarry.lean
+bounded Lean build: [291/460] cached TetraStereo/DigitsBox.lean
+bounded Lean build: [292/460] cached TetraStereo/DigitsOptimal.lean
+bounded Lean build: [293/460] cached TetraStereo/DigitsRay.lean
+bounded Lean build: [294/460] cached TetraStereo/DigitsPrices.lean
+bounded Lean build: [295/460] cached TetraStereo/DigitsPolynomial.lean
+bounded Lean build: [296/460] cached TetraStereo/DigitsDegree.lean
+bounded Lean build: [297/460] cached TetraStereo/DigitsLeading.lean
+bounded Lean build: [298/460] cached TetraStereo/DigitsLimit.lean
+bounded Lean build: [299/460] cached TetraStereo/DigitsTheorem.lean
+bounded Lean build: [300/460] cached TetraStereo/DiscountRank.lean
+bounded Lean build: [301/460] cached TetraStereo/DiscountBound.lean
+bounded Lean build: [302/460] cached TetraStereo/DiscountTheorem.lean
+bounded Lean build: [303/460] cached TetraStereo/FourCount.lean
+bounded Lean build: [304/460] cached TetraStereo/FourTable.lean
+bounded Lean build: [305/460] cached TetraStereo/FourCheck.lean
+bounded Lean build: [306/460] cached TetraStereo/FramingRound.lean
+bounded Lean build: [307/460] cached TetraStereo/FramingRows.lean
+bounded Lean build: [308/460] cached TetraStereo/FramingLimit.lean
+bounded Lean build: [309/460] cached TetraStereo/FramingCoarse.lean
+bounded Lean build: [310/460] cached TetraStereo/FramingUpper.lean
+bounded Lean build: [311/460] cached TetraStereo/FramingEscalate.lean
+bounded Lean build: [312/460] cached TetraStereo/FramingPriority.lean
+bounded Lean build: [313/460] cached TetraStereo/FramingAdjoin.lean
+bounded Lean build: [314/460] TetraStereo/FramingCongruence.lean
+✔ [2259/2260] Built TetraStereo.FramingCongruence (445ms)
+Build completed successfully (2260 jobs).
+bounded Lean build: [315/460] cached TetraStereo/FramingPrefix.lean
+bounded Lean build: [316/460] cached TetraStereo/FramingCouple.lean
+bounded Lean build: [317/460] cached TetraStereo/FramingConverse.lean
+bounded Lean build: [318/460] cached TetraStereo/FramingIncrease.lean
+bounded Lean build: [319/460] cached TetraStereo/FramingFixed.lean
+bounded Lean build: [320/460] cached TetraStereo/FramingFlow.lean
+bounded Lean build: [321/460] cached TetraStereo/FramingOrdinal.lean
+bounded Lean build: [322/460] TetraStereo/FramingExamples.lean
+✔ [6347/6348] Built TetraStereo.FramingExamples (865ms)
+Build completed successfully (6348 jobs).
+bounded Lean build: [323/460] TetraStereo/FramingGame.lean
+✔ [6335/6336] Built TetraStereo.FramingGame (728ms)
+Build completed successfully (6336 jobs).
+bounded Lean build: [324/460] cached TetraStereo/FramingInsert.lean
+bounded Lean build: [325/460] cached TetraStereo/FramingLabels.lean
+bounded Lean build: [326/460] cached TetraStereo/FramingPrivate.lean
+bounded Lean build: [327/460] cached TetraStereo/FramingLinear.lean
+bounded Lean build: [328/460] cached TetraStereo/HubModel.lean
+bounded Lean build: [329/460] cached TetraStereo/HubReal.lean
+bounded Lean build: [330/460] cached TetraStereo/HubLimits.lean
+bounded Lean build: [331/460] cached TetraStereo/HubRotation.lean
+bounded Lean build: [332/460] cached TetraStereo/HubIrrational.lean
+bounded Lean build: [333/460] cached TetraStereo/RowBlocks.lean
+bounded Lean build: [334/460] cached TetraStereo/RowLayers.lean
+bounded Lean build: [335/460] cached TetraStereo/RowOrdered.lean
+bounded Lean build: [336/460] cached TetraStereo/RowHub.lean
+bounded Lean build: [337/460] cached TetraStereo/RowSharp.lean
+bounded Lean build: [338/460] cached TetraStereo/HubClosure.lean
+bounded Lean build: [339/460] cached TetraStereo/InfiniteProfile.lean
+bounded Lean build: [340/460] cached TetraStereo/InfiniteJoin.lean
+bounded Lean build: [341/460] cached TetraStereo/InfiniteUpper.lean
+bounded Lean build: [342/460] cached TetraStereo/InfiniteSlots.lean
+bounded Lean build: [343/460] cached TetraStereo/InfiniteTwo.lean
+bounded Lean build: [344/460] cached TetraStereo/InfiniteThree.lean
+bounded Lean build: [345/460] cached TetraStereo/InfiniteTriple.lean
+bounded Lean build: [346/460] cached TetraStereo/InfiniteSpectrum.lean
+bounded Lean build: [347/460] cached TetraStereo/InfiniteCheap.lean
+bounded Lean build: [348/460] cached TetraStereo/InfinitePeriod.lean
+bounded Lean build: [349/460] cached TetraStereo/InfiniteEndpoints.lean
+bounded Lean build: [350/460] cached TetraStereo/InfiniteGrade.lean
+bounded Lean build: [351/460] cached TetraStereo/InfiniteRescale.lean
+bounded Lean build: [352/460] cached TetraStereo/InfiniteCompact.lean
+bounded Lean build: [353/460] cached TetraStereo/InfiniteBridge.lean
+bounded Lean build: [354/460] cached TetraStereo/InfiniteCluster.lean
+bounded Lean build: [355/460] cached TetraStereo/InfiniteLower.lean
+bounded Lean build: [356/460] cached TetraStereo/InfiniteInterior.lean
+bounded Lean build: [357/460] cached TetraStereo/InfiniteRound.lean
+bounded Lean build: [358/460] cached TetraStereo/InfiniteRecovery.lean
+bounded Lean build: [359/460] cached TetraStereo/InfiniteMixed.lean
+bounded Lean build: [360/460] cached TetraStereo/InfiniteMass.lean
+bounded Lean build: [361/460] cached TetraStereo/InfiniteRatios.lean
+bounded Lean build: [362/460] cached TetraStereo/InfiniteExtremes.lean
+bounded Lean build: [363/460] cached TetraStereo/InfiniteClassification.lean
+bounded Lean build: [364/460] cached TetraStereo/InfinitePoles.lean
+bounded Lean build: [365/460] TetraStereo/InfiniteActual.lean
+✔ [6411/6412] Built TetraStereo.InfiniteActual (789ms)
+Build completed successfully (6412 jobs).
+bounded Lean build: [366/460] cached TetraStereo/InfiniteBalance.lean
+bounded Lean build: [367/460] TetraStereo/InfiniteWitness.lean
+✔ [6413/6414] Built TetraStereo.InfiniteWitness (841ms)
+Build completed successfully (6414 jobs).
+bounded Lean build: [368/460] TetraStereo/InfiniteSpectrumAll.lean
+✔ [6415/6416] Built TetraStereo.InfiniteSpectrumAll (912ms)
+Build completed successfully (6416 jobs).
+bounded Lean build: [369/460] TetraStereo/InfiniteLayers.lean
+✔ [6417/6418] Built TetraStereo.InfiniteLayers (902ms)
+Build completed successfully (6418 jobs).
+bounded Lean build: [370/460] TetraStereo/JointCases.lean
+✔ [2687/2688] Built TetraStereo.JointCases (1.0s)
+Build completed successfully (2688 jobs).
+bounded Lean build: [371/460] cached TetraStereo/LawExistence.lean
+bounded Lean build: [372/460] cached TetraStereo/RectangularMinor.lean
+bounded Lean build: [373/460] cached TetraStereo/RectangularLower.lean
+bounded Lean build: [374/460] cached TetraStereo/RectangularOptimal.lean
+bounded Lean build: [375/460] cached TetraStereo/SpectralLimit.lean
+bounded Lean build: [376/460] cached TetraStereo/RectangularPlay.lean
+bounded Lean build: [377/460] cached TetraStereo/MaskBridge.lean
+bounded Lean build: [378/460] cached TetraStereo/MaskCertificate.lean
+bounded Lean build: [379/460] cached TetraStereo/MaskUpper.lean
+bounded Lean build: [380/460] cached TetraStereo/MaskDichotomy.lean
+bounded Lean build: [381/460] cached TetraStereo/MaskExtra.lean
+bounded Lean build: [382/460] cached TetraStereo/MaskScarcity.lean
+bounded Lean build: [383/460] cached TetraStereo/MaskSwitch.lean
+bounded Lean build: [384/460] TetraStereo/MaskPadding.lean
+✔ [6431/6432] Built TetraStereo.MaskPadding (718ms)
+Build completed successfully (6432 jobs).
+bounded Lean build: [385/460] TetraStereo/MaskExpanded.lean
+✔ [6433/6434] Built TetraStereo.MaskExpanded (679ms)
+Build completed successfully (6434 jobs).
+bounded Lean build: [386/460] cached TetraStereo/PaddingCopies.lean
+bounded Lean build: [387/460] cached TetraStereo/PaddingPlacement.lean
+bounded Lean build: [388/460] cached TetraStereo/PaddingRectangle.lean
+bounded Lean build: [389/460] cached TetraStereo/ScaleFrame.lean
+bounded Lean build: [390/460] cached TetraStereo/ScaleErase.lean
+bounded Lean build: [391/460] cached TetraStereo/ScaleModel.lean
+bounded Lean build: [392/460] cached TetraStereo/ScaleRational.lean
+bounded Lean build: [393/460] cached TetraStereo/SmallDouble.lean
+bounded Lean build: [394/460] cached TetraStereo/SmallCycle.lean
+bounded Lean build: [395/460] cached TetraStereo/SmallSplit.lean
+bounded Lean build: [396/460] cached TetraStereo/SmallLift.lean
+bounded Lean build: [397/460] cached TetraStereo/SmallDiagonal.lean
+bounded Lean build: [398/460] cached TetraStereo/SmallTrack.lean
+bounded Lean build: [399/460] cached TetraStereo/SmallScale.lean
+bounded Lean build: [400/460] cached TetraStereo/SmallMatrix.lean
+bounded Lean build: [401/460] cached TetraStereo/SmallFrame.lean
+bounded Lean build: [402/460] cached TetraStereo/SmallFocus.lean
+bounded Lean build: [403/460] cached TetraStereo/SmallLaw.lean
+bounded Lean build: [404/460] cached TetraStereo/SmallGrid.lean
+bounded Lean build: [405/460] cached TetraStereo/SmallInverse.lean
+bounded Lean build: [406/460] cached TetraStereo/SmallApprox.lean
+bounded Lean build: [407/460] cached TetraStereo/SmallQuant.lean
+bounded Lean build: [408/460] cached TetraStereo/PrecisionPath.lean
+bounded Lean build: [409/460] cached TetraStereo/PrecisionCurve.lean
+bounded Lean build: [410/460] cached TetraStereo/PrecisionBound.lean
+bounded Lean build: [411/460] cached TetraStereo/PrecisionRound.lean
+bounded Lean build: [412/460] cached TetraStereo/PrecisionDecode.lean
+bounded Lean build: [413/460] cached TetraStereo/PrecisionTransfer.lean
+bounded Lean build: [414/460] cached TetraStereo/PrecisionExpose.lean
+bounded Lean build: [415/460] cached TetraStereo/PrecisionAll.lean
+bounded Lean build: [416/460] cached TetraStereo/PrecisionNormalize.lean
+bounded Lean build: [417/460] cached TetraStereo/PrecisionWindow.lean
+bounded Lean build: [418/460] cached TetraStereo/PrecisionPrescription.lean
+bounded Lean build: [419/460] cached TetraStereo/PrecisionPolynomial.lean
+bounded Lean build: [420/460] cached TetraStereo/PrecisionBits.lean
+bounded Lean build: [421/460] cached TetraStereo/ScaleWitness.lean
+bounded Lean build: [422/460] cached TetraStereo/SmallTrace.lean
+bounded Lean build: [423/460] cached TetraStereo/SmallVander.lean
+bounded Lean build: [424/460] cached TetraStereo/SmallOffset.lean
+bounded Lean build: [425/460] cached TetraStereo/SmallTau.lean
+bounded Lean build: [426/460] cached TetraStereo/SmallProduct.lean
+bounded Lean build: [427/460] cached TetraStereo/SmallResidual.lean
+bounded Lean build: [428/460] cached TetraStereo/SmallParameter.lean
+bounded Lean build: [429/460] cached TetraStereo/SmallCoeff.lean
+bounded Lean build: [430/460] cached TetraStereo/SmallRegular.lean
+bounded Lean build: [431/460] cached TetraStereo/SmallVisible.lean
+bounded Lean build: [432/460] cached TetraStereo/SmallObserve.lean
+bounded Lean build: [433/460] cached TetraStereo/SmallHeight.lean
+bounded Lean build: [434/460] cached TetraStereo/SmallSource.lean
+bounded Lean build: [435/460] cached TetraStereo/SmallPadded.lean
+bounded Lean build: [436/460] cached TetraStereo/SmallBits.lean
+bounded Lean build: [437/460] TetraStereo/SmallCubic.lean
+✔ [6293/6294] Built TetraStereo.SmallCubic (869ms)
+Build completed successfully (6294 jobs).
+bounded Lean build: [438/460] cached TetraStereo/SmallQuadratic.lean
+bounded Lean build: [439/460] cached TetraStereo/SmallTable.lean
+bounded Lean build: [440/460] cached TetraStereo/SmallSpeed.lean
+bounded Lean build: [441/460] cached TetraStereo/SmallEncoding.lean
+bounded Lean build: [442/460] TetraStereo/SmallPlacement.lean
+✔ [4875/4876] Built TetraStereo.SmallPlacement (1.2s)
+Build completed successfully (4876 jobs).
+bounded Lean build: [443/460] TetraStereo/SmallPrimitive.lean
+✔ [6361/6362] Built TetraStereo.SmallPrimitive (647ms)
+Build completed successfully (6362 jobs).
+bounded Lean build: [444/460] TetraStereo/SmallSample.lean
+✔ [6295/6296] Built TetraStereo.SmallSample (1.4s)
+Build completed successfully (6296 jobs).
+bounded Lean build: [445/460] cached TetraStereo/SpectralUniform.lean
+bounded Lean build: [446/460] cached TetraStereo/SynthesisPlay.lean
+bounded Lean build: [447/460] cached TetraStereo/SynthesisRescale.lean
+bounded Lean build: [448/460] cached TetraStereo/SynthesisTarget.lean
+bounded Lean build: [449/460] cached TetraStereo/SynthesisBlocks.lean
+bounded Lean build: [450/460] cached TetraStereo/SynthesisLeading.lean
+bounded Lean build: [451/460] cached TetraStereo/SynthesisActual.lean
+bounded Lean build: [452/460] cached TetraStereo/SynthesisSimultaneous.lean
+bounded Lean build: [453/460] cached TetraStereo/SynthesisThreshold.lean
+bounded Lean build: [454/460] cached TetraStereo/SynthesisSpectrum.lean
+bounded Lean build: [455/460] cached TetraStereo/SynthesisGames.lean
+bounded Lean build: [456/460] cached TetraStereo/SynthesisProduct.lean
+bounded Lean build: [457/460] cached TetraStereo/SynthesisTerminal.lean
+bounded Lean build: [458/460] cached TetraStereo/SynthesisPayoff.lean
+bounded Lean build: [459/460] cached TetraStereo/SynthesisSecurity.lean
+bounded Lean build: [460/460] TetraStereo/GraviterraAudit.lean
+ℹ [7885/7886] Built TetraStereo.GraviterraAudit (920ms)
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.GameField 7 declarations, 6 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.GameBalance 12 declarations, 10 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.GamePlay 85 declarations, 33 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.GameControl 14 declarations, 12 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.GameDeterministic 8 declarations, 7 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.GameDegree 4 declarations, 4 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.GameNecessity 13 declarations, 10 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.GameValues 18 declarations, 14 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.Construction 62 declarations, 48 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.ConstructionSpectrum 10 declarations, 8 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.ConstructionReal 31 declarations, 23 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.ConstructionScalar 18 declarations, 16 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.ConstructionAssignment 18 declarations, 15 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.ConstructionRoots 9 declarations, 8 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.ConstructionFinal 1 declarations, 1 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.ConstructionDegree 4 declarations, 4 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.GameOptimal 8 declarations, 6 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.GameLower 16 declarations, 10 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.GameLimit 17 declarations, 10 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.GameExtract 9 declarations, 6 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.AbsorbingRank 6 declarations, 5 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.AbsorbingCount 11 declarations, 8 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.AbsorbingCycle 14 declarations, 14 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.AbsorbingEven 14 declarations, 14 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.AbsorbingWeighted 51 declarations, 23 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.AbsorbingSupport 17 declarations, 13 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.DiscountDegree 7 declarations, 6 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.DiscountGerm 14 declarations, 11 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.DiscountOrders 7 declarations, 7 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.DiscountSaddle 12 declarations, 8 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.AbsorbingRecursive 14 declarations, 14 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.AsymptoticStep 6 declarations, 4 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.AsymptoticPoly 9 declarations, 7 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.AsymptoticFormula 53 declarations, 27 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.AsymptoticProject 13 declarations, 12 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.LimitProjection 15 declarations, 12 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.LimitTransference 10 declarations, 7 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.LimitLattice 19 declarations, 12 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.LimitKronecker 4 declarations, 2 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.LimitDeterminant 11 declarations, 11 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.LimitArithmetic 2 declarations, 2 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.LimitImages 2 declarations, 2 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.LimitCoordinates 8 declarations, 6 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.LimitLifting 10 declarations, 7 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.LimitUniform 2 declarations, 2 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.LimitRelations 8 declarations, 7 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.AsymptoticCorrection 4 declarations, 3 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.AsymptoticPositive 11 declarations, 11 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.AsymptoticEnumeration 8 declarations, 7 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.AsymptoticDual 11 declarations, 11 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.AsymptoticSplit 14 declarations, 8 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.AsymptoticBound 2 declarations, 2 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.AsymptoticFit 2 declarations, 1 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.ClosurePencil 42 declarations, 21 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.ClosureMenu 27 declarations, 17 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.ClosureDoubling 22 declarations, 16 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.ClosureThreshold 12 declarations, 10 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.GameQuadratic 7 declarations, 6 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.GameClassification 12 declarations, 9 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.GameAlternative 14 declarations, 11 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.GameSaddle 13 declarations, 11 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.GameCharacterization 9 declarations, 9 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.GameUniform 6 declarations, 4 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.GamePositive 7 declarations, 5 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.GameWords 18 declarations, 16 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.GameBinaryValues 5 declarations, 4 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.ClosureAlgebraic 35 declarations, 17 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.ClosureRate 24 declarations, 21 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.ClosureDegree 26 declarations, 18 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.ClosureFrontier 3 declarations, 3 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.ClosurePeel 13 declarations, 7 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.ClosureRounds 24 declarations, 11 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.AsymptoticContraction 11 declarations, 7 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.AsymptoticWitness 6 declarations, 6 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.AsymptoticLayer 7 declarations, 7 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.AsymptoticOrder 6 declarations, 6 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.AsymptoticBlock 20 declarations, 14 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.AsymptoticProfile 24 declarations, 15 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.AsymptoticRestrict 10 declarations, 9 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.AsymptoticApprox 3 declarations, 3 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.AsymptoticBezout 24 declarations, 16 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.AsymptoticLifting 8 declarations, 7 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.AsymptoticRounding 3 declarations, 3 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.AsymptoticInterior 5 declarations, 5 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.AsymptoticLocal 3 declarations, 3 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.AsymptoticMargins 5 declarations, 5 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.AsymptoticRecover 1 declarations, 1 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.AsymptoticLine 14 declarations, 10 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.AsymptoticOptimum 6 declarations, 4 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.AsymptoticPrice 9 declarations, 6 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.AsymptoticLeading 5 declarations, 4 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.AsymptoticCap 4 declarations, 3 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.AsymptoticCutoff 16 declarations, 9 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.AsymptoticCertified 1 declarations, 1 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.AsymptoticSearch 4 declarations, 3 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.AsymptoticDown 6 declarations, 4 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.AsymptoticFreeRows 8 declarations, 6 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.AsymptoticRepair 2 declarations, 2 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.AsymptoticVariational 22 declarations, 15 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.AsymptoticOptima 3 declarations, 3 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.AsymptoticTrial 5 declarations, 4 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.AsymptoticCandidates 13 declarations, 9 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.AsymptoticGenerator 19 declarations, 13 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.AsymptoticDenominator 7 declarations, 4 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.AsymptoticExpression 7 declarations, 4 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.AsymptoticResonance 4 declarations, 4 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.AsymptoticElimination 26 declarations, 16 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.AsymptoticTable 7 declarations, 3 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.AsymptoticCompiled 1 declarations, 1 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.AsymptoticCaption 10 declarations, 5 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.PencilSpec 26 declarations, 20 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.CostLine 5 declarations, 4 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.CostPerturb 24 declarations, 16 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.CostRound 7 declarations, 6 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.CostDual 8 declarations, 5 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.CostPrimal 6 declarations, 4 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.PencilField 7 declarations, 7 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.PencilNormalize 2 declarations, 2 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.PencilFrame 6 declarations, 5 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.PencilAffine 8 declarations, 7 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.PencilNear 12 declarations, 6 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.PencilNeighborhood 4 declarations, 3 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.PencilFinal 4 declarations, 4 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.CostPencil 12 declarations, 11 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.CostCompose 3 declarations, 3 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.CountSeed 22 declarations, 19 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.CountWords 12 declarations, 12 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.CountPlan 10 declarations, 10 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.CostCopy 5 declarations, 4 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.CostClone 9 declarations, 6 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.CostLimit 11 declarations, 7 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.GameEndpoint 5 declarations, 5 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.GameCost 21 declarations, 18 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.EndpointNecessity 21 declarations, 17 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.EndpointTable 23 declarations, 20 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.EndpointExact 21 declarations, 19 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.EndpointOscillation 16 declarations, 15 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.EndpointClassification 17 declarations, 11 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.CostRealization 6 declarations, 5 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.AsymptoticExterior 10 declarations, 10 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.AsymptoticPairing 11 declarations, 10 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.AsymptoticSpacing 1 declarations, 1 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.AsymptoticControl 7 declarations, 7 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.AsymptoticDefect 5 declarations, 3 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.AsymptoticStability 1 declarations, 1 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.AsymptoticOffset 11 declarations, 11 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.AsymptoticTwoPoint 6 declarations, 4 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.AsymptoticSpike 5 declarations, 4 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.AsymptoticSingle 7 declarations, 7 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.AsymptoticPropagation 4 declarations, 3 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.AsymptoticPlan 3 declarations, 2 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.AsymptoticPlans 4 declarations, 4 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.AsymptoticCloning 4 declarations, 4 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.AsymptoticLinearWindow 11 declarations, 9 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.AsymptoticWindowFit 2 declarations, 1 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.AsymptoticStage 25 declarations, 18 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.AsymptoticEffective 13 declarations, 11 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.AsymptoticSharp 8 declarations, 7 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.SynthesisBudget 6 declarations, 6 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.SynthesisCost 7 declarations, 7 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.AsymptoticRobust 4 declarations, 3 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.AsymptoticSpectrum 3 declarations, 2 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.AsymptoticThreshold 1 declarations, 1 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.SpectralTwoPacking 59 declarations, 39 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.SpectralTwoRadix 30 declarations, 26 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.SpectralTwoPrice 45 declarations, 38 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.SpectralTwoCarry 20 declarations, 17 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.SpectralTwoFrame 37 declarations, 26 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.SpectralTwoUpper 57 declarations, 49 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.SpectralTwoExamples 45 declarations, 38 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.SpectralTwoSpectrum 16 declarations, 16 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.SpectralTwoCover 40 declarations, 27 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.SpectralTwoOutside 25 declarations, 24 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.SpectralTwoSharp 29 declarations, 29 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.SpectralTwoWeak 27 declarations, 21 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.IsolationSeparation 7 declarations, 6 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.IsolationDual 12 declarations, 11 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.IsolationBalance 12 declarations, 9 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.LinearRecur 26 declarations, 14 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.LinearStable 3 declarations, 3 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.LinearInteger 4 declarations, 3 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.LinearSequence 19 declarations, 12 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.LinearLimit 13 declarations, 11 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.IsolationResidual 10 declarations, 8 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.IsolationPacking 23 declarations, 20 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.LinearSimplex 6 declarations, 5 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.AxisBox 7 declarations, 3 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.AxisRotate 4 declarations, 4 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.AxisGram 6 declarations, 5 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.AxisBounds 5 declarations, 5 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.AxisDeletion 9 declarations, 7 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.AxisMargins 5 declarations, 5 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.BellmanSeries 14 declarations, 11 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.BellmanSecurity 9 declarations, 8 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.SpectralDisk 33 declarations, 22 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.SpectralIrreducible 41 declarations, 37 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.SpectralEndpoints 41 declarations, 32 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.SpectralGraph 28 declarations, 17 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.SpectralDensity 27 declarations, 20 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.SpectralPath 47 declarations, 39 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.SpectralPisot 5 declarations, 4 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.SpectralRealization 30 declarations, 22 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.SpectralMatrix 8 declarations, 7 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.SpectralExtremal 9 declarations, 8 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.SpectralBinary 16 declarations, 11 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.BinaryPattern 18 declarations, 10 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.BinaryBlocks 32 declarations, 30 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.SpectralGame 11 declarations, 11 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.SpectralAttainment 12 declarations, 11 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.SpectralUnique 4 declarations, 4 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.SpectralHistory 19 declarations, 15 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.SpectralPlay 8 declarations, 4 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.ConstructionOpen 11 declarations, 9 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.ConstructionFeedback 11 declarations, 9 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.ConstructionAffine 2 declarations, 2 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.ConstructionStair 19 declarations, 16 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.ConstructionExtra 41 declarations, 33 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.ConstructionVisibility 14 declarations, 13 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.ConstructionRate 24 declarations, 20 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.ConstructionUpper 15 declarations, 14 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.ConstructionModel 4 declarations, 4 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.ConstructionTrace 9 declarations, 8 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.ConstructionLower 12 declarations, 10 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.ConstructionMask 6 declarations, 6 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.ConstructionCubic 13 declarations, 10 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.ConstructionThreshold 15 declarations, 13 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.ConstructionLaw 50 declarations, 39 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.ConstructionApprox 16 declarations, 11 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.ConstructionDense 14 declarations, 10 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.LawCore 37 declarations, 24 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.LawSchur 24 declarations, 19 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.LawField 9 declarations, 8 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.LawExact 11 declarations, 8 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.LawPhysical 33 declarations, 26 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.LawRecognition 7 declarations, 7 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.ConstructionPhysical 24 declarations, 17 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.ConstructionPrescribed 6 declarations, 6 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.ConstructionGame 18 declarations, 14 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.LawHistory 2 declarations, 2 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.BinarySecure 8 declarations, 6 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.BinaryLaws 4 declarations, 4 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.BinaryPrimes 2 declarations, 2 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.RankShift 6 declarations, 5 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.RankCharacter 24 declarations, 21 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.RankFourier 12 declarations, 12 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.RankFinal 1 declarations, 1 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.BinaryTheorem 26 declarations, 20 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.BinaryClosure 4 declarations, 2 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.ClosureHistory 75 declarations, 43 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.ClosureAmbient 39 declarations, 24 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.ClosurePermanence 34 declarations, 21 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.ClosureMixed 20 declarations, 14 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.ClosureAntichain 31 declarations, 17 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.ClosureBlocks 20 declarations, 16 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.ClosureCell 72 declarations, 44 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.ClosureCycles 43 declarations, 21 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.ClosureSpectrum 48 declarations, 32 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.ClosureSchedule 55 declarations, 41 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.ClosureJoint 29 declarations, 26 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.ClosurePrice 10 declarations, 8 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.ClosureColors 5 declarations, 3 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.ClosureCover 21 declarations, 10 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.ClosureCompression 29 declarations, 22 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.ClosureProduct 18 declarations, 8 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.ClosureMark 13 declarations, 9 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.ClosureRigidity 9 declarations, 6 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.ClosureFinite 33 declarations, 20 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.ClosureSample 34 declarations, 17 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.ClosureShadow 14 declarations, 8 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.ClosureCountable 6 declarations, 4 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.ClosureExponential 38 declarations, 32 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.ClosureFixed 34 declarations, 31 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.ClosureIntrinsic 10 declarations, 8 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.ClosureLex 9 declarations, 4 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.ClosureReading 19 declarations, 13 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.ClosureTables 25 declarations, 20 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.ConstructionExact 13 declarations, 11 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.ConstructionQuadratic 16 declarations, 13 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.LawUnique 3 declarations, 3 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.LawGap 11 declarations, 10 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.ContrastBlock 26 declarations, 19 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.ContrastEstimate 1 declarations, 1 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.ContrastPoly 4 declarations, 4 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.ContrastGrowth 13 declarations, 10 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.ContrastAll 1 declarations, 1 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.DepthProfile 59 declarations, 31 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.DepthBounds 18 declarations, 14 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.DepthClosure 5 declarations, 4 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.DigitsSemi 21 declarations, 15 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.DigitsCarry 42 declarations, 17 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.DigitsBox 22 declarations, 16 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.DigitsOptimal 13 declarations, 8 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.DigitsRay 7 declarations, 6 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.DigitsPrices 5 declarations, 5 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.DigitsPolynomial 22 declarations, 19 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.DigitsDegree 5 declarations, 5 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.DigitsLeading 5 declarations, 5 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.DigitsLimit 5 declarations, 4 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.DigitsTheorem 3 declarations, 3 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.DiscountRank 5 declarations, 3 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.DiscountBound 8 declarations, 7 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.DiscountTheorem 1 declarations, 1 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.FourCount 18 declarations, 15 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.FourTable 17 declarations, 12 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.FourCheck 19 declarations, 17 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.FramingRound 5 declarations, 4 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.FramingRows 20 declarations, 14 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.FramingLimit 7 declarations, 5 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.FramingCoarse 7 declarations, 6 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.FramingUpper 11 declarations, 10 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.FramingEscalate 11 declarations, 10 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.FramingPriority 11 declarations, 11 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.FramingAdjoin 3 declarations, 2 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.FramingCongruence 2 declarations, 2 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.FramingPrefix 11 declarations, 8 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.FramingCouple 10 declarations, 7 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.FramingConverse 7 declarations, 6 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.FramingIncrease 4 declarations, 4 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.FramingFixed 12 declarations, 8 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.FramingFlow 19 declarations, 15 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.FramingOrdinal 11 declarations, 10 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.FramingExamples 21 declarations, 14 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.FramingGame 11 declarations, 10 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.FramingInsert 4 declarations, 4 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.FramingLabels 2 declarations, 2 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.FramingPrivate 10 declarations, 8 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.FramingLinear 5 declarations, 5 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.HubModel 10 declarations, 5 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.HubReal 19 declarations, 9 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.HubLimits 9 declarations, 9 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.HubRotation 2 declarations, 2 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.HubIrrational 6 declarations, 6 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.RowBlocks 20 declarations, 15 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.RowLayers 9 declarations, 7 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.RowOrdered 12 declarations, 12 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.RowHub 16 declarations, 13 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.RowSharp 5 declarations, 4 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.HubClosure 5 declarations, 4 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.InfiniteProfile 37 declarations, 16 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.InfiniteJoin 35 declarations, 15 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.InfiniteUpper 15 declarations, 14 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.InfiniteSlots 6 declarations, 6 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.InfiniteTwo 19 declarations, 16 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.InfiniteThree 23 declarations, 16 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.InfiniteTriple 9 declarations, 8 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.InfiniteSpectrum 15 declarations, 12 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.InfiniteCheap 27 declarations, 20 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.InfinitePeriod 16 declarations, 12 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.InfiniteEndpoints 8 declarations, 8 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.InfiniteGrade 17 declarations, 11 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.InfiniteRescale 38 declarations, 26 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.InfiniteCompact 11 declarations, 10 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.InfiniteBridge 10 declarations, 10 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.InfiniteCluster 5 declarations, 5 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.InfiniteLower 12 declarations, 6 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.InfiniteInterior 11 declarations, 9 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.InfiniteRound 20 declarations, 19 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.InfiniteRecovery 3 declarations, 3 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.InfiniteMixed 7 declarations, 6 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.InfiniteMass 20 declarations, 19 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.InfiniteRatios 21 declarations, 20 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.InfiniteExtremes 20 declarations, 19 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.InfiniteClassification 19 declarations, 17 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.InfinitePoles 3 declarations, 3 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.InfiniteActual 5 declarations, 5 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.InfiniteBalance 17 declarations, 16 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.InfiniteWitness 5 declarations, 4 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.InfiniteSpectrumAll 3 declarations, 3 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.InfiniteLayers 8 declarations, 8 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.JointCases 15 declarations, 3 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.LawExistence 14 declarations, 11 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.RectangularMinor 2 declarations, 2 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.RectangularLower 7 declarations, 7 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.SpectralLimit 5 declarations, 5 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.RectangularPlay 7 declarations, 6 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.RectangularOptimal 3 declarations, 3 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.MaskBridge 19 declarations, 14 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.MaskCertificate 6 declarations, 5 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.MaskUpper 3 declarations, 3 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.MaskDichotomy 2 declarations, 2 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.MaskExtra 7 declarations, 7 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.MaskScarcity 15 declarations, 13 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.MaskSwitch 7 declarations, 5 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.MaskPadding 4 declarations, 3 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.MaskExpanded 3 declarations, 3 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.PaddingCopies 7 declarations, 5 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.PaddingPlacement 8 declarations, 8 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.PaddingRectangle 13 declarations, 12 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.ScaleFrame 11 declarations, 9 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.ScaleErase 13 declarations, 11 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.ScaleModel 2 declarations, 2 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.ScaleRational 2 declarations, 2 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.SmallDouble 8 declarations, 7 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.SmallSplit 19 declarations, 14 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.SmallLift 8 declarations, 8 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.SmallCycle 21 declarations, 13 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.SmallDiagonal 3 declarations, 3 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.SmallTrack 27 declarations, 21 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.SmallScale 48 declarations, 33 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.SmallMatrix 13 declarations, 11 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.SmallFrame 14 declarations, 13 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.SmallFocus 10 declarations, 8 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.SmallLaw 20 declarations, 19 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.SmallGrid 21 declarations, 19 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.SmallInverse 25 declarations, 25 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.SmallApprox 7 declarations, 7 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.SmallQuant 13 declarations, 11 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.PrecisionPath 11 declarations, 10 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.PrecisionCurve 10 declarations, 10 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.PrecisionBound 12 declarations, 11 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.PrecisionRound 18 declarations, 9 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.PrecisionDecode 6 declarations, 5 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.PrecisionTransfer 2 declarations, 2 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.PrecisionExpose 11 declarations, 11 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.PrecisionAll 7 declarations, 7 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.PrecisionNormalize 8 declarations, 8 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.PrecisionWindow 1 declarations, 1 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.PrecisionPrescription 4 declarations, 3 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.PrecisionPolynomial 5 declarations, 5 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.PrecisionBits 3 declarations, 2 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.ScaleWitness 11 declarations, 10 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.SmallTrace 15 declarations, 8 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.SmallVander 7 declarations, 7 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.SmallOffset 8 declarations, 7 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.SmallTau 7 declarations, 7 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.SmallProduct 17 declarations, 11 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.SmallResidual 2 declarations, 2 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.SmallParameter 12 declarations, 12 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.SmallCoeff 8 declarations, 8 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.SmallRegular 9 declarations, 9 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.SmallVisible 6 declarations, 5 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.SmallObserve 7 declarations, 7 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.SmallHeight 10 declarations, 10 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.SmallSource 14 declarations, 12 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.SmallPadded 10 declarations, 9 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.SmallBits 22 declarations, 21 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.SmallCubic 9 declarations, 8 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.SmallQuadratic 17 declarations, 17 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.SmallTable 9 declarations, 7 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.SmallSpeed 2 declarations, 2 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.SmallEncoding 7 declarations, 7 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.SmallPlacement 12 declarations, 8 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.SmallPrimitive 1 declarations, 1 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.SmallSample 11 declarations, 8 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.SpectralUniform 8 declarations, 6 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.SynthesisPlay 5 declarations, 5 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.SynthesisRescale 11 declarations, 10 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.SynthesisTarget 28 declarations, 22 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.SynthesisBlocks 28 declarations, 27 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.SynthesisLeading 3 declarations, 3 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.SynthesisActual 11 declarations, 10 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.SynthesisSimultaneous 13 declarations, 11 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.SynthesisThreshold 3 declarations, 3 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.SynthesisSpectrum 4 declarations, 3 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.SynthesisGames 3 declarations, 3 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.SynthesisProduct 3 declarations, 3 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.SynthesisTerminal 27 declarations, 19 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.SynthesisPayoff 8 declarations, 7 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Checked TetraStereo.SynthesisSecurity 7 declarations, 6 theorem constants
+info: TetraStereo/GraviterraAudit.lean:465:0: Graviterra audit complete. 6336 declarations, 4827 theorem constants including generated ones. Allowed [propext,
+ Classical.choice,
+ Quot.sound].
+Build completed successfully (7886 jobs).
+bounded Lean build: completed [460/460] modules
+Sat Dec 26 02:07:03 UTC 2026

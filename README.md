@@ -2,6 +2,10 @@
 
 **Michael J Reale, Ph.D. and ChatGPT Astra (AI)** · Graviterra · 23 December 2026
 
+## Deterministic games and reconstruction costs · 26 December 2026
+
+The [twelve-note archive](research/reconstruction-games/2026-12-26/README.md) pairs the original research notes with a standalone Lean project. See the [coverage map](research/reconstruction-games/2026-12-26/COVERAGE.md), [theorem guide](research/reconstruction-games/2026-12-26/THEOREMS.md), [two kernel replays](research/reconstruction-games/2026-12-26/evidence/comparison.txt) and [verification instructions](research/reconstruction-games/2026-12-26/VERIFY.md). The [publication plan and seven reading drafts](https://github.com/graviterra/mathematics/tree/main/preprints/reconstruction-games/2026-12-26) organize these results for review. This archive has its own checksums. It adds no Palomar submissions to the inventories below.
+
 ## Follow-up research
 
 [When does one observation determine every future experiment?](closure-rigidity/README.md) · 25 December 2026 · [93 locally checked declarations](closure-rigidity/THEOREMS.md) · [Verification evidence](closure-rigidity/verification/README.md)

@@ -1,0 +1,570 @@
+Sat Dec 26 02:02:37 UTC 2026
+bounded Lean build: exact topological plan contains 446 modules
+bounded Lean build: dependency selection contains 446 modules
+  TetraStereo.Construction
+Running as unit: run-p2489780-i6736791.scope; invocation ID: fe9ff1d435f54e919da5b5ede8f6b5f0
+enforced 6442450944 bytes, swap 0
+bounded Lean build: exact topological plan contains 446 modules
+bounded Lean build: dependency selection contains 446 modules
+bounded Lean build: [1/446] cached TetraStereo/Construction.lean
+bounded Lean build: [2/446] cached TetraStereo/ConstructionSpectrum.lean
+bounded Lean build: [3/446] cached TetraStereo/ConstructionReal.lean
+bounded Lean build: [4/446] cached TetraStereo/ConstructionScalar.lean
+bounded Lean build: [5/446] cached TetraStereo/ConstructionAssignment.lean
+bounded Lean build: [6/446] cached TetraStereo/ConstructionRoots.lean
+bounded Lean build: [7/446] cached TetraStereo/ConstructionFinal.lean
+bounded Lean build: [8/446] cached TetraStereo/ConstructionDegree.lean
+bounded Lean build: [9/446] cached TetraStereo/GameField.lean
+bounded Lean build: [10/446] cached TetraStereo/GameBalance.lean
+bounded Lean build: [11/446] cached TetraStereo/GamePlay.lean
+bounded Lean build: [12/446] cached TetraStereo/GameControl.lean
+bounded Lean build: [13/446] cached TetraStereo/GameDeterministic.lean
+bounded Lean build: [14/446] cached TetraStereo/GameDegree.lean
+bounded Lean build: [15/446] cached TetraStereo/GameNecessity.lean
+bounded Lean build: [16/446] cached TetraStereo/GameValues.lean
+bounded Lean build: [17/446] cached TetraStereo/GameOptimal.lean
+bounded Lean build: [18/446] cached TetraStereo/GameLower.lean
+bounded Lean build: [19/446] cached TetraStereo/GameLimit.lean
+bounded Lean build: [20/446] cached TetraStereo/GameExtract.lean
+bounded Lean build: [21/446] cached TetraStereo/AbsorbingRank.lean
+bounded Lean build: [22/446] cached TetraStereo/AbsorbingCount.lean
+bounded Lean build: [23/446] cached TetraStereo/AbsorbingCycle.lean
+bounded Lean build: [24/446] cached TetraStereo/AbsorbingEven.lean
+bounded Lean build: [25/446] cached TetraStereo/AbsorbingWeighted.lean
+bounded Lean build: [26/446] cached TetraStereo/AbsorbingSupport.lean
+bounded Lean build: [27/446] cached TetraStereo/DiscountDegree.lean
+bounded Lean build: [28/446] cached TetraStereo/DiscountGerm.lean
+bounded Lean build: [29/446] cached TetraStereo/DiscountOrders.lean
+bounded Lean build: [30/446] cached TetraStereo/DiscountSaddle.lean
+bounded Lean build: [31/446] cached TetraStereo/AbsorbingRecursive.lean
+bounded Lean build: [32/446] cached TetraStereo/AsymptoticStep.lean
+bounded Lean build: [33/446] cached TetraStereo/AsymptoticPoly.lean
+bounded Lean build: [34/446] cached TetraStereo/AsymptoticDual.lean
+bounded Lean build: [35/446] cached TetraStereo/LimitProjection.lean
+bounded Lean build: [36/446] cached TetraStereo/LimitTransference.lean
+bounded Lean build: [37/446] cached TetraStereo/LimitLattice.lean
+bounded Lean build: [38/446] cached TetraStereo/LimitKronecker.lean
+bounded Lean build: [39/446] cached TetraStereo/LimitDeterminant.lean
+bounded Lean build: [40/446] cached TetraStereo/LimitArithmetic.lean
+bounded Lean build: [41/446] cached TetraStereo/LimitImages.lean
+bounded Lean build: [42/446] cached TetraStereo/LimitCoordinates.lean
+bounded Lean build: [43/446] cached TetraStereo/LimitLifting.lean
+bounded Lean build: [44/446] cached TetraStereo/LimitUniform.lean
+bounded Lean build: [45/446] cached TetraStereo/LimitRelations.lean
+bounded Lean build: [46/446] cached TetraStereo/AsymptoticCorrection.lean
+bounded Lean build: [47/446] cached TetraStereo/AsymptoticPositive.lean
+bounded Lean build: [48/446] cached TetraStereo/AsymptoticFormula.lean
+bounded Lean build: [49/446] cached TetraStereo/AsymptoticProject.lean
+bounded Lean build: [50/446] cached TetraStereo/AsymptoticEnumeration.lean
+bounded Lean build: [51/446] cached TetraStereo/AsymptoticSplit.lean
+bounded Lean build: [52/446] cached TetraStereo/AsymptoticBound.lean
+bounded Lean build: [53/446] cached TetraStereo/AsymptoticFit.lean
+bounded Lean build: [54/446] cached TetraStereo/ClosurePencil.lean
+bounded Lean build: [55/446] cached TetraStereo/ClosureMenu.lean
+bounded Lean build: [56/446] cached TetraStereo/ClosureDoubling.lean
+bounded Lean build: [57/446] cached TetraStereo/ClosureThreshold.lean
+bounded Lean build: [58/446] cached TetraStereo/GameQuadratic.lean
+bounded Lean build: [59/446] cached TetraStereo/GameClassification.lean
+bounded Lean build: [60/446] cached TetraStereo/GameAlternative.lean
+bounded Lean build: [61/446] cached TetraStereo/GameSaddle.lean
+bounded Lean build: [62/446] cached TetraStereo/GameCharacterization.lean
+bounded Lean build: [63/446] cached TetraStereo/GameUniform.lean
+bounded Lean build: [64/446] cached TetraStereo/GamePositive.lean
+bounded Lean build: [65/446] cached TetraStereo/GameWords.lean
+bounded Lean build: [66/446] cached TetraStereo/GameBinaryValues.lean
+bounded Lean build: [67/446] cached TetraStereo/ClosureAlgebraic.lean
+bounded Lean build: [68/446] cached TetraStereo/ClosureDegree.lean
+bounded Lean build: [69/446] cached TetraStereo/ClosureRate.lean
+bounded Lean build: [70/446] cached TetraStereo/ClosureFrontier.lean
+bounded Lean build: [71/446] cached TetraStereo/ClosurePeel.lean
+bounded Lean build: [72/446] cached TetraStereo/ClosureRounds.lean
+bounded Lean build: [73/446] cached TetraStereo/AsymptoticContraction.lean
+bounded Lean build: [74/446] cached TetraStereo/AsymptoticWitness.lean
+bounded Lean build: [75/446] cached TetraStereo/AsymptoticLayer.lean
+bounded Lean build: [76/446] cached TetraStereo/AsymptoticOrder.lean
+bounded Lean build: [77/446] cached TetraStereo/AsymptoticBlock.lean
+bounded Lean build: [78/446] cached TetraStereo/AsymptoticProfile.lean
+bounded Lean build: [79/446] cached TetraStereo/AsymptoticRestrict.lean
+bounded Lean build: [80/446] cached TetraStereo/AsymptoticApprox.lean
+bounded Lean build: [81/446] TetraStereo/AsymptoticBezout.lean
+✔ [5449/5450] Built TetraStereo.AsymptoticBezout (605ms)
+Build completed successfully (5450 jobs).
+bounded Lean build: [82/446] cached TetraStereo/AsymptoticLine.lean
+bounded Lean build: [83/446] cached TetraStereo/AsymptoticOptimum.lean
+bounded Lean build: [84/446] cached TetraStereo/AsymptoticLifting.lean
+bounded Lean build: [85/446] cached TetraStereo/AsymptoticRounding.lean
+bounded Lean build: [86/446] cached TetraStereo/AsymptoticInterior.lean
+bounded Lean build: [87/446] cached TetraStereo/AsymptoticLocal.lean
+bounded Lean build: [88/446] cached TetraStereo/AsymptoticMargins.lean
+bounded Lean build: [89/446] cached TetraStereo/AsymptoticRecover.lean
+bounded Lean build: [90/446] cached TetraStereo/AsymptoticPrice.lean
+bounded Lean build: [91/446] cached TetraStereo/AsymptoticLeading.lean
+bounded Lean build: [92/446] cached TetraStereo/AsymptoticCap.lean
+bounded Lean build: [93/446] cached TetraStereo/AsymptoticCutoff.lean
+bounded Lean build: [94/446] cached TetraStereo/AsymptoticCertified.lean
+bounded Lean build: [95/446] cached TetraStereo/PencilSpec.lean
+bounded Lean build: [96/446] cached TetraStereo/CostLine.lean
+bounded Lean build: [97/446] cached TetraStereo/CostPerturb.lean
+bounded Lean build: [98/446] cached TetraStereo/CostRound.lean
+bounded Lean build: [99/446] cached TetraStereo/CostDual.lean
+bounded Lean build: [100/446] cached TetraStereo/CostPrimal.lean
+bounded Lean build: [101/446] cached TetraStereo/PencilFrame.lean
+bounded Lean build: [102/446] cached TetraStereo/PencilAffine.lean
+bounded Lean build: [103/446] cached TetraStereo/PencilNear.lean
+bounded Lean build: [104/446] cached TetraStereo/PencilNeighborhood.lean
+bounded Lean build: [105/446] cached TetraStereo/PencilField.lean
+bounded Lean build: [106/446] cached TetraStereo/PencilNormalize.lean
+bounded Lean build: [107/446] cached TetraStereo/PencilFinal.lean
+bounded Lean build: [108/446] cached TetraStereo/CostPencil.lean
+bounded Lean build: [109/446] cached TetraStereo/CostCompose.lean
+bounded Lean build: [110/446] cached TetraStereo/CountSeed.lean
+bounded Lean build: [111/446] cached TetraStereo/CountWords.lean
+bounded Lean build: [112/446] cached TetraStereo/CountPlan.lean
+bounded Lean build: [113/446] cached TetraStereo/CostCopy.lean
+bounded Lean build: [114/446] cached TetraStereo/CostClone.lean
+bounded Lean build: [115/446] cached TetraStereo/CostLimit.lean
+bounded Lean build: [116/446] cached TetraStereo/GameEndpoint.lean
+bounded Lean build: [117/446] cached TetraStereo/GameCost.lean
+bounded Lean build: [118/446] cached TetraStereo/EndpointNecessity.lean
+bounded Lean build: [119/446] cached TetraStereo/EndpointTable.lean
+bounded Lean build: [120/446] cached TetraStereo/EndpointExact.lean
+bounded Lean build: [121/446] cached TetraStereo/EndpointOscillation.lean
+bounded Lean build: [122/446] cached TetraStereo/EndpointClassification.lean
+bounded Lean build: [123/446] cached TetraStereo/CostRealization.lean
+bounded Lean build: [124/446] cached TetraStereo/AsymptoticExterior.lean
+bounded Lean build: [125/446] cached TetraStereo/AsymptoticPairing.lean
+bounded Lean build: [126/446] cached TetraStereo/AsymptoticSpacing.lean
+bounded Lean build: [127/446] cached TetraStereo/AsymptoticControl.lean
+bounded Lean build: [128/446] cached TetraStereo/AsymptoticDefect.lean
+bounded Lean build: [129/446] cached TetraStereo/AsymptoticStability.lean
+bounded Lean build: [130/446] cached TetraStereo/AsymptoticOffset.lean
+bounded Lean build: [131/446] cached TetraStereo/AsymptoticTwoPoint.lean
+bounded Lean build: [132/446] cached TetraStereo/AsymptoticSpike.lean
+bounded Lean build: [133/446] cached TetraStereo/AsymptoticSingle.lean
+bounded Lean build: [134/446] cached TetraStereo/AsymptoticPropagation.lean
+bounded Lean build: [135/446] cached TetraStereo/AsymptoticPlan.lean
+bounded Lean build: [136/446] cached TetraStereo/AsymptoticPlans.lean
+bounded Lean build: [137/446] cached TetraStereo/AsymptoticCloning.lean
+bounded Lean build: [138/446] TetraStereo/AsymptoticGenerator.lean
+✔ [5451/5452] Built TetraStereo.AsymptoticGenerator (622ms)
+Build completed successfully (5452 jobs).
+bounded Lean build: [139/446] TetraStereo/AsymptoticDenominator.lean
+✔ [5453/5454] Built TetraStereo.AsymptoticDenominator (626ms)
+Build completed successfully (5454 jobs).
+bounded Lean build: [140/446] cached TetraStereo/AsymptoticSearch.lean
+bounded Lean build: [141/446] cached TetraStereo/AsymptoticDown.lean
+bounded Lean build: [142/446] TetraStereo/AsymptoticExpression.lean
+✔ [5455/5456] Built TetraStereo.AsymptoticExpression (919ms)
+Build completed successfully (5456 jobs).
+bounded Lean build: [143/446] TetraStereo/AsymptoticResonance.lean
+✔ [5457/5458] Built TetraStereo.AsymptoticResonance (736ms)
+Build completed successfully (5458 jobs).
+bounded Lean build: [144/446] TetraStereo/AsymptoticElimination.lean
+✔ [5459/5460] Built TetraStereo.AsymptoticElimination (661ms)
+Build completed successfully (5460 jobs).
+bounded Lean build: [145/446] TetraStereo/AsymptoticFreeRows.lean
+✔ [6409/6410] Built TetraStereo.AsymptoticFreeRows (678ms)
+Build completed successfully (6410 jobs).
+bounded Lean build: [146/446] TetraStereo/AsymptoticRepair.lean
+✔ [6411/6412] Built TetraStereo.AsymptoticRepair (791ms)
+Build completed successfully (6412 jobs).
+bounded Lean build: [147/446] TetraStereo/AsymptoticVariational.lean
+✔ [6413/6414] Built TetraStereo.AsymptoticVariational (670ms)
+Build completed successfully (6414 jobs).
+bounded Lean build: [148/446] TetraStereo/AsymptoticOptima.lean
+✔ [6415/6416] Built TetraStereo.AsymptoticOptima (756ms)
+Build completed successfully (6416 jobs).
+bounded Lean build: [149/446] cached TetraStereo/AsymptoticSharp.lean
+bounded Lean build: [150/446] cached TetraStereo/SynthesisBudget.lean
+bounded Lean build: [151/446] cached TetraStereo/SynthesisCost.lean
+bounded Lean build: [152/446] cached TetraStereo/AsymptoticRobust.lean
+bounded Lean build: [153/446] cached TetraStereo/AsymptoticSpectrum.lean
+bounded Lean build: [154/446] TetraStereo/AsymptoticTrial.lean
+✔ [6417/6418] Built TetraStereo.AsymptoticTrial (662ms)
+Build completed successfully (6418 jobs).
+bounded Lean build: [155/446] TetraStereo/AsymptoticThreshold.lean
+✔ [6517/6518] Built TetraStereo.AsymptoticThreshold (706ms)
+Build completed successfully (6518 jobs).
+bounded Lean build: [156/446] cached TetraStereo/SpectralTwoPacking.lean
+bounded Lean build: [157/446] cached TetraStereo/SpectralTwoRadix.lean
+bounded Lean build: [158/446] cached TetraStereo/SpectralTwoPrice.lean
+bounded Lean build: [159/446] cached TetraStereo/SpectralTwoCarry.lean
+bounded Lean build: [160/446] cached TetraStereo/SpectralTwoFrame.lean
+bounded Lean build: [161/446] cached TetraStereo/SpectralTwoUpper.lean
+bounded Lean build: [162/446] cached TetraStereo/SpectralTwoExamples.lean
+bounded Lean build: [163/446] cached TetraStereo/SpectralTwoSpectrum.lean
+bounded Lean build: [164/446] cached TetraStereo/SpectralTwoCover.lean
+bounded Lean build: [165/446] cached TetraStereo/SpectralTwoOutside.lean
+bounded Lean build: [166/446] cached TetraStereo/SpectralTwoSharp.lean
+bounded Lean build: [167/446] cached TetraStereo/SpectralTwoWeak.lean
+bounded Lean build: [168/446] cached TetraStereo/IsolationSeparation.lean
+bounded Lean build: [169/446] cached TetraStereo/IsolationDual.lean
+bounded Lean build: [170/446] cached TetraStereo/IsolationBalance.lean
+bounded Lean build: [171/446] cached TetraStereo/IsolationResidual.lean
+bounded Lean build: [172/446] cached TetraStereo/IsolationPacking.lean
+bounded Lean build: [173/446] cached TetraStereo/LinearRecur.lean
+bounded Lean build: [174/446] cached TetraStereo/LinearStable.lean
+bounded Lean build: [175/446] cached TetraStereo/LinearInteger.lean
+bounded Lean build: [176/446] cached TetraStereo/LinearSequence.lean
+bounded Lean build: [177/446] cached TetraStereo/LinearLimit.lean
+bounded Lean build: [178/446] cached TetraStereo/LinearSimplex.lean
+bounded Lean build: [179/446] cached TetraStereo/AxisBox.lean
+bounded Lean build: [180/446] cached TetraStereo/AxisRotate.lean
+bounded Lean build: [181/446] TetraStereo/AxisGram.lean
+✔ [6419/6420] Built TetraStereo.AxisGram (714ms)
+Build completed successfully (6420 jobs).
+bounded Lean build: [182/446] TetraStereo/AxisBounds.lean
+✔ [6421/6422] Built TetraStereo.AxisBounds (738ms)
+Build completed successfully (6422 jobs).
+bounded Lean build: [183/446] TetraStereo/AxisDeletion.lean
+✔ [6423/6424] Built TetraStereo.AxisDeletion (717ms)
+Build completed successfully (6424 jobs).
+bounded Lean build: [184/446] TetraStereo/AxisMargins.lean
+✔ [6425/6426] Built TetraStereo.AxisMargins (853ms)
+Build completed successfully (6426 jobs).
+bounded Lean build: [185/446] cached TetraStereo/BellmanSeries.lean
+bounded Lean build: [186/446] cached TetraStereo/BellmanSecurity.lean
+bounded Lean build: [187/446] cached TetraStereo/SpectralDisk.lean
+bounded Lean build: [188/446] cached TetraStereo/SpectralIrreducible.lean
+bounded Lean build: [189/446] cached TetraStereo/SpectralEndpoints.lean
+bounded Lean build: [190/446] cached TetraStereo/SpectralGraph.lean
+bounded Lean build: [191/446] cached TetraStereo/SpectralDensity.lean
+bounded Lean build: [192/446] cached TetraStereo/SpectralPath.lean
+bounded Lean build: [193/446] cached TetraStereo/SpectralPisot.lean
+bounded Lean build: [194/446] cached TetraStereo/SpectralRealization.lean
+bounded Lean build: [195/446] cached TetraStereo/SpectralMatrix.lean
+bounded Lean build: [196/446] cached TetraStereo/SpectralExtremal.lean
+bounded Lean build: [197/446] cached TetraStereo/SpectralBinary.lean
+bounded Lean build: [198/446] cached TetraStereo/BinaryPattern.lean
+bounded Lean build: [199/446] cached TetraStereo/BinaryBlocks.lean
+bounded Lean build: [200/446] cached TetraStereo/ConstructionOpen.lean
+bounded Lean build: [201/446] cached TetraStereo/ConstructionTrace.lean
+bounded Lean build: [202/446] cached TetraStereo/ConstructionRate.lean
+bounded Lean build: [203/446] cached TetraStereo/ConstructionUpper.lean
+bounded Lean build: [204/446] cached TetraStereo/ConstructionLower.lean
+bounded Lean build: [205/446] cached TetraStereo/ConstructionMask.lean
+bounded Lean build: [206/446] cached TetraStereo/ConstructionCubic.lean
+bounded Lean build: [207/446] cached TetraStereo/ConstructionAffine.lean
+bounded Lean build: [208/446] cached TetraStereo/ConstructionFeedback.lean
+bounded Lean build: [209/446] cached TetraStereo/ConstructionStair.lean
+bounded Lean build: [210/446] cached TetraStereo/ConstructionExtra.lean
+bounded Lean build: [211/446] cached TetraStereo/ConstructionVisibility.lean
+bounded Lean build: [212/446] cached TetraStereo/ConstructionModel.lean
+bounded Lean build: [213/446] cached TetraStereo/ConstructionThreshold.lean
+bounded Lean build: [214/446] cached TetraStereo/ConstructionLaw.lean
+bounded Lean build: [215/446] cached TetraStereo/ConstructionApprox.lean
+bounded Lean build: [216/446] cached TetraStereo/ConstructionDense.lean
+bounded Lean build: [217/446] cached TetraStereo/LawCore.lean
+bounded Lean build: [218/446] cached TetraStereo/LawSchur.lean
+bounded Lean build: [219/446] cached TetraStereo/LawField.lean
+bounded Lean build: [220/446] cached TetraStereo/LawExact.lean
+bounded Lean build: [221/446] cached TetraStereo/LawPhysical.lean
+bounded Lean build: [222/446] cached TetraStereo/LawRecognition.lean
+bounded Lean build: [223/446] cached TetraStereo/ConstructionPhysical.lean
+bounded Lean build: [224/446] cached TetraStereo/ConstructionPrescribed.lean
+bounded Lean build: [225/446] cached TetraStereo/ConstructionGame.lean
+bounded Lean build: [226/446] cached TetraStereo/SpectralGame.lean
+bounded Lean build: [227/446] cached TetraStereo/SpectralAttainment.lean
+bounded Lean build: [228/446] cached TetraStereo/SpectralUnique.lean
+bounded Lean build: [229/446] cached TetraStereo/SpectralHistory.lean
+bounded Lean build: [230/446] cached TetraStereo/SpectralPlay.lean
+bounded Lean build: [231/446] cached TetraStereo/LawHistory.lean
+bounded Lean build: [232/446] cached TetraStereo/BinarySecure.lean
+bounded Lean build: [233/446] cached TetraStereo/BinaryLaws.lean
+bounded Lean build: [234/446] cached TetraStereo/BinaryPrimes.lean
+bounded Lean build: [235/446] cached TetraStereo/RankCharacter.lean
+bounded Lean build: [236/446] cached TetraStereo/RankFourier.lean
+bounded Lean build: [237/446] cached TetraStereo/RankShift.lean
+bounded Lean build: [238/446] cached TetraStereo/RankFinal.lean
+bounded Lean build: [239/446] cached TetraStereo/BinaryTheorem.lean
+bounded Lean build: [240/446] cached TetraStereo/BinaryClosure.lean
+bounded Lean build: [241/446] cached TetraStereo/ClosureHistory.lean
+bounded Lean build: [242/446] cached TetraStereo/ClosureAmbient.lean
+bounded Lean build: [243/446] cached TetraStereo/ClosurePermanence.lean
+bounded Lean build: [244/446] cached TetraStereo/ClosureMixed.lean
+bounded Lean build: [245/446] cached TetraStereo/ClosureAntichain.lean
+bounded Lean build: [246/446] cached TetraStereo/ClosureBlocks.lean
+bounded Lean build: [247/446] cached TetraStereo/ClosureCell.lean
+bounded Lean build: [248/446] cached TetraStereo/ClosureCycles.lean
+bounded Lean build: [249/446] cached TetraStereo/ClosureSpectrum.lean
+bounded Lean build: [250/446] cached TetraStereo/ClosureSchedule.lean
+bounded Lean build: [251/446] cached TetraStereo/ClosureJoint.lean
+bounded Lean build: [252/446] cached TetraStereo/ClosurePrice.lean
+bounded Lean build: [253/446] cached TetraStereo/ClosureColors.lean
+bounded Lean build: [254/446] cached TetraStereo/ClosureCover.lean
+bounded Lean build: [255/446] cached TetraStereo/ClosureCompression.lean
+bounded Lean build: [256/446] cached TetraStereo/ClosureProduct.lean
+bounded Lean build: [257/446] cached TetraStereo/ClosureMark.lean
+bounded Lean build: [258/446] cached TetraStereo/ClosureRigidity.lean
+bounded Lean build: [259/446] cached TetraStereo/ClosureFinite.lean
+bounded Lean build: [260/446] cached TetraStereo/ClosureSample.lean
+bounded Lean build: [261/446] cached TetraStereo/ClosureShadow.lean
+bounded Lean build: [262/446] cached TetraStereo/ClosureCountable.lean
+bounded Lean build: [263/446] cached TetraStereo/ClosureExponential.lean
+bounded Lean build: [264/446] cached TetraStereo/ClosureFixed.lean
+bounded Lean build: [265/446] cached TetraStereo/ClosureIntrinsic.lean
+bounded Lean build: [266/446] cached TetraStereo/ClosureLex.lean
+bounded Lean build: [267/446] cached TetraStereo/ClosureReading.lean
+bounded Lean build: [268/446] cached TetraStereo/ClosureTables.lean
+bounded Lean build: [269/446] cached TetraStereo/ConstructionExact.lean
+bounded Lean build: [270/446] cached TetraStereo/ConstructionQuadratic.lean
+bounded Lean build: [271/446] cached TetraStereo/LawUnique.lean
+bounded Lean build: [272/446] cached TetraStereo/LawGap.lean
+bounded Lean build: [273/446] cached TetraStereo/ContrastBlock.lean
+bounded Lean build: [274/446] cached TetraStereo/ContrastEstimate.lean
+bounded Lean build: [275/446] cached TetraStereo/ContrastPoly.lean
+bounded Lean build: [276/446] cached TetraStereo/ContrastGrowth.lean
+bounded Lean build: [277/446] TetraStereo/ContrastAll.lean
+✔ [6413/6414] Built TetraStereo.ContrastAll (696ms)
+Build completed successfully (6414 jobs).
+bounded Lean build: [278/446] cached TetraStereo/DepthProfile.lean
+bounded Lean build: [279/446] cached TetraStereo/DepthBounds.lean
+bounded Lean build: [280/446] cached TetraStereo/DepthClosure.lean
+bounded Lean build: [281/446] cached TetraStereo/DigitsSemi.lean
+bounded Lean build: [282/446] cached TetraStereo/DigitsCarry.lean
+bounded Lean build: [283/446] cached TetraStereo/DigitsBox.lean
+bounded Lean build: [284/446] cached TetraStereo/DigitsOptimal.lean
+bounded Lean build: [285/446] cached TetraStereo/DigitsRay.lean
+bounded Lean build: [286/446] cached TetraStereo/DigitsPrices.lean
+bounded Lean build: [287/446] cached TetraStereo/DigitsPolynomial.lean
+bounded Lean build: [288/446] cached TetraStereo/DigitsDegree.lean
+bounded Lean build: [289/446] cached TetraStereo/DigitsLeading.lean
+bounded Lean build: [290/446] cached TetraStereo/DigitsLimit.lean
+bounded Lean build: [291/446] cached TetraStereo/DigitsTheorem.lean
+bounded Lean build: [292/446] cached TetraStereo/DiscountRank.lean
+bounded Lean build: [293/446] cached TetraStereo/DiscountBound.lean
+bounded Lean build: [294/446] cached TetraStereo/DiscountTheorem.lean
+bounded Lean build: [295/446] TetraStereo/FourCount.lean
+✔ [2389/2390] Built TetraStereo.FourCount (493ms)
+Build completed successfully (2390 jobs).
+bounded Lean build: [296/446] TetraStereo/FourTable.lean
+✔ [2391/2392] Built TetraStereo.FourTable (624ms)
+Build completed successfully (2392 jobs).
+bounded Lean build: [297/446] TetraStereo/FourCheck.lean
+✔ [2395/2396] Built TetraStereo.FourCheck (493ms)
+Build completed successfully (2396 jobs).
+bounded Lean build: [298/446] cached TetraStereo/FramingRound.lean
+bounded Lean build: [299/446] cached TetraStereo/FramingRows.lean
+bounded Lean build: [300/446] cached TetraStereo/FramingLimit.lean
+bounded Lean build: [301/446] cached TetraStereo/FramingCoarse.lean
+bounded Lean build: [302/446] cached TetraStereo/FramingUpper.lean
+bounded Lean build: [303/446] cached TetraStereo/FramingEscalate.lean
+bounded Lean build: [304/446] cached TetraStereo/FramingPriority.lean
+bounded Lean build: [305/446] cached TetraStereo/FramingAdjoin.lean
+bounded Lean build: [306/446] TetraStereo/FramingCongruence.lean
+✔ [2259/2260] Built TetraStereo.FramingCongruence (463ms)
+Build completed successfully (2260 jobs).
+bounded Lean build: [307/446] cached TetraStereo/FramingPrefix.lean
+bounded Lean build: [308/446] cached TetraStereo/FramingCouple.lean
+bounded Lean build: [309/446] cached TetraStereo/FramingConverse.lean
+bounded Lean build: [310/446] cached TetraStereo/FramingIncrease.lean
+bounded Lean build: [311/446] cached TetraStereo/FramingFixed.lean
+bounded Lean build: [312/446] cached TetraStereo/FramingFlow.lean
+bounded Lean build: [313/446] cached TetraStereo/FramingOrdinal.lean
+bounded Lean build: [314/446] TetraStereo/FramingExamples.lean
+✔ [6347/6348] Built TetraStereo.FramingExamples (875ms)
+Build completed successfully (6348 jobs).
+bounded Lean build: [315/446] TetraStereo/FramingGame.lean
+✔ [6335/6336] Built TetraStereo.FramingGame (706ms)
+Build completed successfully (6336 jobs).
+bounded Lean build: [316/446] cached TetraStereo/FramingInsert.lean
+bounded Lean build: [317/446] cached TetraStereo/FramingLabels.lean
+bounded Lean build: [318/446] cached TetraStereo/FramingPrivate.lean
+bounded Lean build: [319/446] cached TetraStereo/FramingLinear.lean
+bounded Lean build: [320/446] TetraStereo/HubModel.lean
+✔ [4287/4288] Built TetraStereo.HubModel (733ms)
+Build completed successfully (4288 jobs).
+bounded Lean build: [321/446] TetraStereo/HubReal.lean
+✔ [4289/4290] Built TetraStereo.HubReal (764ms)
+Build completed successfully (4290 jobs).
+bounded Lean build: [322/446] TetraStereo/HubLimits.lean
+✔ [4291/4292] Built TetraStereo.HubLimits (1.3s)
+Build completed successfully (4292 jobs).
+bounded Lean build: [323/446] TetraStereo/HubRotation.lean
+✔ [4293/4294] Built TetraStereo.HubRotation (878ms)
+Build completed successfully (4294 jobs).
+bounded Lean build: [324/446] TetraStereo/HubIrrational.lean
+✔ [4295/4296] Built TetraStereo.HubIrrational (732ms)
+Build completed successfully (4296 jobs).
+bounded Lean build: [325/446] cached TetraStereo/InfiniteProfile.lean
+bounded Lean build: [326/446] cached TetraStereo/InfiniteJoin.lean
+bounded Lean build: [327/446] cached TetraStereo/InfiniteUpper.lean
+bounded Lean build: [328/446] cached TetraStereo/InfiniteSlots.lean
+bounded Lean build: [329/446] cached TetraStereo/InfiniteTwo.lean
+bounded Lean build: [330/446] cached TetraStereo/InfiniteThree.lean
+bounded Lean build: [331/446] cached TetraStereo/InfiniteTriple.lean
+bounded Lean build: [332/446] cached TetraStereo/InfiniteSpectrum.lean
+bounded Lean build: [333/446] cached TetraStereo/InfiniteCheap.lean
+bounded Lean build: [334/446] cached TetraStereo/InfinitePeriod.lean
+bounded Lean build: [335/446] cached TetraStereo/InfiniteEndpoints.lean
+bounded Lean build: [336/446] cached TetraStereo/InfiniteGrade.lean
+bounded Lean build: [337/446] cached TetraStereo/InfiniteRescale.lean
+bounded Lean build: [338/446] cached TetraStereo/InfiniteCompact.lean
+bounded Lean build: [339/446] cached TetraStereo/InfiniteBridge.lean
+bounded Lean build: [340/446] cached TetraStereo/InfiniteCluster.lean
+bounded Lean build: [341/446] cached TetraStereo/InfiniteLower.lean
+bounded Lean build: [342/446] TetraStereo/InfiniteInterior.lean
+✔ [6393/6394] Built TetraStereo.InfiniteInterior (811ms)
+Build completed successfully (6394 jobs).
+bounded Lean build: [343/446] TetraStereo/InfiniteRound.lean
+✔ [6395/6396] Built TetraStereo.InfiniteRound (756ms)
+Build completed successfully (6396 jobs).
+bounded Lean build: [344/446] TetraStereo/InfiniteRecovery.lean
+✔ [6397/6398] Built TetraStereo.InfiniteRecovery (744ms)
+Build completed successfully (6398 jobs).
+bounded Lean build: [345/446] TetraStereo/InfiniteMixed.lean
+✔ [6399/6400] Built TetraStereo.InfiniteMixed (920ms)
+Build completed successfully (6400 jobs).
+bounded Lean build: [346/446] TetraStereo/InfiniteMass.lean
+✔ [6401/6402] Built TetraStereo.InfiniteMass (750ms)
+Build completed successfully (6402 jobs).
+bounded Lean build: [347/446] TetraStereo/InfiniteRatios.lean
+✔ [6403/6404] Built TetraStereo.InfiniteRatios (675ms)
+Build completed successfully (6404 jobs).
+bounded Lean build: [348/446] TetraStereo/InfiniteExtremes.lean
+✔ [6405/6406] Built TetraStereo.InfiniteExtremes (809ms)
+Build completed successfully (6406 jobs).
+bounded Lean build: [349/446] TetraStereo/InfiniteClassification.lean
+✔ [6407/6408] Built TetraStereo.InfiniteClassification (720ms)
+Build completed successfully (6408 jobs).
+bounded Lean build: [350/446] TetraStereo/InfinitePoles.lean
+✔ [6409/6410] Built TetraStereo.InfinitePoles (746ms)
+Build completed successfully (6410 jobs).
+bounded Lean build: [351/446] TetraStereo/InfiniteActual.lean
+✔ [6411/6412] Built TetraStereo.InfiniteActual (748ms)
+Build completed successfully (6412 jobs).
+bounded Lean build: [352/446] TetraStereo/InfiniteBalance.lean
+✔ [6341/6342] Built TetraStereo.InfiniteBalance (698ms)
+Build completed successfully (6342 jobs).
+bounded Lean build: [353/446] TetraStereo/InfiniteWitness.lean
+✔ [6413/6414] Built TetraStereo.InfiniteWitness (838ms)
+Build completed successfully (6414 jobs).
+bounded Lean build: [354/446] TetraStereo/InfiniteSpectrumAll.lean
+✔ [6415/6416] Built TetraStereo.InfiniteSpectrumAll (806ms)
+Build completed successfully (6416 jobs).
+bounded Lean build: [355/446] cached TetraStereo/LawExistence.lean
+bounded Lean build: [356/446] cached TetraStereo/RectangularMinor.lean
+bounded Lean build: [357/446] cached TetraStereo/RectangularLower.lean
+bounded Lean build: [358/446] cached TetraStereo/RectangularOptimal.lean
+bounded Lean build: [359/446] cached TetraStereo/SpectralLimit.lean
+bounded Lean build: [360/446] cached TetraStereo/RectangularPlay.lean
+bounded Lean build: [361/446] cached TetraStereo/MaskBridge.lean
+bounded Lean build: [362/446] cached TetraStereo/MaskCertificate.lean
+bounded Lean build: [363/446] cached TetraStereo/MaskUpper.lean
+bounded Lean build: [364/446] cached TetraStereo/MaskDichotomy.lean
+bounded Lean build: [365/446] cached TetraStereo/MaskExtra.lean
+bounded Lean build: [366/446] cached TetraStereo/MaskScarcity.lean
+bounded Lean build: [367/446] cached TetraStereo/MaskSwitch.lean
+bounded Lean build: [368/446] TetraStereo/MaskPadding.lean
+✔ [6431/6432] Built TetraStereo.MaskPadding (735ms)
+Build completed successfully (6432 jobs).
+bounded Lean build: [369/446] cached TetraStereo/PaddingCopies.lean
+bounded Lean build: [370/446] cached TetraStereo/PaddingPlacement.lean
+bounded Lean build: [371/446] cached TetraStereo/PaddingRectangle.lean
+bounded Lean build: [372/446] cached TetraStereo/ScaleFrame.lean
+bounded Lean build: [373/446] cached TetraStereo/ScaleErase.lean
+bounded Lean build: [374/446] cached TetraStereo/ScaleModel.lean
+bounded Lean build: [375/446] cached TetraStereo/ScaleRational.lean
+bounded Lean build: [376/446] cached TetraStereo/SmallDouble.lean
+bounded Lean build: [377/446] cached TetraStereo/SmallCycle.lean
+bounded Lean build: [378/446] cached TetraStereo/SmallSplit.lean
+bounded Lean build: [379/446] cached TetraStereo/SmallLift.lean
+bounded Lean build: [380/446] cached TetraStereo/SmallDiagonal.lean
+bounded Lean build: [381/446] cached TetraStereo/SmallTrack.lean
+bounded Lean build: [382/446] cached TetraStereo/SmallScale.lean
+bounded Lean build: [383/446] cached TetraStereo/SmallMatrix.lean
+bounded Lean build: [384/446] cached TetraStereo/SmallFrame.lean
+bounded Lean build: [385/446] cached TetraStereo/SmallFocus.lean
+bounded Lean build: [386/446] cached TetraStereo/SmallLaw.lean
+bounded Lean build: [387/446] cached TetraStereo/SmallGrid.lean
+bounded Lean build: [388/446] cached TetraStereo/SmallInverse.lean
+bounded Lean build: [389/446] cached TetraStereo/SmallApprox.lean
+bounded Lean build: [390/446] cached TetraStereo/SmallQuant.lean
+bounded Lean build: [391/446] cached TetraStereo/PrecisionPath.lean
+bounded Lean build: [392/446] cached TetraStereo/PrecisionCurve.lean
+bounded Lean build: [393/446] cached TetraStereo/PrecisionBound.lean
+bounded Lean build: [394/446] cached TetraStereo/PrecisionRound.lean
+bounded Lean build: [395/446] cached TetraStereo/PrecisionDecode.lean
+bounded Lean build: [396/446] cached TetraStereo/PrecisionTransfer.lean
+bounded Lean build: [397/446] cached TetraStereo/PrecisionExpose.lean
+bounded Lean build: [398/446] cached TetraStereo/PrecisionAll.lean
+bounded Lean build: [399/446] cached TetraStereo/PrecisionNormalize.lean
+bounded Lean build: [400/446] cached TetraStereo/PrecisionWindow.lean
+bounded Lean build: [401/446] cached TetraStereo/PrecisionPrescription.lean
+bounded Lean build: [402/446] cached TetraStereo/PrecisionPolynomial.lean
+bounded Lean build: [403/446] cached TetraStereo/PrecisionBits.lean
+bounded Lean build: [404/446] TetraStereo/RowBlocks.lean
+✔ [6319/6320] Built TetraStereo.RowBlocks (715ms)
+Build completed successfully (6320 jobs).
+bounded Lean build: [405/446] TetraStereo/RowLayers.lean
+✔ [6321/6322] Built TetraStereo.RowLayers (708ms)
+Build completed successfully (6322 jobs).
+bounded Lean build: [406/446] TetraStereo/RowOrdered.lean
+✔ [6323/6324] Built TetraStereo.RowOrdered (630ms)
+Build completed successfully (6324 jobs).
+bounded Lean build: [407/446] TetraStereo/RowHub.lean
+✔ [6325/6326] Built TetraStereo.RowHub (729ms)
+Build completed successfully (6326 jobs).
+bounded Lean build: [408/446] TetraStereo/RowSharp.lean
+✔ [6523/6524] Built TetraStereo.RowSharp (746ms)
+Build completed successfully (6524 jobs).
+bounded Lean build: [409/446] cached TetraStereo/ScaleWitness.lean
+bounded Lean build: [410/446] cached TetraStereo/SmallTrace.lean
+bounded Lean build: [411/446] cached TetraStereo/SmallVander.lean
+bounded Lean build: [412/446] cached TetraStereo/SmallOffset.lean
+bounded Lean build: [413/446] cached TetraStereo/SmallTau.lean
+bounded Lean build: [414/446] cached TetraStereo/SmallProduct.lean
+bounded Lean build: [415/446] cached TetraStereo/SmallResidual.lean
+bounded Lean build: [416/446] cached TetraStereo/SmallParameter.lean
+bounded Lean build: [417/446] cached TetraStereo/SmallCoeff.lean
+bounded Lean build: [418/446] cached TetraStereo/SmallRegular.lean
+bounded Lean build: [419/446] cached TetraStereo/SmallVisible.lean
+bounded Lean build: [420/446] cached TetraStereo/SmallObserve.lean
+bounded Lean build: [421/446] cached TetraStereo/SmallHeight.lean
+bounded Lean build: [422/446] cached TetraStereo/SmallSource.lean
+bounded Lean build: [423/446] cached TetraStereo/SmallPadded.lean
+bounded Lean build: [424/446] cached TetraStereo/SmallBits.lean
+bounded Lean build: [425/446] TetraStereo/SmallCubic.lean
+✔ [6293/6294] Built TetraStereo.SmallCubic (846ms)
+Build completed successfully (6294 jobs).
+bounded Lean build: [426/446] cached TetraStereo/SmallQuadratic.lean
+bounded Lean build: [427/446] cached TetraStereo/SmallTable.lean
+bounded Lean build: [428/446] cached TetraStereo/SmallSpeed.lean
+bounded Lean build: [429/446] cached TetraStereo/SmallEncoding.lean
+bounded Lean build: [430/446] TetraStereo/SmallPlacement.lean
+✔ [4875/4876] Built TetraStereo.SmallPlacement (1.1s)
+Build completed successfully (4876 jobs).
+bounded Lean build: [431/446] TetraStereo/SmallSample.lean
+✔ [6295/6296] Built TetraStereo.SmallSample (1.3s)
+Build completed successfully (6296 jobs).
+bounded Lean build: [432/446] cached TetraStereo/SpectralUniform.lean
+bounded Lean build: [433/446] cached TetraStereo/SynthesisPlay.lean
+bounded Lean build: [434/446] cached TetraStereo/SynthesisRescale.lean
+bounded Lean build: [435/446] cached TetraStereo/SynthesisTarget.lean
+bounded Lean build: [436/446] cached TetraStereo/SynthesisBlocks.lean
+bounded Lean build: [437/446] cached TetraStereo/SynthesisLeading.lean
+bounded Lean build: [438/446] cached TetraStereo/SynthesisActual.lean
+bounded Lean build: [439/446] cached TetraStereo/SynthesisSimultaneous.lean
+bounded Lean build: [440/446] TetraStereo/SynthesisThreshold.lean
+✔ [7209/7210] Built TetraStereo.SynthesisThreshold (704ms)
+Build completed successfully (7210 jobs).
+bounded Lean build: [441/446] TetraStereo/SynthesisSpectrum.lean
+✔ [7211/7212] Built TetraStereo.SynthesisSpectrum (742ms)
+Build completed successfully (7212 jobs).
+bounded Lean build: [442/446] TetraStereo/SynthesisGames.lean
+✔ [7213/7214] Built TetraStereo.SynthesisGames (772ms)
+Build completed successfully (7214 jobs).
+bounded Lean build: [443/446] TetraStereo/SynthesisProduct.lean
+✔ [7215/7216] Built TetraStereo.SynthesisProduct (740ms)
+Build completed successfully (7216 jobs).
+bounded Lean build: [444/446] TetraStereo/SynthesisTerminal.lean
+✔ [7217/7218] Built TetraStereo.SynthesisTerminal (744ms)
+Build completed successfully (7218 jobs).
+bounded Lean build: [445/446] TetraStereo/SynthesisPayoff.lean
+✔ [7219/7220] Built TetraStereo.SynthesisPayoff (692ms)
+Build completed successfully (7220 jobs).
+bounded Lean build: [446/446] TetraStereo/SynthesisSecurity.lean
+✔ [7225/7226] Built TetraStereo.SynthesisSecurity (769ms)
+Build completed successfully (7226 jobs).
+bounded Lean build: completed [446/446] modules
+Sat Dec 26 02:04:33 UTC 2026
