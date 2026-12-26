@@ -28,7 +28,9 @@ The [exact integer delay under pairwise exclusions](https://hexagonmath.org/2612
 
 ## Palomar preflight and intake
 
-**Current scope.** The [catalogue](CATALOGUE.md) separates 57 intended registration projects from 22 supporting comparisons. The repeated-letter [forest proof](05-words/README.md) remains available to reproduce Theorem 17. Its translation from occurrences to multiplicities is supporting evidence. [Theorem 18](05-subsets/README.md) covers arbitrary finite graphs using pair tests restricted to available copies. Its proof includes the total path bound and the price-dependent loaded count bound.
+**Current scope.** The [catalogue](CATALOGUE.md) lists 56 projects for Palomar registration and 23 supporting projects. The four [strict priority and independence proofs](04-strict/README.md) remain available as supporting results for Paper 4.
+
+The repeated-letter [forest proof](05-words/README.md) remains available to reproduce Theorem 17. Its translation from occurrences to multiplicities is supporting evidence. [Theorem 18](05-subsets/README.md) covers arbitrary finite graphs using pair tests restricted to available copies. Its proof includes the total path bound and the price-dependent loaded count bound.
 
 ### Formal supplements to Papers 4 and 5
 

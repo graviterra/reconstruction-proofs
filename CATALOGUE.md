@@ -4,7 +4,7 @@ Michael J Reale, Ph.D. and ChatGPT Astra (AI) · Graviterra · 23 December 2026
 
 The separate [closure rigidity project](closure-rigidity/README.md) has its own [index of 93 checked statements](closure-rigidity/THEOREMS.md). The inventories below cover the original six papers.
 
-The [proof index](proof-index.csv) gives individual declarations, source files and hashes. The last column below links to the saved local Comparator report. The 57 candidates and 22 supporting projects are editorial categories. The supporting projects include the repeated-letter translation in 05-words. The initial preflight inventory preserves its original labels. See the [published series](https://github.com/graviterra/mathematics/tree/main/preprints/reconstruction/2026-12-22) and [Palomar preflight and intake](README.md#palomar-preflight-and-intake) for the distinction between a publication and a proof registration.
+The [proof index](proof-index.csv) gives individual declarations, source files and hashes. The last column below links to the saved local Comparator report. The 56 registration candidates cover 692 comparison targets. The 23 supporting projects cover 42 more, including the four [Paper 4 proofs](04-strict/README.md) and the [repeated-letter translation](05-words/README.md). The initial preflight inventory preserves its original labels. See the [published series](https://github.com/graviterra/mathematics/tree/main/preprints/reconstruction/2026-12-22) and [Palomar preflight and intake](README.md#palomar-preflight-and-intake) for the distinction between a publication and a proof registration.
 
 ## 01 · Scalar exchange in the seven-reading Gaussian geometry
 
@@ -96,7 +96,7 @@ The [proof index](proof-index.csv) gives individual declarations, source files a
 | [04-small](04-small/README.md) | [Spare capacity for lists no larger than the dimension](04-small/Challenge.lean) | candidate | [3](04-small/verification/report.json) |
 | [04-small-index](04-small-index/README.md) | [Small-index superlattices of the empty four-dimensional simplex](04-small-index/Challenge.lean) | supporting | [5](04-small-index/verification/report.json) |
 | [04-smooth](04-smooth/README.md) | [A sharp four-probe threshold and classification for smooth tops](04-smooth/Challenge.lean) | candidate | [19](04-smooth/verification/report.json) |
-| [04-strict](04-strict/README.md) | [Three independent wins and strict integer priorities at every prefix](04-strict/Challenge.lean) | candidate | [4](04-strict/verification/report.json) |
+| [04-strict](04-strict/README.md) | [Three independent wins and strict integer priorities at every prefix](04-strict/Challenge.lean) | supporting | [4](04-strict/verification/report.json) |
 | [04-tables](04-tables/README.md) | [Integer certificates for first-winning words](04-tables/Challenge.lean) | candidate | [19](04-tables/verification/report.json) |
 | [04-three](04-three/README.md) | [A direct lattice proof for three probes](04-three/Challenge.lean) | candidate | [10](04-three/verification/report.json) |
 | [04-ties](04-ties/README.md) | [Exact savings from ties in measurements of finite profile lists](04-ties/Challenge.lean) | candidate | [1](04-ties/verification/report.json) |
